@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T06:00:00.136Z",
-  "heartbeatAt": "2026-12-02T06:00:00.136Z",
+  "generatedAt": "2026-12-02T06:20:00.162Z",
+  "heartbeatAt": "2026-12-02T06:20:00.162Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "cc8ac5b86590935698c2124e6b2099c95ed2d114",
+  "contentHash": "cbc55ef2641a3d7b4f1b80eb5af5de6f96fa59a8",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.f44ed32352fcf236e86cca81083dcb96fece086a.001.1",
+      "event": "Flood Advisory",
+      "eventKo": "홍수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Orange, CA; Riverside, CA",
+      "areaDescKo": null,
+      "sent": "2026-12-02T06:12:00.000Z",
+      "effective": "2026-12-02T06:12:00.000Z",
+      "expires": "2026-12-02T07:30:00.000Z",
+      "onsetLocal": "12월 1일 오후 10:12",
+      "expiresLocal": "12월 1일 오후 11:30",
+      "headline": "Flood Advisory issued December 1 at 10:12PM PST until December 1 at 11:30PM PST by NWS San Diego CA",
+      "headlineKo": "국립기상청(NWS) 산디에고 CA가 12월 1일 오후 10:12 PST에 12월 1일 오후 11:30 PST까지 홍수 주의보를 발령했습니다.",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues.\n* WHERE...Riverside County in southern California... Southeastern Orange County in southwestern California...\n* WHEN...Until 1130 PM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Water over roadways. Ponding of water in urban or other areas is occurring or is imminent.\n* ADDITIONAL DETAILS... - At 1012 PM PST, Doppler radar indicated heavy rain. Minor flooding is ongoing or expected to begin shortly in the advisory area. Between 1.25 and 2.25 inches of rain have fallen. - Additional rainfall amounts up to 0.25 inches are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Mission Viejo, San Clemente, Laguna Beach, Dana Point, Murrieta, Laguna Niguel and Rancho Santa Margarita. - https://www.weather.gov/safety/flood",
+      "descriptionKo": "* 주요 내용... 폭우로 인한 침수가 계속되고 있습니다.\n* 지역... 남부 캘리포니아의 리버사이드 카운티... 남서부 캘리포니아의 오렌지 카운티 남동부...\n* 기간... 오후 11:30 PST까지.\n* 영향... 저지대와 배수가 나쁜 지역에서 경미한 침수 발생. 도로 위 물 잠김. 도시 지역 등에서 물 고임이 발생 중이거나 임박했습니다.\n* 추가 정보... - 오후 10:12 PST 기준, 도플러 레이더가 폭우를 감지했습니다. 주의보 지역에서는 경미한 침수가 진행 중이거나 곧 시작될 예정입니다. 1.25인치에서 2.25인치의 비가 내렸습니다. - 이 지역에 추가로 최대 0.25인치의 비가 더 내릴 것으로 예상됩니다. 이 추가 강우는 경미한 침수를 초래할 것입니다. - 침수가 예상되는 일부 지역은 다음과 같습니다... 미션 비에호, 산 클레멘테, 라구나 비치, 다나 포인트, 무리에타, 라구나 니구엘, 랭초 산타 마가리타. - https://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.\nBe especially cautious at night when it is harder to recognize the dangers of flooding.",
+      "instructionKo": "침수된 도로를 만나면 물에 잠긴 길은 돌아가세요(Turn around, don't drown). 대부분의 홍수 사망자는 차량 내에서 발생합니다.\n밤에는 홍수의 위험을 인지하기 어렵기 때문에 특히 주의하십시오.",
+      "koStatus": "machine",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.f44ed32352fcf236e86cca81083dcb96fece086a.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.f44ed32352fcf236e86cca81083dcb96fece086a.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.ae8f8b1fa56c34e9fe641a353a04b2fcc9484e5e.002.1",
       "event": "Flood Watch",
@@ -77,30 +101,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.8952b2318034c36b17018a2a04a192823f282036.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.8952b2318034c36b17018a2a04a192823f282036.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b5e67beea8ff7c61a6366b59de4ec8fab276147a.001.1",
-      "event": "Flood Advisory",
-      "eventKo": "홍수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Orange, CA; Riverside, CA",
-      "areaDescKo": null,
-      "sent": "2026-12-02T04:09:00.000Z",
-      "effective": "2026-12-02T04:09:00.000Z",
-      "expires": "2026-12-02T06:30:00.000Z",
-      "onsetLocal": "12월 1일 오후 8:09",
-      "expiresLocal": "12월 1일 오후 10:30",
-      "headline": "Flood Advisory issued December 1 at 8:09PM PST until December 1 at 10:30PM PST by NWS San Diego CA",
-      "headlineKo": "국립기상청(NWS) 샌디에고 CA가 12월 1일 오후 8:09 PST에 12월 1일 오후 10:30 PST까지 홍수 주의보를 발령했습니다.",
-      "description": "* WHAT...Flooding caused by excessive rainfall continues.\n* WHERE...Far western Riverside County in southern California... Southeastern Orange County in southwestern California...\n* WHEN...Until 1030 PM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Dangerous flows over low-water crossings. Rocks and debris on mountain highways.\n* ADDITIONAL DETAILS... - At 809 PM PST, Doppler radar indicated heavy rain. Minor flooding is ongoing or expected to begin shortly in the advisory area. Between 1.25 and 2.25 inches of rain have fallen. - Additional rainfall amounts of 0.25 to 0.5 inches are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Mission Viejo, San Clemente, Laguna Beach, Dana Point, Murrieta, Laguna Niguel and Rancho Santa Margarita. - https://www.weather.gov/safety/flood",
-      "descriptionKo": "* 내용... 과도한 강우로 인한 홍수가 계속되고 있습니다.\n* 지역: 캘리포니아주 남부 리버사이드 카운티 서부 끝단, 캘리포니아주 남서부 오렌지 카운티 남동부...\n* 시간: 오후 10:30 PST까지.\n* 영향: 저지대와 배수가 나쁜 지역에서 소규모 홍수 발생. 낮은 수위의 도로 교차로에서 위험한 흐름. 산악 고속도로의 돌과 잔해.\n* 추가 세부 사항: - 오후 8:09 PST 기준, 도플러 레이더가 폭우를 나타냈습니다. 주의보 지역 내에서 소규모 홍수가 진행 중이거나 곧 시작될 예정입니다. 1.25인치에서 2.25인치의 비가 내렸습니다. - 이 지역에 추가로 0.25인치에서 0.5인치의 비가 예상됩니다. 이 추가 강우는 소규모 홍수를 초래할 것입니다. - 홍수가 예상되는 일부 지역: 미션 비에호, 산 클레멘테, 라구나 비치, 다나 포인트, 무리에타, 라구나 니구엘, 랭코 산타 마가리타. - https://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.\nBe especially cautious at night when it is harder to recognize the dangers of flooding.",
-      "instructionKo": "침수된 도로를 만나면 물에 잠긴 길은 돌아가세요(Turn around, don't drown). 대부분의 홍수 사망자는 차량 내에서 발생합니다.\n밤에는 홍수의 위험을 인지하기 어렵기 때문에 특히 주의하십시오.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.b5e67beea8ff7c61a6366b59de4ec8fab276147a.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b5e67beea8ff7c61a6366b59de4ec8fab276147a.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.9ce280a2c678e235f0eb295bcde3f75d4b1db894.003.1",
@@ -791,7 +791,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-02T06:00:00.136Z",
+      "lastOkAt": "2026-12-02T06:20:00.162Z",
       "ok": true
     },
     {
@@ -801,7 +801,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T05:50:00.146Z",
+      "lastOkAt": "2026-12-02T06:20:00.162Z",
       "ok": true
     },
     {
@@ -811,7 +811,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T05:20:00.134Z",
+      "lastOkAt": "2026-12-02T06:20:00.162Z",
       "ok": true
     },
     {
@@ -821,7 +821,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-02T03:20:00.136Z",
+      "lastOkAt": "2026-12-02T06:20:00.162Z",
       "ok": true
     },
     {
@@ -831,7 +831,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-02T03:20:00.136Z",
+      "lastOkAt": "2026-12-02T06:20:00.162Z",
       "ok": true
     },
     {
@@ -841,7 +841,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-02T03:20:00.136Z",
+      "lastOkAt": "2026-12-02T06:20:00.162Z",
       "ok": true
     },
     {
@@ -851,7 +851,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T00:17:09.791Z",
+      "lastOkAt": "2026-12-02T06:20:00.162Z",
       "ok": true
     },
     {
@@ -861,7 +861,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T03:20:00.136Z",
+      "lastOkAt": "2026-12-02T06:20:00.162Z",
       "ok": true
     },
     {
@@ -871,7 +871,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T05:20:00.134Z",
+      "lastOkAt": "2026-12-02T06:20:00.162Z",
       "ok": true
     },
     {
@@ -881,7 +881,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T04:20:00.137Z",
+      "lastOkAt": "2026-12-02T06:20:00.162Z",
       "ok": true
     },
     {
@@ -891,7 +891,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T04:20:00.137Z",
+      "lastOkAt": "2026-12-02T06:20:00.162Z",
       "ok": true
     },
     {
@@ -901,7 +901,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T04:20:00.137Z",
+      "lastOkAt": "2026-12-02T06:20:00.162Z",
       "ok": true
     },
     {
@@ -911,7 +911,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T04:20:00.137Z",
+      "lastOkAt": "2026-12-02T06:20:00.162Z",
       "ok": true
     }
   ],
