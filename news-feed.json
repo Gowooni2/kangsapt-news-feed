@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T09:40:00.153Z",
-  "heartbeatAt": "2026-12-02T09:40:00.153Z",
+  "generatedAt": "2026-12-02T10:00:00.168Z",
+  "heartbeatAt": "2026-12-02T10:00:00.168Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "fc82ddb8a5e6723d1114c21e812a9b08b1418f8e",
+  "contentHash": "57e68bac024ea1d8d20a82dd1d871d2993177e9f",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.b966146ff5763a7f5a52151edb2a4a5694ff972b.001.1",
@@ -543,42 +543,6 @@
       "dateGuessed": false
     },
     {
-      "id": "84b0800257b92dd8",
-      "sourceId": "kff-health-news",
-      "source": "KFF Health News",
-      "sourceKo": "KFF Health News",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Medicare Open Enrollment: Here’s What’s Changing, and What Mistakes To Avoid",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://kffhealthnews.org/insurance/medicare-open-enrollment-guide-medicare-advantage-medigap-part-d-drugs-premiums/",
-      "publishedAt": "2026-11-25T10:00:00.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "bd51eb42b76ea184",
-      "sourceId": "kff-health-news",
-      "source": "KFF Health News",
-      "sourceKo": "KFF Health News",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "It’s the Paperwork, Not the Work, Causing Enrollees To Lose Medicaid in Nebraska",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://kffhealthnews.org/health-care-costs/medicaid-work-requirements-new-rules-coverage-dropped-nebraska-rollout/",
-      "publishedAt": "2026-11-25T10:00:00.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
-      "dateGuessed": false
-    },
-    {
       "id": "d278cd6980a140b6",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -695,7 +659,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-02T09:40:00.153Z",
+      "lastOkAt": "2026-12-02T10:00:00.168Z",
       "ok": true
     },
     {
