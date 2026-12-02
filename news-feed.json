@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:10:00.151Z",
-  "heartbeatAt": "2026-12-02T02:10:00.151Z",
+  "generatedAt": "2026-12-02T02:20:00.177Z",
+  "heartbeatAt": "2026-12-02T02:20:00.177Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "672e01a9daa5a0572039388bfd1a3c2b813631bf",
+  "contentHash": "9a1c0d6f86d474adace8c28f67487db039f8f823",
   "alerts": [
     {
-      "id": "urn:oid:2.49.0.1.840.0.ef1896aa03b72042fc389bda46247082ee3a9965.001.1",
-      "event": "Severe Thunderstorm Warning",
-      "eventKo": "심한 뇌우 경보",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "areaDesc": "Orange, CA; Riverside, CA; San Bernardino, CA",
+      "id": "urn:oid:2.49.0.1.840.0.0a502cfd8de65c867390a9d7ac6c1805d8e1120e.001.1",
+      "event": "Flood Advisory",
+      "eventKo": "홍수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Orange, CA; Riverside, CA",
       "areaDescKo": null,
-      "sent": "2026-12-02T02:05:00.000Z",
-      "effective": "2026-12-02T02:05:00.000Z",
-      "expires": "2026-12-02T02:15:00.000Z",
-      "onsetLocal": "12월 1일 오후 6:05",
-      "expiresLocal": "12월 1일 오후 6:15",
-      "headline": "Severe Thunderstorm Warning issued December 1 at 6:05PM PST until December 1 at 6:15PM PST by NWS San Diego CA",
-      "headlineKo": "국립기상청(NWS) 산디에고 지부, 12월 1일 오후 6:05 PST에 발령, 12월 1일 오후 6:15 PST까지 유효 심한 뇌우 경보",
-      "description": "At 604 PM PST, a severe thunderstorm was located over the northern Santa Ana Mountains, moving northeast at 20 mph.\nHAZARD...60 mph wind gusts.\nSOURCE...Radar indicated.\nIMPACT...Expect damage to roofs, siding, and trees.\nLocations impacted include... Anaheim, Irvine, southwestern Corona, Orange, Tustin, Yorba Linda, Chino Hills, Silverado, Foothill Ranch, Temescal Valley, Limestone Canyon Regional Park, and Tustin Foothills.",
-      "descriptionKo": "오후 6:04 PST 기준, 심한 뇌우가 산타아나 산맥 북부에서 관측되었으며 시속 20마일 속도로 북동쪽으로 이동 중입니다.\n위험 요소... 시속 60마일의 돌풍.\n출처... 레이더 관측.\n영향... 지붕, 사이딩, 나무에 피해 예상.\n영향을 받는 지역... 애너하임, 어바인, 코로나 남서부, 오렌지, 터스틴, 요르바린다, 치노힐스, 실버라도, 푸트힐 랜치, 템스칼 밸리, 라임스톤 캐니언 지역 공원, 터스틴 푸트힐스.",
-      "instruction": "For your protection move to an interior room on the lowest floor of a building.",
-      "instructionKo": "안전 보호를 위해 건물의 가장 낮은 층 내부 방으로 이동하십시오.",
+      "sent": "2026-12-02T02:17:00.000Z",
+      "effective": "2026-12-02T02:17:00.000Z",
+      "expires": "2026-12-02T04:30:00.000Z",
+      "onsetLocal": "12월 1일 오후 6:17",
+      "expiresLocal": "12월 1일 오후 8:30",
+      "headline": "Flood Advisory issued December 1 at 6:17PM PST until December 1 at 8:30PM PST by NWS San Diego CA",
+      "headlineKo": "국립기상청(NWS) 산디에고 CA가 12월 1일 오후 6:17 PST에 12월 1일 오후 8:30 PST까지 홍수 주의보를 발령했습니다.",
+      "description": "* WHAT...Flooding caused by excessive rainfall continues.\n* WHERE...Far western Riverside County in southern California... Southeastern Orange County in southwestern California...\n* WHEN...Until 830 PM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Water over roadways.\n* ADDITIONAL DETAILS... - At 617 PM PST, Doppler radar indicated heavy rain. Minor flooding is ongoing or expected to begin shortly in the advisory area. Between 1.25 and 2.25 inches of rain have fallen. - Additional rainfall amounts of 0.25 to 0.5 inches are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Mission Viejo, San Clemente, Laguna Beach, Dana Point, Murrieta, Laguna Niguel and Rancho Santa Margarita. - https://www.weather.gov/safety/flood",
+      "descriptionKo": "* 내용... 폭우로 인한 침수가 계속되고 있습니다.\n* 지역... 남부 캘리포니아의 리버사이드 카운티 서부 지역... 남서부 캘리포니아의 오렌지 카운티 남동부 지역...\n* 기간... 오후 8:30 PST까지.\n* 영향... 저지대와 배수가 나쁜 지역에서 경미한 침수 발생. 도로 위 물 넘침.\n* 추가 세부 사항... - 오후 6:17 PST 기준, 도플러 레이더가 폭우를 감지했습니다. 주의보 지역에서는 경미한 침수가 진행 중이거나 곧 시작될 예정입니다. 1.25인치에서 2.25인치의 비가 내렸습니다. - 이 지역에 추가로 0.25인치에서 0.5인치의 비가 예상됩니다. 이 추가 강우는 경미한 침수를 초래할 것입니다. - 침수가 예상되는 일부 지역은 다음과 같습니다... 미션 비에호, 산 클레멘테, 라구나 비치, 다나 포인트, 무리에타, 라구나 니굴, 랭초 산타 마가리타. - https://www.weather.gov/safety/flood",
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
+      "instructionKo": "침수된 도로를 만나면 물에 잠긴 길은 돌아가세요(Turn around, don't drown). 대부분의 홍수 사망자는 차량 내에서 발생합니다.",
       "koStatus": "machine",
       "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.ef1896aa03b72042fc389bda46247082ee3a9965.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.ef1896aa03b72042fc389bda46247082ee3a9965.001.1"
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.0a502cfd8de65c867390a9d7ac6c1805d8e1120e.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.0a502cfd8de65c867390a9d7ac6c1805d8e1120e.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.bbfadd4095b1bc6898af3caa04549baf867b0926.001.1",
@@ -77,30 +77,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.14ca01b71a9201a221d286cf40cd1765f94b93c3.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.14ca01b71a9201a221d286cf40cd1765f94b93c3.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.6e556a6b9a08a95be1d35da949672ff7ab33c2ef.001.1",
-      "event": "Flood Advisory",
-      "eventKo": "홍수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Orange, CA; Riverside, CA",
-      "areaDescKo": null,
-      "sent": "2026-12-02T00:18:00.000Z",
-      "effective": "2026-12-02T00:18:00.000Z",
-      "expires": "2026-12-02T02:30:00.000Z",
-      "onsetLocal": "12월 1일 오후 4:18",
-      "expiresLocal": "12월 1일 오후 6:30",
-      "headline": "Flood Advisory issued December 1 at 4:18PM PST until December 1 at 6:30PM PST by NWS San Diego CA",
-      "headlineKo": "국립기상청(NWS) 산디에고 지부, 12월 1일 오후 4:18 PST에 발령한 홍수 주의보, 12월 1일 오후 6:30 PST까지 유효",
-      "description": "* WHAT...Flooding caused by excessive rainfall continues.\n* WHERE...Far western Riverside County in southern California... Southeastern Orange County in southwestern California...\n* WHEN...Until 630 PM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Water over roadways.\n* ADDITIONAL DETAILS... - At 418 PM PST, Doppler radar indicated heavy rain. Minor flooding is ongoing or expected to begin shortly in the advisory area. Between 1 and 2 inches of rain have fallen. - Additional rainfall amounts of 0.25 to 0.5 inches are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Mission Viejo, San Clemente, Laguna Beach, Dana Point, Murrieta, Laguna Niguel and Rancho Santa Margarita. - https://www.weather.gov/safety/flood",
-      "descriptionKo": "* WHAT... 과도한 강우로 인한 홍수가 계속되고 있습니다.\n* WHERE... 캘리포니아 남부 리버사이드 카운티 서부... 캘리포니아 남서부 오렌지 카운티 남동부...\n* WHEN... 오후 6:30 PST까지.\n* IMPACTS... 저지대와 배수가 나쁜 지역에서 소규모 홍수 발생. 도로 위의 물.\n* ADDITIONAL DETAILS... - 오후 4:18 PST 기준, 도플러 레이더가 폭우를 감지했습니다. 주의보 지역의 소규모 홍수가 진행 중이거나 곧 시작될 예정입니다. 1~2인치의 비가 내렸습니다. - 이 지역에 추가로 0.25~0.5인치의 강우가 예상됩니다. 이 추가 강우는 소규모 홍수를 초래할 것입니다. - 홍수가 예상되는 일부 지역... 미션비에호, 산클레멘테, 라구나비치, 다나포인트, 무리에타, 라구나니굴, 랭코산타마가리타. - https://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
-      "instructionKo": "침수된 도로를 만나면 물에 잠긴 길은 돌아가세요(Turn around, don't drown). 대부분의 홍수 사망자는 차량 내에서 발생합니다.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.6e556a6b9a08a95be1d35da949672ff7ab33c2ef.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.6e556a6b9a08a95be1d35da949672ff7ab33c2ef.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.e02411d648a7b9dd7f511eef63713cc7008a142f.001.1",
@@ -321,6 +297,24 @@
   ],
   "items": [
     {
+      "id": "24f018ed2c955e5c",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "'오마하의 현인' 워런 버핏 별세…향년 96세",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8230254.html",
+      "publishedAt": "2026-12-02T00:59:19.000Z",
+      "firstSeenAt": "2026-12-02T02:20:00.177Z",
+      "dateGuessed": false
+    },
+    {
       "id": "0058a881efaacaf6",
       "sourceId": "cms-newsroom",
       "source": "CMS Newsroom (Medicare)",
@@ -533,24 +527,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8230046.html",
       "publishedAt": "2026-12-01T20:50:54.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "6b94e25bf2f42c04",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 상원, 우크라 종전 협상 비공개 브리핑...나토 \"우크라 가입 합의 없어\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-russia-ukraine-120126/8230021.html",
-      "publishedAt": "2026-12-01T19:42:01.000Z",
       "firstSeenAt": "2026-12-02T00:17:09.791Z",
       "dateGuessed": false
     },
@@ -959,7 +935,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-02T02:10:00.151Z",
+      "lastOkAt": "2026-12-02T02:20:00.177Z",
       "ok": true
     },
     {
@@ -969,7 +945,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T01:50:00.311Z",
+      "lastOkAt": "2026-12-02T02:20:00.177Z",
       "ok": true
     },
     {
@@ -979,7 +955,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T01:20:00.170Z",
+      "lastOkAt": "2026-12-02T02:20:00.177Z",
       "ok": true
     },
     {
@@ -1039,7 +1015,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T01:20:00.170Z",
+      "lastOkAt": "2026-12-02T02:20:00.177Z",
       "ok": true
     },
     {
@@ -1049,7 +1025,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T00:17:09.791Z",
+      "lastOkAt": "2026-12-02T02:20:00.177Z",
       "ok": true
     },
     {
@@ -1059,7 +1035,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T00:17:09.791Z",
+      "lastOkAt": "2026-12-02T02:20:00.177Z",
       "ok": true
     },
     {
@@ -1069,7 +1045,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T00:17:09.791Z",
+      "lastOkAt": "2026-12-02T02:20:00.177Z",
       "ok": true
     },
     {
@@ -1079,7 +1055,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T00:17:09.791Z",
+      "lastOkAt": "2026-12-02T02:20:00.177Z",
       "ok": true
     }
   ],
