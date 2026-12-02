@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T05:40:00.141Z",
-  "heartbeatAt": "2026-12-02T05:40:00.141Z",
+  "generatedAt": "2026-12-02T05:50:00.146Z",
+  "heartbeatAt": "2026-12-02T05:50:00.146Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "c7235f511a318743b2bd066a52288f08aca6f667",
+  "contentHash": "3c4fffed0c61acc79783a9001bcd4424e7108b6f",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.7ea8b3767d85d97134720c65230abceff502e57d.001.1",
@@ -31,30 +31,6 @@
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.7ea8b3767d85d97134720c65230abceff502e57d.001.1"
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.39d4aa800dda890ea4b8886c791db4742367652a.001.1",
-      "event": "Special Weather Statement",
-      "eventKo": "특별 기상 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "Los Angeles County Beaches; Palos Verdes Hills; Los Angeles County Inland Coast including Downtown Los Angeles",
-      "areaDescKo": null,
-      "sent": "2026-12-02T05:09:00.000Z",
-      "effective": "2026-12-02T05:09:00.000Z",
-      "expires": "2026-12-02T05:45:00.000Z",
-      "onsetLocal": "12월 1일 오후 9:09",
-      "expiresLocal": "12월 1일 오후 9:45",
-      "headline": "Special Weather Statement issued December 1 at 9:09PM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": "국립기상청(NWS) 로스앤젤레스/옥스나드 지부, 캘리포니아, 12월 1일 오후 9:09 PST 특별 기상 안내 발표",
-      "description": "At 909 PM PST, Doppler radar was tracking a strong thunderstorm over Port of Los Angeles, or near Long Beach, moving northeast at 5 mph.\nHAZARD...Wind gusts of 50 to 55 mph. Small chance of a brief weak tornado.\nSOURCE...Radar indicated.\nIMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.\nLocations impacted include... Long Beach, Rancho Palos Verdes, Port of Los Angeles, Carson, Wilmington, Los Angeles Harbor, Harbor City and Signal Hill.",
-      "descriptionKo": "오후 9:09 PST 기준, 도플러 레이더는 로스앤젤레스 항구 또는 롱비치 인근에서 북동쪽으로 시속 5마일 속도로 이동하는 강한 뇌우를 추적 중입니다.\n위험 요소... 초속 50~55마일의 돌풍. 짧은 시간 동안 약한 토네이도 발생 가능성은 낮음.\n출처... 레이더 관측.\n영향... 강한 바람으로 나뭇가지가 쓰러지고 고정되지 않은 물체가 날아다닐 수 있습니다.\n영향을 받는 지역... 롱비치, 랭초 팔로스 베르데스, 로스앤젤레스 항구, 카슨, 윌밍턴, 로스앤젤레스 항만, 하버 시티, 신호 힐",
-      "instruction": "If outdoors, consider seeking shelter inside a building.",
-      "instructionKo": "야외에 있다면 건물 안으로 대피하는 것을 고려하십시오.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.39d4aa800dda890ea4b8886c791db4742367652a.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.39d4aa800dda890ea4b8886c791db4742367652a.001.1"
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.8952b2318034c36b17018a2a04a192823f282036.001.1",
       "event": "High Surf Advisory",
       "eventKo": "높은 파도 주의보",
@@ -77,30 +53,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.8952b2318034c36b17018a2a04a192823f282036.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.8952b2318034c36b17018a2a04a192823f282036.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.368f5f760240d69321a67d9ec791bf0497fb973c.001.1",
-      "event": "Flash Flood Warning",
-      "eventKo": "돌발 홍수 경보",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "areaDesc": "Los Angeles, CA",
-      "areaDescKo": null,
-      "sent": "2026-12-02T04:12:00.000Z",
-      "effective": "2026-12-02T04:12:00.000Z",
-      "expires": "2026-12-02T06:15:00.000Z",
-      "onsetLocal": "12월 1일 오후 8:12",
-      "expiresLocal": "12월 1일 오후 10:15",
-      "headline": "Flash Flood Warning issued December 1 at 8:12PM PST until December 1 at 10:15PM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": "국립기상청(NWS) 로스앤젤레스/옥스나드 CA가 12월 1일 오후 8:12 PST에 12월 1일 오후 10:15 PST까지 돌발 홍수 경보를 발령했습니다.",
-      "description": "The National Weather Service in Los Angeles/Oxnard has issued a\n* Flash Flood Warning for... East Central Los Angeles County specifically Glendora in southwestern California...\n* Until 1015 PM PST.\n* At 812 PM PST, Doppler radar and automated rain gauges indicated thunderstorms producing heavy rain across the warned area. Rainfall rates have been over 1\". Flash flooding is ongoing or expected to begin shortly.\nHAZARD...Flash flooding caused by thunderstorms.\nSOURCE...Radar and automated gauges.\nIMPACT...Flash flooding of small creeks and streams, urban areas, highways, streets and underpasses as well as other poor drainage and low-lying areas.\n* Some locations that will experience flash flooding include... Glendora.",
-      "descriptionKo": null,
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
-      "instructionKo": "침수된 도로를 만나면 물에 잠긴 길은 돌아가세요(Turn around, don't drown). 대부분의 홍수 사망자는 차량 내에서 발생합니다.",
-      "koStatus": "failed",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.368f5f760240d69321a67d9ec791bf0497fb973c.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.368f5f760240d69321a67d9ec791bf0497fb973c.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.b5e67beea8ff7c61a6366b59de4ec8fab276147a.001.1",
@@ -863,7 +815,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-02T05:40:00.141Z",
+      "lastOkAt": "2026-12-02T05:50:00.146Z",
       "ok": true
     },
     {
@@ -873,7 +825,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T05:20:00.134Z",
+      "lastOkAt": "2026-12-02T05:50:00.146Z",
       "ok": true
     },
     {
