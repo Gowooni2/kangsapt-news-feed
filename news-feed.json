@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T01:00:00.141Z",
-  "heartbeatAt": "2026-12-02T01:00:00.141Z",
+  "generatedAt": "2026-12-02T01:30:00.151Z",
+  "heartbeatAt": "2026-12-02T01:30:00.151Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "e51cbd4fee75301f3a6b55d02dd2c264e8526dfd",
+  "contentHash": "4d25d7872271fbe28cd211ee0d874a0ba4ac9720",
   "alerts": [
     {
-      "id": "urn:oid:2.49.0.1.840.0.3bbbcd9c9b159f1acb03ad8c33f34ba8f237f6d4.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.00c5fd3d574f87ec3672b994ef704adbc7e620ab.001.1",
       "event": "Severe Thunderstorm Warning",
       "eventKo": "심한 뇌우 경보",
       "severity": "Severe",
       "urgency": "Immediate",
-      "areaDesc": "Orange, CA",
+      "areaDesc": "Orange, CA; Riverside, CA; San Bernardino, CA",
       "areaDescKo": null,
-      "sent": "2026-12-02T00:55:00.000Z",
-      "effective": "2026-12-02T00:55:00.000Z",
-      "expires": "2026-12-02T01:30:00.000Z",
-      "onsetLocal": "12월 1일 오후 4:55",
-      "expiresLocal": "12월 1일 오후 5:30",
-      "headline": "Severe Thunderstorm Warning issued December 1 at 4:55PM PST until December 1 at 5:30PM PST by NWS San Diego CA",
-      "headlineKo": "국립기상청(NWS) 산디에고 지부, 12월 1일 오후 4:55 PST에 12월 1일 오후 5:30 PST까지 심한 뇌우 경보 발령",
-      "description": "At 455 PM PST, a severe thunderstorm was located over Laguna Woods, or near Mission Viejo, moving east at 40 mph.\nHAZARD...70 mph wind gusts.\nSOURCE...Radar indicated.\nIMPACT...Expect considerable tree damage. Damage is likely to mobile homes, roofs, and outbuildings.\nLocations impacted include... Anaheim, Santa Ana, Irvine, Huntington Beach, Garden Grove, Orange, Fullerton, Costa Mesa, Mission Viejo, Tustin, Stanton, Seal Beach, Laguna Beach, Newport Beach, Dana Point, Westminster, Buena Park, Laguna Niguel, Fountain Valley, and Placentia.",
-      "descriptionKo": "오후 4:55 PST 기준, 심한 뇌우가 라구나 우즈 또는 미션 비에호 부근에 위치해 있으며 시속 40마일 속도로 동쪽으로 이동 중입니다.\n위험 요소... 시속 70마일의 돌풍.\n출처... 레이더 관측.\n영향... 상당한 나무 피해 예상. 이동식 주택, 지붕, 창고 등에 피해가 발생할 가능성이 높습니다.\n영향을 받는 지역... 애너하임, 산타아나, 어바인, 헌팅턴 비치, 가든 그로브, 오렌지, 풀러턴, 코스타 메사, 미션 비에호, 터스틴, 스탠턴, 실 비치, 라구나 비치, 뉴포트 비치, 다나 포인트, 웨스트민스터, 부에나 파크, 라구나 니굴, 파운틴 밸리, 플랜시아.",
+      "sent": "2026-12-02T01:20:00.000Z",
+      "effective": "2026-12-02T01:20:00.000Z",
+      "expires": "2026-12-02T02:15:00.000Z",
+      "onsetLocal": "12월 1일 오후 5:20",
+      "expiresLocal": "12월 1일 오후 6:15",
+      "headline": "Severe Thunderstorm Warning issued December 1 at 5:20PM PST until December 1 at 6:15PM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "The National Weather Service in San Diego has issued a\n* Severe Thunderstorm Warning for... San Bernardino County in southern California... Riverside County in southern California... Central Orange County in southwestern California...\n* Until 615 PM PST.\n* At 519 PM PST, a severe thunderstorm was located over northeastern Corona, moving northeast at 85 mph.\nHAZARD...60 mph wind gusts.\nSOURCE...Radar indicated.\nIMPACT...Expect damage to roofs, siding, and trees.\n* Locations impacted include... Anaheim, Irvine, southwestern Corona, Orange, Mission Viejo, Tustin, Yorba Linda, Chino Hills, Rancho Santa Margarita, Foothill Ranch, Trabuco Canyon, Silverado, El Toro, Temescal Valley, El Toro Station Cdp, Limestone Canyon Regional Park, Tustin Foothills, Portola Hills, and Trabuco Highlands.",
+      "descriptionKo": null,
       "instruction": "For your protection move to an interior room on the lowest floor of a building.",
       "instructionKo": "안전 보호를 위해 건물의 가장 낮은 층 내부 방으로 이동하십시오.",
-      "koStatus": "machine",
+      "koStatus": "pending",
       "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.3bbbcd9c9b159f1acb03ad8c33f34ba8f237f6d4.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.3bbbcd9c9b159f1acb03ad8c33f34ba8f237f6d4.001.1"
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.00c5fd3d574f87ec3672b994ef704adbc7e620ab.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.00c5fd3d574f87ec3672b994ef704adbc7e620ab.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.6e556a6b9a08a95be1d35da949672ff7ab33c2ef.001.1",
@@ -911,7 +911,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-02T01:00:00.141Z",
+      "lastOkAt": "2026-12-02T01:30:00.151Z",
       "ok": true
     },
     {
@@ -921,7 +921,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T00:50:00.163Z",
+      "lastOkAt": "2026-12-02T01:20:00.170Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T00:17:09.791Z",
+      "lastOkAt": "2026-12-02T01:20:00.170Z",
       "ok": true
     },
     {
@@ -991,7 +991,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T00:17:09.791Z",
+      "lastOkAt": "2026-12-02T01:20:00.170Z",
       "ok": true
     },
     {
