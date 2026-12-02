@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T04:20:00.137Z",
-  "heartbeatAt": "2026-12-02T04:20:00.137Z",
+  "generatedAt": "2026-12-02T04:40:00.137Z",
+  "heartbeatAt": "2026-12-02T04:40:00.137Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "3224cb0b716eb87a3e5bfd34d2d082613df53c7a",
+  "contentHash": "6693b325af6801969950d831c508d134a71f6adf",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.368f5f760240d69321a67d9ec791bf0497fb973c.001.1",
@@ -25,7 +25,7 @@
       "descriptionKo": null,
       "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
       "instructionKo": "침수된 도로를 만나면 물에 잠긴 길은 돌아가세요(Turn around, don't drown). 대부분의 홍수 사망자는 차량 내에서 발생합니다.",
-      "koStatus": "pending",
+      "koStatus": "failed",
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.368f5f760240d69321a67d9ec791bf0497fb973c.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.368f5f760240d69321a67d9ec791bf0497fb973c.001.1"
@@ -863,7 +863,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-02T04:20:00.137Z",
+      "lastOkAt": "2026-12-02T04:40:00.137Z",
       "ok": true
     },
     {
