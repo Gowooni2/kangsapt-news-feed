@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T16:20:00.139Z",
-  "heartbeatAt": "2026-12-02T17:20:00.165Z",
+  "generatedAt": "2026-12-02T18:20:00.164Z",
+  "heartbeatAt": "2026-12-02T18:20:00.164Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "386616f64061b8f5b24466f8ef81a09bcb454d4e",
+  "contentHash": "e31e52e9a84988d63099ba183bb241ad8e708706",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.b966146ff5763a7f5a52151edb2a4a5694ff972b.001.1",
@@ -57,21 +57,111 @@
   ],
   "items": [
     {
-      "id": "6f8462f5b44cd67d",
+      "id": "c538da8f2a4f7d18",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 전문가들 \"북한, 핵 양보 없이 대중 협력 확대 성과\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/experts-north-korea-120226/8230421.html",
+      "publishedAt": "2026-12-02T17:35:51.000Z",
+      "firstSeenAt": "2026-12-02T18:20:00.164Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "2f376567b14bb4ba",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
       "sourceKo": "VOA 한국어 · 미국",
       "group": "kr-media",
       "lang": "ko",
       "reuse": "headline",
-      "title": "루비오 국무장관 “대이란 경제 압박 효과…현시점 군사 행동 불필요”",
+      "title": "미 특사, 푸틴에 휴전 요청…루비오 \"확전 땐 상상 못할 결과\"",
       "titleKo": null,
       "summary": null,
       "summaryKo": null,
       "koStatus": "none",
-      "url": "https://www.voakorea.com/a/rubio-iran/8230374.html",
-      "publishedAt": "2026-12-02T16:01:24.000Z",
-      "firstSeenAt": "2026-12-02T16:20:00.139Z",
+      "url": "https://www.voakorea.com/a/us-russia-ukraine-120226/8230415.html",
+      "publishedAt": "2026-12-02T17:28:07.000Z",
+      "firstSeenAt": "2026-12-02T18:20:00.164Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "b998ba388ba1304d",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "세계 정·재계 지도자들, 워런 버핏 추모",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/buffet-react-120226/8230410.html",
+      "publishedAt": "2026-12-02T17:15:48.000Z",
+      "firstSeenAt": "2026-12-02T18:20:00.164Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "a454b99c8355ecf0",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 국무부, 북러 ‘제품 시험·인증’ 합의에 “모든 유엔 회원국, 대북 제재 이행 의무”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-dprk-russia-product-certification120226/8230394.html",
+      "publishedAt": "2026-12-02T16:43:46.000Z",
+      "firstSeenAt": "2026-12-02T18:20:00.164Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "711ee9d3bcb0ce19",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "루비오, 우크라이나 전쟁 장기화 속 확전 위험 경고",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/cn2-rubio-nato/8230393.html",
+      "publishedAt": "2026-12-02T16:42:41.000Z",
+      "firstSeenAt": "2026-12-02T18:20:00.164Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "cdcc896fdcfeafee",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "FATF “미, 5년간 북한 관련 금융기관 68건 조사…2천100만 달러 자산 동결”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/fatf-report-nk-it-workers-120226/8230385.html",
+      "publishedAt": "2026-12-02T16:24:03.000Z",
+      "firstSeenAt": "2026-12-02T18:20:00.164Z",
       "dateGuessed": false
     },
     {
@@ -93,24 +183,6 @@
       "dateGuessed": false
     },
     {
-      "id": "ef893b25b0492d05",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "오리건의 자연과 산업 – 와인에서 나이키까지",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/all-around-usa-oregon-part-2/8230335.html",
-      "publishedAt": "2026-12-02T15:34:45.000Z",
-      "firstSeenAt": "2026-12-02T16:20:00.139Z",
-      "dateGuessed": false
-    },
-    {
       "id": "932dc4e25ecd7d07",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -125,24 +197,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/us-court-north-korea-hamas-october-7-lawsuit/8230340.html",
       "publishedAt": "2026-12-02T15:15:05.000Z",
-      "firstSeenAt": "2026-12-02T16:20:00.139Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "59f5040cfae53468",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "루비오 “트럼프, 김정은과 만날 의향…일정 잡힌 것 없어”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/rubio-on-trump-and-kim-/8230331.html",
-      "publishedAt": "2026-12-02T14:45:42.000Z",
       "firstSeenAt": "2026-12-02T16:20:00.139Z",
       "dateGuessed": false
     },
@@ -252,60 +306,6 @@
       "url": "https://kffhealthnews.org/health-industry/ivf-clinics-age-limits-doctors-policymakers-push-back/",
       "publishedAt": "2026-12-02T10:00:00.000Z",
       "firstSeenAt": "2026-12-02T12:20:00.167Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "24f018ed2c955e5c",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "'오마하의 현인' 워런 버핏 별세…향년 96세",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8230254.html",
-      "publishedAt": "2026-12-02T00:59:19.000Z",
-      "firstSeenAt": "2026-12-02T02:20:00.177Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "4d56bcffa5efde5e",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "유엔개발계획 “북한 기대수명 73.9년…한국보다 10년 이상 짧아”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/undp-human-development-report-2026/8230069.html",
-      "publishedAt": "2026-12-01T22:03:58.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "294461cbcbfe534a",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 대통령 결정문 “캄보디아, 대북 제재 선박 3척 나포…라오스 북 IT 인력 활동”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/presidential-determination-on-dprk/8230060.html",
-      "publishedAt": "2026-12-01T21:28:55.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
       "dateGuessed": false
     },
     {
@@ -677,7 +677,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-02T17:20:00.165Z",
+      "lastOkAt": "2026-12-02T18:20:00.164Z",
       "ok": true
     },
     {
@@ -687,7 +687,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T14:50:00.166Z",
+      "lastOkAt": "2026-12-02T17:50:00.179Z",
       "ok": true
     },
     {
@@ -707,7 +707,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-02T15:20:00.151Z",
+      "lastOkAt": "2026-12-02T18:20:00.164Z",
       "ok": true
     },
     {
@@ -717,7 +717,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-02T15:20:00.151Z",
+      "lastOkAt": "2026-12-02T18:20:00.164Z",
       "ok": true
     },
     {
@@ -727,7 +727,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-02T15:20:00.151Z",
+      "lastOkAt": "2026-12-02T18:20:00.164Z",
       "ok": true
     },
     {
@@ -737,7 +737,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T12:20:00.167Z",
+      "lastOkAt": "2026-12-02T18:20:00.164Z",
       "ok": true
     },
     {
@@ -747,7 +747,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T15:20:00.151Z",
+      "lastOkAt": "2026-12-02T18:20:00.164Z",
       "ok": true
     },
     {
@@ -767,7 +767,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T16:20:00.139Z",
+      "lastOkAt": "2026-12-02T18:20:00.164Z",
       "ok": true
     },
     {
@@ -777,7 +777,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T16:20:00.139Z",
+      "lastOkAt": "2026-12-02T18:20:00.164Z",
       "ok": true
     },
     {
@@ -787,7 +787,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T16:20:00.139Z",
+      "lastOkAt": "2026-12-02T18:20:00.164Z",
       "ok": true
     },
     {
@@ -797,7 +797,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T16:20:00.139Z",
+      "lastOkAt": "2026-12-02T18:20:00.164Z",
       "ok": true
     }
   ],
