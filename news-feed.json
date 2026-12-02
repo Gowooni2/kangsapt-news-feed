@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T05:00:00.125Z",
-  "heartbeatAt": "2026-12-02T05:00:00.125Z",
+  "generatedAt": "2026-12-02T05:10:00.170Z",
+  "heartbeatAt": "2026-12-02T05:10:00.170Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "6ba8c3945e5191495a169110c71926d007427e24",
+  "contentHash": "026ca809d56ac73a24e533d86bc96cfadea0b2df",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.39d4aa800dda890ea4b8886c791db4742367652a.001.1",
+      "event": "Special Weather Statement",
+      "eventKo": "특별 기상 안내",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "Los Angeles County Beaches; Palos Verdes Hills; Los Angeles County Inland Coast including Downtown Los Angeles",
+      "areaDescKo": null,
+      "sent": "2026-12-02T05:09:00.000Z",
+      "effective": "2026-12-02T05:09:00.000Z",
+      "expires": "2026-12-02T05:45:00.000Z",
+      "onsetLocal": "12월 1일 오후 9:09",
+      "expiresLocal": "12월 1일 오후 9:45",
+      "headline": "Special Weather Statement issued December 1 at 9:09PM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": "국립기상청(NWS) 로스앤젤레스/옥스나드 지부, 캘리포니아, 12월 1일 오후 9:09 PST 특별 기상 안내 발표",
+      "description": "At 909 PM PST, Doppler radar was tracking a strong thunderstorm over Port of Los Angeles, or near Long Beach, moving northeast at 5 mph.\nHAZARD...Wind gusts of 50 to 55 mph. Small chance of a brief weak tornado.\nSOURCE...Radar indicated.\nIMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.\nLocations impacted include... Long Beach, Rancho Palos Verdes, Port of Los Angeles, Carson, Wilmington, Los Angeles Harbor, Harbor City and Signal Hill.",
+      "descriptionKo": "오후 9:09 PST 기준, 도플러 레이더는 로스앤젤레스 항구 또는 롱비치 인근에서 북동쪽으로 시속 5마일 속도로 이동하는 강한 뇌우를 추적 중입니다.\n위험 요소... 초속 50~55마일의 돌풍. 짧은 시간 동안 약한 토네이도 발생 가능성은 낮음.\n출처... 레이더 관측.\n영향... 강한 바람으로 나뭇가지가 쓰러지고 고정되지 않은 물체가 날아다닐 수 있습니다.\n영향을 받는 지역... 롱비치, 랭초 팔로스 베르데스, 로스앤젤레스 항구, 카슨, 윌밍턴, 로스앤젤레스 항만, 하버 시티, 신호 힐",
+      "instruction": "If outdoors, consider seeking shelter inside a building.",
+      "instructionKo": "야외에 있다면 건물 안으로 대피하는 것을 고려하십시오.",
+      "koStatus": "machine",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.39d4aa800dda890ea4b8886c791db4742367652a.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.39d4aa800dda890ea4b8886c791db4742367652a.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.8952b2318034c36b17018a2a04a192823f282036.001.1",
       "event": "High Surf Advisory",
@@ -839,7 +863,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-02T05:00:00.125Z",
+      "lastOkAt": "2026-12-02T05:10:00.170Z",
       "ok": true
     },
     {
