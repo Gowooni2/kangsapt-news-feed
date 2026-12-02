@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T21:20:00.136Z",
-  "heartbeatAt": "2026-12-02T21:20:00.136Z",
+  "generatedAt": "2026-12-02T21:40:00.135Z",
+  "heartbeatAt": "2026-12-02T21:40:00.135Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "48ef6c431ffd5afb875e8cfb7f29ee71ed30178c",
+  "contentHash": "ffcb0880d8c67e2e11ff5ec70146d1e4b22c332d",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.66175c22a547f30ccd9d6f0773045122346dfdd6.003.1",
+      "event": "High Surf Advisory",
+      "eventKo": "높은 파도 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Catalina and Santa Barbara Islands; Malibu Coast; Los Angeles County Beaches",
+      "areaDescKo": null,
+      "sent": "2026-12-02T21:30:00.000Z",
+      "effective": "2026-12-02T21:30:00.000Z",
+      "expires": "2026-12-03T11:00:00.000Z",
+      "onsetLocal": "12월 2일 오후 1:30",
+      "expiresLocal": "12월 3일 오전 3:00",
+      "headline": "High Surf Advisory issued December 2 at 1:30PM PST until December 3 at 3:00AM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": "캘리포니아 로스앤젤레스/옥스나드 국립기상청(NWS)이 12월 2일 오후 1:30 PST에 12월 3일 오전 3:00 PST까지 높은 파도 주의보를 발령했습니다.",
+      "description": "* WHAT...Large breaking waves of 4 to 7 feet with local sets to 10 feet and dangerous rip currents.\n* WHERE...Catalina and Santa Barbara Islands, Malibu Coast and Los Angeles County Beaches.\n* WHEN...Until 3 AM PST Thursday.\n* IMPACTS...There is an increased risk for ocean drowning. Rip currents can pull swimmers and surfers out to sea. Large breaking waves can cause injury, wash people off beaches and rocks, and capsize small boats near shore.\n* ADDITIONAL DETAILS...Around high tide, there may be some minor coastal flooding. Additional High Surf Advisories are possible as early as late Thursday night.",
+      "descriptionKo": "* 내용... 지역적으로 10피트까지 도달하는 4~7피트의 큰 파도와 위험한 이안류.\n* 지역... 카탈리나 및 산타바바라 섬, 말리부 해안 및 로스앤젤레스군 해변.\n* 기간... 목요일 오전 3시 PST까지.\n* 영향... 바다에서 익사할 위험이 증가합니다. 이안류는 수영자와 서퍼를 바다 쪽으로 끌어갈 수 있습니다. 큰 파도는 부상을 입히거나, 사람들을 해변과 바위에서 쓸어내리며, 연안 근처의 소형 보트를 전복시킬 수 있습니다.\n* 추가 세부 사항... 만조 시 일부 해안 침수가 발생할 수 있습니다. 추가적인 높은 파도 주의보는 목요일 밤 늦게부터 발령될 수 있습니다.",
+      "instruction": "Remain out of the water due to dangerous surf conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
+      "instructionKo": "위험한 파도 조건으로 인해 물에서 멀리 떨어지거나, 근무 중인 구조대원 탑 근처에 머무르십시오. 이러한 조건에서 방파제(rock jetties)는 치명적일 수 있으므로 바위 위를 걷지 마십시오.",
+      "koStatus": "machine",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.66175c22a547f30ccd9d6f0773045122346dfdd6.003.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.66175c22a547f30ccd9d6f0773045122346dfdd6.003.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.b966146ff5763a7f5a52151edb2a4a5694ff972b.001.1",
       "event": "High Surf Advisory",
@@ -29,30 +53,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.b966146ff5763a7f5a52151edb2a4a5694ff972b.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b966146ff5763a7f5a52151edb2a4a5694ff972b.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.9ce280a2c678e235f0eb295bcde3f75d4b1db894.003.1",
-      "event": "High Surf Advisory",
-      "eventKo": "높은 파도 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Catalina and Santa Barbara Islands; Malibu Coast; Los Angeles County Beaches",
-      "areaDescKo": null,
-      "sent": "2026-12-02T03:48:00.000Z",
-      "effective": "2026-12-02T03:48:00.000Z",
-      "expires": "2026-12-02T22:00:00.000Z",
-      "onsetLocal": "12월 1일 오후 7:48",
-      "expiresLocal": "12월 2일 오후 2:00",
-      "headline": "High Surf Advisory issued December 1 at 7:48PM PST until December 2 at 10:00PM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": "캘리포니아 로스앤젤레스/옥스나드 국립기상청(NWS)이 12월 1일 오후 7:48 PST에 12월 2일 오후 10:00 PST까지 높은 파도 주의보(High Surf Advisory)를 발령했습니다.",
-      "description": "* WHAT...Large breaking waves of 4 to 7 feet with dangerous rip currents.\n* WHERE...Catalina and Santa Barbara Islands, Malibu Coast and Los Angeles County Beaches.\n* WHEN...Until 10 PM PST Wednesday.\n* IMPACTS...There is an increased risk for ocean drowning. Rip currents can pull swimmers and surfers out to sea. Large breaking waves can cause injury, wash people off beaches and rocks, and capsize small boats near shore.\n* ADDITIONAL DETAILS...There is a chance of thunderstorms through this evening. So, frequent lightning will be possible at the local beaches. Around high tide, there may be some minor coastal flooding.",
-      "descriptionKo": "* 내용... 위험한 이안류(Rip Currents)를 동반한 4~7피트 크기의 큰 파도.\n* 지역... 카탈리나 및 산타바바라 섬, 말리부 해안, 로스앤젤레스 카운티 해변.\n* 기간... 수요일 오후 10시 PST까지.\n* 영향... 바다에서 익사할 위험이 증가합니다. 이안류는 수영자와 서퍼를 바다 쪽으로 끌어갈 수 있습니다. 큰 파도는 부상을 입히거나, 사람들을 해변과 바위에서 쓸어내리며, 연안 근처의 소형 보트를 전복시킬 수 있습니다.\n* 추가 정보... 오늘 밤까지 뇌우(thunderstorms)가 발생할 가능성이 있습니다. 따라서 지역 해변에서는 빈번한 번개가 칠 수 있습니다. 만조 시에는 소규모 해안 침수(Coastal Flood Advisory)가 발생할 수 있습니다.",
-      "instruction": "Remain out of the water due to dangerous surf conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
-      "instructionKo": "위험한 파도 조건으로 인해 물에서 멀리 떨어지거나, 근무 중인 구조대원 탑 근처에 머무르십시오. 이러한 조건에서 방파제(rock jetties)는 치명적일 수 있으므로 바위 위를 걷지 마십시오.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.9ce280a2c678e235f0eb295bcde3f75d4b1db894.003.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.9ce280a2c678e235f0eb295bcde3f75d4b1db894.003.1"
     }
   ],
   "items": [
@@ -695,7 +695,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-02T21:20:00.136Z",
+      "lastOkAt": "2026-12-02T21:40:00.135Z",
       "ok": true
     },
     {
