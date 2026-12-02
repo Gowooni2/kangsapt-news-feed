@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T22:20:00.142Z",
-  "heartbeatAt": "2026-12-02T22:20:00.142Z",
+  "generatedAt": "2026-12-02T22:30:00.134Z",
+  "heartbeatAt": "2026-12-02T22:30:00.134Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "e1379c35ef72c665b9a29c4ef4e021daab019046",
+  "contentHash": "aed8d09a37704e745f60be90675ec94c5928e4cd",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.66175c22a547f30ccd9d6f0773045122346dfdd6.003.1",
@@ -29,30 +29,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.66175c22a547f30ccd9d6f0773045122346dfdd6.003.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.66175c22a547f30ccd9d6f0773045122346dfdd6.003.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b966146ff5763a7f5a52151edb2a4a5694ff972b.001.1",
-      "event": "High Surf Advisory",
-      "eventKo": "높은 파도 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-02T09:33:00.000Z",
-      "effective": "2026-12-02T09:33:00.000Z",
-      "expires": "2026-12-02T22:30:00.000Z",
-      "onsetLocal": "12월 2일 오전 1:33",
-      "expiresLocal": "12월 2일 오후 2:30",
-      "headline": "High Surf Advisory issued December 2 at 1:33AM PST until December 2 at 10:00PM PST by NWS San Diego CA",
-      "headlineKo": "국립기상청(NWS) 산디에고 지부에서 12월 2일 오전 1:33 PST에 12월 2일 오후 10:00 PST까지 높은 파도 주의보 발효",
-      "description": "* WHAT...Large breaking waves of 4 to 8 feet with sets to 10 feet. Tidal overflow from large breaking waves combined with elevated sea levels.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through 10 PM today.\n* IMPACTS...Dangerous swimming and surfing conditions and localized beach erosion. Minor coastal flooding. Dangerous conditions for all beach goers.",
-      "descriptionKo": "* 내용... 4~8피트의 큰 파도와 최대 10피트의 파도 세트로 인한 조수 범람. 큰 파도와 높은 해수면이 결합.\n* 지역... 산디에고 군 해안 지역 및 오렌지 군 해안 지역.\n* 기간... 오늘 오후 10시까지.\n* 영향... 위험한 수영 및 서핑 조건과 국지적인 해변 침식. 소규모 해안 침수. 모든 해변 방문객에게 위험한 조건.",
-      "instruction": "Inexperienced swimmers should remain out of the water due to dangerous surf conditions.",
-      "instructionKo": "위험한 파도 조건으로 인해 경험이 없는 수영자들은 물 밖에 머물러야 합니다.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.b966146ff5763a7f5a52151edb2a4a5694ff972b.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b966146ff5763a7f5a52151edb2a4a5694ff972b.001.1"
     }
   ],
   "items": [
@@ -695,7 +671,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-02T22:20:00.142Z",
+      "lastOkAt": "2026-12-02T22:30:00.134Z",
       "ok": true
     },
     {
