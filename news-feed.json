@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T09:00:00.162Z",
-  "heartbeatAt": "2026-12-02T09:00:00.162Z",
+  "generatedAt": "2026-12-02T09:40:00.153Z",
+  "heartbeatAt": "2026-12-02T09:40:00.153Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "7eb9870b61c925798190d427fea88b4857b2bacd",
+  "contentHash": "fc82ddb8a5e6723d1114c21e812a9b08b1418f8e",
   "alerts": [
     {
-      "id": "urn:oid:2.49.0.1.840.0.8952b2318034c36b17018a2a04a192823f282036.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.b966146ff5763a7f5a52151edb2a4a5694ff972b.001.1",
       "event": "High Surf Advisory",
       "eventKo": "높은 파도 주의보",
       "severity": "Minor",
       "urgency": "Expected",
       "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
       "areaDescKo": null,
-      "sent": "2026-12-02T04:42:00.000Z",
-      "effective": "2026-12-02T04:42:00.000Z",
-      "expires": "2026-12-02T14:15:00.000Z",
-      "onsetLocal": "12월 1일 오후 8:42",
-      "expiresLocal": "12월 2일 오전 6:15",
-      "headline": "High Surf Advisory issued December 1 at 8:42PM PST until December 2 at 10:00PM PST by NWS San Diego CA",
-      "headlineKo": "국립기상청(NWS) 산디에고 지부는 12월 1일 오후 8:42 PST에 높은 파도 주의보(High Surf Advisory)를 발효했으며, 이는 12월 2일 오후 10:00 PST까지 유효합니다.",
-      "description": "* WHAT...Large breaking waves of 6 to 8 feet with sets to 10 feet. Tidal overflow from large breaking waves combined with elevated sea levels and strong onshore winds.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through 10 PM PST Wednesday.\n* IMPACTS...Dangerous swimming and surfing conditions and localized beach erosion. Minor coastal flooding. Dangerous conditions for all beach goers.\n* ADDITIONAL DETAILS...Surf is decreasing slightly tonight but will increase again Wednesday. Strong low pressure and onshore winds will also combine to push waves farther than usual up the beach. There is a chance of thunderstorms tonight, which would bring dangerous lightning and the potential for waterspouts.",
-      "descriptionKo": "* 내용... 6~8피트의 큰 파도가 부서지며, 최대 10피트까지 도달할 수 있습니다. 큰 파도로 인한 조수 범람이 높은 해수면과 강한 육풍과 결합합니다.\n* 지역... 산디에고 군 해안 지역과 오렌지 군 해안 지역.\n* 기간... 수요일 오후 10시까지.\n* 영향... 위험한 수영 및 서핑 조건과 국지적인 해변 침식. 소규모 해안 침수. 모든 해변 방문객에게 위험한 조건.\n* 추가 정보... tonight 파도는 약간 감소하지만 수요일에 다시 증가할 예정입니다. 강한 저기압과 육풍이 결합하여 평소보다 더 멀리 해변으로 파도를 밀어올릴 것입니다. 오늘 밤 뇌우의 가능성이 있으며, 이는 위험한 번개와 와토네이도(waterspouts)의 가능성을 가져올 수 있습니다.",
+      "sent": "2026-12-02T09:33:00.000Z",
+      "effective": "2026-12-02T09:33:00.000Z",
+      "expires": "2026-12-02T22:30:00.000Z",
+      "onsetLocal": "12월 2일 오전 1:33",
+      "expiresLocal": "12월 2일 오후 2:30",
+      "headline": "High Surf Advisory issued December 2 at 1:33AM PST until December 2 at 10:00PM PST by NWS San Diego CA",
+      "headlineKo": "국립기상청(NWS) 산디에고 지부에서 12월 2일 오전 1:33 PST에 12월 2일 오후 10:00 PST까지 높은 파도 주의보 발효",
+      "description": "* WHAT...Large breaking waves of 4 to 8 feet with sets to 10 feet. Tidal overflow from large breaking waves combined with elevated sea levels.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through 10 PM today.\n* IMPACTS...Dangerous swimming and surfing conditions and localized beach erosion. Minor coastal flooding. Dangerous conditions for all beach goers.",
+      "descriptionKo": "* 내용... 4~8피트의 큰 파도와 최대 10피트의 파도 세트로 인한 조수 범람. 큰 파도와 높은 해수면이 결합.\n* 지역... 산디에고 군 해안 지역 및 오렌지 군 해안 지역.\n* 기간... 오늘 오후 10시까지.\n* 영향... 위험한 수영 및 서핑 조건과 국지적인 해변 침식. 소규모 해안 침수. 모든 해변 방문객에게 위험한 조건.",
       "instruction": "Inexperienced swimmers should remain out of the water due to dangerous surf conditions.",
       "instructionKo": "위험한 파도 조건으로 인해 경험이 없는 수영자들은 물 밖에 머물러야 합니다.",
       "koStatus": "machine",
       "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.8952b2318034c36b17018a2a04a192823f282036.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.8952b2318034c36b17018a2a04a192823f282036.001.1"
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.b966146ff5763a7f5a52151edb2a4a5694ff972b.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b966146ff5763a7f5a52151edb2a4a5694ff972b.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.9ce280a2c678e235f0eb295bcde3f75d4b1db894.003.1",
@@ -695,7 +695,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-02T09:00:00.162Z",
+      "lastOkAt": "2026-12-02T09:40:00.153Z",
       "ok": true
     },
     {
@@ -725,7 +725,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-02T06:20:00.162Z",
+      "lastOkAt": "2026-12-02T09:20:00.161Z",
       "ok": true
     },
     {
@@ -735,7 +735,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-02T06:20:00.162Z",
+      "lastOkAt": "2026-12-02T09:20:00.161Z",
       "ok": true
     },
     {
@@ -745,7 +745,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-02T06:20:00.162Z",
+      "lastOkAt": "2026-12-02T09:20:00.161Z",
       "ok": true
     },
     {
@@ -765,7 +765,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T06:20:00.162Z",
+      "lastOkAt": "2026-12-02T09:20:00.161Z",
       "ok": true
     },
     {
