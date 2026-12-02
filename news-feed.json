@@ -1,35 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T08:00:00.163Z",
-  "heartbeatAt": "2026-12-02T08:00:00.163Z",
-  "mode": "alert",
+  "generatedAt": "2026-12-02T09:00:00.162Z",
+  "heartbeatAt": "2026-12-02T09:00:00.162Z",
+  "mode": "normal",
   "alertsStale": false,
-  "contentHash": "ee3fabefba04daeb6b1b8755c17699ff0169cd25",
+  "contentHash": "7eb9870b61c925798190d427fea88b4857b2bacd",
   "alerts": [
-    {
-      "id": "urn:oid:2.49.0.1.840.0.60109ec06b9e3733d3e094d43634733af4adf88a.001.1",
-      "event": "Flood Advisory",
-      "eventKo": "홍수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Los Angeles, CA; Ventura, CA",
-      "areaDescKo": null,
-      "sent": "2026-12-02T07:56:00.000Z",
-      "effective": "2026-12-02T07:56:00.000Z",
-      "expires": "2026-12-02T09:00:00.000Z",
-      "onsetLocal": "12월 1일 오후 11:56",
-      "expiresLocal": "12월 2일 오전 1:00",
-      "headline": "Flood Advisory issued December 1 at 11:56PM PST until December 2 at 1:00AM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": "국립기상청(NWS) 로스앤젤레스/옥스나드 지부(캘리포니아주)가 12월 1일 오후 11:56 PST에 12월 2일 오전 1:00 PST까지 홍수 주의보를 발령했습니다.",
-      "description": "* WHAT...The Flood Advisory has been extended until 1 AM Wednesday PST.\n* WHERE...Los Angeles County in southwestern California... East Central Ventura County in southwestern California...\n* WHEN...Until 100 AM PST.\n* IMPACTS...Minor flooding in roadways and low-lying and poor drainage areas.\n* ADDITIONAL DETAILS... - At 1154 PM PST, Doppler radar and automated rain gauges indicated heavy rain due to thunderstorms. Minor flooding is ongoing in the advisory area. - Some locations that will experience flooding include... Long Beach, Oxnard, Thousand Oaks, Simi Valley, Camarillo, Malibu, Lake Los Angeles, Acton, Wrightwood, Burbank, Griffith Park, North Hollywood, Universal City, Pasadena, Hollywood, Van Nuys, Mount Wilson, Downtown Los Angeles, Alhambra and Beverly Hills. - http://www.weather.gov/safety/flood",
-      "descriptionKo": "* 내용... 홍수 주의보가 수요일 오전 1시 PST까지 연장되었습니다.\n* 지역... 캘리포니아주 남서부 로스앤젤레스 카운티... 캘리포니아주 남서부 동중부 벤투라 카운티...\n* 기간... 오전 1:00 PST까지.\n* 영향... 도로 및 저지대, 배수가 나쁜 지역에서 소규모 침수 발생.\n* 추가 정보... - 오후 11:54 PST 기준, 도플러 레이더와 자동 우량계는 뇌우로 인한 폭우를 나타냈습니다. 주의보 지역에서는 소규모 침수가 진행 중입니다. - 침수가 예상되는 지역에는 다음이 포함됩니다... 롱비치, 옥스나드, 스안더옥스, 시미밸리, 카마릴로, 말리부, 레이크로스앤젤레스, 액턴, 라이트우드, 버뱅크, 그리피스 파크, 노스할리우드, 유니버설시티, 파사데나, 할리우드, 밴나이스, 마운트윌슨, 로스앤젤레스 다운타운, 알함브라, 비버리힐스. - http://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
-      "instructionKo": "침수된 도로를 만나면 물에 잠긴 길은 돌아가세요(Turn around, don't drown). 대부분의 홍수 사망자는 차량 내에서 발생합니다.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.60109ec06b9e3733d3e094d43634733af4adf88a.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.60109ec06b9e3733d3e094d43634733af4adf88a.001.1"
-    },
     {
       "id": "urn:oid:2.49.0.1.840.0.8952b2318034c36b17018a2a04a192823f282036.001.1",
       "event": "High Surf Advisory",
@@ -719,7 +695,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-02T08:00:00.163Z",
+      "lastOkAt": "2026-12-02T09:00:00.162Z",
       "ok": true
     },
     {
@@ -729,7 +705,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T07:50:00.139Z",
+      "lastOkAt": "2026-12-02T08:50:00.173Z",
       "ok": true
     },
     {
@@ -739,7 +715,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T07:20:00.129Z",
+      "lastOkAt": "2026-12-02T08:20:00.164Z",
       "ok": true
     },
     {
@@ -799,7 +775,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T07:20:00.129Z",
+      "lastOkAt": "2026-12-02T08:20:00.164Z",
       "ok": true
     },
     {
@@ -809,7 +785,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T06:20:00.162Z",
+      "lastOkAt": "2026-12-02T08:20:00.164Z",
       "ok": true
     },
     {
@@ -819,7 +795,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T06:20:00.162Z",
+      "lastOkAt": "2026-12-02T08:20:00.164Z",
       "ok": true
     },
     {
@@ -829,7 +805,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T06:20:00.162Z",
+      "lastOkAt": "2026-12-02T08:20:00.164Z",
       "ok": true
     },
     {
@@ -839,7 +815,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T06:20:00.162Z",
+      "lastOkAt": "2026-12-02T08:20:00.164Z",
       "ok": true
     }
   ],
