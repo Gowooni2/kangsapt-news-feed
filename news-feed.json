@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T18:20:00.164Z",
-  "heartbeatAt": "2026-12-02T19:30:00.150Z",
+  "generatedAt": "2026-12-02T20:20:00.161Z",
+  "heartbeatAt": "2026-12-02T20:20:00.161Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "e31e52e9a84988d63099ba183bb241ad8e708706",
+  "contentHash": "7061c17b02da06c79c468eeadf57fb332941bf01",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.b966146ff5763a7f5a52151edb2a4a5694ff972b.001.1",
@@ -56,6 +56,78 @@
     }
   ],
   "items": [
+    {
+      "id": "63dd3012d16af175",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 의원들, 엔비디아 젠슨 황 CEO에 반도체 수출 및 국가안보 우려 관련 질의",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-nvidia-120226/8230478.html",
+      "publishedAt": "2026-12-02T20:06:40.000Z",
+      "firstSeenAt": "2026-12-02T20:20:00.161Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "4f68864bee369569",
+      "sourceId": "voa-ko-brief",
+      "source": "VOA 한국어 · 뉴스 브리핑",
+      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "VOA 뉴스 브리핑 12월 3일",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8230464.html",
+      "publishedAt": "2026-12-02T19:36:20.000Z",
+      "firstSeenAt": "2026-12-02T20:20:00.161Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "143da2866b9164aa",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[한국은 지금] “여당 ‘65세 정년 연장법’ 발의 추진…서울 외국인 관광객 1천480만 명 ‘역대 최대’”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/extension-of-the-retirement-age/8230434.html",
+      "publishedAt": "2026-12-02T18:30:55.000Z",
+      "firstSeenAt": "2026-12-02T20:20:00.161Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "8ca201a358031a24",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[뉴스 동서남북] \"북한 물가·환율 급등은 임금 인상에 따른 통화량 증가 탓\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/across-nkor-120226/8230431.html",
+      "publishedAt": "2026-12-02T18:23:42.000Z",
+      "firstSeenAt": "2026-12-02T20:20:00.161Z",
+      "dateGuessed": false
+    },
     {
       "id": "c538da8f2a4f7d18",
       "sourceId": "voa-ko-korea",
@@ -129,24 +201,6 @@
       "dateGuessed": false
     },
     {
-      "id": "711ee9d3bcb0ce19",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "루비오, 우크라이나 전쟁 장기화 속 확전 위험 경고",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/cn2-rubio-nato/8230393.html",
-      "publishedAt": "2026-12-02T16:42:41.000Z",
-      "firstSeenAt": "2026-12-02T18:20:00.164Z",
-      "dateGuessed": false
-    },
-    {
       "id": "cdcc896fdcfeafee",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -162,42 +216,6 @@
       "url": "https://www.voakorea.com/a/fatf-report-nk-it-workers-120226/8230385.html",
       "publishedAt": "2026-12-02T16:24:03.000Z",
       "firstSeenAt": "2026-12-02T18:20:00.164Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "4a0022d3aa02198c",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 전문가들 “북한, 러시아로 안보 확보하고 중국에 경제지원 기대”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/experts-analysis-north-korea-china-summit-120126/8230366.html",
-      "publishedAt": "2026-12-02T15:54:05.000Z",
-      "firstSeenAt": "2026-12-02T16:20:00.139Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "932dc4e25ecd7d07",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "하마스 10·7 테러 피해자들, 미 법원에 북한 제소…“외교행낭으로 하마스 현금 250만 달러 운반”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-court-north-korea-hamas-october-7-lawsuit/8230340.html",
-      "publishedAt": "2026-12-02T15:15:05.000Z",
-      "firstSeenAt": "2026-12-02T16:20:00.139Z",
       "dateGuessed": false
     },
     {
@@ -677,7 +695,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-02T19:30:00.150Z",
+      "lastOkAt": "2026-12-02T20:20:00.161Z",
       "ok": true
     },
     {
@@ -697,7 +715,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T17:20:00.165Z",
+      "lastOkAt": "2026-12-02T20:20:00.161Z",
       "ok": true
     },
     {
@@ -757,7 +775,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T17:20:00.165Z",
+      "lastOkAt": "2026-12-02T20:20:00.161Z",
       "ok": true
     },
     {
@@ -767,7 +785,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T18:20:00.164Z",
+      "lastOkAt": "2026-12-02T20:20:00.161Z",
       "ok": true
     },
     {
@@ -777,7 +795,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T18:20:00.164Z",
+      "lastOkAt": "2026-12-02T20:20:00.161Z",
       "ok": true
     },
     {
@@ -787,7 +805,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T18:20:00.164Z",
+      "lastOkAt": "2026-12-02T20:20:00.161Z",
       "ok": true
     },
     {
@@ -797,7 +815,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T18:20:00.164Z",
+      "lastOkAt": "2026-12-02T20:20:00.161Z",
       "ok": true
     }
   ],
