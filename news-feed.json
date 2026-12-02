@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T04:50:00.134Z",
-  "heartbeatAt": "2026-12-02T04:50:00.134Z",
+  "generatedAt": "2026-12-02T05:00:00.125Z",
+  "heartbeatAt": "2026-12-02T05:00:00.125Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "81adf428c53431ebf0e64d78eceb6c26e0e0cbac",
+  "contentHash": "6ba8c3945e5191495a169110c71926d007427e24",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.8952b2318034c36b17018a2a04a192823f282036.001.1",
@@ -149,30 +149,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.6c53f777878ebb41dca13b6e20b37fd7a719dce2.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.6c53f777878ebb41dca13b6e20b37fd7a719dce2.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.bbfadd4095b1bc6898af3caa04549baf867b0926.001.1",
-      "event": "Flood Advisory",
-      "eventKo": "홍수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Orange, CA; Riverside, CA; San Diego, CA",
-      "areaDescKo": null,
-      "sent": "2026-12-02T01:55:00.000Z",
-      "effective": "2026-12-02T01:55:00.000Z",
-      "expires": "2026-12-02T05:00:00.000Z",
-      "onsetLocal": "12월 1일 오후 5:55",
-      "expiresLocal": "12월 1일 오후 9:00",
-      "headline": "Flood Advisory issued December 1 at 5:55PM PST until December 1 at 9:00PM PST by NWS San Diego CA",
-      "headlineKo": "국립기상청(NWS) 산디에고 CA가 12월 1일 오후 5:55 PST에 12월 1일 오후 9:00 PST까지 홍수 주의보를 발령했습니다.",
-      "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n* WHERE...Far southern Riverside County in southern California... Far Southeastern Orange County in southwestern California... Western San Diego County in southwestern California...\n* WHEN...Until 900 PM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Water over roadways.\n* ADDITIONAL DETAILS... - At 554 PM PST, Doppler radar indicated heavy rain. Minor flooding is ongoing or expected to begin shortly in the advisory area. Between 1.5 and 2.5 inches of rain have fallen. - Additional rainfall amounts of 0.25 to 0.5 inches are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Chula Vista, Oceanside, Carlsbad, Temecula, El Cajon, Vista, San Clemente, Encinitas, National City and La Mesa. - https://www.weather.gov/safety/flood",
-      "descriptionKo": "* 주요 내용... 폭우로 인한 홍수가 예상됩니다.\n* 지역... 남부 캘리포니아의 리버사이드 카운티 남부 지역... 남서부 캘리포니아의 오렌지 카운티 남동부 지역... 남서부 캘리포니아의 산디에고 카운티 서부 지역...\n* 기간... 오후 9:00 PST까지.\n* 영향... 저지대와 배수가 나쁜 지역에서 소규모 홍수 발생. 도로 위의 물.\n* 추가 정보... - 오후 5:54 PST 기준, 도플러 레이더가 폭우를 감지했습니다. 주의보 지역에서는 소규모 홍수가 진행 중이거나 곧 시작될 예정입니다. 1.5인치에서 2.5인치의 비가 내렸습니다. - 이 지역에 추가로 0.25인치에서 0.5인치의 비가 예상됩니다. 이 추가 강우는 소규모 홍수를 초래할 것입니다. - 홍수가 예상되는 일부 지역은 다음과 같습니다... 촐라 비스타, 오션사이드, 카를스바드, 템쿨라, 엘 카혼, 비스타, 산 클레멘테, 에니시타스, 내셔널 시티, 라 메사. - https://www.weather.gov/safety/flood",
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
-      "instructionKo": "침수된 도로를 만나면 물에 잠긴 길은 돌아가세요(Turn around, don't drown). 대부분의 홍수 사망자는 차량 내에서 발생합니다.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.bbfadd4095b1bc6898af3caa04549baf867b0926.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.bbfadd4095b1bc6898af3caa04549baf867b0926.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.1528a8ce49bd7c4a543a972aa218d86e98c8f918.001.1",
@@ -863,7 +839,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-02T04:50:00.134Z",
+      "lastOkAt": "2026-12-02T05:00:00.125Z",
       "ok": true
     },
     {
