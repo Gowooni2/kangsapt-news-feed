@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T21:20:00.136Z",
-  "heartbeatAt": "2026-12-03T21:20:00.136Z",
+  "generatedAt": "2026-12-03T21:40:00.134Z",
+  "heartbeatAt": "2026-12-03T21:40:00.134Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "cb372b0f3297c3985e55cb386279c41f4a37c75e",
+  "contentHash": "ef966ed620295c8a98fbb5a71783b8c54adbf23a",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.48cfd2d95c2c7a05e80f4230f112e5c0e41f3403.001.1",
@@ -210,6 +210,24 @@
       "url": "https://calmatters.org/politics/2026/12/darrell-steinberg-california-supreme-court/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
       "publishedAt": "2026-12-03T21:17:33.000Z",
       "firstSeenAt": "2026-12-03T21:20:00.136Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "bb1a62212b1d66f9",
+      "sourceId": "lacounty",
+      "source": "LA County",
+      "sourceKo": "LA 카운티",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "LA County Officials Remind Public to Remain Vigilant In and Around Flood-Prone Areas",
+      "titleKo": "LA 카운티 관리들, 홍수 위험 지역 내외에서 경계 유지 당부",
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "machine",
+      "url": "https://lacounty.gov/2026/12/03/la-county-officials-remind-public-to-remain-vigilant-in-and-around-flood-prone-areas/?utm_source=rss&utm_medium=rss&utm_campaign=la-county-officials-remind-public-to-remain-vigilant-in-and-around-flood-prone-areas",
+      "publishedAt": "2026-12-03T21:11:34.000Z",
+      "firstSeenAt": "2026-12-03T21:40:00.134Z",
       "dateGuessed": false
     },
     {
@@ -789,24 +807,6 @@
       "dateGuessed": false
     },
     {
-      "id": "3b6cfcd1bc06ae06",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "LA COUNTY PROBATION DEPARTMENT WORKS WITH COUNTY PARTNERS TO BRING AI AND DIGITAL SKILLS TRAINING TO YOUTH",
-      "titleKo": "LA군 교정부, 청소년에게 AI 및 디지털 기술 교육 제공을 위해 군 파트너와 협력",
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "machine",
-      "url": "https://lacounty.gov/2026/11/25/la-county-probation-department-works-with-county-partners-to-bring-ai-and-digital-skills-training-to-youth/?utm_source=rss&utm_medium=rss&utm_campaign=la-county-probation-department-works-with-county-partners-to-bring-ai-and-digital-skills-training-to-youth",
-      "publishedAt": "2026-11-25T23:59:11.000Z",
-      "firstSeenAt": "2026-12-03T02:50:00.134Z",
-      "dateGuessed": false
-    },
-    {
       "id": "d278cd6980a140b6",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -851,7 +851,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-03T21:20:00.136Z",
+      "lastOkAt": "2026-12-03T21:40:00.134Z",
       "ok": true
     },
     {
@@ -861,7 +861,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T21:10:00.133Z",
+      "lastOkAt": "2026-12-03T21:40:00.134Z",
       "ok": true
     },
     {
