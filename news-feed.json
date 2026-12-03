@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T03:10:00.137Z",
-  "heartbeatAt": "2026-12-03T03:10:00.137Z",
+  "generatedAt": "2026-12-03T03:20:00.147Z",
+  "heartbeatAt": "2026-12-03T03:20:00.147Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "b0152f73fa8896e2293e42f7612e9e8203829482",
+  "contentHash": "ed0a0a683eb020e330bca082ce9e9aa5d9fb4555",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.66175c22a547f30ccd9d6f0773045122346dfdd6.003.1",
@@ -336,6 +336,24 @@
       "url": "https://www.voakorea.com/a/us-russia-ukraine-120226/8230415.html",
       "publishedAt": "2026-12-02T17:28:07.000Z",
       "firstSeenAt": "2026-12-02T18:20:00.164Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "6f909c64b85c9451",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineligible Ingredient Imported from the People's Republic of China",
+      "titleKo": "중국에서 수입한 부적격 성분이 포함된 치킨 비엔나 소시지 제품 리콜",
+      "summary": "WASHINGTON, Dec. 02, 2026 - Century Packing Corp, a firm in Las Piedras, Puerto Rico, is recalling approximately 184,175 pounds of chicken vienna sausage in chicken broth because it contains...",
+      "summaryKo": "워싱턴, 2026년 12월 2일 - 푸에르토리코 라스피드라스 소재 기업인 센추리 파킹 코퍼레이션(Century Packing Corp)은 치킨 브로스 중 치킨 비엔나 소시지 약 184,175파운드를 리콜하고 있습니다. 해당 제품에 ...",
+      "koStatus": "machine",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766982",
+      "publishedAt": "2026-12-02T15:00:00.000Z",
+      "firstSeenAt": "2026-12-03T03:20:00.147Z",
       "dateGuessed": false
     },
     {
@@ -733,24 +751,6 @@
       "publishedAt": "2026-11-23T15:55:37.000Z",
       "firstSeenAt": "2026-12-02T00:17:09.791Z",
       "dateGuessed": false
-    },
-    {
-      "id": "ab9ec0c266b6fed4",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "Shanghai San Niu Food Co., LTD. Is Recalling Sanniu Evergeen Biscuits Due to Undeclared Milk and Sanniu Salt and Pepper Soda Biscuits Due to Undeclared Milk and Shrimp",
-      "titleKo": "상하이 산뉴 푸드 주식회수는 표시되지 않은 우유가 들어갈 수 있다는 이유로 산뉴 에버그린 비스킷을, 표시되지 않은 우유와 새우가 들어갈 수 있다는 이유로 산뉴 소금 후추 소다 비스킷을 리콜(회수)합니다.",
-      "summary": "Shanghai San Niu Food Co., Ltd.of Shanghai, China is recalling all Sanniu Evergreen Biscuits and Salt and Pepper Soda Biscuits, because it may contain undeclared milk in Sanniu Evergreen Biscuits (三牛万年青饼干) and undeclared milk and shrimp in Sanniu Salt and Pepper Soda Biscuits…",
-      "summaryKo": "중국 상하이에 위치한 상하이 산뉴 푸드 주식회수는 산뉴 에버그린 비스킷(三牛万年青饼干)에 표시되지 않은 우유가, 산뉴 소금 후추 소다 비스킷에 표시되지 않은 우유와 새우가 들어갈 수 있다는 이유로 모든 산뉴 에버그린 비스킷과 소금 후추 소다 비스킷을 자진 리콜합니다.",
-      "koStatus": "machine",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766892",
-      "publishedAt": "2026-11-20T15:58:00.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
-      "dateGuessed": false
     }
   ],
   "sources": [
@@ -761,7 +761,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-03T03:10:00.137Z",
+      "lastOkAt": "2026-12-03T03:20:00.147Z",
       "ok": true
     },
     {
@@ -791,7 +791,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-03T00:20:00.140Z",
+      "lastOkAt": "2026-12-03T03:20:00.147Z",
       "ok": true
     },
     {
@@ -801,7 +801,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-03T00:20:00.140Z",
+      "lastOkAt": "2026-12-03T03:20:00.147Z",
       "ok": true
     },
     {
@@ -811,7 +811,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-03T00:20:00.140Z",
+      "lastOkAt": "2026-12-03T03:20:00.147Z",
       "ok": true
     },
     {
@@ -831,7 +831,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T00:20:00.140Z",
+      "lastOkAt": "2026-12-03T03:20:00.147Z",
       "ok": true
     },
     {
