@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T21:40:00.134Z",
-  "heartbeatAt": "2026-12-03T21:40:00.134Z",
+  "generatedAt": "2026-12-03T22:20:00.136Z",
+  "heartbeatAt": "2026-12-03T22:20:00.136Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "ef966ed620295c8a98fbb5a71783b8c54adbf23a",
+  "contentHash": "df91e40a635f910c4dcae2c47f05a451b7d2625f",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.48cfd2d95c2c7a05e80f4230f112e5c0e41f3403.001.1",
@@ -231,6 +231,60 @@
       "dateGuessed": false
     },
     {
+      "id": "7dcba21024da632f",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "북한 태권도, 유네스코 인류무형문화유산 등재",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/unesco_tawkwondo/8230900.html",
+      "publishedAt": "2026-12-03T21:02:17.000Z",
+      "firstSeenAt": "2026-12-03T22:20:00.136Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "285acb4c8f426207",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미군 사령관 “트럼프 평화 계획에 따라 가자 평화유지군 선발대 2개월 내 배치”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8230898.html",
+      "publishedAt": "2026-12-03T20:59:11.000Z",
+      "firstSeenAt": "2026-12-03T22:20:00.136Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "57276b9100db7971",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "러시아 공습으로 우크라이나서 5명 사망…독일, 자국 대사관 피해에 러 대사 초치",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8230889.html",
+      "publishedAt": "2026-12-03T20:44:40.000Z",
+      "firstSeenAt": "2026-12-03T22:20:00.136Z",
+      "dateGuessed": false
+    },
+    {
       "id": "b4281f18b7c12be6",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -246,6 +300,24 @@
       "url": "https://calmatters.org/education/2026/12/california-charter-school/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
       "publishedAt": "2026-12-03T20:38:31.000Z",
       "firstSeenAt": "2026-12-03T21:20:00.136Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "8de8ade577d5891c",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "유엔, 아프리카 뿔 지역 기근 경고…28억 달러 긴급 지원 호소",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8230885.html",
+      "publishedAt": "2026-12-03T20:30:54.000Z",
+      "firstSeenAt": "2026-12-03T22:20:00.136Z",
       "dateGuessed": false
     },
     {
@@ -483,60 +555,6 @@
       "dateGuessed": false
     },
     {
-      "id": "18fb0a9d73a8244a",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "러시아 '로시야항공' 여객기, 북한 영공 통과…러 민항기 세 번째 사례",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/russian-aircraft-flying-nk/8230506.html",
-      "publishedAt": "2026-12-02T21:39:40.000Z",
-      "firstSeenAt": "2026-12-02T22:20:00.142Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "ca4f0ea4de7b87e3",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 전쟁부, VOA에 “중국, 미국 국가안보 위협하는 우주 기반 무기 개발 중”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8230504.html",
-      "publishedAt": "2026-12-02T21:37:53.000Z",
-      "firstSeenAt": "2026-12-02T22:20:00.142Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "e4e6fbd0a4b06401",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "사상 최악 에볼라 확산 민주콩고, 전용 백신 임상시험 시작",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/ebola-vaccine-120226/8230489.html",
-      "publishedAt": "2026-12-02T20:38:22.000Z",
-      "firstSeenAt": "2026-12-02T22:20:00.142Z",
-      "dateGuessed": false
-    },
-    {
       "id": "4f68864bee369569",
       "sourceId": "voa-ko-brief",
       "source": "VOA 한국어 · 뉴스 브리핑",
@@ -605,24 +623,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8230048.html",
       "publishedAt": "2026-12-01T20:56:39.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "07037eaf35b64931",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "교전으로 콩고 에볼라 확산 차단 노력 차질…사망자 6천 명 넘어",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/ebola-congo-120126/8229974.html",
-      "publishedAt": "2026-12-01T18:31:36.000Z",
       "firstSeenAt": "2026-12-02T00:17:09.791Z",
       "dateGuessed": false
     },
@@ -851,7 +851,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-03T21:40:00.134Z",
+      "lastOkAt": "2026-12-03T22:20:00.136Z",
       "ok": true
     },
     {
@@ -861,7 +861,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T21:40:00.134Z",
+      "lastOkAt": "2026-12-03T22:10:00.135Z",
       "ok": true
     },
     {
@@ -871,7 +871,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T21:20:00.136Z",
+      "lastOkAt": "2026-12-03T22:20:00.136Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T21:20:00.136Z",
+      "lastOkAt": "2026-12-03T22:20:00.136Z",
       "ok": true
     },
     {
@@ -941,7 +941,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T20:20:00.135Z",
+      "lastOkAt": "2026-12-03T22:20:00.136Z",
       "ok": true
     },
     {
@@ -951,7 +951,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T20:20:00.135Z",
+      "lastOkAt": "2026-12-03T22:20:00.136Z",
       "ok": true
     },
     {
@@ -961,7 +961,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T20:20:00.135Z",
+      "lastOkAt": "2026-12-03T22:20:00.136Z",
       "ok": true
     },
     {
@@ -971,7 +971,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T20:20:00.135Z",
+      "lastOkAt": "2026-12-03T22:20:00.136Z",
       "ok": true
     }
   ],
