@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T22:30:00.134Z",
-  "heartbeatAt": "2026-12-03T01:40:00.133Z",
+  "generatedAt": "2026-12-03T02:20:00.151Z",
+  "heartbeatAt": "2026-12-03T02:20:00.151Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "aed8d09a37704e745f60be90675ec94c5928e4cd",
+  "contentHash": "95e49c070abb47fe6a7b436bca65e87ea38a20b5",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.66175c22a547f30ccd9d6f0773045122346dfdd6.003.1",
@@ -32,6 +32,24 @@
     }
   ],
   "items": [
+    {
+      "id": "4873bdcf26565113",
+      "sourceId": "ca-governor",
+      "source": "Office of the Governor of California",
+      "sourceKo": "캘리포니아 주지사실",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Governor Newsom proclaims state of emergency to support recovery in Los Angeles and Ventura counties as more storms approach",
+      "titleKo": "뉴스움 주지사, 로스앤젤레스 및 벤추라 카운티의 복구 지원을 위해 비상사태 선폰, 추가 폭풍 접근 중",
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "machine",
+      "url": "https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/",
+      "publishedAt": "2026-12-03T00:46:30.000Z",
+      "firstSeenAt": "2026-12-03T02:20:00.151Z",
+      "dateGuessed": false
+    },
     {
       "id": "5b03832f5a8e8d8e",
       "sourceId": "voa-ko-world",
@@ -671,7 +689,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-03T01:40:00.133Z",
+      "lastOkAt": "2026-12-03T02:20:00.151Z",
       "ok": true
     },
     {
@@ -691,7 +709,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T23:20:00.136Z",
+      "lastOkAt": "2026-12-03T02:20:00.151Z",
       "ok": true
     },
     {
@@ -751,7 +769,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-02T23:20:00.136Z",
+      "lastOkAt": "2026-12-03T02:20:00.151Z",
       "ok": true
     },
     {
@@ -761,7 +779,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T00:20:00.140Z",
+      "lastOkAt": "2026-12-03T02:20:00.151Z",
       "ok": true
     },
     {
@@ -771,7 +789,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T00:20:00.140Z",
+      "lastOkAt": "2026-12-03T02:20:00.151Z",
       "ok": true
     },
     {
@@ -781,7 +799,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T00:20:00.140Z",
+      "lastOkAt": "2026-12-03T02:20:00.151Z",
       "ok": true
     },
     {
@@ -791,7 +809,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T00:20:00.140Z",
+      "lastOkAt": "2026-12-03T02:20:00.151Z",
       "ok": true
     }
   ],
