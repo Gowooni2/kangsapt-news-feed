@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T02:50:00.134Z",
-  "heartbeatAt": "2026-12-03T02:50:00.134Z",
+  "generatedAt": "2026-12-03T03:10:00.137Z",
+  "heartbeatAt": "2026-12-03T03:10:00.137Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "d3b62e383ca4f67798d39511b4528b2933a67634",
+  "contentHash": "b0152f73fa8896e2293e42f7612e9e8203829482",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.66175c22a547f30ccd9d6f0773045122346dfdd6.003.1",
@@ -620,7 +620,7 @@
       "titleKo": null,
       "summary": null,
       "summaryKo": null,
-      "koStatus": "pending",
+      "koStatus": "failed",
       "url": "https://lacounty.gov/2026/11/25/fourteenth-post-election-night-ballot-count-updates-for-the-2026-general-election/?utm_source=rss&utm_medium=rss&utm_campaign=fourteenth-post-election-night-ballot-count-updates-for-the-2026-general-election",
       "publishedAt": "2026-11-26T00:02:29.000Z",
       "firstSeenAt": "2026-12-03T02:50:00.134Z",
@@ -761,7 +761,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-03T02:50:00.134Z",
+      "lastOkAt": "2026-12-03T03:10:00.137Z",
       "ok": true
     },
     {
