@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T16:00:00.133Z",
-  "heartbeatAt": "2026-12-03T18:00:00.147Z",
+  "generatedAt": "2026-12-03T18:20:00.131Z",
+  "heartbeatAt": "2026-12-03T18:20:00.131Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "2935f8d136fa7e2ab2a18493022ae2f06d15414f",
+  "contentHash": "32530015ebe848aa2bd76e3295b1c67d91d95f3a",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.e5363a57ebc19b32544e275d77d6c36375104df4.001.1",
@@ -32,6 +32,78 @@
     }
   ],
   "items": [
+    {
+      "id": "aba0297cf0d4b779",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "유엔 군축 고위대표 “북한 추가 핵실험 배제 못 해”…CTBT 비준·NPT 복귀 촉구",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/un-disarmament-north-korea-nuclear-test-120326/8230816.html",
+      "publishedAt": "2026-12-03T17:25:12.000Z",
+      "firstSeenAt": "2026-12-03T18:20:00.131Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "f8449fadc526c661",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 육군, 포트후드 총격범 총살형 5일 집행 예고",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-fort-hood-shooter-/8230811.html",
+      "publishedAt": "2026-12-03T17:23:32.000Z",
+      "firstSeenAt": "2026-12-03T18:20:00.131Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "d8f4146a85892c4f",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "젠슨 황, 미 상원 청문회서 \"AI 칩 공급망 밀반입 가능성 있지만 고의성 없어\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/nvidia-congress/8230804.html",
+      "publishedAt": "2026-12-03T17:12:55.000Z",
+      "firstSeenAt": "2026-12-03T18:20:00.131Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "a1edfff8105e326f",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "세계 최대 기술 기업들, 더 강력한 암호화로 긴급 전환 촉구",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-tech--encryption-warning-/8230803.html",
+      "publishedAt": "2026-12-03T17:09:34.000Z",
+      "firstSeenAt": "2026-12-03T18:20:00.131Z",
+      "dateGuessed": false
+    },
     {
       "id": "e9fbe6dc325cbd5c",
       "sourceId": "calmatters",
@@ -267,24 +339,6 @@
       "dateGuessed": false
     },
     {
-      "id": "63dd3012d16af175",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 의원들, 엔비디아 젠슨 황 CEO에 반도체 수출 및 국가안보 우려 관련 질의",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-nvidia-120226/8230478.html",
-      "publishedAt": "2026-12-02T20:06:40.000Z",
-      "firstSeenAt": "2026-12-02T20:20:00.161Z",
-      "dateGuessed": false
-    },
-    {
       "id": "4f68864bee369569",
       "sourceId": "voa-ko-brief",
       "source": "VOA 한국어 · 뉴스 브리핑",
@@ -336,42 +390,6 @@
       "url": "https://www.voakorea.com/a/across-nkor-120226/8230431.html",
       "publishedAt": "2026-12-02T18:23:42.000Z",
       "firstSeenAt": "2026-12-02T20:20:00.161Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "c538da8f2a4f7d18",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 전문가들 \"북한, 핵 양보 없이 대중 협력 확대 성과\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/experts-north-korea-120226/8230421.html",
-      "publishedAt": "2026-12-02T17:35:51.000Z",
-      "firstSeenAt": "2026-12-02T18:20:00.164Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "2f376567b14bb4ba",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 특사, 푸틴에 휴전 요청…루비오 \"확전 땐 상상 못할 결과\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-russia-ukraine-120226/8230415.html",
-      "publishedAt": "2026-12-02T17:28:07.000Z",
-      "firstSeenAt": "2026-12-02T18:20:00.164Z",
       "dateGuessed": false
     },
     {
@@ -443,24 +461,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/ebola-congo-120126/8229974.html",
       "publishedAt": "2026-12-01T18:31:36.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "21d4f4c6656f0025",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "이란 국영 세파은행 영국 자회사 파산…제재 여파",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/uk-branch-of-state-owned-iran-bank-collapses-under-sanctions-120126/8229969.html",
-      "publishedAt": "2026-12-01T18:20:36.000Z",
       "firstSeenAt": "2026-12-02T00:17:09.791Z",
       "dateGuessed": false
     },
@@ -779,7 +779,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-03T18:00:00.147Z",
+      "lastOkAt": "2026-12-03T18:20:00.131Z",
       "ok": true
     },
     {
@@ -809,7 +809,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-03T15:20:00.139Z",
+      "lastOkAt": "2026-12-03T18:20:00.131Z",
       "ok": true
     },
     {
@@ -819,7 +819,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-03T15:20:00.139Z",
+      "lastOkAt": "2026-12-03T18:20:00.131Z",
       "ok": true
     },
     {
@@ -829,7 +829,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-03T15:20:00.139Z",
+      "lastOkAt": "2026-12-03T18:20:00.131Z",
       "ok": true
     },
     {
@@ -839,7 +839,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T12:20:00.136Z",
+      "lastOkAt": "2026-12-03T18:20:00.131Z",
       "ok": true
     },
     {
@@ -849,7 +849,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T15:20:00.139Z",
+      "lastOkAt": "2026-12-03T18:20:00.131Z",
       "ok": true
     },
     {
@@ -869,7 +869,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T16:20:00.143Z",
+      "lastOkAt": "2026-12-03T18:20:00.131Z",
       "ok": true
     },
     {
@@ -879,7 +879,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T16:20:00.143Z",
+      "lastOkAt": "2026-12-03T18:20:00.131Z",
       "ok": true
     },
     {
@@ -889,7 +889,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T16:20:00.143Z",
+      "lastOkAt": "2026-12-03T18:20:00.131Z",
       "ok": true
     },
     {
@@ -899,7 +899,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T16:20:00.143Z",
+      "lastOkAt": "2026-12-03T18:20:00.131Z",
       "ok": true
     }
   ],
