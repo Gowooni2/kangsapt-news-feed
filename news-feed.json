@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T15:50:00.142Z",
-  "heartbeatAt": "2026-12-03T15:50:00.142Z",
+  "generatedAt": "2026-12-03T16:00:00.133Z",
+  "heartbeatAt": "2026-12-03T16:00:00.133Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "5e22f988706d8560ba85e5edd1fcb84d825913e4",
+  "contentHash": "2935f8d136fa7e2ab2a18493022ae2f06d15414f",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.e5363a57ebc19b32544e275d77d6c36375104df4.001.1",
@@ -22,10 +22,10 @@
       "headline": "Wind Advisory issued December 3 at 7:42AM PST until December 5 at 3:00AM PST by NWS Los Angeles/Oxnard CA",
       "headlineKo": "캘리포니아 로스앤젤레스/옥스나드 국립기상청(NWS)이 12월 3일 오전 7:42 PST에 12월 5일 오전 3:00 PST까지 강풍 주의보를 발령했습니다.",
       "description": "* WHAT...North winds 30 to 40 mph with gusts up to 55 mph expected.\n* WHERE...Eastern Santa Monica Mountains Recreational Area, Interstate 5 Corridor, Northern Ventura County Mountains, Santa Barbara County Interior Mountains, Santa Susana Mountains, Southern Ventura County Mountains, Western Antelope Valley Foothills, and Western San Gabriel Mountains and Highway 14 Corridor.\n* WHEN...From 8 PM this evening to 3 AM PST Saturday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
-      "descriptionKo": null,
+      "descriptionKo": "* 내용...북풍 시속 30~40마일, 돌풍 시속 최대 55마일 예상.\n* 지역...동부 산타모니카 산맥 레크리에이션 지역, 인터스테이트 5번 고속도로 corrido, 북부 벤투라 카운티 산맥, 산타바버라 카운티 내륙 산맥, 산타수사나 산맥, 남부 벤투라 카운티 산맥, 서부 앤틸로프 밸리 구릉지, 서부 산가브리엘 산맥 및 하이웨이 14번 고속도로 corrido.\n* 시기...오늘 저녁 8시부터 토요일 오전 3시(PST)까지.\n* 영향...강풍으로 고정되지 않은 물체가 날아다닐 수 있습니다. 나뭇가지가 쓰러지고 일부 정전 사태가 발생할 수 있습니다.",
       "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
       "instructionKo": "이렇게 강한 바람은 운전, 특히 고차량(고중량 차량) 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
-      "koStatus": "pending",
+      "koStatus": "machine",
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.e5363a57ebc19b32544e275d77d6c36375104df4.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.e5363a57ebc19b32544e275d77d6c36375104df4.001.1"
@@ -769,24 +769,6 @@
       "publishedAt": "2026-11-23T18:25:08.000Z",
       "firstSeenAt": "2026-12-02T00:17:09.791Z",
       "dateGuessed": false
-    },
-    {
-      "id": "979f2cdfe2130e59",
-      "sourceId": "fda-press",
-      "source": "FDA Press Releases",
-      "sourceKo": "미국 식품의약국(FDA)",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
-      "titleKo": "FDA, 20년 만에 초기 단계 유방암을 위한 첫 새로운 호르몬 치료법 승인",
-      "summary": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.",
-      "summaryKo": "FDA는 오늘 위서들리(Wilserdly, 성분명: 기레데스트란트)를 승인했습니다. 이 약은 에스트로겐 수용체 양성, HER2 음성 유방암(가장 흔한 아형)을 가진 성인 환자들에서 수술 후 단독으로 사용됩니다.",
-      "koStatus": "machine",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
-      "publishedAt": "2026-11-23T15:55:37.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
-      "dateGuessed": false
     }
   ],
   "sources": [
@@ -797,7 +779,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-03T15:50:00.142Z",
+      "lastOkAt": "2026-12-03T16:00:00.133Z",
       "ok": true
     },
     {
