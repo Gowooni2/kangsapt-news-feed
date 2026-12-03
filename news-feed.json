@@ -1,12 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T11:00:00.130Z",
-  "heartbeatAt": "2026-12-03T14:00:00.258Z",
+  "generatedAt": "2026-12-03T14:20:00.144Z",
+  "heartbeatAt": "2026-12-03T14:20:00.144Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "0448e26b0951a184483df371298052314bde0d8a",
+  "contentHash": "0a1b742f1f651eef0ebea29a8306a5bbaac88e6e",
   "alerts": [],
   "items": [
+    {
+      "id": "e9fbe6dc325cbd5c",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Who’s teaching 4-year-olds in California’s newest grade?",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/newsletter/transitional-kindergarten-credential/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "firstSeenAt": "2026-12-03T14:20:00.144Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "3e4db94ad2bd9d6a",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "California is offering a new grade for its youngest learners. Who’s teaching it?",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/education/k-12-education/2026/12/transitional-kindergarten-california-2/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-03T13:00:00.000Z",
+      "firstSeenAt": "2026-12-03T14:20:00.144Z",
+      "dateGuessed": false
+    },
     {
       "id": "4873bdcf26565113",
       "sourceId": "ca-governor",
@@ -736,7 +772,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-03T14:00:00.258Z",
+      "lastOkAt": "2026-12-03T14:20:00.144Z",
       "ok": true
     },
     {
@@ -756,7 +792,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T11:20:00.134Z",
+      "lastOkAt": "2026-12-03T14:20:00.144Z",
       "ok": true
     },
     {
@@ -816,7 +852,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T11:20:00.134Z",
+      "lastOkAt": "2026-12-03T14:20:00.144Z",
       "ok": true
     },
     {
@@ -826,7 +862,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T12:20:00.136Z",
+      "lastOkAt": "2026-12-03T14:20:00.144Z",
       "ok": true
     },
     {
@@ -836,7 +872,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T12:20:00.136Z",
+      "lastOkAt": "2026-12-03T14:20:00.144Z",
       "ok": true
     },
     {
@@ -846,7 +882,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T12:20:00.136Z",
+      "lastOkAt": "2026-12-03T14:20:00.144Z",
       "ok": true
     },
     {
@@ -856,7 +892,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T12:20:00.136Z",
+      "lastOkAt": "2026-12-03T14:20:00.144Z",
       "ok": true
     }
   ],
