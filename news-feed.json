@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T18:20:00.131Z",
-  "heartbeatAt": "2026-12-03T18:20:00.131Z",
+  "generatedAt": "2026-12-03T18:30:00.160Z",
+  "heartbeatAt": "2026-12-03T18:30:00.160Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "32530015ebe848aa2bd76e3295b1c67d91d95f3a",
+  "contentHash": "403f87f2ea18edf713debc4a289ce61e45d19c04",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.e5363a57ebc19b32544e275d77d6c36375104df4.001.1",
@@ -751,24 +751,6 @@
       "publishedAt": "2026-11-23T21:57:00.000Z",
       "firstSeenAt": "2026-12-02T00:17:09.791Z",
       "dateGuessed": false
-    },
-    {
-      "id": "1d227e306c74b15e",
-      "sourceId": "fda-press",
-      "source": "FDA Press Releases",
-      "sourceKo": "미국 식품의약국(FDA)",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
-      "titleKo": "FDA, 사지대근육영양증 2형 R9에 대한 첫 치료법 승인",
-      "summary": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.",
-      "summaryKo": "미국 식품의약국(FDA)은 오늘 사지대근육영양증 2형 R9(LGMD2I/R9)라는 희귀 유전성 근육 질환을 치료하기 위한 첫 번째 약물을 성인과 체중이 최소 30kg인 소아 환자들에게 승인했습니다.",
-      "koStatus": "machine",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
-      "publishedAt": "2026-11-23T18:25:08.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
-      "dateGuessed": false
     }
   ],
   "sources": [
@@ -779,7 +761,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-03T18:20:00.131Z",
+      "lastOkAt": "2026-12-03T18:30:00.160Z",
       "ok": true
     },
     {
