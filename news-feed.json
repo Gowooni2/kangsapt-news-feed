@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T19:10:00.146Z",
-  "heartbeatAt": "2026-12-03T19:10:00.146Z",
+  "generatedAt": "2026-12-03T20:20:00.135Z",
+  "heartbeatAt": "2026-12-03T20:20:00.135Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "6f878a582c099f500c300cbc157f81058f1405b3",
+  "contentHash": "ac5695be914586a3f6152760b5ae5abb361be5e9",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.b6515d02f53ff47e3bccef5ce540b56672b965fb.003.1",
@@ -56,6 +56,60 @@
     }
   ],
   "items": [
+    {
+      "id": "34a6ca5fa7851031",
+      "sourceId": "voa-ko-brief",
+      "source": "VOA 한국어 · 뉴스 브리핑",
+      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "VOA 뉴스 브리핑 12월 4일",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8230874.html",
+      "publishedAt": "2026-12-03T19:58:41.000Z",
+      "firstSeenAt": "2026-12-03T20:20:00.135Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "d0124910aaa3c3d5",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[한국은 지금] “북한 태권도 유네스코 인류무형문화유산 단독 등재…한국 제2기 친일재산조사위 16년 만에 출범",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/korea-now-120326/8230842.html",
+      "publishedAt": "2026-12-03T18:36:22.000Z",
+      "firstSeenAt": "2026-12-03T20:20:00.135Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "e46c04d772d71a14",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[뉴스 동서남북] 평양 거리에 자가용…돈주들의 과시와 빈부격차",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/across-nkor-120326/8230832.html",
+      "publishedAt": "2026-12-03T18:23:23.000Z",
+      "firstSeenAt": "2026-12-03T20:20:00.135Z",
+      "dateGuessed": false
+    },
     {
       "id": "aba0297cf0d4b779",
       "sourceId": "voa-ko-korea",
@@ -377,42 +431,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8230464.html",
       "publishedAt": "2026-12-02T19:36:20.000Z",
-      "firstSeenAt": "2026-12-02T20:20:00.161Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "143da2866b9164aa",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[한국은 지금] “여당 ‘65세 정년 연장법’ 발의 추진…서울 외국인 관광객 1천480만 명 ‘역대 최대’”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/extension-of-the-retirement-age/8230434.html",
-      "publishedAt": "2026-12-02T18:30:55.000Z",
-      "firstSeenAt": "2026-12-02T20:20:00.161Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "8ca201a358031a24",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[뉴스 동서남북] \"북한 물가·환율 급등은 임금 인상에 따른 통화량 증가 탓\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/across-nkor-120226/8230431.html",
-      "publishedAt": "2026-12-02T18:23:42.000Z",
       "firstSeenAt": "2026-12-02T20:20:00.161Z",
       "dateGuessed": false
     },
@@ -767,7 +785,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-03T19:10:00.146Z",
+      "lastOkAt": "2026-12-03T20:20:00.135Z",
       "ok": true
     },
     {
@@ -787,7 +805,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T17:20:00.162Z",
+      "lastOkAt": "2026-12-03T20:20:00.135Z",
       "ok": true
     },
     {
@@ -847,7 +865,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T17:20:00.162Z",
+      "lastOkAt": "2026-12-03T20:20:00.135Z",
       "ok": true
     },
     {
@@ -857,7 +875,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T18:20:00.131Z",
+      "lastOkAt": "2026-12-03T20:20:00.135Z",
       "ok": true
     },
     {
@@ -867,7 +885,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T18:20:00.131Z",
+      "lastOkAt": "2026-12-03T20:20:00.135Z",
       "ok": true
     },
     {
@@ -877,7 +895,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T18:20:00.131Z",
+      "lastOkAt": "2026-12-03T20:20:00.135Z",
       "ok": true
     },
     {
@@ -887,7 +905,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T18:20:00.131Z",
+      "lastOkAt": "2026-12-03T20:20:00.135Z",
       "ok": true
     }
   ],
