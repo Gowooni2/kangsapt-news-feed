@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T16:40:00.168Z",
-  "heartbeatAt": "2026-12-04T17:50:00.158Z",
+  "generatedAt": "2026-12-04T18:20:00.133Z",
+  "heartbeatAt": "2026-12-04T18:20:00.133Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "bebf1435ab39623142c2012582da497f898c8942",
+  "contentHash": "3a6daed5695150074db9300c7e2abd4ebbcd0dd1",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.a3ea0d6813a120095785ef8f63cde8c7243438fe.003.1",
@@ -105,6 +105,42 @@
   ],
   "items": [
     {
+      "id": "6d215fc9c7471d91",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 국무부 “한국 등 동맹국 무기 수요 활용해 미국 방위산업 생산 확대”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-sk-weapons-production-120426/8231205.html",
+      "publishedAt": "2026-12-04T17:00:50.000Z",
+      "firstSeenAt": "2026-12-04T18:20:00.133Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "9cf7d38612e0a974",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "윤석열 전 한국 대통령, ‘평양 무인기’ 항소심서 징역 23년",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/rok-appeals-court-yoon-drone-23-years-/8231191.html",
+      "publishedAt": "2026-12-04T16:25:11.000Z",
+      "firstSeenAt": "2026-12-04T18:20:00.133Z",
+      "dateGuessed": false
+    },
+    {
       "id": "a7e55ce4322426d6",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -138,42 +174,6 @@
       "url": "https://www.voakorea.com/a/us-sk-ncg/8231183.html",
       "publishedAt": "2026-12-04T16:11:12.000Z",
       "firstSeenAt": "2026-12-04T16:20:00.136Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "7d4c492742f5d75b",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "브런슨 주한미군사령관 “미한 연합훈련 연중 실시로 전환할 것…중·러 개입 가능성 대비”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/usfk-brunson-readiness-armistice-opcon/8231180.html",
-      "publishedAt": "2026-12-04T16:07:30.000Z",
-      "firstSeenAt": "2026-12-04T16:20:00.136Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "b1910e12ef8c955e",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 전문가들 “김정은 입지 강화, 미북 대화 의제 변화 가능성”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8231119.html",
-      "publishedAt": "2026-12-04T13:26:44.000Z",
-      "firstSeenAt": "2026-12-04T14:20:00.171Z",
       "dateGuessed": false
     },
     {
@@ -869,7 +869,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-04T17:50:00.158Z",
+      "lastOkAt": "2026-12-04T18:20:00.133Z",
       "ok": true
     },
     {
@@ -879,7 +879,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T17:40:00.141Z",
+      "lastOkAt": "2026-12-04T18:10:00.136Z",
       "ok": true
     },
     {
@@ -889,7 +889,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T17:20:00.130Z",
+      "lastOkAt": "2026-12-04T18:20:00.133Z",
       "ok": true
     },
     {
@@ -899,7 +899,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-04T15:20:00.131Z",
+      "lastOkAt": "2026-12-04T18:20:00.133Z",
       "ok": true
     },
     {
@@ -909,7 +909,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-04T15:20:00.131Z",
+      "lastOkAt": "2026-12-04T18:20:00.133Z",
       "ok": true
     },
     {
@@ -919,7 +919,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-04T15:20:00.131Z",
+      "lastOkAt": "2026-12-04T18:20:00.133Z",
       "ok": true
     },
     {
@@ -929,7 +929,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T12:20:00.133Z",
+      "lastOkAt": "2026-12-04T18:20:00.133Z",
       "ok": true
     },
     {
@@ -939,7 +939,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T15:20:00.131Z",
+      "lastOkAt": "2026-12-04T18:20:00.133Z",
       "ok": true
     },
     {
@@ -949,7 +949,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T17:20:00.130Z",
+      "lastOkAt": "2026-12-04T18:20:00.133Z",
       "ok": true
     },
     {
@@ -959,7 +959,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T16:20:00.136Z",
+      "lastOkAt": "2026-12-04T18:20:00.133Z",
       "ok": true
     },
     {
@@ -969,7 +969,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T16:20:00.136Z",
+      "lastOkAt": "2026-12-04T18:20:00.133Z",
       "ok": true
     },
     {
@@ -979,7 +979,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T16:20:00.136Z",
+      "lastOkAt": "2026-12-04T18:20:00.133Z",
       "ok": true
     },
     {
@@ -989,7 +989,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T16:20:00.136Z",
+      "lastOkAt": "2026-12-04T18:20:00.133Z",
       "ok": true
     }
   ],
