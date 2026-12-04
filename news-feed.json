@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T22:20:00.136Z",
-  "heartbeatAt": "2026-12-03T23:30:00.140Z",
+  "generatedAt": "2026-12-04T00:20:00.175Z",
+  "heartbeatAt": "2026-12-04T00:20:00.175Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "df91e40a635f910c4dcae2c47f05a451b7d2625f",
+  "contentHash": "212382640ff3cba78e83ade4c509c3d797a7383b",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.48cfd2d95c2c7a05e80f4230f112e5c0e41f3403.001.1",
@@ -336,6 +336,24 @@
       "url": "https://www.voakorea.com/a/8230874.html",
       "publishedAt": "2026-12-03T19:58:41.000Z",
       "firstSeenAt": "2026-12-03T20:20:00.135Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "fc05cbaaadfd835d",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
+      "titleKo": null,
+      "summary": "Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita muscaria, also known as fly agaric,…",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766987",
+      "publishedAt": "2026-12-03T19:04:00.000Z",
+      "firstSeenAt": "2026-12-04T00:20:00.175Z",
       "dateGuessed": false
     },
     {
@@ -823,24 +841,6 @@
       "publishedAt": "2026-11-25T03:00:00.000Z",
       "firstSeenAt": "2026-12-02T00:17:09.791Z",
       "dateGuessed": false
-    },
-    {
-      "id": "b5474dd470037dd7",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "Prime Food Processing LLC Issues Safety Warning Regarding Uneviscerated \"Dried Herring Fish\"",
-      "titleKo": "프라임 푸드 프로세싱 LLC, 내장이 제거되지 않은 '건조 청어' 관련 안전 경고 발표",
-      "summary": "Brooklyn, NY - Prime Food Processing LLC is voluntarily recalling 225 cases of \"Dried Herring Fish\" because the product was not adequately eviscerated. The sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium…",
-      "summaryKo": "뉴욕주 브루클린 - 프라임 푸드 프로세싱 LLC는 제품이 충분히 내장이 제거되지 않았다는 이유로 '건조 청어' 225상자를 자진 리콜합니다. 내장이 제거되지 않은 생선의 판매는 뉴저지주 농업 및 시장 규정에 따라 금지되어 있으며, 이는 클로스트리디움(Clostridium)…",
-      "koStatus": "machine",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766903",
-      "publishedAt": "2026-11-23T21:57:00.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
-      "dateGuessed": false
     }
   ],
   "sources": [
@@ -851,7 +851,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-03T23:30:00.140Z",
+      "lastOkAt": "2026-12-04T00:20:00.175Z",
       "ok": true
     },
     {
@@ -861,7 +861,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T23:10:00.152Z",
+      "lastOkAt": "2026-12-04T00:10:00.136Z",
       "ok": true
     },
     {
@@ -871,7 +871,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T23:20:00.135Z",
+      "lastOkAt": "2026-12-04T00:20:00.175Z",
       "ok": true
     },
     {
@@ -881,7 +881,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-03T21:20:00.136Z",
+      "lastOkAt": "2026-12-04T00:20:00.175Z",
       "ok": true
     },
     {
@@ -891,7 +891,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-03T21:20:00.136Z",
+      "lastOkAt": "2026-12-04T00:20:00.175Z",
       "ok": true
     },
     {
@@ -901,7 +901,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-03T21:20:00.136Z",
+      "lastOkAt": "2026-12-04T00:20:00.175Z",
       "ok": true
     },
     {
@@ -911,7 +911,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T18:20:00.131Z",
+      "lastOkAt": "2026-12-04T00:20:00.175Z",
       "ok": true
     },
     {
@@ -921,7 +921,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T21:20:00.136Z",
+      "lastOkAt": "2026-12-04T00:20:00.175Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T23:20:00.135Z",
+      "lastOkAt": "2026-12-04T00:20:00.175Z",
       "ok": true
     },
     {
@@ -941,7 +941,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T22:20:00.136Z",
+      "lastOkAt": "2026-12-04T00:20:00.175Z",
       "ok": true
     },
     {
@@ -951,7 +951,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T22:20:00.136Z",
+      "lastOkAt": "2026-12-04T00:20:00.175Z",
       "ok": true
     },
     {
@@ -961,7 +961,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T22:20:00.136Z",
+      "lastOkAt": "2026-12-04T00:20:00.175Z",
       "ok": true
     },
     {
@@ -971,7 +971,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-03T22:20:00.136Z",
+      "lastOkAt": "2026-12-04T00:20:00.175Z",
       "ok": true
     }
   ],
