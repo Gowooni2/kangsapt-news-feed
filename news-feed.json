@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:20:00.171Z",
-  "heartbeatAt": "2026-12-04T15:30:00.160Z",
+  "generatedAt": "2026-12-04T16:20:00.136Z",
+  "heartbeatAt": "2026-12-04T16:20:00.136Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "555b6d95a8d0be514b8ae93474251450488c02c5",
+  "contentHash": "1872979c24ca0ce8f1aedc40daabb1a5a689daa2",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.3574633e62ee7fd6bb7443c2551201e0179a3d6c.002.1",
@@ -104,6 +104,60 @@
     }
   ],
   "items": [
+    {
+      "id": "a7e55ce4322426d6",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "김정은 방중 수행단 탔나…고려항공 비정기 노선 ‘톈진-평양’ 운항 포착",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231187.html",
+      "publishedAt": "2026-12-04T16:16:54.000Z",
+      "firstSeenAt": "2026-12-04T16:20:00.136Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "6b38a549ef3863af",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미한, 7~8일 워싱턴서 ‘제7차 핵협의그룹 회의’ 개최",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-sk-ncg/8231183.html",
+      "publishedAt": "2026-12-04T16:11:12.000Z",
+      "firstSeenAt": "2026-12-04T16:20:00.136Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "7d4c492742f5d75b",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "브런슨 주한미군사령관 “미한 연합훈련 연중 실시로 전환할 것…중·러 개입 가능성 대비”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/usfk-brunson-readiness-armistice-opcon/8231180.html",
+      "publishedAt": "2026-12-04T16:07:30.000Z",
+      "firstSeenAt": "2026-12-04T16:20:00.136Z",
+      "dateGuessed": false
+    },
     {
       "id": "b1910e12ef8c955e",
       "sourceId": "voa-ko-korea",
@@ -285,24 +339,6 @@
       "dateGuessed": false
     },
     {
-      "id": "7dcba21024da632f",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "북한 태권도, 유네스코 인류무형문화유산 등재",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/unesco_tawkwondo/8230900.html",
-      "publishedAt": "2026-12-03T21:02:17.000Z",
-      "firstSeenAt": "2026-12-03T22:20:00.136Z",
-      "dateGuessed": false
-    },
-    {
       "id": "285acb4c8f426207",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
@@ -408,42 +444,6 @@
       "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766987",
       "publishedAt": "2026-12-03T19:04:00.000Z",
       "firstSeenAt": "2026-12-04T00:20:00.175Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "d0124910aaa3c3d5",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[한국은 지금] “북한 태권도 유네스코 인류무형문화유산 단독 등재…한국 제2기 친일재산조사위 16년 만에 출범",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/korea-now-120326/8230842.html",
-      "publishedAt": "2026-12-03T18:36:22.000Z",
-      "firstSeenAt": "2026-12-03T20:20:00.135Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "e46c04d772d71a14",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[뉴스 동서남북] 평양 거리에 자가용…돈주들의 과시와 빈부격차",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/across-nkor-120326/8230832.html",
-      "publishedAt": "2026-12-03T18:23:23.000Z",
-      "firstSeenAt": "2026-12-03T20:20:00.135Z",
       "dateGuessed": false
     },
     {
@@ -869,7 +869,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-04T15:30:00.160Z",
+      "lastOkAt": "2026-12-04T16:20:00.136Z",
       "ok": true
     },
     {
@@ -879,7 +879,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T15:10:00.138Z",
+      "lastOkAt": "2026-12-04T16:10:00.136Z",
       "ok": true
     },
     {
@@ -889,7 +889,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T15:20:00.131Z",
+      "lastOkAt": "2026-12-04T16:20:00.136Z",
       "ok": true
     },
     {
@@ -949,7 +949,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T15:20:00.131Z",
+      "lastOkAt": "2026-12-04T16:20:00.136Z",
       "ok": true
     },
     {
@@ -959,7 +959,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T14:20:00.171Z",
+      "lastOkAt": "2026-12-04T16:20:00.136Z",
       "ok": true
     },
     {
@@ -969,7 +969,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T14:20:00.171Z",
+      "lastOkAt": "2026-12-04T16:20:00.136Z",
       "ok": true
     },
     {
@@ -979,7 +979,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T14:20:00.171Z",
+      "lastOkAt": "2026-12-04T16:20:00.136Z",
       "ok": true
     },
     {
@@ -989,7 +989,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T14:20:00.171Z",
+      "lastOkAt": "2026-12-04T16:20:00.136Z",
       "ok": true
     }
   ],
