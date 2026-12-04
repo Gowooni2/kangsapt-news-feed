@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-04T16:40:00.168Z",
-  "heartbeatAt": "2026-12-04T16:40:00.168Z",
+  "heartbeatAt": "2026-12-04T17:50:00.158Z",
   "mode": "alert",
   "alertsStale": false,
   "contentHash": "bebf1435ab39623142c2012582da497f898c8942",
@@ -869,7 +869,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-04T16:40:00.168Z",
+      "lastOkAt": "2026-12-04T17:50:00.158Z",
       "ok": true
     },
     {
@@ -879,7 +879,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T16:40:00.168Z",
+      "lastOkAt": "2026-12-04T17:40:00.141Z",
       "ok": true
     },
     {
@@ -889,7 +889,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T16:20:00.136Z",
+      "lastOkAt": "2026-12-04T17:20:00.130Z",
       "ok": true
     },
     {
@@ -949,7 +949,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T16:20:00.136Z",
+      "lastOkAt": "2026-12-04T17:20:00.130Z",
       "ok": true
     },
     {
