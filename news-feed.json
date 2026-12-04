@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:40:00.137Z",
-  "heartbeatAt": "2026-12-04T21:40:00.137Z",
+  "generatedAt": "2026-12-04T22:20:00.144Z",
+  "heartbeatAt": "2026-12-04T22:20:00.144Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "1498f976920896f9c749e5288ab3b42aad4614c4",
+  "contentHash": "722452a8dae1a3311528bd137978ca407099dbd5",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.13564eb46b5ed5d1173c26a9ca9f4c2fe1fcd5da.001.1",
@@ -105,6 +105,24 @@
   ],
   "items": [
     {
+      "id": "89d3b54f8b2b77d3",
+      "sourceId": "voa-ko-brief",
+      "source": "VOA 한국어 · 뉴스 브리핑",
+      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "VOA 뉴스 브리핑 12월 5일",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231314.html",
+      "publishedAt": "2026-12-04T21:20:43.000Z",
+      "firstSeenAt": "2026-12-04T22:20:00.144Z",
+      "dateGuessed": false
+    },
+    {
       "id": "509a0782f18d541c",
       "sourceId": "cms-newsroom",
       "source": "CMS Newsroom (Medicare)",
@@ -193,6 +211,42 @@
       "publishedAt": "2026-12-04T21:20:00.193Z",
       "firstSeenAt": "2026-12-04T21:20:00.193Z",
       "dateGuessed": true
+    },
+    {
+      "id": "dba08edc8b3d703f",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[한국은 지금] 법원장회의 \"재판 이유 탄핵 반대\" 한 목소리…OECD, 반도체 호황에 한국 경제성장률 상향조정",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231309.html",
+      "publishedAt": "2026-12-04T21:06:58.000Z",
+      "firstSeenAt": "2026-12-04T22:20:00.144Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "1e46736727344334",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[뉴스 동서남북] 김정은의 `화려한’ 중국 국빈방문…북한은 무엇을 보여주고 무엇을 감췄나?",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231308.html",
+      "publishedAt": "2026-12-04T21:04:28.000Z",
+      "firstSeenAt": "2026-12-04T22:20:00.144Z",
+      "dateGuessed": false
     },
     {
       "id": "0c847634db5a1f56",
@@ -318,42 +372,6 @@
       "url": "https://www.voakorea.com/a/rok-appeals-court-yoon-drone-23-years-/8231191.html",
       "publishedAt": "2026-12-04T16:25:11.000Z",
       "firstSeenAt": "2026-12-04T18:20:00.133Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "a7e55ce4322426d6",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "김정은 방중 수행단 탔나…고려항공 비정기 노선 ‘톈진-평양’ 운항 포착",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8231187.html",
-      "publishedAt": "2026-12-04T16:16:54.000Z",
-      "firstSeenAt": "2026-12-04T16:20:00.136Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "6b38a549ef3863af",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미한, 7~8일 워싱턴서 ‘제7차 핵협의그룹 회의’ 개최",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-sk-ncg/8231183.html",
-      "publishedAt": "2026-12-04T16:11:12.000Z",
-      "firstSeenAt": "2026-12-04T16:20:00.136Z",
       "dateGuessed": false
     },
     {
@@ -833,7 +851,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-04T21:40:00.137Z",
+      "lastOkAt": "2026-12-04T22:20:00.144Z",
       "ok": true
     },
     {
@@ -843,7 +861,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T21:40:00.137Z",
+      "lastOkAt": "2026-12-04T22:10:00.141Z",
       "ok": true
     },
     {
@@ -853,7 +871,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T21:20:00.193Z",
+      "lastOkAt": "2026-12-04T22:20:00.144Z",
       "ok": true
     },
     {
@@ -913,7 +931,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T21:20:00.193Z",
+      "lastOkAt": "2026-12-04T22:20:00.144Z",
       "ok": true
     },
     {
@@ -923,7 +941,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T20:20:00.134Z",
+      "lastOkAt": "2026-12-04T22:20:00.144Z",
       "ok": true
     },
     {
@@ -933,7 +951,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T20:20:00.134Z",
+      "lastOkAt": "2026-12-04T22:20:00.144Z",
       "ok": true
     },
     {
@@ -943,7 +961,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T20:20:00.134Z",
+      "lastOkAt": "2026-12-04T22:20:00.144Z",
       "ok": true
     },
     {
@@ -953,7 +971,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T20:20:00.134Z",
+      "lastOkAt": "2026-12-04T22:20:00.144Z",
       "ok": true
     }
   ],
