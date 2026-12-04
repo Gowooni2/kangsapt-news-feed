@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T06:20:00.127Z",
-  "heartbeatAt": "2026-12-04T09:40:00.159Z",
+  "generatedAt": "2026-12-04T10:10:00.139Z",
+  "heartbeatAt": "2026-12-04T10:10:00.139Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "0f3b880bb2c9c52b99b9a17eaa94ac5dcda9466d",
+  "contentHash": "fc07b6fb437ee0b2a70eed7bd3e65c805c467906",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7de363a0197d955c2387d2746d85896d37e25ad2.001.1",
+      "event": "Beach Hazards Statement",
+      "eventKo": "해변 위험 안내",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-04T10:00:00.000Z",
+      "effective": "2026-12-04T10:00:00.000Z",
+      "expires": "2026-12-04T22:30:00.000Z",
+      "onsetLocal": "12월 4일 오전 2:00",
+      "expiresLocal": "12월 4일 오후 2:30",
+      "headline": "Beach Hazards Statement issued December 4 at 2:00AM PST until December 5 at 3:00PM PST by NWS San Diego CA",
+      "headlineKo": "캘리포니아주 샌디에고 국립기상청(NWS)이 12월 4일 오전 2:00 PST부터 12월 5일 오후 3:00 PST까지 해변 위험 안내를 발표했습니다.",
+      "description": "* WHAT...Elevated surf of 3 to 5 feet with sets to 6 feet expected.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through Saturday afternoon.\n* IMPACTS...Strong rip currents and hazardous swimming conditions.\n* ADDITIONAL DETAILS...Tides will begin to increase this weekend, peaking Monday and Tuesday.",
+      "descriptionKo": "* WHAT... 파도 3~5피트, 최고 6피트 예상.\n* WHERE... 샌디에고군 해안 지역과 오렌지군 해안 지역.\n* WHEN... 토요일 오후까지.\n* IMPACTS... 강한 이안류와 위험한 수영 조건.\n* ADDITIONAL DETAILS... 이번 주말부터 조수가 오르기 시작해 월요일과 화요일에 최고조에 달합니다.",
+      "instruction": "A beach hazards statement is issued when threats such as rip currents and other hazards are possible. Caution should be used when in or near the water.",
+      "instructionKo": "이안류 및 기타 위험 가능성이 있을 때 해변 위험 안내가 발표됩니다. 물속이나 물 근처에 있을 때는 주의가 필요합니다.",
+      "koStatus": "machine",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.7de363a0197d955c2387d2746d85896d37e25ad2.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.7de363a0197d955c2387d2746d85896d37e25ad2.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.c7b748fc0f742c53bdf76848b823a96cef83482a.002.1",
       "event": "Wind Advisory",
@@ -53,30 +77,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.c7b748fc0f742c53bdf76848b823a96cef83482a.003.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.c7b748fc0f742c53bdf76848b823a96cef83482a.003.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.ad8776ccd648d0ec686563d6266e71e5f9b7b8fa.001.1",
-      "event": "Beach Hazards Statement",
-      "eventKo": "해변 위험 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-04T02:11:00.000Z",
-      "effective": "2026-12-04T02:11:00.000Z",
-      "expires": "2026-12-04T14:00:00.000Z",
-      "onsetLocal": "12월 3일 오후 6:11",
-      "expiresLocal": "12월 4일 오전 6:00",
-      "headline": "Beach Hazards Statement issued December 3 at 6:11PM PST until December 5 at 3:00PM PST by NWS San Diego CA",
-      "headlineKo": "캘리포니아 샌디에고 국립기상청(NWS)이 12월 3일 오후 6:11 PST에 12월 5일 오후 3:00 PST까지 해변 위험 안내를 발령했습니다.",
-      "description": "* WHAT...Elevated surf of 4 to 6 feet with sets to 7 feet expected.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through Saturday afternoon.\n* IMPACTS...Strong rip currents and hazardous swimming conditions.\n* ADDITIONAL DETAILS...A northwest swell from 290 will generate elevated surf. Tides will begin to increase this weekend, peaking Monday and Tuesday.",
-      "descriptionKo": "* 내용... 파도 4~6피트, 최고 7피트의 높은 파도 예상.\n* 지역... 샌디에고군 해안 지역과 오렌지군 해안 지역.\n* 기간... 토요일 오후까지.\n* 영향... 강한 이안류와 위험한 수영 조건.\n* 추가 정보... 북서풍 290도에서 오는 swell로 높은 파도가 발생할 것입니다. 이번 주말부터 조수가 오르기 시작해 월요일과 화요일에 최고조에 달할 것입니다.",
-      "instruction": "Remain out of the water to avoid hazardous swimming conditions.",
-      "instructionKo": "위험한 수영 조건을 피하기 위해 물에서 멀리 떨어져 있으십시오.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.ad8776ccd648d0ec686563d6266e71e5f9b7b8fa.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.ad8776ccd648d0ec686563d6266e71e5f9b7b8fa.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.b6515d02f53ff47e3bccef5ce540b56672b965fb.003.1",
@@ -851,7 +851,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-04T09:40:00.159Z",
+      "lastOkAt": "2026-12-04T10:10:00.139Z",
       "ok": true
     },
     {
@@ -861,7 +861,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T09:40:00.159Z",
+      "lastOkAt": "2026-12-04T10:10:00.139Z",
       "ok": true
     },
     {
