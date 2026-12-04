@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T13:20:00.132Z",
-  "heartbeatAt": "2026-12-04T13:20:00.132Z",
+  "generatedAt": "2026-12-04T14:20:00.171Z",
+  "heartbeatAt": "2026-12-04T14:20:00.171Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "9b56e9325296a9b75e3b889e0ccd67ecfa127ab6",
+  "contentHash": "555b6d95a8d0be514b8ae93474251450488c02c5",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.3574633e62ee7fd6bb7443c2551201e0179a3d6c.002.1",
@@ -104,6 +104,24 @@
     }
   ],
   "items": [
+    {
+      "id": "b1910e12ef8c955e",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 전문가들 “김정은 입지 강화, 미북 대화 의제 변화 가능성”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231119.html",
+      "publishedAt": "2026-12-04T13:26:44.000Z",
+      "firstSeenAt": "2026-12-04T14:20:00.171Z",
+      "dateGuessed": false
+    },
     {
       "id": "82df2e537aae1114",
       "sourceId": "calmatters",
@@ -426,24 +444,6 @@
       "url": "https://www.voakorea.com/a/across-nkor-120326/8230832.html",
       "publishedAt": "2026-12-03T18:23:23.000Z",
       "firstSeenAt": "2026-12-03T20:20:00.135Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "aba0297cf0d4b779",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "유엔 군축 고위대표 “북한 추가 핵실험 배제 못 해”…CTBT 비준·NPT 복귀 촉구",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/un-disarmament-north-korea-nuclear-test-120326/8230816.html",
-      "publishedAt": "2026-12-03T17:25:12.000Z",
-      "firstSeenAt": "2026-12-03T18:20:00.131Z",
       "dateGuessed": false
     },
     {
@@ -869,7 +869,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-04T13:20:00.132Z",
+      "lastOkAt": "2026-12-04T14:20:00.171Z",
       "ok": true
     },
     {
@@ -879,7 +879,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T13:10:00.191Z",
+      "lastOkAt": "2026-12-04T14:10:00.139Z",
       "ok": true
     },
     {
@@ -889,7 +889,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T13:20:00.132Z",
+      "lastOkAt": "2026-12-04T14:20:00.171Z",
       "ok": true
     },
     {
@@ -949,7 +949,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T13:20:00.132Z",
+      "lastOkAt": "2026-12-04T14:20:00.171Z",
       "ok": true
     },
     {
@@ -959,7 +959,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T12:20:00.133Z",
+      "lastOkAt": "2026-12-04T14:20:00.171Z",
       "ok": true
     },
     {
@@ -969,7 +969,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T12:20:00.133Z",
+      "lastOkAt": "2026-12-04T14:20:00.171Z",
       "ok": true
     },
     {
@@ -979,7 +979,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T12:20:00.133Z",
+      "lastOkAt": "2026-12-04T14:20:00.171Z",
       "ok": true
     },
     {
@@ -989,7 +989,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T12:20:00.133Z",
+      "lastOkAt": "2026-12-04T14:20:00.171Z",
       "ok": true
     }
   ],
