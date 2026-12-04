@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:20:00.193Z",
-  "heartbeatAt": "2026-12-04T21:20:00.193Z",
+  "generatedAt": "2026-12-04T21:40:00.137Z",
+  "heartbeatAt": "2026-12-04T21:40:00.137Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "90624000a461772dedc8f3b4368467b16d12ebc1",
+  "contentHash": "1498f976920896f9c749e5288ab3b42aad4614c4",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.13564eb46b5ed5d1173c26a9ca9f4c2fe1fcd5da.001.1",
@@ -735,24 +735,6 @@
       "dateGuessed": false
     },
     {
-      "id": "b280eb4520629879",
-      "sourceId": "ca-governor",
-      "source": "Office of the Governor of California",
-      "sourceKo": "캘리포니아 주지사실",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Governor Newsom announces $56 million in grants to help tribes expand housing and homelessness solutions, adding to more than $500 million in tribal investments",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "failed",
-      "url": "https://www.gov.ca.gov/2026/11/27/governor-newsom-announces-56-million-in-grants-to-help-tribes-expand-housing-and-homelessness-solutions-adding-to-more-than-500-million-in-tribal-investments/",
-      "publishedAt": "2026-11-27T21:35:24.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
-      "dateGuessed": false
-    },
-    {
       "id": "162eebc0985c310f",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -851,7 +833,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-04T21:20:00.193Z",
+      "lastOkAt": "2026-12-04T21:40:00.137Z",
       "ok": true
     },
     {
@@ -861,7 +843,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T21:10:00.131Z",
+      "lastOkAt": "2026-12-04T21:40:00.137Z",
       "ok": true
     },
     {
