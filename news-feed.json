@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T19:10:00.133Z",
-  "heartbeatAt": "2026-12-04T20:10:00.164Z",
+  "generatedAt": "2026-12-04T20:20:00.134Z",
+  "heartbeatAt": "2026-12-04T20:20:00.134Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "cb5393b4223ceed461bbdb26e9af5fb460fdb462",
+  "contentHash": "89fab6516ef4e8e79e5249e5f79786a7f286b431",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.b523ec76b98318251fe5d51ec91e979b9054ae57.001.2",
@@ -104,6 +104,96 @@
     }
   ],
   "items": [
+    {
+      "id": "0c847634db5a1f56",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "푸틴 G20 불참 전망…트럼프 \"러시아 고위 당국자 대신 올 것\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231284.html",
+      "publishedAt": "2026-12-04T19:59:15.000Z",
+      "firstSeenAt": "2026-12-04T20:20:00.134Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "bfab78303fd086d9",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "폭우로 가자 피란민 피해 속출…유엔 “구호 장벽 제거 촉구”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231262.html",
+      "publishedAt": "2026-12-04T19:07:10.000Z",
+      "firstSeenAt": "2026-12-04T20:20:00.134Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "a8f6ad61baf8732c",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "사우디 주도 연합군, 리야드 겨냥 후티 반군 미사일 요격",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231259.html",
+      "publishedAt": "2026-12-04T19:01:19.000Z",
+      "firstSeenAt": "2026-12-04T20:20:00.134Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "279e88a006b26df7",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프 대통령, 마약·환경법 위반자 등 63명 추가 사면·감형",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231255.html",
+      "publishedAt": "2026-12-04T18:57:53.000Z",
+      "firstSeenAt": "2026-12-04T20:20:00.134Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "198c8a71b533c920",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프, 이스라엘의 '대이란 공격 재개' 지지 시사",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231252.html",
+      "publishedAt": "2026-12-04T18:51:14.000Z",
+      "firstSeenAt": "2026-12-04T20:20:00.134Z",
+      "dateGuessed": false
+    },
     {
       "id": "6d215fc9c7471d91",
       "sourceId": "voa-ko-korea",
@@ -447,60 +537,6 @@
       "dateGuessed": false
     },
     {
-      "id": "f8449fadc526c661",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 육군, 포트후드 총격범 총살형 5일 집행 예고",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-fort-hood-shooter-/8230811.html",
-      "publishedAt": "2026-12-03T17:23:32.000Z",
-      "firstSeenAt": "2026-12-03T18:20:00.131Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "d8f4146a85892c4f",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "젠슨 황, 미 상원 청문회서 \"AI 칩 공급망 밀반입 가능성 있지만 고의성 없어\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/nvidia-congress/8230804.html",
-      "publishedAt": "2026-12-03T17:12:55.000Z",
-      "firstSeenAt": "2026-12-03T18:20:00.131Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "a1edfff8105e326f",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "세계 최대 기술 기업들, 더 강력한 암호화로 긴급 전환 촉구",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-tech--encryption-warning-/8230803.html",
-      "publishedAt": "2026-12-03T17:09:34.000Z",
-      "firstSeenAt": "2026-12-03T18:20:00.131Z",
-      "dateGuessed": false
-    },
-    {
       "id": "3ccb0d0e7913d149",
       "sourceId": "fda-press",
       "source": "FDA Press Releases",
@@ -570,42 +606,6 @@
       "url": "https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/",
       "publishedAt": "2026-12-03T00:46:30.000Z",
       "firstSeenAt": "2026-12-03T02:20:00.151Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "5b03832f5a8e8d8e",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "파키스탄 대사, VOA에 “중동 분쟁 종식 위해 외교가 핵심”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8230509.html",
-      "publishedAt": "2026-12-02T21:45:49.000Z",
-      "firstSeenAt": "2026-12-02T22:20:00.142Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "ff35f2dcbcb8a1e0",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 재무부, 이란 거래 연루 파키스탄 은행 UAE 지점 제재 추",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8230508.html",
-      "publishedAt": "2026-12-02T21:42:48.000Z",
-      "firstSeenAt": "2026-12-02T22:20:00.142Z",
       "dateGuessed": false
     },
     {
@@ -869,7 +869,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-04T20:10:00.164Z",
+      "lastOkAt": "2026-12-04T20:20:00.134Z",
       "ok": true
     },
     {
@@ -889,7 +889,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T19:20:00.136Z",
+      "lastOkAt": "2026-12-04T20:20:00.134Z",
       "ok": true
     },
     {
@@ -949,7 +949,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T19:20:00.136Z",
+      "lastOkAt": "2026-12-04T20:20:00.134Z",
       "ok": true
     },
     {
@@ -959,7 +959,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T18:20:00.133Z",
+      "lastOkAt": "2026-12-04T20:20:00.134Z",
       "ok": true
     },
     {
@@ -969,7 +969,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T18:20:00.133Z",
+      "lastOkAt": "2026-12-04T20:20:00.134Z",
       "ok": true
     },
     {
@@ -979,7 +979,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T18:20:00.133Z",
+      "lastOkAt": "2026-12-04T20:20:00.134Z",
       "ok": true
     },
     {
@@ -989,7 +989,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T18:20:00.133Z",
+      "lastOkAt": "2026-12-04T20:20:00.134Z",
       "ok": true
     }
   ],
