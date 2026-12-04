@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T12:50:00.138Z",
-  "heartbeatAt": "2026-12-04T12:50:00.138Z",
+  "generatedAt": "2026-12-04T13:20:00.132Z",
+  "heartbeatAt": "2026-12-04T13:20:00.132Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "7e31d0a1b686413fc69bcd883fd9467d11041b44",
+  "contentHash": "9b56e9325296a9b75e3b889e0ccd67ecfa127ab6",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.3574633e62ee7fd6bb7443c2551201e0179a3d6c.002.1",
@@ -104,6 +104,24 @@
     }
   ],
   "items": [
+    {
+      "id": "82df2e537aae1114",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "While PG&E plays political games, its decision to delay work hurts communities trying to rebuild",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/commentary/2026/12/pge-infrastructure-delay-wildfire-liability/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-04T13:00:00.000Z",
+      "firstSeenAt": "2026-12-04T13:20:00.132Z",
+      "dateGuessed": false
+    },
     {
       "id": "0058a881efaacaf6",
       "sourceId": "cms-newsroom",
@@ -663,24 +681,6 @@
       "dateGuessed": false
     },
     {
-      "id": "05d99424f4ee46ea",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "‘I was in fear’: Why maternal mental health screenings aren’t working for many California moms",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/health/mental-health/2026/12/california-maternal-mental-health-screening/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-01T13:00:00.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1261fbd24ffe6ae8",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -869,7 +869,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-04T12:50:00.138Z",
+      "lastOkAt": "2026-12-04T13:20:00.132Z",
       "ok": true
     },
     {
@@ -879,7 +879,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T12:40:00.132Z",
+      "lastOkAt": "2026-12-04T13:10:00.191Z",
       "ok": true
     },
     {
@@ -889,7 +889,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T12:20:00.133Z",
+      "lastOkAt": "2026-12-04T13:20:00.132Z",
       "ok": true
     },
     {
@@ -949,7 +949,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T12:20:00.133Z",
+      "lastOkAt": "2026-12-04T13:20:00.132Z",
       "ok": true
     },
     {
