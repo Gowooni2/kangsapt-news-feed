@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T00:20:00.175Z",
-  "heartbeatAt": "2026-12-04T00:20:00.175Z",
+  "generatedAt": "2026-12-04T00:30:00.132Z",
+  "heartbeatAt": "2026-12-04T00:30:00.132Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "212382640ff3cba78e83ade4c509c3d797a7383b",
+  "contentHash": "db58199a86c690dcddff6595052d23578f6fed16",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.48cfd2d95c2c7a05e80f4230f112e5c0e41f3403.001.1",
@@ -347,10 +347,10 @@
       "lang": "en",
       "reuse": "summary",
       "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
-      "titleKo": null,
+      "titleKo": "Raw Shrooms, 잠재적 건강 위험으로 인해 'Rest Blend Gummies' 리콜",
       "summary": "Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita muscaria, also known as fly agaric,…",
-      "summaryKo": null,
-      "koStatus": "pending",
+      "summaryKo": "Raw Shrooms가 'Raw Shrooms Rest Blend Gummies' 전량을 자진 리콜합니다. 해당 제품에 아만타 무스카리아(Amanita muscaria)가 포함되어 있기 때문입니다. 미국 식품의약청(FDA)은 아만타 무스카리아가 일반 식품에 사용하는 것이 승인되지 않았다고 판단했습니다. 이 제품을 섭취하면 중독될 수 있습니다. 아만타 무스카리아는 파리버섯으로도 알려져 있습니다,…",
+      "koStatus": "machine",
       "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766987",
       "publishedAt": "2026-12-03T19:04:00.000Z",
       "firstSeenAt": "2026-12-04T00:20:00.175Z",
@@ -851,7 +851,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-04T00:20:00.175Z",
+      "lastOkAt": "2026-12-04T00:30:00.132Z",
       "ok": true
     },
     {
