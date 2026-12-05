@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T21:40:00.158Z",
-  "heartbeatAt": "2026-12-05T21:40:00.158Z",
+  "generatedAt": "2026-12-05T22:20:00.134Z",
+  "heartbeatAt": "2026-12-05T22:20:00.134Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "716299a66ef37b64a7bf34dc0104e5b8bd72724e",
+  "contentHash": "ac3803aa955b54e48259668bf4466a5ce6ed6d93",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.5e41ee86e93b7fd9b6897217da4026d2d1f56841.003.1",
@@ -80,6 +80,42 @@
     }
   ],
   "items": [
+    {
+      "id": "453ae89d054e5497",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미군, 포트후드 총격범 니달 하산 총살형 집행",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231563.html",
+      "publishedAt": "2026-12-05T21:30:04.000Z",
+      "firstSeenAt": "2026-12-05T22:20:00.134Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "fb2269063dee11af",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "영국 정보기관 수장 “우크라이나 전쟁서 러시아군 60만 명 이상 사망”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231562.html",
+      "publishedAt": "2026-12-05T21:24:12.000Z",
+      "firstSeenAt": "2026-12-05T22:20:00.134Z",
+      "dateGuessed": false
+    },
     {
       "id": "7a7c0fc10c10b99e",
       "sourceId": "voa-ko-us",
@@ -333,24 +369,6 @@
       "dateGuessed": false
     },
     {
-      "id": "279e88a006b26df7",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "트럼프 대통령, 마약·환경법 위반자 등 63명 추가 사면·감형",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8231255.html",
-      "publishedAt": "2026-12-04T18:57:53.000Z",
-      "firstSeenAt": "2026-12-04T20:20:00.134Z",
-      "dateGuessed": false
-    },
-    {
       "id": "6d215fc9c7471d91",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -546,24 +564,6 @@
       "url": "https://calmatters.org/education/2026/12/california-charter-school/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
       "publishedAt": "2026-12-03T20:38:31.000Z",
       "firstSeenAt": "2026-12-03T21:20:00.136Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "8de8ade577d5891c",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "유엔, 아프리카 뿔 지역 기근 경고…28억 달러 긴급 지원 호소",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8230885.html",
-      "publishedAt": "2026-12-03T20:30:54.000Z",
-      "firstSeenAt": "2026-12-03T22:20:00.136Z",
       "dateGuessed": false
     },
     {
@@ -827,7 +827,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-05T21:40:00.158Z",
+      "lastOkAt": "2026-12-05T22:20:00.134Z",
       "ok": true
     },
     {
@@ -837,7 +837,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T21:40:00.158Z",
+      "lastOkAt": "2026-12-05T22:10:00.149Z",
       "ok": true
     },
     {
@@ -847,7 +847,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T21:20:00.129Z",
+      "lastOkAt": "2026-12-05T22:20:00.134Z",
       "ok": true
     },
     {
@@ -907,7 +907,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T21:20:00.129Z",
+      "lastOkAt": "2026-12-05T22:20:00.134Z",
       "ok": true
     },
     {
@@ -917,7 +917,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T20:20:00.131Z",
+      "lastOkAt": "2026-12-05T22:20:00.134Z",
       "ok": true
     },
     {
@@ -927,7 +927,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T20:20:00.131Z",
+      "lastOkAt": "2026-12-05T22:20:00.134Z",
       "ok": true
     },
     {
@@ -937,7 +937,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T20:20:00.131Z",
+      "lastOkAt": "2026-12-05T22:20:00.134Z",
       "ok": true
     },
     {
@@ -947,7 +947,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T20:20:00.131Z",
+      "lastOkAt": "2026-12-05T22:20:00.134Z",
       "ok": true
     }
   ],
