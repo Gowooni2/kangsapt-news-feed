@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T20:20:00.131Z",
-  "heartbeatAt": "2026-12-05T20:20:00.131Z",
-  "mode": "normal",
+  "generatedAt": "2026-12-05T20:50:00.133Z",
+  "heartbeatAt": "2026-12-05T20:50:00.133Z",
+  "mode": "alert",
   "alertsStale": false,
-  "contentHash": "73dde0b400ca04db8cc9665e2d3d4eaa34e53f5d",
+  "contentHash": "f14dec85b7bf1d86c95d646e233b75a8f1cfef5d",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.39e38828c6ef7c036fe706386ad760ca6e3780ba.001.1",
+      "event": "Freeze Warning",
+      "eventKo": "영하 추위 경보",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "areaDesc": "Antelope Valley",
+      "areaDescKo": null,
+      "sent": "2026-12-05T20:43:00.000Z",
+      "effective": "2026-12-05T20:43:00.000Z",
+      "expires": "2026-12-06T16:00:00.000Z",
+      "onsetLocal": "12월 5일 오후 10:00",
+      "expiresLocal": "12월 6일 오전 8:00",
+      "headline": "Freeze Warning issued December 5 at 12:43PM PST until December 6 at 8:00AM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": "국립기상청(NWS) 로스앤젤레스/옥스나드 CA에서 12월 5일 오후 12:43 PST에 12월 6일 오전 8:00 PST까지 영하 추위 경보 발효",
+      "description": "* WHAT...Sub-freezing temperatures as low as 25 expected.\n* WHERE...Antelope Valley.\n* WHEN...From 10 PM this evening to 8 AM PST Sunday.\n* IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.",
+      "descriptionKo": null,
+      "instruction": "Take steps now to protect tender plants from the cold.",
+      "instructionKo": "추위로부터 민감한 식물을 보호하기 위해 지금 조치를 취하십시오.",
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.39e38828c6ef7c036fe706386ad760ca6e3780ba.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.39e38828c6ef7c036fe706386ad760ca6e3780ba.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.29e48a2986005127b42714b36ed02476a7d31084.001.1",
       "event": "Beach Hazards Statement",
@@ -803,7 +827,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-05T20:20:00.131Z",
+      "lastOkAt": "2026-12-05T20:50:00.133Z",
       "ok": true
     },
     {
@@ -813,7 +837,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T17:40:00.133Z",
+      "lastOkAt": "2026-12-05T20:40:00.135Z",
       "ok": true
     },
     {
