@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T00:50:00.193Z",
-  "heartbeatAt": "2026-12-05T01:50:00.303Z",
+  "generatedAt": "2026-12-05T02:40:00.135Z",
+  "heartbeatAt": "2026-12-05T02:40:00.135Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "ddf8d1ff8a96b67ea56ddc4c72f8da907f393b8f",
+  "contentHash": "80d793c3ea41d51e188a13f2e32a8e6ee0337e61",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5c46ec0b58b2cace2cd3cbc93c858c7432da453a.003.1",
+      "event": "Beach Hazards Statement",
+      "eventKo": "해변 위험 안내",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "Catalina and Santa Barbara Islands; Santa Barbara County Southwestern Coast; Santa Barbara County Southeastern Coast; Malibu Coast; Los Angeles County Beaches",
+      "areaDescKo": null,
+      "sent": "2026-12-05T02:36:00.000Z",
+      "effective": "2026-12-05T02:36:00.000Z",
+      "expires": "2026-12-05T23:00:00.000Z",
+      "onsetLocal": "12월 4일 오후 6:36",
+      "expiresLocal": "12월 5일 오후 3:00",
+      "headline": "Beach Hazards Statement issued December 4 at 6:36PM PST until December 5 at 3:00PM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": "국립기상청(NWS) 로스앤젤레스/옥스나드 CA는 12월 4일 오후 6:36 PST에 12월 5일 오후 3:00 PST까지 해변 위험 안내를 발령했습니다.",
+      "description": "* WHAT...Dangerous rip currents and breaking waves due to elevated surf expected.\n* WHERE...Catalina and Santa Barbara Islands, Santa Barbara County Southwestern Coast, Santa Barbara County Southeastern Coast, Malibu Coast and Los Angeles County Beaches.\n* WHEN...Through Saturday afternoon.\n* IMPACTS...There is an increased risk of ocean drowning. Rip currents can pull swimmers and surfers out to sea. Waves can wash people off beaches and rocks, and capsize small boats nearshore.",
+      "descriptionKo": "* 내용... 높은 파도로 인해 위험한 이안파와 깨지는 파도가 예상됩니다.\n* 지역... 카탈리나 및 산타바바라 섬, 산타바바라 카운티 남서부 해안, 산타바바라 카운티 남동부 해안, 말리부 해안 및 로스앤젤레스 카운티 해변.\n* 기간... 토요일 오후까지.\n* 영향... 바다에서 익사할 위험이 증가했습니다. 이안류는 수영자와 서퍼를 바다로 끌어낼 수 있습니다. 파도는 사람들을 해변과 바위에서 쓸어내리고 근해에서 작은 보트를 전복시킬 수 있습니다.",
+      "instruction": "Remain out of the water due to hazardous swimming conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
+      "instructionKo": "위험한 수영 조건으로 인해 물에서 멀리 떨어지거나, 점령된 구조탑 근처에 머물러야 합니다. 이러한 조건에서는 암초 제방이 치명적일 수 있으므로 바위 위에 올라가지 마십시오.",
+      "koStatus": "machine",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.5c46ec0b58b2cace2cd3cbc93c858c7432da453a.003.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.5c46ec0b58b2cace2cd3cbc93c858c7432da453a.003.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.f01d6c388eed41ebfe16cc5883277b2d9a5514ae.001.1",
       "event": "Beach Hazards Statement",
@@ -77,30 +101,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.b523ec76b98318251fe5d51ec91e979b9054ae57.003.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b523ec76b98318251fe5d51ec91e979b9054ae57.003.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a3ea0d6813a120095785ef8f63cde8c7243438fe.003.1",
-      "event": "Beach Hazards Statement",
-      "eventKo": "해변 위험 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "Catalina and Santa Barbara Islands; Santa Barbara County Southwestern Coast; Santa Barbara County Southeastern Coast; Malibu Coast; Los Angeles County Beaches",
-      "areaDescKo": null,
-      "sent": "2026-12-04T16:34:00.000Z",
-      "effective": "2026-12-04T16:34:00.000Z",
-      "expires": "2026-12-05T23:00:00.000Z",
-      "onsetLocal": "12월 4일 오전 8:34",
-      "expiresLocal": "12월 5일 오후 3:00",
-      "headline": "Beach Hazards Statement issued December 4 at 8:34AM PST until December 5 at 3:00PM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": "캘리포니아주 로스앤젤레스/옥스나드 국립기상청(NWS)이 12월 4일 오전 8:34 PST에 12월 5일 오후 3:00 PST까지 해변 위험 안내를 발령했습니다.",
-      "description": "* WHAT...Dangerous rip currents and breaking waves due to elevated surf expected.\n* WHERE...Catalina and Santa Barbara Islands, Santa Barbara County Southwestern Coast, Santa Barbara County Southeastern Coast, Malibu Coast and Los Angeles County Beaches.\n* WHEN...From 10 PM PST this evening through Saturday afternoon.\n* IMPACTS...There is an increased risk of ocean drowning. Rip currents can pull swimmers and surfers out to sea. Waves can wash people off beaches and rocks, and capsize small boats nearshore.",
-      "descriptionKo": "* 내용... 높은 파도로 인해 위험한 이안류와 깨지는 파도가 예상됩니다.\n* 지역... 카탈리나 섬과 산타바바라 섬, 산타바바라 카운티 남서부 해안, 산타바바라 카운티 남동부 해안, 말리부 해안 및 로스앤젤레스 카운티 해변.\n* 기간... 오늘 밤 10시 PST부터 토요일 오후까지.\n* 영향... 바다에서 익사할 위험이 증가했습니다. 이안류는 수영자와 서퍼를 바다로 끌어갈 수 있습니다. 파도는 사람들을 해변과 바위에서 쓸어내리고 근해에서 작은 보트를 뒤집힐 수 있습니다.",
-      "instruction": "Remain out of the water due to hazardous swimming conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
-      "instructionKo": "위험한 수영 조건으로 인해 물에서 멀리 떨어지거나, 점령된 구조탑 근처에 머물러야 합니다. 이러한 조건에서는 암초 제방이 치명적일 수 있으므로 바위 위에 올라가지 마십시오.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.a3ea0d6813a120095785ef8f63cde8c7243438fe.003.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.a3ea0d6813a120095785ef8f63cde8c7243438fe.003.1"
     }
   ],
   "items": [
@@ -851,7 +851,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-05T01:50:00.303Z",
+      "lastOkAt": "2026-12-05T02:40:00.135Z",
       "ok": true
     },
     {
@@ -861,7 +861,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T01:40:00.130Z",
+      "lastOkAt": "2026-12-05T02:40:00.135Z",
       "ok": true
     },
     {
@@ -871,7 +871,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T01:20:00.140Z",
+      "lastOkAt": "2026-12-05T02:20:00.135Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T01:20:00.140Z",
+      "lastOkAt": "2026-12-05T02:20:00.135Z",
       "ok": true
     },
     {
@@ -941,7 +941,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T00:20:00.152Z",
+      "lastOkAt": "2026-12-05T02:20:00.135Z",
       "ok": true
     },
     {
@@ -951,7 +951,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T00:20:00.152Z",
+      "lastOkAt": "2026-12-05T02:20:00.135Z",
       "ok": true
     },
     {
@@ -961,7 +961,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T00:20:00.152Z",
+      "lastOkAt": "2026-12-05T02:20:00.135Z",
       "ok": true
     },
     {
@@ -971,7 +971,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T00:20:00.152Z",
+      "lastOkAt": "2026-12-05T02:20:00.135Z",
       "ok": true
     }
   ],
