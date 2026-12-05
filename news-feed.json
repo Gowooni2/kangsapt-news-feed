@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:40:00.140Z",
-  "heartbeatAt": "2026-12-05T19:40:00.140Z",
+  "generatedAt": "2026-12-05T20:20:00.131Z",
+  "heartbeatAt": "2026-12-05T20:20:00.131Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "df2fa31a3a7fffe10620f6a6246a68360ed51d2e",
+  "contentHash": "73dde0b400ca04db8cc9665e2d3d4eaa34e53f5d",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.29e48a2986005127b42714b36ed02476a7d31084.001.1",
@@ -56,6 +56,42 @@
     }
   ],
   "items": [
+    {
+      "id": "7a7c0fc10c10b99e",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프, 백악관 대변인에 마이클 왈츠 주유엔대사 지명",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231545.html",
+      "publishedAt": "2026-12-05T18:35:46.000Z",
+      "firstSeenAt": "2026-12-05T20:20:00.131Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "6b282232dc401120",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프, 레이건 도서관서 외교·안보 정책 옹호…국방비 증액 촉구",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231542.html",
+      "publishedAt": "2026-12-05T18:30:03.000Z",
+      "firstSeenAt": "2026-12-05T20:20:00.131Z",
+      "dateGuessed": false
+    },
     {
       "id": "871d9e45b48bbb75",
       "sourceId": "kff-health-news",
@@ -291,24 +327,6 @@
       "dateGuessed": false
     },
     {
-      "id": "198c8a71b533c920",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "트럼프, 이스라엘의 '대이란 공격 재개' 지지 시사",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8231252.html",
-      "publishedAt": "2026-12-04T18:51:14.000Z",
-      "firstSeenAt": "2026-12-04T20:20:00.134Z",
-      "dateGuessed": false
-    },
-    {
       "id": "6d215fc9c7471d91",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -342,24 +360,6 @@
       "url": "https://www.voakorea.com/a/rok-appeals-court-yoon-drone-23-years-/8231191.html",
       "publishedAt": "2026-12-04T16:25:11.000Z",
       "firstSeenAt": "2026-12-04T18:20:00.133Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "6b38a549ef3863af",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미한, 7~8일 워싱턴서 ‘제7차 핵협의그룹 회의’ 개최",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-sk-ncg/8231183.html",
-      "publishedAt": "2026-12-04T16:11:12.000Z",
-      "firstSeenAt": "2026-12-05T00:20:00.152Z",
       "dateGuessed": false
     },
     {
@@ -803,7 +803,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-05T19:40:00.140Z",
+      "lastOkAt": "2026-12-05T20:20:00.131Z",
       "ok": true
     },
     {
@@ -823,7 +823,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T17:20:00.131Z",
+      "lastOkAt": "2026-12-05T20:20:00.131Z",
       "ok": true
     },
     {
@@ -883,7 +883,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T17:20:00.131Z",
+      "lastOkAt": "2026-12-05T20:20:00.131Z",
       "ok": true
     },
     {
@@ -893,7 +893,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T18:20:00.134Z",
+      "lastOkAt": "2026-12-05T20:20:00.131Z",
       "ok": true
     },
     {
@@ -903,7 +903,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T18:20:00.134Z",
+      "lastOkAt": "2026-12-05T20:20:00.131Z",
       "ok": true
     },
     {
@@ -913,7 +913,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T18:20:00.134Z",
+      "lastOkAt": "2026-12-05T20:20:00.131Z",
       "ok": true
     },
     {
@@ -923,7 +923,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T18:20:00.134Z",
+      "lastOkAt": "2026-12-05T20:20:00.131Z",
       "ok": true
     }
   ],
