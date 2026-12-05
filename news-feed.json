@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T03:20:00.134Z",
-  "heartbeatAt": "2026-12-05T10:00:00.157Z",
+  "generatedAt": "2026-12-05T10:20:00.145Z",
+  "heartbeatAt": "2026-12-05T10:20:00.145Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "0b91714b07a2959b3b6be85819b113414ae345f2",
+  "contentHash": "63e50c57112eca1585e6abe763a6a4e18388f619",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.29e48a2986005127b42714b36ed02476a7d31084.001.1",
+      "event": "Beach Hazards Statement",
+      "eventKo": "해변 위험 안내",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-05T10:14:00.000Z",
+      "effective": "2026-12-05T10:14:00.000Z",
+      "expires": "2026-12-05T22:15:00.000Z",
+      "onsetLocal": "12월 5일 오전 2:14",
+      "expiresLocal": "12월 5일 오후 2:15",
+      "headline": "Beach Hazards Statement issued December 5 at 2:14AM PST until December 9 at 11:00AM PST by NWS San Diego CA",
+      "headlineKo": "국립기상청(NWS) 산디에고 CA 지부가 12월 5일 오전 2:14 PST에 12월 9일 오전 11:00 PST까지 해변 위험 안내를 발령했습니다.",
+      "description": "* WHAT...Elevated surf of 3 to 5 feet with sets to 6 feet expected through early this afternoon. Minor tidal overflow expected during morning high tides through Wednesday.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through Wednesday morning.\n* IMPACTS...Strong rip currents and hazardous swimming conditions. Low-lying parking lots and boardwalks may flood during morning high tides.\n* ADDITIONAL DETAILS...Morning high tides may reach 7.0 ft MLLW as early as today, peaking around 7.2-7.3 ft MLLW Monday and Tuesday. Surf will wane by this evening, falling to 2 to 4 feet for most beaches.",
+      "descriptionKo": "* 내용... 오늘 오후 초까지 파도가 3~5피트로 높게 형성되고, 최고 6피트까지 밀려올 것으로 예상됩니다. 수요일까지 아침 만조 시기에 소규모 조수 범람이 예상됩니다.\n* 지역... 산디에고 카운티 해안 지역과 오렌지 카운티 해안 지역.\n* 기간... 수요일 아침까지.\n* 영향... 강한 이안류와 위험한 수영 조건. 아침 만조 시 저지대 주차장과 보드워크가 침수될 수 있습니다.\n* 추가 정보... 아침 만조 높이는 오늘부터 최대 7.0피트(MLLW)까지 도달할 수 있으며, 월요일과 화요일에는 7.2~7.3피트(MLLW)로 정점에 이를 것입니다. 파도는 오늘 저녁부터 약해져 대부분의 해변에서 2~4피트로 떨어질 것입니다.",
+      "instruction": "Remain out of the water to avoid hazardous swimming conditions.",
+      "instructionKo": "위험한 수영 조건을 피하기 위해 물에서 멀리 떨어져 있으십시오.",
+      "koStatus": "machine",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.29e48a2986005127b42714b36ed02476a7d31084.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.29e48a2986005127b42714b36ed02476a7d31084.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.5c46ec0b58b2cace2cd3cbc93c858c7432da453a.003.1",
       "event": "Beach Hazards Statement",
@@ -29,30 +53,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.5c46ec0b58b2cace2cd3cbc93c858c7432da453a.003.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.5c46ec0b58b2cace2cd3cbc93c858c7432da453a.003.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.f01d6c388eed41ebfe16cc5883277b2d9a5514ae.001.1",
-      "event": "Beach Hazards Statement",
-      "eventKo": "해변 위험 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-05T00:42:00.000Z",
-      "effective": "2026-12-05T00:42:00.000Z",
-      "expires": "2026-12-05T14:00:00.000Z",
-      "onsetLocal": "12월 4일 오후 4:42",
-      "expiresLocal": "12월 5일 오전 6:00",
-      "headline": "Beach Hazards Statement issued December 4 at 4:42PM PST until December 5 at 3:00PM PST by NWS San Diego CA",
-      "headlineKo": "국립기상청(NWS) 산디에고 CA 지부는 12월 4일 오후 4:42 PST에 12월 5일 오후 3:00 PST까지 해변 위험 안내를 발표했습니다.",
-      "description": "* WHAT...Elevated surf of 3 to 5 feet with sets to 6 feet expected.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through Saturday afternoon.\n* IMPACTS...Strong rip currents and hazardous swimming conditions.\n* ADDITIONAL DETAILS...Tides will begin to increase this weekend, peaking Monday and Tuesday.",
-      "descriptionKo": "* WHAT... 파도 3~5피트, 최고 6피트 예상.\n* WHERE... 샌디에고군 해안 지역과 오렌지군 해안 지역.\n* WHEN... 토요일 오후까지.\n* IMPACTS... 강한 이안류와 위험한 수영 조건.\n* ADDITIONAL DETAILS... 이번 주말부터 조수가 오르기 시작해 월요일과 화요일에 최고조에 달합니다.",
-      "instruction": "Remain out of the water to avoid hazardous swimming conditions.",
-      "instructionKo": "위험한 수영 조건을 피하기 위해 물에서 멀리 떨어져 있으십시오.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.f01d6c388eed41ebfe16cc5883277b2d9a5514ae.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.f01d6c388eed41ebfe16cc5883277b2d9a5514ae.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.b523ec76b98318251fe5d51ec91e979b9054ae57.001.2",
@@ -851,7 +851,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-05T10:00:00.157Z",
+      "lastOkAt": "2026-12-05T10:20:00.145Z",
       "ok": true
     },
     {
@@ -861,7 +861,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T09:40:00.141Z",
+      "lastOkAt": "2026-12-05T10:10:00.126Z",
       "ok": true
     },
     {
@@ -871,7 +871,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T09:20:00.148Z",
+      "lastOkAt": "2026-12-05T10:20:00.145Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T09:20:00.148Z",
+      "lastOkAt": "2026-12-05T10:20:00.145Z",
       "ok": true
     },
     {
@@ -941,7 +941,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T08:20:00.136Z",
+      "lastOkAt": "2026-12-05T10:20:00.145Z",
       "ok": true
     },
     {
@@ -951,7 +951,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T08:20:00.136Z",
+      "lastOkAt": "2026-12-05T10:20:00.145Z",
       "ok": true
     },
     {
@@ -961,7 +961,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T08:20:00.136Z",
+      "lastOkAt": "2026-12-05T10:20:00.145Z",
       "ok": true
     },
     {
@@ -971,7 +971,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T08:20:00.136Z",
+      "lastOkAt": "2026-12-05T10:20:00.145Z",
       "ok": true
     }
   ],
