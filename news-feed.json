@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T11:10:00.147Z",
-  "heartbeatAt": "2026-12-05T11:10:00.147Z",
+  "generatedAt": "2026-12-05T12:20:00.156Z",
+  "heartbeatAt": "2026-12-05T12:20:00.156Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "bff16efd7aa8fa7eca6fcf9e8d3eb06b348294c0",
+  "contentHash": "0c1bd1afcab15d9d5b32658c46a2f9dc8f2bc416",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.f55a81c05bf9849771b3b861b2c97d205adda4d6.002.1",
@@ -80,6 +80,24 @@
     }
   ],
   "items": [
+    {
+      "id": "871d9e45b48bbb75",
+      "sourceId": "kff-health-news",
+      "source": "KFF Health News",
+      "sourceKo": "KFF Health News",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/",
+      "publishedAt": "2026-12-05T10:00:00.000Z",
+      "firstSeenAt": "2026-12-05T12:20:00.156Z",
+      "dateGuessed": false
+    },
     {
       "id": "89d3b54f8b2b77d3",
       "sourceId": "voa-ko-brief",
@@ -827,7 +845,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-05T11:10:00.147Z",
+      "lastOkAt": "2026-12-05T12:20:00.156Z",
       "ok": true
     },
     {
@@ -837,7 +855,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T11:10:00.147Z",
+      "lastOkAt": "2026-12-05T12:10:00.134Z",
       "ok": true
     },
     {
@@ -847,7 +865,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T10:20:00.145Z",
+      "lastOkAt": "2026-12-05T12:20:00.156Z",
       "ok": true
     },
     {
@@ -857,7 +875,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-05T09:20:00.148Z",
+      "lastOkAt": "2026-12-05T12:20:00.156Z",
       "ok": true
     },
     {
@@ -867,7 +885,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-05T09:20:00.148Z",
+      "lastOkAt": "2026-12-05T12:20:00.156Z",
       "ok": true
     },
     {
@@ -877,7 +895,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-05T09:20:00.148Z",
+      "lastOkAt": "2026-12-05T12:20:00.156Z",
       "ok": true
     },
     {
@@ -887,7 +905,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T06:20:00.145Z",
+      "lastOkAt": "2026-12-05T12:20:00.156Z",
       "ok": true
     },
     {
@@ -897,7 +915,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T09:20:00.148Z",
+      "lastOkAt": "2026-12-05T12:20:00.156Z",
       "ok": true
     },
     {
@@ -907,7 +925,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T10:20:00.145Z",
+      "lastOkAt": "2026-12-05T12:20:00.156Z",
       "ok": true
     },
     {
@@ -917,7 +935,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T10:20:00.145Z",
+      "lastOkAt": "2026-12-05T12:20:00.156Z",
       "ok": true
     },
     {
@@ -927,7 +945,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T10:20:00.145Z",
+      "lastOkAt": "2026-12-05T12:20:00.156Z",
       "ok": true
     },
     {
@@ -937,7 +955,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T10:20:00.145Z",
+      "lastOkAt": "2026-12-05T12:20:00.156Z",
       "ok": true
     },
     {
@@ -947,7 +965,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T10:20:00.145Z",
+      "lastOkAt": "2026-12-05T12:20:00.156Z",
       "ok": true
     }
   ],
