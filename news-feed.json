@@ -1,35 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T22:20:00.134Z",
-  "heartbeatAt": "2026-12-05T22:20:00.134Z",
+  "generatedAt": "2026-12-05T23:00:00.141Z",
+  "heartbeatAt": "2026-12-05T23:00:00.141Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "ac3803aa955b54e48259668bf4466a5ce6ed6d93",
+  "contentHash": "54a82e26d51d80c31edab776e8f536461078dcbe",
   "alerts": [
-    {
-      "id": "urn:oid:2.49.0.1.840.0.5e41ee86e93b7fd9b6897217da4026d2d1f56841.003.1",
-      "event": "Beach Hazards Statement",
-      "eventKo": "해변 위험 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "Catalina and Santa Barbara Islands; Santa Barbara County Southwestern Coast; Santa Barbara County Southeastern Coast; Malibu Coast; Los Angeles County Beaches",
-      "areaDescKo": null,
-      "sent": "2026-12-05T21:35:00.000Z",
-      "effective": "2026-12-05T21:35:00.000Z",
-      "expires": "2026-12-05T23:00:00.000Z",
-      "onsetLocal": "12월 5일 오후 1:35",
-      "expiresLocal": "12월 5일 오후 3:00",
-      "headline": "Beach Hazards Statement issued December 5 at 1:35PM PST until December 5 at 3:00PM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": "국립기상청(NWS) 로스앤젤레스/옥스나드 CA 지부, 12월 5일 오후 1:35 PST 발행, 12월 5일 오후 3:00 PST까지 유효",
-      "description": "* WHAT...Dangerous rip currents and breaking waves due to elevated surf expected.\n* WHERE...Catalina and Santa Barbara Islands, Santa Barbara County Southwestern Coast, Santa Barbara County Southeastern Coast, Malibu Coast and Los Angeles County Beaches.\n* WHEN...Until 3 PM PST this afternoon.\n* IMPACTS...There is an increased risk of ocean drowning. Rip currents can pull swimmers and surfers out to sea. Waves can wash people off beaches and rocks, and capsize small boats nearshore.",
-      "descriptionKo": "* 내용... 높은 파도로 인해 위험한 이안류와 깨지는 파도 예상.\n* 지역... 카탈리나 섬과 산타바바라 섬, 산타바바라 카운티 남서부 해안, 산타바바라 카운티 남동부 해안, 말리부 해안, 로스앤젤레스 카운티 해변.\n* 기간... 오늘 오후 3시까지.\n* 영향... 바다에서 익사할 위험이 증가함. 이안류가 수영자와 서퍼를 바다로 끌어갈 수 있음. 파도가 사람들을 해변과 바위에서 쓸어내리고 근해의 소형 보트를 전복시킬 수 있음.",
-      "instruction": "Remain out of the water due to hazardous swimming conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
-      "instructionKo": "위험한 수영 조건으로 인해 물에서 멀리 떨어지거나, 점령된 구조탑 근처에 머물러야 합니다. 이러한 조건에서는 암초 제방이 치명적일 수 있으므로 바위 위에 올라가지 마십시오.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.5e41ee86e93b7fd9b6897217da4026d2d1f56841.003.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.5e41ee86e93b7fd9b6897217da4026d2d1f56841.003.1"
-    },
     {
       "id": "urn:oid:2.49.0.1.840.0.8a17cd2df75e2c8fde56b67b9eddfd2af0caa588.001.1",
       "event": "Beach Hazards Statement",
@@ -827,7 +803,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-05T22:20:00.134Z",
+      "lastOkAt": "2026-12-05T23:00:00.141Z",
       "ok": true
     },
     {
@@ -837,7 +813,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T22:10:00.149Z",
+      "lastOkAt": "2026-12-05T22:40:00.131Z",
       "ok": true
     },
     {
