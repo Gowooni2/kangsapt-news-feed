@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T02:40:00.135Z",
-  "heartbeatAt": "2026-12-05T02:40:00.135Z",
+  "generatedAt": "2026-12-05T03:20:00.134Z",
+  "heartbeatAt": "2026-12-05T03:20:00.134Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "80d793c3ea41d51e188a13f2e32a8e6ee0337e61",
+  "contentHash": "0b91714b07a2959b3b6be85819b113414ae345f2",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.5c46ec0b58b2cace2cd3cbc93c858c7432da453a.003.1",
@@ -393,6 +393,24 @@
       "dateGuessed": false
     },
     {
+      "id": "c0843bb0f2a8d06a",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to Misbranding and Undeclared Allergenspha",
+      "titleKo": "FSIS, 표시 오류 및 표시되지 않은 알레르기 유발 성분으로 인해 즉석 섭취용 스위트 이탈리안 치킨 소시지 제품에 대한 공중보건 경보 발령",
+      "summary": "WASHINGTON, Dec. 4, 2026 - The U.S. Department of Agriculture's Food Safety and Inspection Service (FSIS) is issuing a public health alert for ready-to-eat (RTE) sweet Italian chicken sausage product...",
+      "summaryKo": "워싱턴, 2026년 12월 4일 - 미국 농무부 식품안전검사국(FSIS)은 즉석 섭취(RTE)용 스위트 이탈리안 치킨 소시지 제품에 대한 공중보건 경보를 발령하고 있습니다...",
+      "koStatus": "machine",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766997",
+      "publishedAt": "2026-12-04T15:00:00.000Z",
+      "firstSeenAt": "2026-12-05T03:20:00.134Z",
+      "dateGuessed": false
+    },
+    {
       "id": "82df2e537aae1114",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -426,6 +444,24 @@
       "url": "https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/",
       "publishedAt": "2026-12-04T10:00:00.000Z",
       "firstSeenAt": "2026-12-04T12:20:00.133Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "df8c8b6cb6ac539b",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AF VEGETABLE MEDLEY",
+      "titleKo": "블루칩 그룹, 표시되지 않은 밀 알레르기 유발 성분 관련 알레르기 경보 발령",
+      "summary": "Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume…",
+      "summaryKo": "유타주 솔트레이크시티 소재 블루칩 그룹은 표시되지 않은 밀 알레르기 유발 성분이 포함되었을 수 있다는 이유로 아그슨팜 야채 믹스 2,091캔을 자진 리콜합니다. 밀에 알레르기가 있거나 민감한 사람들은 섭취 시 심각한 또는 생명을 위협하는 알레르기 반응을 일으킬 위험이 있습니다…",
+      "koStatus": "machine",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766999",
+      "publishedAt": "2026-12-04T03:00:00.000Z",
+      "firstSeenAt": "2026-12-05T03:20:00.134Z",
       "dateGuessed": false
     },
     {
@@ -717,24 +753,6 @@
       "dateGuessed": false
     },
     {
-      "id": "24486aebadbf55a3",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
-      "titleKo": "KIND, 표시되지 않은 땅콩 알레르기 유발 성분 잠재적 가능성으로 그래놀라 한 종류 자진 리콜",
-      "summary": "Chicago, November 27, 2026 - KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening…",
-      "summaryKo": "시카고, 2026년 11월 27일 - KIND는 표시되지 않은 땅콩이 포함될 수 있다는 이유로 미국에서 오츠 앤 허니 토스트드 코코넛 그래놀라를 자진 리콜합니다. 땅콩에 알레르기 또는 중증 민감성이 있는 개인은 심각하거나 생명을 위협하는…",
-      "koStatus": "machine",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766971",
-      "publishedAt": "2026-11-30T10:20:00.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
-      "dateGuessed": false
-    },
-    {
       "id": "242e187595a4bf50",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -768,24 +786,6 @@
       "url": "https://lacounty.gov/2026/11/27/certified-election-results-for-the-2026-general-election/?utm_source=rss&utm_medium=rss&utm_campaign=certified-election-results-for-the-2026-general-election",
       "publishedAt": "2026-11-28T00:28:20.000Z",
       "firstSeenAt": "2026-12-03T02:50:00.134Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "162eebc0985c310f",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to undeclared allergen",
-      "titleKo": "아브달라 캔디스, 표시되지 않은 알레르기 유발 성분으로 인해 플레인 초콜릿 퓨지 자진 리콜 발표",
-      "summary": "Abdallah Candies is voluntarily recalling a specific lot of Chocolate Fudge due to undeclared Walnut allergen. People who have an allergy or severe sensitivity to walnuts run the risk of serious or life-threatening allergic reaction if they consume this product.",
-      "summaryKo": "아브달라 캔디스는 표시되지 않은 호두 알레르기 유발 성분으로 인해 특정 로트의 초콜릿 퓨지를 자진 리콜합니다. 호두에 알레르기 또는 중증 민감성이 있는 사람들은 이 제품을 섭취할 경우 심각하거나 생명을 위협하는 알레르기 반응의 위험에 처할 수 있습니다.",
-      "koStatus": "machine",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766958",
-      "publishedAt": "2026-11-27T16:45:00.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
       "dateGuessed": false
     },
     {
@@ -851,7 +851,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-05T02:40:00.135Z",
+      "lastOkAt": "2026-12-05T03:20:00.134Z",
       "ok": true
     },
     {
@@ -861,7 +861,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T02:40:00.135Z",
+      "lastOkAt": "2026-12-05T03:10:00.135Z",
       "ok": true
     },
     {
@@ -871,7 +871,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T02:20:00.135Z",
+      "lastOkAt": "2026-12-05T03:20:00.134Z",
       "ok": true
     },
     {
@@ -881,7 +881,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-05T00:20:00.152Z",
+      "lastOkAt": "2026-12-05T03:20:00.134Z",
       "ok": true
     },
     {
@@ -891,7 +891,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-05T00:20:00.152Z",
+      "lastOkAt": "2026-12-05T03:20:00.134Z",
       "ok": true
     },
     {
@@ -901,7 +901,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-05T00:20:00.152Z",
+      "lastOkAt": "2026-12-05T03:20:00.134Z",
       "ok": true
     },
     {
@@ -921,7 +921,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T00:20:00.152Z",
+      "lastOkAt": "2026-12-05T03:20:00.134Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T02:20:00.135Z",
+      "lastOkAt": "2026-12-05T03:20:00.134Z",
       "ok": true
     },
     {
