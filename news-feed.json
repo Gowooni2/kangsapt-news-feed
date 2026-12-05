@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:20:00.144Z",
-  "heartbeatAt": "2026-12-04T23:30:00.137Z",
+  "generatedAt": "2026-12-05T00:20:00.152Z",
+  "heartbeatAt": "2026-12-05T00:20:00.152Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "722452a8dae1a3311528bd137978ca407099dbd5",
+  "contentHash": "2d92465e0649692b0fe63785747bcdb5003d9021",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.13564eb46b5ed5d1173c26a9ca9f4c2fe1fcd5da.001.1",
@@ -375,6 +375,24 @@
       "dateGuessed": false
     },
     {
+      "id": "6b38a549ef3863af",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미한, 7~8일 워싱턴서 ‘제7차 핵협의그룹 회의’ 개최",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-sk-ncg/8231183.html",
+      "publishedAt": "2026-12-04T16:11:12.000Z",
+      "firstSeenAt": "2026-12-05T00:20:00.152Z",
+      "dateGuessed": false
+    },
+    {
       "id": "82df2e537aae1114",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -444,24 +462,6 @@
       "url": "https://lacounty.gov/2026/12/03/la-county-officials-remind-public-to-remain-vigilant-in-and-around-flood-prone-areas/?utm_source=rss&utm_medium=rss&utm_campaign=la-county-officials-remind-public-to-remain-vigilant-in-and-around-flood-prone-areas",
       "publishedAt": "2026-12-03T21:11:34.000Z",
       "firstSeenAt": "2026-12-03T21:40:00.134Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "285acb4c8f426207",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미군 사령관 “트럼프 평화 계획에 따라 가자 평화유지군 선발대 2개월 내 배치”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8230898.html",
-      "publishedAt": "2026-12-03T20:59:11.000Z",
-      "firstSeenAt": "2026-12-03T22:20:00.136Z",
       "dateGuessed": false
     },
     {
@@ -606,6 +606,24 @@
       "url": "https://calmatters.org/education/k-12-education/2026/12/transitional-kindergarten-california-2/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
       "publishedAt": "2026-12-03T13:00:00.000Z",
       "firstSeenAt": "2026-12-03T14:20:00.144Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "ed61e0cb32a2434e",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK",
+      "titleKo": "NOVACAB S.A.P.I. de C.V., 여러 케이크 제품 리콜(회수): 잠재적 건강 위험으로 인해",
+      "summary": "Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is issuing a recall regarding multiple cake products because the product has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children,…",
+      "summaryKo": "멕시코 소노라주 노갈레스 소재 Novacab S.A.P.I. de C.V.는 여러 케이크 제품에 대해 리콜(회수)을 발표합니다. 해당 제품에 단핵구증성 리스테리아균(Listeria monocytogenes)이 오염될 가능성이 있기 때문입니다. 이 균은 어린아이들에게 심각하고 때로는 치명적인 감염을 유발할 수 있습니다.",
+      "koStatus": "machine",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766995",
+      "publishedAt": "2026-12-03T03:00:00.000Z",
+      "firstSeenAt": "2026-12-05T00:20:00.152Z",
       "dateGuessed": false
     },
     {
@@ -823,24 +841,6 @@
       "publishedAt": "2026-11-26T00:00:32.000Z",
       "firstSeenAt": "2026-12-03T02:50:00.134Z",
       "dateGuessed": false
-    },
-    {
-      "id": "d278cd6980a140b6",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA",
-      "titleKo": "어드밴스드 뉴트리셔널 서플리먼츠 LLC, 표시되지 않은 DMAA 성분으로 인해 PRE-FORMANCE BLACK 전역 리콜(회수)",
-      "summary": "Advanced Nutritional Supplements LLC of Harrisburg, PA is recalling all lots and flavors of United Nutra PRE-FORMANCE BLACK, a powdered pre-workout dietary supplement, to the consumer level. Laboratory testing conducted by the U.S. Food and Drug Administration (FDA)",
-      "summaryKo": "펜실베이니아주 해리스버그 소재 애드밴스드 뉴트리셔널 서플리먼츠 LLC가 소비자에게 회수하는 제품으로, 유나이티드 누트라 프리-포먼스 블랙(United Nutra PRE-FORMANCE BLACK)이라는 분말형 운동 전 보충제 식이보조제의 모든LOT과 모든 맛을 포함합니다. 미국 식품의약국(FDA)이 실시한 실험실 검사 결과",
-      "koStatus": "machine",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766959",
-      "publishedAt": "2026-11-25T03:00:00.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
-      "dateGuessed": false
     }
   ],
   "sources": [
@@ -851,7 +851,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-04T23:30:00.137Z",
+      "lastOkAt": "2026-12-05T00:20:00.152Z",
       "ok": true
     },
     {
@@ -861,7 +861,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T23:10:00.138Z",
+      "lastOkAt": "2026-12-05T00:10:00.132Z",
       "ok": true
     },
     {
@@ -871,7 +871,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T23:20:00.133Z",
+      "lastOkAt": "2026-12-05T00:20:00.152Z",
       "ok": true
     },
     {
@@ -881,7 +881,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-04T21:20:00.193Z",
+      "lastOkAt": "2026-12-05T00:20:00.152Z",
       "ok": true
     },
     {
@@ -891,7 +891,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-04T21:20:00.193Z",
+      "lastOkAt": "2026-12-05T00:20:00.152Z",
       "ok": true
     },
     {
@@ -901,7 +901,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-04T21:20:00.193Z",
+      "lastOkAt": "2026-12-05T00:20:00.152Z",
       "ok": true
     },
     {
@@ -911,7 +911,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T18:20:00.133Z",
+      "lastOkAt": "2026-12-05T00:20:00.152Z",
       "ok": true
     },
     {
@@ -921,7 +921,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T21:20:00.193Z",
+      "lastOkAt": "2026-12-05T00:20:00.152Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T23:20:00.133Z",
+      "lastOkAt": "2026-12-05T00:20:00.152Z",
       "ok": true
     },
     {
@@ -941,7 +941,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T22:20:00.144Z",
+      "lastOkAt": "2026-12-05T00:20:00.152Z",
       "ok": true
     },
     {
@@ -951,7 +951,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T22:20:00.144Z",
+      "lastOkAt": "2026-12-05T00:20:00.152Z",
       "ok": true
     },
     {
@@ -961,7 +961,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T22:20:00.144Z",
+      "lastOkAt": "2026-12-05T00:20:00.152Z",
       "ok": true
     },
     {
@@ -971,7 +971,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-04T22:20:00.144Z",
+      "lastOkAt": "2026-12-05T00:20:00.152Z",
       "ok": true
     }
   ],
