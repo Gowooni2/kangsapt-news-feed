@@ -1,11 +1,59 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T21:00:00.126Z",
-  "heartbeatAt": "2026-12-05T21:00:00.126Z",
+  "generatedAt": "2026-12-05T21:40:00.158Z",
+  "heartbeatAt": "2026-12-05T21:40:00.158Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "4f4cbb7501ba4a36cd01967706b54fa1b32cff26",
+  "contentHash": "716299a66ef37b64a7bf34dc0104e5b8bd72724e",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5e41ee86e93b7fd9b6897217da4026d2d1f56841.003.1",
+      "event": "Beach Hazards Statement",
+      "eventKo": "해변 위험 안내",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "Catalina and Santa Barbara Islands; Santa Barbara County Southwestern Coast; Santa Barbara County Southeastern Coast; Malibu Coast; Los Angeles County Beaches",
+      "areaDescKo": null,
+      "sent": "2026-12-05T21:35:00.000Z",
+      "effective": "2026-12-05T21:35:00.000Z",
+      "expires": "2026-12-05T23:00:00.000Z",
+      "onsetLocal": "12월 5일 오후 1:35",
+      "expiresLocal": "12월 5일 오후 3:00",
+      "headline": "Beach Hazards Statement issued December 5 at 1:35PM PST until December 5 at 3:00PM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": "국립기상청(NWS) 로스앤젤레스/옥스나드 CA 지부, 12월 5일 오후 1:35 PST 발행, 12월 5일 오후 3:00 PST까지 유효",
+      "description": "* WHAT...Dangerous rip currents and breaking waves due to elevated surf expected.\n* WHERE...Catalina and Santa Barbara Islands, Santa Barbara County Southwestern Coast, Santa Barbara County Southeastern Coast, Malibu Coast and Los Angeles County Beaches.\n* WHEN...Until 3 PM PST this afternoon.\n* IMPACTS...There is an increased risk of ocean drowning. Rip currents can pull swimmers and surfers out to sea. Waves can wash people off beaches and rocks, and capsize small boats nearshore.",
+      "descriptionKo": "* 내용... 높은 파도로 인해 위험한 이안류와 깨지는 파도 예상.\n* 지역... 카탈리나 섬과 산타바바라 섬, 산타바바라 카운티 남서부 해안, 산타바바라 카운티 남동부 해안, 말리부 해안, 로스앤젤레스 카운티 해변.\n* 기간... 오늘 오후 3시까지.\n* 영향... 바다에서 익사할 위험이 증가함. 이안류가 수영자와 서퍼를 바다로 끌어갈 수 있음. 파도가 사람들을 해변과 바위에서 쓸어내리고 근해의 소형 보트를 전복시킬 수 있음.",
+      "instruction": "Remain out of the water due to hazardous swimming conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
+      "instructionKo": "위험한 수영 조건으로 인해 물에서 멀리 떨어지거나, 점령된 구조탑 근처에 머물러야 합니다. 이러한 조건에서는 암초 제방이 치명적일 수 있으므로 바위 위에 올라가지 마십시오.",
+      "koStatus": "machine",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.5e41ee86e93b7fd9b6897217da4026d2d1f56841.003.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.5e41ee86e93b7fd9b6897217da4026d2d1f56841.003.1"
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.8a17cd2df75e2c8fde56b67b9eddfd2af0caa588.001.1",
+      "event": "Beach Hazards Statement",
+      "eventKo": "해변 위험 안내",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-05T21:31:00.000Z",
+      "effective": "2026-12-05T21:31:00.000Z",
+      "expires": "2026-12-06T05:45:00.000Z",
+      "onsetLocal": "12월 5일 오후 1:31",
+      "expiresLocal": "12월 5일 오후 9:45",
+      "headline": "Beach Hazards Statement issued December 5 at 1:31PM PST until December 9 at 11:00AM PST by NWS San Diego CA",
+      "headlineKo": "국립기상청(NWS) 샌디에고 CA 지부, 12월 5일 오후 1:31 PST 발행, 12월 9일 오전 11:00 PST까지 유효",
+      "description": "* WHAT...Elevated surf of 3 to 5 feet with sets to 6 feet expected through this afternoon. Minor tidal overflow expected during morning high tides through Wednesday.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through Wednesday morning.\n* IMPACTS...Strong rip currents and hazardous swimming conditions. Low-lying parking lots and boardwalks may flood during morning high tides.\n* ADDITIONAL DETAILS...Morning high tides may reach 7.0 ft MLLW as early as today, peaking around 7.0-7.1 ft MLLW Monday and Tuesday. Surf will wane by this evening, falling to 2 to 4 feet with occasional sets to 5-6 feet for most beaches.",
+      "descriptionKo": "* 내용... 오늘 오후까지 3~5피트의 높은 파도와 최대 6피트까지 치는 파도 예상. 수요일까지 아침 만조 시 소규모 조수 범람 예상.\n* 지역... 샌디에고 카운티 해안 지역과 오렌지 카운티 해안 지역.\n* 기간... 수요일 아침까지.\n* 영향... 강한 이안류와 위험한 수영 조건. 아침 만조 시 저지대 주차장과 보드워크가 침수될 수 있음.\n* 추가 정보... 아침 만조는 오늘부터 최대 7.0피트(MLLW)에 달할 수 있으며, 월요일과 화요일에 7.0~7.1피트(MLLW)로 정점에 도달할 것임. 파도는 오늘 저녁까지 사그라들어 대부분의 해변에서 2~4피트로 떨어지고 가끔 5~6피트까지 치는 파도가 있을 것임.",
+      "instruction": "Remain out of the water to avoid hazardous swimming conditions.",
+      "instructionKo": "위험한 수영 조건을 피하기 위해 물에서 멀리 떨어져 있으십시오.",
+      "koStatus": "machine",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.8a17cd2df75e2c8fde56b67b9eddfd2af0caa588.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.8a17cd2df75e2c8fde56b67b9eddfd2af0caa588.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.39e38828c6ef7c036fe706386ad760ca6e3780ba.001.1",
       "event": "Freeze Warning",
@@ -29,54 +77,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.39e38828c6ef7c036fe706386ad760ca6e3780ba.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.39e38828c6ef7c036fe706386ad760ca6e3780ba.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.29e48a2986005127b42714b36ed02476a7d31084.001.1",
-      "event": "Beach Hazards Statement",
-      "eventKo": "해변 위험 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-05T10:14:00.000Z",
-      "effective": "2026-12-05T10:14:00.000Z",
-      "expires": "2026-12-05T22:15:00.000Z",
-      "onsetLocal": "12월 5일 오전 2:14",
-      "expiresLocal": "12월 5일 오후 2:15",
-      "headline": "Beach Hazards Statement issued December 5 at 2:14AM PST until December 9 at 11:00AM PST by NWS San Diego CA",
-      "headlineKo": "국립기상청(NWS) 산디에고 CA 지부가 12월 5일 오전 2:14 PST에 12월 9일 오전 11:00 PST까지 해변 위험 안내를 발령했습니다.",
-      "description": "* WHAT...Elevated surf of 3 to 5 feet with sets to 6 feet expected through early this afternoon. Minor tidal overflow expected during morning high tides through Wednesday.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through Wednesday morning.\n* IMPACTS...Strong rip currents and hazardous swimming conditions. Low-lying parking lots and boardwalks may flood during morning high tides.\n* ADDITIONAL DETAILS...Morning high tides may reach 7.0 ft MLLW as early as today, peaking around 7.2-7.3 ft MLLW Monday and Tuesday. Surf will wane by this evening, falling to 2 to 4 feet for most beaches.",
-      "descriptionKo": "* 내용... 오늘 오후 초까지 파도가 3~5피트로 높게 형성되고, 최고 6피트까지 밀려올 것으로 예상됩니다. 수요일까지 아침 만조 시기에 소규모 조수 범람이 예상됩니다.\n* 지역... 산디에고 카운티 해안 지역과 오렌지 카운티 해안 지역.\n* 기간... 수요일 아침까지.\n* 영향... 강한 이안류와 위험한 수영 조건. 아침 만조 시 저지대 주차장과 보드워크가 침수될 수 있습니다.\n* 추가 정보... 아침 만조 높이는 오늘부터 최대 7.0피트(MLLW)까지 도달할 수 있으며, 월요일과 화요일에는 7.2~7.3피트(MLLW)로 정점에 이를 것입니다. 파도는 오늘 저녁부터 약해져 대부분의 해변에서 2~4피트로 떨어질 것입니다.",
-      "instruction": "Remain out of the water to avoid hazardous swimming conditions.",
-      "instructionKo": "위험한 수영 조건을 피하기 위해 물에서 멀리 떨어져 있으십시오.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.29e48a2986005127b42714b36ed02476a7d31084.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.29e48a2986005127b42714b36ed02476a7d31084.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.5c46ec0b58b2cace2cd3cbc93c858c7432da453a.003.1",
-      "event": "Beach Hazards Statement",
-      "eventKo": "해변 위험 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "Catalina and Santa Barbara Islands; Santa Barbara County Southwestern Coast; Santa Barbara County Southeastern Coast; Malibu Coast; Los Angeles County Beaches",
-      "areaDescKo": null,
-      "sent": "2026-12-05T02:36:00.000Z",
-      "effective": "2026-12-05T02:36:00.000Z",
-      "expires": "2026-12-05T23:00:00.000Z",
-      "onsetLocal": "12월 4일 오후 6:36",
-      "expiresLocal": "12월 5일 오후 3:00",
-      "headline": "Beach Hazards Statement issued December 4 at 6:36PM PST until December 5 at 3:00PM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": "국립기상청(NWS) 로스앤젤레스/옥스나드 CA는 12월 4일 오후 6:36 PST에 12월 5일 오후 3:00 PST까지 해변 위험 안내를 발령했습니다.",
-      "description": "* WHAT...Dangerous rip currents and breaking waves due to elevated surf expected.\n* WHERE...Catalina and Santa Barbara Islands, Santa Barbara County Southwestern Coast, Santa Barbara County Southeastern Coast, Malibu Coast and Los Angeles County Beaches.\n* WHEN...Through Saturday afternoon.\n* IMPACTS...There is an increased risk of ocean drowning. Rip currents can pull swimmers and surfers out to sea. Waves can wash people off beaches and rocks, and capsize small boats nearshore.",
-      "descriptionKo": "* 내용... 높은 파도로 인해 위험한 이안파와 깨지는 파도가 예상됩니다.\n* 지역... 카탈리나 및 산타바바라 섬, 산타바바라 카운티 남서부 해안, 산타바바라 카운티 남동부 해안, 말리부 해안 및 로스앤젤레스 카운티 해변.\n* 기간... 토요일 오후까지.\n* 영향... 바다에서 익사할 위험이 증가했습니다. 이안류는 수영자와 서퍼를 바다로 끌어낼 수 있습니다. 파도는 사람들을 해변과 바위에서 쓸어내리고 근해에서 작은 보트를 전복시킬 수 있습니다.",
-      "instruction": "Remain out of the water due to hazardous swimming conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
-      "instructionKo": "위험한 수영 조건으로 인해 물에서 멀리 떨어지거나, 점령된 구조탑 근처에 머물러야 합니다. 이러한 조건에서는 암초 제방이 치명적일 수 있으므로 바위 위에 올라가지 마십시오.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.5c46ec0b58b2cace2cd3cbc93c858c7432da453a.003.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.5c46ec0b58b2cace2cd3cbc93c858c7432da453a.003.1"
     }
   ],
   "items": [
@@ -827,7 +827,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-05T21:00:00.126Z",
+      "lastOkAt": "2026-12-05T21:40:00.158Z",
       "ok": true
     },
     {
@@ -837,7 +837,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T20:40:00.135Z",
+      "lastOkAt": "2026-12-05T21:40:00.158Z",
       "ok": true
     },
     {
@@ -847,7 +847,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T20:20:00.131Z",
+      "lastOkAt": "2026-12-05T21:20:00.129Z",
       "ok": true
     },
     {
@@ -857,7 +857,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-05T18:20:00.134Z",
+      "lastOkAt": "2026-12-05T21:20:00.129Z",
       "ok": true
     },
     {
@@ -867,7 +867,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-05T18:20:00.134Z",
+      "lastOkAt": "2026-12-05T21:20:00.129Z",
       "ok": true
     },
     {
@@ -877,7 +877,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-05T18:20:00.134Z",
+      "lastOkAt": "2026-12-05T21:20:00.129Z",
       "ok": true
     },
     {
@@ -897,7 +897,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T18:20:00.134Z",
+      "lastOkAt": "2026-12-05T21:20:00.129Z",
       "ok": true
     },
     {
@@ -907,7 +907,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T20:20:00.131Z",
+      "lastOkAt": "2026-12-05T21:20:00.129Z",
       "ok": true
     },
     {
