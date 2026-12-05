@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:10:00.140Z",
-  "heartbeatAt": "2026-12-05T17:30:00.131Z",
+  "generatedAt": "2026-12-05T18:20:00.134Z",
+  "heartbeatAt": "2026-12-05T18:20:00.134Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "07d726102b08b8192d211b5978257d643620d4a5",
+  "contentHash": "41cb296c910b374f22acaacec59c74f61a96b725",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.29e48a2986005127b42714b36ed02476a7d31084.001.1",
@@ -417,6 +417,24 @@
       "dateGuessed": false
     },
     {
+      "id": "1a97ee7ce1044088",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AUGASON FARMS VEGETABLE MEDLEY",
+      "titleKo": "블루칩 그룹, 오거손 팜스 야채 믹스에 표시되지 않은 밀로 인한 알레르기 경고 발령",
+      "summary": "Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume…",
+      "summaryKo": "유타주 솔트레이크시티 소재 블루칩 그룹은 표시되지 않은 밀 알레르기 유발 성분이 포함되었을 수 있다는 이유로 아그슨팜 야채 믹스 2,091캔을 자진 리콜합니다. 밀에 알레르기가 있거나 민감한 사람들은 섭취 시 심각한 또는 생명을 위협하는 알레르기 반응을 일으킬 위험이 있습니다…",
+      "koStatus": "machine",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767001",
+      "publishedAt": "2026-12-04T03:00:00.000Z",
+      "firstSeenAt": "2026-12-05T18:20:00.134Z",
+      "dateGuessed": false
+    },
+    {
       "id": "df8c8b6cb6ac539b",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -669,24 +687,6 @@
       "dateGuessed": false
     },
     {
-      "id": "6f909c64b85c9451",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineligible Ingredient Imported from the People's Republic of China",
-      "titleKo": "중국에서 수입한 부적격 성분이 포함된 치킨 비엔나 소시지 제품 리콜",
-      "summary": "WASHINGTON, Dec. 02, 2026 - Century Packing Corp, a firm in Las Piedras, Puerto Rico, is recalling approximately 184,175 pounds of chicken vienna sausage in chicken broth because it contains...",
-      "summaryKo": "워싱턴, 2026년 12월 2일 - 푸에르토리코 라스피드라스 소재 기업인 센추리 파킹 코퍼레이션(Century Packing Corp)은 치킨 브로스 중 치킨 비엔나 소시지 약 184,175파운드를 리콜하고 있습니다. 해당 제품에 ...",
-      "koStatus": "machine",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766982",
-      "publishedAt": "2026-12-02T15:00:00.000Z",
-      "firstSeenAt": "2026-12-03T03:20:00.147Z",
-      "dateGuessed": false
-    },
-    {
       "id": "9968d0301e34e22f",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -821,7 +821,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-05T17:30:00.131Z",
+      "lastOkAt": "2026-12-05T18:20:00.134Z",
       "ok": true
     },
     {
@@ -831,7 +831,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T14:40:00.159Z",
+      "lastOkAt": "2026-12-05T17:40:00.133Z",
       "ok": true
     },
     {
@@ -851,7 +851,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-05T15:20:00.128Z",
+      "lastOkAt": "2026-12-05T18:20:00.134Z",
       "ok": true
     },
     {
@@ -861,7 +861,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-05T15:20:00.128Z",
+      "lastOkAt": "2026-12-05T18:20:00.134Z",
       "ok": true
     },
     {
@@ -871,7 +871,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-05T15:20:00.128Z",
+      "lastOkAt": "2026-12-05T18:20:00.134Z",
       "ok": true
     },
     {
@@ -881,7 +881,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T12:20:00.156Z",
+      "lastOkAt": "2026-12-05T18:20:00.134Z",
       "ok": true
     },
     {
@@ -891,7 +891,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T15:20:00.128Z",
+      "lastOkAt": "2026-12-05T18:20:00.134Z",
       "ok": true
     },
     {
@@ -911,7 +911,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T16:20:00.135Z",
+      "lastOkAt": "2026-12-05T18:20:00.134Z",
       "ok": true
     },
     {
@@ -921,7 +921,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T16:20:00.135Z",
+      "lastOkAt": "2026-12-05T18:20:00.134Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T16:20:00.135Z",
+      "lastOkAt": "2026-12-05T18:20:00.134Z",
       "ok": true
     },
     {
@@ -941,7 +941,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T16:20:00.135Z",
+      "lastOkAt": "2026-12-05T18:20:00.134Z",
       "ok": true
     }
   ],
