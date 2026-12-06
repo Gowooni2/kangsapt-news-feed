@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T20:00:00.175Z",
-  "heartbeatAt": "2026-12-06T20:00:00.175Z",
+  "generatedAt": "2026-12-06T20:20:00.203Z",
+  "heartbeatAt": "2026-12-06T20:20:00.203Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "7232b9fe6fbee49c5a675aa4ef9b804d793ee465",
+  "contentHash": "1537fe3b09262f97f595c2ee5fee49c59a6b17a2",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.82a821f687daaca674bf0f094fbf636ab9d5774d.001.1",
@@ -104,6 +104,78 @@
     }
   ],
   "items": [
+    {
+      "id": "a7f1dade17d33a1f",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프, 연준에 대폭적인 금리 인하 촉구",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231777.html",
+      "publishedAt": "2026-12-06T19:36:24.000Z",
+      "firstSeenAt": "2026-12-06T20:20:00.203Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "7c83d7d0498559dc",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "레바논 대통령, 헤즈볼라 지지자 시위에 긴장 완화 촉구",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231772.html",
+      "publishedAt": "2026-12-06T19:29:05.000Z",
+      "firstSeenAt": "2026-12-06T20:20:00.203Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "c1816a4fb064e3e3",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "나이지리아 무장공격…“희생자 대부분 기독교인”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231771.html",
+      "publishedAt": "2026-12-06T19:23:54.000Z",
+      "firstSeenAt": "2026-12-06T20:20:00.203Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "a8d0223bbff0a022",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "호주 총격테러 1주기 추모 행사…수천 명 참석",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231770.html",
+      "publishedAt": "2026-12-06T19:22:24.000Z",
+      "firstSeenAt": "2026-12-06T20:20:00.203Z",
+      "dateGuessed": false
+    },
     {
       "id": "6d47e8a03d22f5f9",
       "sourceId": "voa-ko-korea",
@@ -375,60 +447,6 @@
       "dateGuessed": false
     },
     {
-      "id": "0c847634db5a1f56",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "푸틴 G20 불참 전망…트럼프 \"러시아 고위 당국자 대신 올 것\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8231284.html",
-      "publishedAt": "2026-12-04T19:59:15.000Z",
-      "firstSeenAt": "2026-12-04T20:20:00.134Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "bfab78303fd086d9",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "폭우로 가자 피란민 피해 속출…유엔 “구호 장벽 제거 촉구”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8231262.html",
-      "publishedAt": "2026-12-04T19:07:10.000Z",
-      "firstSeenAt": "2026-12-04T20:20:00.134Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "a8f6ad61baf8732c",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "사우디 주도 연합군, 리야드 겨냥 후티 반군 미사일 요격",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8231259.html",
-      "publishedAt": "2026-12-04T19:01:19.000Z",
-      "firstSeenAt": "2026-12-04T20:20:00.134Z",
-      "dateGuessed": false
-    },
-    {
       "id": "c0843bb0f2a8d06a",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -552,24 +570,6 @@
       "url": "https://lacounty.gov/2026/12/03/la-county-officials-remind-public-to-remain-vigilant-in-and-around-flood-prone-areas/?utm_source=rss&utm_medium=rss&utm_campaign=la-county-officials-remind-public-to-remain-vigilant-in-and-around-flood-prone-areas",
       "publishedAt": "2026-12-03T21:11:34.000Z",
       "firstSeenAt": "2026-12-03T21:40:00.134Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "57276b9100db7971",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "러시아 공습으로 우크라이나서 5명 사망…독일, 자국 대사관 피해에 러 대사 초치",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8230889.html",
-      "publishedAt": "2026-12-03T20:44:40.000Z",
-      "firstSeenAt": "2026-12-03T22:20:00.136Z",
       "dateGuessed": false
     },
     {
@@ -779,7 +779,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-06T20:00:00.175Z",
+      "lastOkAt": "2026-12-06T20:20:00.203Z",
       "ok": true
     },
     {
@@ -869,7 +869,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T18:20:00.193Z",
+      "lastOkAt": "2026-12-06T20:20:00.203Z",
       "ok": true
     },
     {
@@ -879,7 +879,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T18:20:00.193Z",
+      "lastOkAt": "2026-12-06T20:20:00.203Z",
       "ok": true
     },
     {
@@ -889,7 +889,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T18:20:00.193Z",
+      "lastOkAt": "2026-12-06T20:20:00.203Z",
       "ok": true
     },
     {
@@ -899,7 +899,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T18:20:00.193Z",
+      "lastOkAt": "2026-12-06T20:20:00.203Z",
       "ok": true
     }
   ],
