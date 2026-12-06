@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T18:30:00.192Z",
-  "heartbeatAt": "2026-12-06T19:30:00.216Z",
+  "generatedAt": "2026-12-06T20:00:00.175Z",
+  "heartbeatAt": "2026-12-06T20:00:00.175Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "a8f6c4154bf475040e3c52bb354e008bbc09ccd8",
+  "contentHash": "7232b9fe6fbee49c5a675aa4ef9b804d793ee465",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.82a821f687daaca674bf0f094fbf636ab9d5774d.001.1",
@@ -591,24 +591,6 @@
       "dateGuessed": false
     },
     {
-      "id": "34a6ca5fa7851031",
-      "sourceId": "voa-ko-brief",
-      "source": "VOA 한국어 · 뉴스 브리핑",
-      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "VOA 뉴스 브리핑 12월 4일",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8230874.html",
-      "publishedAt": "2026-12-03T19:58:41.000Z",
-      "firstSeenAt": "2026-12-03T20:20:00.135Z",
-      "dateGuessed": false
-    },
-    {
       "id": "fc05cbaaadfd835d",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -797,7 +779,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-06T19:30:00.216Z",
+      "lastOkAt": "2026-12-06T20:00:00.175Z",
       "ok": true
     },
     {
