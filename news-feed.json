@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T23:00:00.141Z",
-  "heartbeatAt": "2026-12-06T00:00:00.159Z",
+  "generatedAt": "2026-12-06T00:10:00.128Z",
+  "heartbeatAt": "2026-12-06T00:10:00.128Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "54a82e26d51d80c31edab776e8f536461078dcbe",
+  "contentHash": "1e609b94c2a357b53c8f0a238c0648e71ada21fe",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.8a17cd2df75e2c8fde56b67b9eddfd2af0caa588.001.1",
@@ -757,42 +757,6 @@
       "publishedAt": "2026-11-26T00:26:08.000Z",
       "firstSeenAt": "2026-12-03T02:50:00.134Z",
       "dateGuessed": false
-    },
-    {
-      "id": "502496dc325b7bbd",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Fourteenth Post-Election Night Ballot Count Updates for the 2026 General Election",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "failed",
-      "url": "https://lacounty.gov/2026/11/25/fourteenth-post-election-night-ballot-count-updates-for-the-2026-general-election/?utm_source=rss&utm_medium=rss&utm_campaign=fourteenth-post-election-night-ballot-count-updates-for-the-2026-general-election",
-      "publishedAt": "2026-11-26T00:02:29.000Z",
-      "firstSeenAt": "2026-12-03T02:50:00.134Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "997ab90cd29bd905",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "LA County DEO Invests in Commercial Corridor and Park Clean-Up with Employment Social Enterprises",
-      "titleKo": "LA군 선거관리국, 고용 사회기업을 통한 상업 지구 및 공원 청소 지원",
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "machine",
-      "url": "https://lacounty.gov/2026/11/25/la-county-deo-invests-in-commercial-corridor-and-park-clean-up-with-employment-social-enterprises/?utm_source=rss&utm_medium=rss&utm_campaign=la-county-deo-invests-in-commercial-corridor-and-park-clean-up-with-employment-social-enterprises",
-      "publishedAt": "2026-11-26T00:00:32.000Z",
-      "firstSeenAt": "2026-12-03T02:50:00.134Z",
-      "dateGuessed": false
     }
   ],
   "sources": [
@@ -803,7 +767,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-06T00:00:00.159Z",
+      "lastOkAt": "2026-12-06T00:10:00.128Z",
       "ok": true
     },
     {
@@ -813,7 +777,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T23:40:00.139Z",
+      "lastOkAt": "2026-12-06T00:10:00.128Z",
       "ok": true
     },
     {
