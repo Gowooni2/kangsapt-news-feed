@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T05:30:00.132Z",
-  "heartbeatAt": "2026-12-06T05:30:00.132Z",
+  "generatedAt": "2026-12-06T05:50:00.159Z",
+  "heartbeatAt": "2026-12-06T05:50:00.159Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "ce2be4d7520be2bcbbe12be90b2cb0e34e66f976",
+  "contentHash": "0c5fac626780efc1e7e507a0e5da5e0fe83c06bf",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.2a71cffb5fc0cfe7e3f6fb8c99d0099611149df8.003.1",
@@ -53,30 +53,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.6ac6c408778320e1031970cdaa00d03ea53d5f77.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.6ac6c408778320e1031970cdaa00d03ea53d5f77.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.8a17cd2df75e2c8fde56b67b9eddfd2af0caa588.001.1",
-      "event": "Beach Hazards Statement",
-      "eventKo": "해변 위험 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-05T21:31:00.000Z",
-      "effective": "2026-12-05T21:31:00.000Z",
-      "expires": "2026-12-06T05:45:00.000Z",
-      "onsetLocal": "12월 5일 오후 1:31",
-      "expiresLocal": "12월 5일 오후 9:45",
-      "headline": "Beach Hazards Statement issued December 5 at 1:31PM PST until December 9 at 11:00AM PST by NWS San Diego CA",
-      "headlineKo": "국립기상청(NWS) 샌디에고 CA 지부, 12월 5일 오후 1:31 PST 발행, 12월 9일 오전 11:00 PST까지 유효",
-      "description": "* WHAT...Elevated surf of 3 to 5 feet with sets to 6 feet expected through this afternoon. Minor tidal overflow expected during morning high tides through Wednesday.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through Wednesday morning.\n* IMPACTS...Strong rip currents and hazardous swimming conditions. Low-lying parking lots and boardwalks may flood during morning high tides.\n* ADDITIONAL DETAILS...Morning high tides may reach 7.0 ft MLLW as early as today, peaking around 7.0-7.1 ft MLLW Monday and Tuesday. Surf will wane by this evening, falling to 2 to 4 feet with occasional sets to 5-6 feet for most beaches.",
-      "descriptionKo": "* 내용... 오늘 오후까지 3~5피트의 높은 파도와 최대 6피트까지 치는 파도 예상. 수요일까지 아침 만조 시 소규모 조수 범람 예상.\n* 지역... 샌디에고 카운티 해안 지역과 오렌지 카운티 해안 지역.\n* 기간... 수요일 아침까지.\n* 영향... 강한 이안류와 위험한 수영 조건. 아침 만조 시 저지대 주차장과 보드워크가 침수될 수 있음.\n* 추가 정보... 아침 만조는 오늘부터 최대 7.0피트(MLLW)에 달할 수 있으며, 월요일과 화요일에 7.0~7.1피트(MLLW)로 정점에 도달할 것임. 파도는 오늘 저녁까지 사그라들어 대부분의 해변에서 2~4피트로 떨어지고 가끔 5~6피트까지 치는 파도가 있을 것임.",
-      "instruction": "Remain out of the water to avoid hazardous swimming conditions.",
-      "instructionKo": "위험한 수영 조건을 피하기 위해 물에서 멀리 떨어져 있으십시오.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.8a17cd2df75e2c8fde56b67b9eddfd2af0caa588.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.8a17cd2df75e2c8fde56b67b9eddfd2af0caa588.001.1"
     }
   ],
   "items": [
@@ -773,7 +749,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-06T05:30:00.132Z",
+      "lastOkAt": "2026-12-06T05:50:00.159Z",
       "ok": true
     },
     {
@@ -783,7 +759,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T05:10:00.130Z",
+      "lastOkAt": "2026-12-06T05:40:00.160Z",
       "ok": true
     },
     {
