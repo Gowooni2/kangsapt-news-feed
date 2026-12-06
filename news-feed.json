@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T16:00:00.167Z",
-  "heartbeatAt": "2026-12-06T18:10:00.172Z",
+  "generatedAt": "2026-12-06T18:20:00.193Z",
+  "heartbeatAt": "2026-12-06T18:20:00.193Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "76c0d61c59a8a3bd7573a9213ef1487472ddc95f",
+  "contentHash": "301ef4c32b3e0e9ded866340bdb8bf20c54fe96d",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.68c41fb22d3a9f9a8cc827a514e7be75e8fbffee.001.1",
@@ -56,6 +56,42 @@
     }
   ],
   "items": [
+    {
+      "id": "6d47e8a03d22f5f9",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "헤그세스 “한국, 대북 방어 주된 책임 맡아…미한동맹 굳건”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231739.html",
+      "publishedAt": "2026-12-06T16:32:41.000Z",
+      "firstSeenAt": "2026-12-06T18:20:00.193Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "34837e5f0ba99166",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "유엔총회 ‘북한 핵보유국 불인정’ 핵폐기 결의 채택…북중러 반대",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8231737.html",
+      "publishedAt": "2026-12-06T16:29:33.000Z",
+      "firstSeenAt": "2026-12-06T18:20:00.193Z",
+      "dateGuessed": false
+    },
     {
       "id": "0058a881efaacaf6",
       "sourceId": "cms-newsroom",
@@ -342,42 +378,6 @@
       "url": "https://www.voakorea.com/a/8231259.html",
       "publishedAt": "2026-12-04T19:01:19.000Z",
       "firstSeenAt": "2026-12-04T20:20:00.134Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "6d215fc9c7471d91",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 국무부 “한국 등 동맹국 무기 수요 활용해 미국 방위산업 생산 확대”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-sk-weapons-production-120426/8231205.html",
-      "publishedAt": "2026-12-04T17:00:50.000Z",
-      "firstSeenAt": "2026-12-04T18:20:00.133Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "9cf7d38612e0a974",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "윤석열 전 한국 대통령, ‘평양 무인기’ 항소심서 징역 23년",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/rok-appeals-court-yoon-drone-23-years-/8231191.html",
-      "publishedAt": "2026-12-04T16:25:11.000Z",
-      "firstSeenAt": "2026-12-04T18:20:00.133Z",
       "dateGuessed": false
     },
     {
@@ -749,7 +749,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-06T18:10:00.172Z",
+      "lastOkAt": "2026-12-06T18:20:00.193Z",
       "ok": true
     },
     {
@@ -769,7 +769,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T15:20:00.159Z",
+      "lastOkAt": "2026-12-06T18:20:00.193Z",
       "ok": true
     },
     {
@@ -779,7 +779,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-06T15:20:00.159Z",
+      "lastOkAt": "2026-12-06T18:20:00.193Z",
       "ok": true
     },
     {
@@ -789,7 +789,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-06T15:20:00.159Z",
+      "lastOkAt": "2026-12-06T18:20:00.193Z",
       "ok": true
     },
     {
@@ -799,7 +799,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-06T15:20:00.159Z",
+      "lastOkAt": "2026-12-06T18:20:00.193Z",
       "ok": true
     },
     {
@@ -809,7 +809,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T12:20:00.158Z",
+      "lastOkAt": "2026-12-06T18:20:00.193Z",
       "ok": true
     },
     {
@@ -819,7 +819,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T15:20:00.159Z",
+      "lastOkAt": "2026-12-06T18:20:00.193Z",
       "ok": true
     },
     {
@@ -829,7 +829,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T15:20:00.159Z",
+      "lastOkAt": "2026-12-06T18:20:00.193Z",
       "ok": true
     },
     {
@@ -839,7 +839,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T16:20:00.203Z",
+      "lastOkAt": "2026-12-06T18:20:00.193Z",
       "ok": true
     },
     {
@@ -849,7 +849,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T16:20:00.203Z",
+      "lastOkAt": "2026-12-06T18:20:00.193Z",
       "ok": true
     },
     {
@@ -859,7 +859,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T16:20:00.203Z",
+      "lastOkAt": "2026-12-06T18:20:00.193Z",
       "ok": true
     },
     {
@@ -869,7 +869,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T16:20:00.203Z",
+      "lastOkAt": "2026-12-06T18:20:00.193Z",
       "ok": true
     }
   ],
