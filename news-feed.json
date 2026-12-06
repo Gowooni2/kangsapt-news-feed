@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T00:10:00.128Z",
-  "heartbeatAt": "2026-12-06T00:10:00.128Z",
+  "generatedAt": "2026-12-06T00:30:00.125Z",
+  "heartbeatAt": "2026-12-06T00:30:00.125Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "1e609b94c2a357b53c8f0a238c0648e71ada21fe",
+  "contentHash": "1a001e7b61555c3825771502bfecfe46daa37f6e",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.8a17cd2df75e2c8fde56b67b9eddfd2af0caa588.001.1",
@@ -739,24 +739,6 @@
       "publishedAt": "2026-11-28T00:28:20.000Z",
       "firstSeenAt": "2026-12-03T02:50:00.134Z",
       "dateGuessed": false
-    },
-    {
-      "id": "c04b126cb736d15d",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Additional Air Purifiers Available to Communities Impacted by Chiquita Canyon Landfill Incident",
-      "titleKo": "치키타 캐니언 매립지 사고로 영향을 받은 지역사회에 추가 공기 정화기 제공",
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "machine",
-      "url": "https://lacounty.gov/2026/11/25/additional-air-purifiers-available-to-communities-impacted-by-chiquita-canyon-landfill-incident/?utm_source=rss&utm_medium=rss&utm_campaign=additional-air-purifiers-available-to-communities-impacted-by-chiquita-canyon-landfill-incident",
-      "publishedAt": "2026-11-26T00:26:08.000Z",
-      "firstSeenAt": "2026-12-03T02:50:00.134Z",
-      "dateGuessed": false
     }
   ],
   "sources": [
@@ -767,7 +749,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-06T00:10:00.128Z",
+      "lastOkAt": "2026-12-06T00:30:00.125Z",
       "ok": true
     },
     {
@@ -787,7 +769,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T23:20:00.139Z",
+      "lastOkAt": "2026-12-06T00:20:00.144Z",
       "ok": true
     },
     {
@@ -797,7 +779,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-05T21:20:00.129Z",
+      "lastOkAt": "2026-12-06T00:20:00.144Z",
       "ok": true
     },
     {
@@ -807,7 +789,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-05T21:20:00.129Z",
+      "lastOkAt": "2026-12-06T00:20:00.144Z",
       "ok": true
     },
     {
@@ -817,7 +799,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-05T21:20:00.129Z",
+      "lastOkAt": "2026-12-06T00:20:00.144Z",
       "ok": true
     },
     {
@@ -827,7 +809,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T18:20:00.134Z",
+      "lastOkAt": "2026-12-06T00:20:00.144Z",
       "ok": true
     },
     {
@@ -837,7 +819,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T21:20:00.129Z",
+      "lastOkAt": "2026-12-06T00:20:00.144Z",
       "ok": true
     },
     {
@@ -847,7 +829,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T23:20:00.139Z",
+      "lastOkAt": "2026-12-06T00:20:00.144Z",
       "ok": true
     },
     {
@@ -857,7 +839,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T22:20:00.134Z",
+      "lastOkAt": "2026-12-06T00:20:00.144Z",
       "ok": true
     },
     {
@@ -867,7 +849,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T22:20:00.134Z",
+      "lastOkAt": "2026-12-06T00:20:00.144Z",
       "ok": true
     },
     {
@@ -877,7 +859,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T22:20:00.134Z",
+      "lastOkAt": "2026-12-06T00:20:00.144Z",
       "ok": true
     },
     {
@@ -887,7 +869,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-05T22:20:00.134Z",
+      "lastOkAt": "2026-12-06T00:20:00.144Z",
       "ok": true
     }
   ],
