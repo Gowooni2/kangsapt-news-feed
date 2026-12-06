@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-06T06:20:00.137Z",
-  "heartbeatAt": "2026-12-06T07:20:00.137Z",
+  "heartbeatAt": "2026-12-06T08:20:00.145Z",
   "mode": "alert",
   "alertsStale": false,
   "contentHash": "bd61e2e5039156e5cacf3a6e25256869f72e1600",
@@ -773,7 +773,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-06T07:20:00.137Z",
+      "lastOkAt": "2026-12-06T08:20:00.145Z",
       "ok": true
     },
     {
@@ -783,7 +783,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T07:10:00.132Z",
+      "lastOkAt": "2026-12-06T08:10:00.205Z",
       "ok": true
     },
     {
@@ -793,7 +793,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T07:20:00.137Z",
+      "lastOkAt": "2026-12-06T08:20:00.145Z",
       "ok": true
     },
     {
@@ -853,7 +853,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T07:20:00.137Z",
+      "lastOkAt": "2026-12-06T08:20:00.145Z",
       "ok": true
     },
     {
@@ -863,7 +863,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T06:20:00.137Z",
+      "lastOkAt": "2026-12-06T08:20:00.145Z",
       "ok": true
     },
     {
@@ -873,7 +873,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T06:20:00.137Z",
+      "lastOkAt": "2026-12-06T08:20:00.145Z",
       "ok": true
     },
     {
@@ -883,7 +883,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T06:20:00.137Z",
+      "lastOkAt": "2026-12-06T08:20:00.145Z",
       "ok": true
     },
     {
@@ -893,7 +893,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T06:20:00.137Z",
+      "lastOkAt": "2026-12-06T08:20:00.145Z",
       "ok": true
     }
   ],
