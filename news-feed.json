@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T21:20:00.180Z",
-  "heartbeatAt": "2026-12-06T21:20:00.180Z",
+  "generatedAt": "2026-12-06T21:50:00.205Z",
+  "heartbeatAt": "2026-12-06T21:50:00.205Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "f3e77c8ab1aca6ea2b9412632ad18b8d52946114",
+  "contentHash": "5c5d2f242b13cf13e1a7651fdbff678d0ec90ee9",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.cb494133867f2c88f7453d9df76c4d36129d6596.001.1",
+      "event": "Beach Hazards Statement",
+      "eventKo": "해변 위험 안내",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-06T21:49:00.000Z",
+      "effective": "2026-12-06T21:49:00.000Z",
+      "expires": "2026-12-07T06:15:00.000Z",
+      "onsetLocal": "12월 6일 오후 1:49",
+      "expiresLocal": "12월 6일 오후 10:15",
+      "headline": "Beach Hazards Statement issued December 6 at 1:49PM PST until December 9 at 11:00AM PST by NWS San Diego CA",
+      "headlineKo": "국립기상청(NWS) 산디에고 지부는 12월 6일 오후 1:49 PST에 12월 9일 오전 11:00 PST까지 해변 위험 안내를 발령했습니다.",
+      "description": "* WHAT...Minor tidal overflow expected during morning high tides through Wednesday.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through Wednesday morning.\n* IMPACTS...Low-lying parking lots and boardwalks may flood during morning high tides.\n* ADDITIONAL DETAILS...Morning high tides peak around 7.1-7.2 ft MLLW Monday and Tuesday.",
+      "descriptionKo": "* 내용... 수요일까지 아침 만조 시기에 소규모 조수 범람이 예상됩니다.\n* 지역... 산디에고 카운티 해안 지역과 오렌지 카운티 해안 지역.\n* 기간... 수요일 아침까지.\n* 영향... 아침 만조 시 저지대 주차장과 보드워크가 침수될 수 있습니다.\n* 추가 정보... 월요일과 화요일 아침 만조 높이는 평균 저조면(MLLW) 기준 약 7.1~7.2피트입니다.",
+      "instruction": "Avoid beaches during peak tide times. Stay off of jetties and rock walls. Stand back from the water and do not turn your back on the ocean as waves may move much farther up the beach than expected, especially during high and rising tides.",
+      "instructionKo": "만조 시간에는 해변을 피하세요. 제방과 암벽에는 올라가지 마세요. 물가에서 물러나 서 있고, 특히 만조와 조수가 rising할 때는 파도가 예상보다 훨씬 더 해변 안쪽으로 밀려올 수 있으므로 바다를 등지지 마세요.",
+      "koStatus": "machine",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.cb494133867f2c88f7453d9df76c4d36129d6596.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.cb494133867f2c88f7453d9df76c4d36129d6596.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.82a821f687daaca674bf0f094fbf636ab9d5774d.001.1",
       "event": "Wind Advisory",
@@ -53,30 +77,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.82a821f687daaca674bf0f094fbf636ab9d5774d.002.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.82a821f687daaca674bf0f094fbf636ab9d5774d.002.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.68c41fb22d3a9f9a8cc827a514e7be75e8fbffee.001.1",
-      "event": "Beach Hazards Statement",
-      "eventKo": "해변 위험 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-06T13:25:00.000Z",
-      "effective": "2026-12-06T13:25:00.000Z",
-      "expires": "2026-12-06T22:15:00.000Z",
-      "onsetLocal": "12월 6일 오전 5:25",
-      "expiresLocal": "12월 6일 오후 2:15",
-      "headline": "Beach Hazards Statement issued December 6 at 5:25AM PST until December 9 at 11:00AM PST by NWS San Diego CA",
-      "headlineKo": "국립기상청(NWS) 산디에고 지부, 12월 6일 오전 5:25 PST에 12월 9일 오전 11:00 PST까지 해변 위험 안내 발효",
-      "description": "* WHAT...Minor tidal overflow expected during morning high tides through Wednesday.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through Wednesday morning.\n* IMPACTS...Low-lying parking lots and boardwalks may flood during morning high tides.\n* ADDITIONAL DETAILS...Morning high tides may reach 7.0 ft MLLW today, peaking around 7.1-7.2 ft MLLW Monday and Tuesday.",
-      "descriptionKo": "* 내용... 수요일까지 아침 만조 시 소규모 조수 범람 예상.\n* 지역... 산디에고 카운티 해안 지역 및 오렌지 카운티 해안 지역.\n* 기간... 수요일 아침까지.\n* 영향... 아침 만조 시 저지대 주차장과 보드워크가 침수될 수 있음.\n* 추가 정보... 오늘 아침 만조 높이는 평균 최저 조위(MLLW) 기준 7.0피트에 달할 수 있으며, 월요일과 화요일에는 7.1~7.2피로 정점에 이를 것입니다.",
-      "instruction": "Remain out of the water to avoid hazardous swimming conditions.",
-      "instructionKo": "위험한 수영 조건을 피하기 위해 물에서 멀리 떨어져 있으십시오.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.68c41fb22d3a9f9a8cc827a514e7be75e8fbffee.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.68c41fb22d3a9f9a8cc827a514e7be75e8fbffee.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.2a71cffb5fc0cfe7e3f6fb8c99d0099611149df8.003.1",
@@ -779,7 +779,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-06T21:20:00.180Z",
+      "lastOkAt": "2026-12-06T21:50:00.205Z",
       "ok": true
     },
     {
@@ -789,7 +789,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-06T18:40:00.223Z",
+      "lastOkAt": "2026-12-06T21:40:00.181Z",
       "ok": true
     },
     {
