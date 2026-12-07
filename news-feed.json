@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T15:30:00.177Z",
-  "heartbeatAt": "2026-12-07T15:30:00.177Z",
+  "generatedAt": "2026-12-07T16:20:00.247Z",
+  "heartbeatAt": "2026-12-07T16:20:00.247Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "da62fb7c7af60a3961e617dffccbadf3738de6c7",
+  "contentHash": "4a9f814d43362246c44d72f0753871c13001e6b2",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.ef2bcc1c43389baf330158333a970e4720ef5622.002.1",
@@ -104,6 +104,60 @@
     }
   ],
   "items": [
+    {
+      "id": "14320c22e6482f32",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미국, 2차 대전 참전 부른 진주만 공습 85주년 기념",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-pearl-harbor/8232083.html",
+      "publishedAt": "2026-12-07T16:02:22.000Z",
+      "firstSeenAt": "2026-12-07T16:20:00.247Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "a660226405bb5e66",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "슈머 미 상원 민주당 대표, 2028년 불출마 선언… 북한 CVID·인권 문제 주력",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/schmer-north-korea/8232071.html",
+      "publishedAt": "2026-12-07T15:29:37.000Z",
+      "firstSeenAt": "2026-12-07T16:20:00.247Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "3983ceeb5effbd28",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "주한 영국대사 “단기간 내 미북 대화 재개 가능성 낮아”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/british-amb/8232066.html",
+      "publishedAt": "2026-12-07T15:15:18.000Z",
+      "firstSeenAt": "2026-12-07T16:20:00.247Z",
+      "dateGuessed": false
+    },
     {
       "id": "49e63ebc430a1395",
       "sourceId": "kff-health-news",
@@ -357,42 +411,6 @@
       "dateGuessed": false
     },
     {
-      "id": "7a7c0fc10c10b99e",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "트럼프, 백악관 대변인에 마이클 왈츠 주유엔대사 지명",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8231545.html",
-      "publishedAt": "2026-12-05T18:35:46.000Z",
-      "firstSeenAt": "2026-12-05T20:20:00.131Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "6b282232dc401120",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "트럼프, 레이건 도서관서 외교·안보 정책 옹호…국방비 증액 촉구",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8231542.html",
-      "publishedAt": "2026-12-05T18:30:03.000Z",
-      "firstSeenAt": "2026-12-05T20:20:00.131Z",
-      "dateGuessed": false
-    },
-    {
       "id": "871d9e45b48bbb75",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -443,24 +461,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8231309.html",
       "publishedAt": "2026-12-04T21:06:58.000Z",
-      "firstSeenAt": "2026-12-04T22:20:00.144Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "1e46736727344334",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[뉴스 동서남북] 김정은의 `화려한’ 중국 국빈방문…북한은 무엇을 보여주고 무엇을 감췄나?",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8231308.html",
-      "publishedAt": "2026-12-04T21:04:28.000Z",
       "firstSeenAt": "2026-12-04T22:20:00.144Z",
       "dateGuessed": false
     },
@@ -779,7 +779,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-07T15:30:00.177Z",
+      "lastOkAt": "2026-12-07T16:20:00.247Z",
       "ok": true
     },
     {
@@ -789,7 +789,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T12:40:00.162Z",
+      "lastOkAt": "2026-12-07T15:40:00.187Z",
       "ok": true
     },
     {
@@ -869,7 +869,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T14:20:00.202Z",
+      "lastOkAt": "2026-12-07T16:20:00.247Z",
       "ok": true
     },
     {
@@ -879,7 +879,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T14:20:00.202Z",
+      "lastOkAt": "2026-12-07T16:20:00.247Z",
       "ok": true
     },
     {
@@ -889,7 +889,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T14:20:00.202Z",
+      "lastOkAt": "2026-12-07T16:20:00.247Z",
       "ok": true
     },
     {
@@ -899,7 +899,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T14:20:00.202Z",
+      "lastOkAt": "2026-12-07T16:20:00.247Z",
       "ok": true
     }
   ],
