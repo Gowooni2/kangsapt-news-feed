@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:30:00.187Z",
-  "heartbeatAt": "2026-12-07T20:30:00.187Z",
+  "generatedAt": "2026-12-07T21:00:00.196Z",
+  "heartbeatAt": "2026-12-07T21:00:00.196Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "1da8e4ab855e24b63144095f4283b22a039c2345",
+  "contentHash": "cff257f941a32b24e23362f89abaaf8bd0ec504e",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.99494cba33bc6a6e25fccc348e6f0e684be152fb.001.1",
+      "event": "Beach Hazards Statement",
+      "eventKo": "해변 위험 안내",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-07T20:54:00.000Z",
+      "effective": "2026-12-07T20:54:00.000Z",
+      "expires": "2026-12-08T05:00:00.000Z",
+      "onsetLocal": "12월 7일 오후 12:54",
+      "expiresLocal": "12월 7일 오후 9:00",
+      "headline": "Beach Hazards Statement issued December 7 at 12:54PM PST until December 9 at 11:00AM PST by NWS San Diego CA",
+      "headlineKo": "국립기상청(NWS) 산디에고 지부, 12월 7일 오후 12:54 PST부터 12월 9일 오전 11:00 PST까지 해변 위험 안내 발효",
+      "description": "* WHAT...Minor tidal overflow expected during morning high tides through Wednesday.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through Wednesday morning.\n* IMPACTS...Low-lying parking lots and boardwalks may flood during morning high tides.\n* ADDITIONAL DETAILS...High tides peak around 7.0-7.1 ft MLLW during the mornings between 7 AM and 830 AM Tuesday and Wednesday. But impacts may occur within a few hours before or after this period of highest tides.",
+      "descriptionKo": "* 내용... 수요일까지 아침 만조 시 소규모 조수 범람 예상.\n* 지역... 산디에고 군 해안 지역 및 오렌지 군 해안 지역.\n* 기간... 수요일 아침까지.\n* 영향... 아침 만조 시 저지대 주차장과 보드워크가 침수될 수 있음.\n* 추가 정보... 화요일과 수요일 오전 7시부터 오전 8:30 사이 만조 높이는 평균 최저 조위(MLLW) 기준 약 7.0~7.1피트까지 상승합니다. 하지만 가장 높은 만조 시점 전후 몇 시간 동안에도 영향이 발생할 수 있습니다.",
+      "instruction": "A beach hazards statement for minor tidal overflow means that high astronomical tides possibly in combination with above normal surf will likely produce minor flooding of low-lying areas along the beach such as beach parking lots. Coastal officials should take the necessary precautionary measures to safeguard their beaches.",
+      "instructionKo": "소규모 조수 범람에 대한 해변 위험 안내는 천문 조수가 정상 이상의 파도와 결합하여 해변 주차장 같은 해변의 저지대 지역에 소규모 침수를 일으킬 가능성이 있음을 의미합니다. 해안 관리 당국은 해변을 보호하기 위해 필요한 예방 조치를 취해야 합니다.",
+      "koStatus": "machine",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.99494cba33bc6a6e25fccc348e6f0e684be152fb.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.99494cba33bc6a6e25fccc348e6f0e684be152fb.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.58c0b8f27014ecefa4fd4e7138f7c4f9dd875a15.003.1",
       "event": "Beach Hazards Statement",
@@ -101,30 +125,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.232f9c8ec602193f1199d46053dabe0bee1fad72.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.232f9c8ec602193f1199d46053dabe0bee1fad72.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4305be45883538dd159faf1c37ecd8904ec344f8.001.1",
-      "event": "Beach Hazards Statement",
-      "eventKo": "해변 위험 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-07T09:56:00.000Z",
-      "effective": "2026-12-07T09:56:00.000Z",
-      "expires": "2026-12-07T22:30:00.000Z",
-      "onsetLocal": "12월 7일 오전 1:56",
-      "expiresLocal": "12월 7일 오후 2:30",
-      "headline": "Beach Hazards Statement issued December 7 at 1:56AM PST until December 9 at 11:00AM PST by NWS San Diego CA",
-      "headlineKo": "국립기상청(NWS) 산디에고 지부는 12월 7일 오전 1:56 PST에 12월 9일 오전 11:00 PST까지 해변 위험 안내를 발령했습니다.",
-      "description": "* WHAT...Minor tidal overflow expected during morning high tides through Wednesday.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through Wednesday morning.\n* IMPACTS...Low-lying parking lots and boardwalks may flood during morning high tides.\n* ADDITIONAL DETAILS...High tides peak around 7.1-7.2 ft MLLW during the mornings between 7 AM and 830 AM today, Tuesday, and Wednesday. But impacts may occur within a few hours before or after this period of highest tides.",
-      "descriptionKo": "* 내용... 수요일까지 아침 만조 시기에 소규모 조수 범람이 예상됩니다.\n* 지역... 산디에고 군 해안 지역과 오렌지 군 해안 지역.\n* 시기... 수요일 아침까지.\n* 영향... 아침 만조 시 저지대 주차장과 보드워크가 침수될 수 있습니다.\n* 추가 정보... 오늘 화요일과 수요일 오전 7시부터 오전 8:30 사이에 만조가 최고조에 달하며, 높이는 평균 최저 조위(MLLW) 기준 약 7.1~7.2피트입니다. 그러나 가장 높은 조수 시간대 몇 시간 전후에도 영향이 발생할 수 있습니다.",
-      "instruction": "A beach hazards statement for minor tidal overflow means that high astronomical tides possibly in combination with above normal surf will likely produce minor flooding of low-lying areas along the beach such as beach parking lots. Coastal officials should take the necessary precautionary measures to safeguard their beaches.",
-      "instructionKo": "소규모 조수 범람에 대한 해변 위험 안내는 천문 조수가 정상 이상의 파도와 결합하여 해변 주차장 같은 해변의 저지대 지역에 소규모 침수를 일으킬 가능성이 있음을 의미합니다. 해안 관리 당국은 해변을 보호하기 위해 필요한 예방 조치를 취해야 합니다.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.4305be45883538dd159faf1c37ecd8904ec344f8.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.4305be45883538dd159faf1c37ecd8904ec344f8.001.1"
     }
   ],
   "items": [
@@ -803,7 +803,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-07T20:30:00.187Z",
+      "lastOkAt": "2026-12-07T21:00:00.196Z",
       "ok": true
     },
     {
