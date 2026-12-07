@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T21:40:00.164Z",
-  "heartbeatAt": "2026-12-07T21:40:00.164Z",
+  "generatedAt": "2026-12-07T22:20:00.171Z",
+  "heartbeatAt": "2026-12-07T22:20:00.171Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "af7652e491b161b0f20f6b89220f094996504724",
+  "contentHash": "e9dad099ce0d625403755689f9ba972b583b1306",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.99494cba33bc6a6e25fccc348e6f0e684be152fb.001.1",
@@ -128,6 +128,60 @@
     }
   ],
   "items": [
+    {
+      "id": "9804521325366cc5",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "연방의회, 셧다운 사태 막기 위한 예산 협상 진행",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-government-funding-/8232230.html",
+      "publishedAt": "2026-12-07T21:56:12.000Z",
+      "firstSeenAt": "2026-12-07T22:20:00.171Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "bcac5b9af8e3c57a",
+      "sourceId": "voa-ko-brief",
+      "source": "VOA 한국어 · 뉴스 브리핑",
+      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "VOA 뉴스 브리핑 12월 8일",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8232227.html",
+      "publishedAt": "2026-12-07T21:42:25.000Z",
+      "firstSeenAt": "2026-12-07T22:20:00.171Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "769e19ef68418006",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "밴스 부통령 “현 위험 수준으론 대이란 대규모 군사작전 정당화 어려워”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/vance-iran-/8232223.html",
+      "publishedAt": "2026-12-07T21:28:18.000Z",
+      "firstSeenAt": "2026-12-07T22:20:00.171Z",
+      "dateGuessed": false
+    },
     {
       "id": "1fcee993812120d1",
       "sourceId": "voa-ko-korea",
@@ -269,42 +323,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/us-russia-ukraine/8232114.html",
       "publishedAt": "2026-12-07T16:57:49.000Z",
-      "firstSeenAt": "2026-12-07T18:20:00.226Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "a7377d54a6e7484e",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미군 “F-16 전투기 추락, ‘표적 오인’ 탓”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-iran-120726/8232113.html",
-      "publishedAt": "2026-12-07T16:54:20.000Z",
-      "firstSeenAt": "2026-12-07T18:20:00.226Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "586d32084cc63767",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미국의 '한국산 25%' 관세 대안…총 관세 부담 더 높일 수도",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-ustr-korea-section-301-tariff-calculation/8232107.html",
-      "publishedAt": "2026-12-07T16:46:18.000Z",
       "firstSeenAt": "2026-12-07T18:20:00.226Z",
       "dateGuessed": false
     },
@@ -839,7 +857,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-07T21:40:00.164Z",
+      "lastOkAt": "2026-12-07T22:20:00.171Z",
       "ok": true
     },
     {
@@ -929,7 +947,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T20:20:00.198Z",
+      "lastOkAt": "2026-12-07T22:20:00.171Z",
       "ok": true
     },
     {
@@ -939,7 +957,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T20:20:00.198Z",
+      "lastOkAt": "2026-12-07T22:20:00.171Z",
       "ok": true
     },
     {
@@ -949,7 +967,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T20:20:00.198Z",
+      "lastOkAt": "2026-12-07T22:20:00.171Z",
       "ok": true
     },
     {
@@ -959,7 +977,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T20:20:00.198Z",
+      "lastOkAt": "2026-12-07T22:20:00.171Z",
       "ok": true
     }
   ],
