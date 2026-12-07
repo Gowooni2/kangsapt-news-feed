@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:20:00.196Z",
-  "heartbeatAt": "2026-12-07T19:20:00.196Z",
+  "generatedAt": "2026-12-07T20:20:00.198Z",
+  "heartbeatAt": "2026-12-07T20:20:00.198Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "9d7a869165445e14f081c712fd5d84b92aa37023",
+  "contentHash": "a3912495e6d536939039f40eae4d6546e1d86ebe",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.8e5313b6e725b13558c83483567f0e0795ccb042.002.1",
@@ -128,6 +128,78 @@
     }
   ],
   "items": [
+    {
+      "id": "1fcee993812120d1",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "CSIS “G20서 미중 정상 북한 문제 논의 가능성”…중국 중재 역할 분석",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/csis-g20-trump-xi-north-korea/8232202.html",
+      "publishedAt": "2026-12-07T20:08:07.000Z",
+      "firstSeenAt": "2026-12-07T20:20:00.198Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "e6d7c0350c158b62",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "이스라엘 의회, 야권 지도자 연립정부 구성안 신임 투표 실시 예정",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/israel-politics/8232185.html",
+      "publishedAt": "2026-12-07T19:37:10.000Z",
+      "firstSeenAt": "2026-12-07T20:20:00.198Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "d1153b354a5f9853",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "북·중 국경 '무번호판 차량' 행렬…노골적인 대북 제재 위반",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/across-nkor/8232176.html",
+      "publishedAt": "2026-12-07T19:18:34.000Z",
+      "firstSeenAt": "2026-12-07T20:20:00.198Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "61e2a184fccff35c",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "말레이시아, 실종 여객기 MH370 수색 재개",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/malaysia--flight-search-/8232171.html",
+      "publishedAt": "2026-12-07T19:14:15.000Z",
+      "firstSeenAt": "2026-12-07T20:20:00.198Z",
+      "dateGuessed": false
+    },
     {
       "id": "9af7e36d0eaf5291",
       "sourceId": "voa-ko-world",
@@ -255,42 +327,6 @@
       "dateGuessed": false
     },
     {
-      "id": "e637d0b8b6bfcbba",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[CIA 비밀해제 문건 ①] 북한 초기 원자로 개발 추적…이승만 건강 이상 징후도",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/cia-cold-war-era-korea/8232097.html",
-      "publishedAt": "2026-12-07T16:28:53.000Z",
-      "firstSeenAt": "2026-12-07T18:20:00.226Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "3983ceeb5effbd28",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "주한 영국대사 “단기간 내 미북 대화 재개 가능성 낮아”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/british-amb/8232066.html",
-      "publishedAt": "2026-12-07T15:15:18.000Z",
-      "firstSeenAt": "2026-12-07T16:20:00.247Z",
-      "dateGuessed": false
-    },
-    {
       "id": "49e63ebc430a1395",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -413,42 +449,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8231772.html",
       "publishedAt": "2026-12-06T19:29:05.000Z",
-      "firstSeenAt": "2026-12-06T20:20:00.203Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "c1816a4fb064e3e3",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "나이지리아 무장공격…“희생자 대부분 기독교인”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8231771.html",
-      "publishedAt": "2026-12-06T19:23:54.000Z",
-      "firstSeenAt": "2026-12-06T20:20:00.203Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "a8d0223bbff0a022",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "호주 총격테러 1주기 추모 행사…수천 명 참석",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8231770.html",
-      "publishedAt": "2026-12-06T19:22:24.000Z",
       "firstSeenAt": "2026-12-06T20:20:00.203Z",
       "dateGuessed": false
     },
@@ -803,7 +803,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-07T19:20:00.196Z",
+      "lastOkAt": "2026-12-07T20:20:00.198Z",
       "ok": true
     },
     {
@@ -893,7 +893,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T18:20:00.226Z",
+      "lastOkAt": "2026-12-07T20:20:00.198Z",
       "ok": true
     },
     {
@@ -903,7 +903,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T18:20:00.226Z",
+      "lastOkAt": "2026-12-07T20:20:00.198Z",
       "ok": true
     },
     {
@@ -913,7 +913,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T18:20:00.226Z",
+      "lastOkAt": "2026-12-07T20:20:00.198Z",
       "ok": true
     },
     {
@@ -923,7 +923,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T18:20:00.226Z",
+      "lastOkAt": "2026-12-07T20:20:00.198Z",
       "ok": true
     }
   ],
