@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T09:20:00.188Z",
-  "heartbeatAt": "2026-12-07T09:20:00.188Z",
+  "generatedAt": "2026-12-07T10:00:00.175Z",
+  "heartbeatAt": "2026-12-07T10:00:00.175Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "a5cab38d6790722e70b9e88d596eddc1e32a5fda",
+  "contentHash": "10c0175f535f0fae1eae1b1064d41be45e3b20db",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.4305be45883538dd159faf1c37ecd8904ec344f8.001.1",
+      "event": "Beach Hazards Statement",
+      "eventKo": "해변 위험 안내",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-07T09:56:00.000Z",
+      "effective": "2026-12-07T09:56:00.000Z",
+      "expires": "2026-12-07T22:30:00.000Z",
+      "onsetLocal": "12월 7일 오전 1:56",
+      "expiresLocal": "12월 7일 오후 2:30",
+      "headline": "Beach Hazards Statement issued December 7 at 1:56AM PST until December 9 at 11:00AM PST by NWS San Diego CA",
+      "headlineKo": "국립기상청(NWS) 산디에고 지부는 12월 7일 오전 1:56 PST에 12월 9일 오전 11:00 PST까지 해변 위험 안내를 발령했습니다.",
+      "description": "* WHAT...Minor tidal overflow expected during morning high tides through Wednesday.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through Wednesday morning.\n* IMPACTS...Low-lying parking lots and boardwalks may flood during morning high tides.\n* ADDITIONAL DETAILS...High tides peak around 7.1-7.2 ft MLLW during the mornings between 7 AM and 830 AM today, Tuesday, and Wednesday. But impacts may occur within a few hours before or after this period of highest tides.",
+      "descriptionKo": "* 내용... 수요일까지 아침 만조 시기에 소규모 조수 범람이 예상됩니다.\n* 지역... 산디에고 군 해안 지역과 오렌지 군 해안 지역.\n* 시기... 수요일 아침까지.\n* 영향... 아침 만조 시 저지대 주차장과 보드워크가 침수될 수 있습니다.\n* 추가 정보... 오늘 화요일과 수요일 오전 7시부터 오전 8:30 사이에 만조가 최고조에 달하며, 높이는 평균 최저 조위(MLLW) 기준 약 7.1~7.2피트입니다. 그러나 가장 높은 조수 시간대 몇 시간 전후에도 영향이 발생할 수 있습니다.",
+      "instruction": "A beach hazards statement for minor tidal overflow means that high astronomical tides possibly in combination with above normal surf will likely produce minor flooding of low-lying areas along the beach such as beach parking lots. Coastal officials should take the necessary precautionary measures to safeguard their beaches.",
+      "instructionKo": "소규모 조수 범람에 대한 해변 위험 안내는 천문 조수가 정상 이상의 파도와 결합하여 해변 주차장 같은 해변의 저지대 지역에 소규모 침수를 일으킬 가능성이 있음을 의미합니다. 해안 관리 당국은 해변을 보호하기 위해 필요한 예방 조치를 취해야 합니다.",
+      "koStatus": "machine",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.4305be45883538dd159faf1c37ecd8904ec344f8.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.4305be45883538dd159faf1c37ecd8904ec344f8.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.624d8b6b0ca427efd95eebdbee738697b8570045.003.1",
       "event": "Beach Hazards Statement",
@@ -29,30 +53,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.624d8b6b0ca427efd95eebdbee738697b8570045.003.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.624d8b6b0ca427efd95eebdbee738697b8570045.003.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.830a058dc7c9bea8eedd0b977aaf3c45f8558734.001.1",
-      "event": "Beach Hazards Statement",
-      "eventKo": "해변 위험 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-07T01:24:00.000Z",
-      "effective": "2026-12-07T01:24:00.000Z",
-      "expires": "2026-12-07T12:00:00.000Z",
-      "onsetLocal": "12월 6일 오후 5:24",
-      "expiresLocal": "12월 7일 오전 4:00",
-      "headline": "Beach Hazards Statement issued December 6 at 5:24PM PST until December 9 at 11:00AM PST by NWS San Diego CA",
-      "headlineKo": "국립기상청(NWS) 산디에고 CA 지부는 12월 6일 오후 5:24 PST에 12월 9일 오전 11:00 PST까지 해변 위험 안내를 발령했습니다.",
-      "description": "* WHAT...Minor tidal overflow expected during morning high tides through Wednesday.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through Wednesday morning.\n* IMPACTS...Low-lying parking lots and boardwalks may flood during morning high tides.\n* ADDITIONAL DETAILS...Morning high tides peak around 7.1-7.2 ft MLLW Monday and Tuesday.",
-      "descriptionKo": "* 내용... 수요일까지 아침 만조 시기에 소규모 조수 범람이 예상됩니다.\n* 지역... 산디에고 카운티 해안 지역과 오렌지 카운티 해안 지역.\n* 기간... 수요일 아침까지.\n* 영향... 아침 만조 시 저지대 주차장과 보드워크가 침수될 수 있습니다.\n* 추가 정보... 월요일과 화요일 아침 만조 높이는 평균 저조면(MLLW) 기준 약 7.1~7.2피트입니다.",
-      "instruction": "Remain out of the water to avoid hazardous swimming conditions.",
-      "instructionKo": "위험한 수영 조건을 피하기 위해 물에서 멀리 떨어져 있으십시오.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.830a058dc7c9bea8eedd0b977aaf3c45f8558734.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.830a058dc7c9bea8eedd0b977aaf3c45f8558734.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.82a821f687daaca674bf0f094fbf636ab9d5774d.001.1",
@@ -735,24 +735,6 @@
       "dateGuessed": false
     },
     {
-      "id": "242e187595a4bf50",
-      "sourceId": "kff-health-news",
-      "source": "KFF Health News",
-      "sourceKo": "KFF Health News",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "A Little Extra Weight May Benefit Older People",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://kffhealthnews.org/aging/bmi-older-adults-extra-weight-longevity-obesity-paradox-new-old-age/",
-      "publishedAt": "2026-11-30T10:00:00.000Z",
-      "firstSeenAt": "2026-12-02T00:17:09.791Z",
-      "dateGuessed": false
-    },
-    {
       "id": "7118ddf3aa605dab",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -779,7 +761,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-07T09:20:00.188Z",
+      "lastOkAt": "2026-12-07T10:00:00.175Z",
       "ok": true
     },
     {
@@ -789,7 +771,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T06:40:00.173Z",
+      "lastOkAt": "2026-12-07T09:40:00.194Z",
       "ok": true
     },
     {
