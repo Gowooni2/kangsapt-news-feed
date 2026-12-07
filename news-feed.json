@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T10:00:00.175Z",
-  "heartbeatAt": "2026-12-07T12:00:00.189Z",
+  "generatedAt": "2026-12-07T12:20:00.181Z",
+  "heartbeatAt": "2026-12-07T12:20:00.181Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "10c0175f535f0fae1eae1b1064d41be45e3b20db",
+  "contentHash": "60629d5514d84c33eac9461350b7609e773a3d4e",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.4305be45883538dd159faf1c37ecd8904ec344f8.001.1",
@@ -104,6 +104,24 @@
     }
   ],
   "items": [
+    {
+      "id": "49e63ebc430a1395",
+      "sourceId": "kff-health-news",
+      "source": "KFF Health News",
+      "sourceKo": "KFF Health News",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/",
+      "publishedAt": "2026-12-07T10:00:00.000Z",
+      "firstSeenAt": "2026-12-07T12:20:00.181Z",
+      "dateGuessed": false
+    },
     {
       "id": "509a0782f18d541c",
       "sourceId": "cms-newsroom",
@@ -761,7 +779,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-07T12:00:00.189Z",
+      "lastOkAt": "2026-12-07T12:20:00.181Z",
       "ok": true
     },
     {
@@ -781,7 +799,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T09:20:00.188Z",
+      "lastOkAt": "2026-12-07T12:20:00.181Z",
       "ok": true
     },
     {
@@ -791,7 +809,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-07T09:20:00.188Z",
+      "lastOkAt": "2026-12-07T12:20:00.181Z",
       "ok": true
     },
     {
@@ -801,7 +819,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-07T09:20:00.188Z",
+      "lastOkAt": "2026-12-07T12:20:00.181Z",
       "ok": true
     },
     {
@@ -811,7 +829,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-07T09:20:00.188Z",
+      "lastOkAt": "2026-12-07T12:20:00.181Z",
       "ok": true
     },
     {
@@ -821,7 +839,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T06:20:00.169Z",
+      "lastOkAt": "2026-12-07T12:20:00.181Z",
       "ok": true
     },
     {
@@ -831,7 +849,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T09:20:00.188Z",
+      "lastOkAt": "2026-12-07T12:20:00.181Z",
       "ok": true
     },
     {
@@ -841,7 +859,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T09:20:00.188Z",
+      "lastOkAt": "2026-12-07T12:20:00.181Z",
       "ok": true
     },
     {
@@ -851,7 +869,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T10:20:00.183Z",
+      "lastOkAt": "2026-12-07T12:20:00.181Z",
       "ok": true
     },
     {
@@ -861,7 +879,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T10:20:00.183Z",
+      "lastOkAt": "2026-12-07T12:20:00.181Z",
       "ok": true
     },
     {
@@ -871,7 +889,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T10:20:00.183Z",
+      "lastOkAt": "2026-12-07T12:20:00.181Z",
       "ok": true
     },
     {
@@ -881,7 +899,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T10:20:00.183Z",
+      "lastOkAt": "2026-12-07T12:20:00.181Z",
       "ok": true
     }
   ],
