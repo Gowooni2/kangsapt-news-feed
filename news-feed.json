@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T21:00:00.196Z",
-  "heartbeatAt": "2026-12-07T21:00:00.196Z",
+  "generatedAt": "2026-12-07T21:20:00.178Z",
+  "heartbeatAt": "2026-12-07T21:20:00.178Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "cff257f941a32b24e23362f89abaaf8bd0ec504e",
+  "contentHash": "167cded401e94483c1c5f7d9a1cc910ebf2f654c",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.99494cba33bc6a6e25fccc348e6f0e684be152fb.001.1",
@@ -435,6 +435,42 @@
       "dateGuessed": true
     },
     {
+      "id": "6ce5ac620e2dbada",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix due to Undeclared Peanut",
+      "titleKo": "해바라기 식품 회사, 표시되지 않은 땅콩으로 인해 래빗 크릭 프리미엄 버터스크래치 쿠키 믹스 리콜",
+      "summary": "Sunflower Food Company of Lenexa, Kansas is recalling 96 units of Rabbit Creek brand Butterscotch Cookie Mix because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic…",
+      "summaryKo": "캔자스주 레네사의 해바라기 식품 회사가 표시되지 않은 땅콩이 포함될 수 있다는 이유로 래빗 크릭 브랜드 버터스크래치 쿠키 믹스 96개를 자진 리콜합니다. 땅콩에 알레르기가 있거나 심한 민감성이 있는 사람들은 심각한 또는 생명을 위협하는 알레르기 반응을 경험할 위험이 있습니다…",
+      "koStatus": "machine",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767020",
+      "publishedAt": "2026-12-07T03:00:00.000Z",
+      "firstSeenAt": "2026-12-07T21:20:00.178Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "e21f3f2b50a47505",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "Post Consumer Brands Recalls Select Cereal Products Due to Potential Health Risk",
+      "titleKo": "포스트 컨슈머 브랜드, 잠재적 건강 위험으로 인해 일부 시리얼 제품 리콜",
+      "summary": "LAKEVILLE, Minn., December 4, 2026 -- Post Consumer Brands (Post), Lakeville, MN, is initiating a voluntary recall of the cereal products outlined below due to a potential choking hazard.",
+      "summaryKo": "미네소타주 레이크빌, 2026년 12월 4일 -- 미네소타주 레이크빌의 포스트 컨슈머 브랜드(포스트)는 질식 위험 가능성으로 인해 아래에 나열된 시리얼 제품을 자진 리콜합니다.",
+      "koStatus": "machine",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767019",
+      "publishedAt": "2026-12-07T03:00:00.000Z",
+      "firstSeenAt": "2026-12-07T21:20:00.178Z",
+      "dateGuessed": false
+    },
+    {
       "id": "7c83d7d0498559dc",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -633,24 +669,6 @@
       "dateGuessed": false
     },
     {
-      "id": "fc05cbaaadfd835d",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
-      "titleKo": "Raw Shrooms, 잠재적 건강 위험으로 인해 'Rest Blend Gummies' 리콜",
-      "summary": "Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita muscaria, also known as fly agaric,…",
-      "summaryKo": "Raw Shrooms가 'Raw Shrooms Rest Blend Gummies' 전량을 자진 리콜합니다. 해당 제품에 아만타 무스카리아(Amanita muscaria)가 포함되어 있기 때문입니다. 미국 식품의약청(FDA)은 아만타 무스카리아가 일반 식품에 사용하는 것이 승인되지 않았다고 판단했습니다. 이 제품을 섭취하면 중독될 수 있습니다. 아만타 무스카리아는 파리버섯으로도 알려져 있습니다,…",
-      "koStatus": "machine",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766987",
-      "publishedAt": "2026-12-03T19:04:00.000Z",
-      "firstSeenAt": "2026-12-04T00:20:00.175Z",
-      "dateGuessed": false
-    },
-    {
       "id": "3ccb0d0e7913d149",
       "sourceId": "fda-press",
       "source": "FDA Press Releases",
@@ -702,24 +720,6 @@
       "url": "https://calmatters.org/education/k-12-education/2026/12/transitional-kindergarten-california-2/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
       "publishedAt": "2026-12-03T13:00:00.000Z",
       "firstSeenAt": "2026-12-03T14:20:00.144Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "ed61e0cb32a2434e",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK",
-      "titleKo": "NOVACAB S.A.P.I. de C.V., 여러 케이크 제품 리콜(회수): 잠재적 건강 위험으로 인해",
-      "summary": "Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is issuing a recall regarding multiple cake products because the product has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children,…",
-      "summaryKo": "멕시코 소노라주 노갈레스 소재 Novacab S.A.P.I. de C.V.는 여러 케이크 제품에 대해 리콜(회수)을 발표합니다. 해당 제품에 단핵구증성 리스테리아균(Listeria monocytogenes)이 오염될 가능성이 있기 때문입니다. 이 균은 어린아이들에게 심각하고 때로는 치명적인 감염을 유발할 수 있습니다.",
-      "koStatus": "machine",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766995",
-      "publishedAt": "2026-12-03T03:00:00.000Z",
-      "firstSeenAt": "2026-12-05T00:20:00.152Z",
       "dateGuessed": false
     },
     {
@@ -803,7 +803,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-07T21:00:00.196Z",
+      "lastOkAt": "2026-12-07T21:20:00.178Z",
       "ok": true
     },
     {
@@ -823,7 +823,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T18:20:00.226Z",
+      "lastOkAt": "2026-12-07T21:20:00.178Z",
       "ok": true
     },
     {
@@ -833,7 +833,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-07T18:20:00.226Z",
+      "lastOkAt": "2026-12-07T21:20:00.178Z",
       "ok": true
     },
     {
@@ -843,7 +843,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-07T18:20:00.226Z",
+      "lastOkAt": "2026-12-07T21:20:00.178Z",
       "ok": true
     },
     {
@@ -853,7 +853,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-07T18:20:00.226Z",
+      "lastOkAt": "2026-12-07T21:20:00.178Z",
       "ok": true
     },
     {
@@ -873,7 +873,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T18:20:00.226Z",
+      "lastOkAt": "2026-12-07T21:20:00.178Z",
       "ok": true
     },
     {
@@ -883,7 +883,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T18:20:00.226Z",
+      "lastOkAt": "2026-12-07T21:20:00.178Z",
       "ok": true
     },
     {
