@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-08T06:10:00.153Z",
-  "heartbeatAt": "2026-12-08T06:10:00.153Z",
+  "heartbeatAt": "2026-12-08T07:10:00.162Z",
   "mode": "normal",
   "alertsStale": false,
   "contentHash": "d7e18fda5b5acd2ae9b62eb6af085827f65b103c",
@@ -857,7 +857,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-08T06:10:00.153Z",
+      "lastOkAt": "2026-12-08T07:10:00.162Z",
       "ok": true
     },
     {
@@ -867,7 +867,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T03:40:00.172Z",
+      "lastOkAt": "2026-12-08T06:40:00.170Z",
       "ok": true
     },
     {
@@ -877,7 +877,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T03:20:00.172Z",
+      "lastOkAt": "2026-12-08T06:20:00.188Z",
       "ok": true
     },
     {
@@ -887,7 +887,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-08T03:20:00.172Z",
+      "lastOkAt": "2026-12-08T06:20:00.188Z",
       "ok": true
     },
     {
@@ -897,7 +897,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-08T03:20:00.172Z",
+      "lastOkAt": "2026-12-08T06:20:00.188Z",
       "ok": true
     },
     {
@@ -907,7 +907,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-08T03:20:00.172Z",
+      "lastOkAt": "2026-12-08T06:20:00.188Z",
       "ok": true
     },
     {
@@ -917,7 +917,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T00:20:00.185Z",
+      "lastOkAt": "2026-12-08T06:20:00.188Z",
       "ok": true
     },
     {
@@ -927,7 +927,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T03:20:00.172Z",
+      "lastOkAt": "2026-12-08T06:20:00.188Z",
       "ok": true
     },
     {
@@ -937,7 +937,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T03:20:00.172Z",
+      "lastOkAt": "2026-12-08T06:20:00.188Z",
       "ok": true
     },
     {
@@ -947,7 +947,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T04:20:00.169Z",
+      "lastOkAt": "2026-12-08T06:20:00.188Z",
       "ok": true
     },
     {
@@ -957,7 +957,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T04:20:00.169Z",
+      "lastOkAt": "2026-12-08T06:20:00.188Z",
       "ok": true
     },
     {
@@ -967,7 +967,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T04:20:00.169Z",
+      "lastOkAt": "2026-12-08T06:20:00.188Z",
       "ok": true
     },
     {
@@ -977,7 +977,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T04:20:00.169Z",
+      "lastOkAt": "2026-12-08T06:20:00.188Z",
       "ok": true
     }
   ],
