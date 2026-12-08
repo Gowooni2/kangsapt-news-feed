@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T03:20:00.172Z",
-  "heartbeatAt": "2026-12-08T04:30:00.191Z",
+  "generatedAt": "2026-12-08T05:20:00.161Z",
+  "heartbeatAt": "2026-12-08T05:20:00.161Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "9aa640c75d71660f2e0f1ff1b43bd079694c6aea",
+  "contentHash": "1b77498182b3f6bf9f9ca604e97afd5ccdffb62b",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.16f468dcf04ae033059b3b3a8ed216de43498634.001.1",
+      "event": "Wind Advisory",
+      "eventKo": "강풍 주의보",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Bernardino and Riverside County Valleys-The Inland Empire; San Bernardino County Mountains; Santa Ana Mountains and Foothills; San Gorgonio Pass Near Banning; Orange County Inland",
+      "areaDescKo": null,
+      "sent": "2026-12-08T05:16:00.000Z",
+      "effective": "2026-12-08T05:16:00.000Z",
+      "expires": "2026-12-08T12:00:00.000Z",
+      "onsetLocal": "12월 7일 오후 9:16",
+      "expiresLocal": "12월 8일 오전 4:00",
+      "headline": "Wind Advisory issued December 7 at 9:16PM PST until December 9 at 4:00PM PST by NWS San Diego CA",
+      "headlineKo": "캘리포니아 산디에고 국립기상청(NWS)이 12월 7일 오후 9:16 PST에 12월 9일 오후 4:00 PST까지 강풍 주의보를 발령했습니다.",
+      "description": "* WHAT...Northeast winds 20 to 30 mph with gusts to 60 mph.\n* WHERE...Orange County Inland Areas, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire, San Gorgonio Pass near Banning, and Santa Ana Mountains and Foothills.\n* WHEN...Until 4 PM PST Wednesday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
+      "descriptionKo": "* 내용... 북동풍 시속 20~30마일, 돌풍 시속 60마일.\n* 지역... 오렌지 카운티 내륙 지역, 산베르나르디노 카운티 산악 지역, 산베르나르디노 및 리버사이드 카운티 계곡 지역(인랜드 엠파이어), 밴닝 근처 산고르곤고 고개, 산타아나 산맥 및 구릉지.\n* 기간... 수요일 오후 4시 PST까지.\n* 영향... 돌풍으로 고정되지 않은 물체가 날아다닐 수 있습니다. 나뭇가지가 쓰러지고 일부 정전 사태가 발생할 수 있습니다.",
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
+      "instructionKo": "이렇게 강한 바람은 운전, 특히 고차량(고중량 차량) 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
+      "koStatus": "machine",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.16f468dcf04ae033059b3b3a8ed216de43498634.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.16f468dcf04ae033059b3b3a8ed216de43498634.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.5d5f3649e7bf6b10785edff804edea6fe5028c0f.001.1",
       "event": "Beach Hazards Statement",
@@ -101,30 +125,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.8e5313b6e725b13558c83483567f0e0795ccb042.004.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.8e5313b6e725b13558c83483567f0e0795ccb042.004.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.232f9c8ec602193f1199d46053dabe0bee1fad72.001.1",
-      "event": "Wind Advisory",
-      "eventKo": "강풍 주의보",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Bernardino and Riverside County Valleys-The Inland Empire; San Bernardino County Mountains; Santa Ana Mountains and Foothills; San Gorgonio Pass Near Banning; Orange County Inland",
-      "areaDescKo": null,
-      "sent": "2026-12-07T17:53:00.000Z",
-      "effective": "2026-12-07T17:53:00.000Z",
-      "expires": "2026-12-08T06:15:00.000Z",
-      "onsetLocal": "12월 7일 오전 10:00",
-      "expiresLocal": "12월 7일 오후 10:15",
-      "headline": "Wind Advisory issued December 7 at 9:53AM PST until December 9 at 4:00PM PST by NWS San Diego CA",
-      "headlineKo": "국립기상청(NWS) 산디에고 지부, 12월 7일 오전 9:53 PST에 12월 9일 오후 4:00 PST까지 강풍 주의보 발효",
-      "description": "* WHAT...Northeast winds 15 to 25 mph with gusts 35 to 55 mph expected. Strongest winds will be in the foothills in the San Bernardino and Santa Ana mountains, below the Cajon and San Gorgonio Passes in the Inland Empire, and below passes and canyons in the Santa Ana mountains.\n* WHERE...Orange County Inland Areas, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire, San Gorgonio Pass near Banning, and Santa Ana Mountains and Foothills.\n* WHEN...Until 4 PM PST Wednesday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Hazardous driving conditions for high profile vehicles.",
-      "descriptionKo": "* 내용... 북동풍 시속 15~25마일, 돌풍 시속 35~55마일 예상. 가장 강한 바람은 산베르나르디노와 산타애나 산맥의 구릉지, 인랜드 엠파이어의 카혼과 산고르고니오 고개 아래 지역, 그리고 산타애나 산맥의 고개와 계곡 아래에서 불 것으로 예상됩니다.\n* 지역... 오렌지 카운티 내륙 지역, 산베르나르디노 카운티 산맥, 산베르나르디노 및 리버사이드 카운티 계곡-인랜드 엠파이어, 밴딩 근처 산고르고니오 고개, 산타애나 산맥 및 구릉지.\n* 기간... 수요일 오후 4시 PST까지.\n* 영향... 돌풍으로 고정되지 않은 물체가 날아다닐 수 있습니다. 고차량 운전에 위험한 조건이 예상됩니다.",
-      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
-      "instructionKo": "이렇게 강한 바람은 운전, 특히 고차량(고중량 차량) 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.232f9c8ec602193f1199d46053dabe0bee1fad72.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.232f9c8ec602193f1199d46053dabe0bee1fad72.001.1"
     }
   ],
   "items": [
@@ -857,7 +857,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-08T04:30:00.191Z",
+      "lastOkAt": "2026-12-08T05:20:00.161Z",
       "ok": true
     },
     {
