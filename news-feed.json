@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T22:20:00.171Z",
-  "heartbeatAt": "2026-12-08T00:30:00.179Z",
+  "generatedAt": "2026-12-08T00:40:00.167Z",
+  "heartbeatAt": "2026-12-08T00:40:00.167Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "e9dad099ce0d625403755689f9ba972b583b1306",
+  "contentHash": "538dbf9d8e884e7d2565d5a8d448d5919df2d1b1",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.99494cba33bc6a6e25fccc348e6f0e684be152fb.001.1",
@@ -180,6 +180,24 @@
       "url": "https://www.voakorea.com/a/vance-iran-/8232223.html",
       "publishedAt": "2026-12-07T21:28:18.000Z",
       "firstSeenAt": "2026-12-07T22:20:00.171Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "7769a0e686bef8f1",
+      "sourceId": "lacounty",
+      "source": "LA County",
+      "sourceKo": "LA 카운티",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Temporary Shelter Opens to Support Residents Impacted by Chiquita Canyon Landfill Conditions",
+      "titleKo": "치키타 캐년 매립지 환경으로 영향을 받은 주민들을 지원하기 위해 임시 대피소가 개설되었습니다",
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "machine",
+      "url": "https://lacounty.gov/2026/12/07/temporary-shelter-opens-to-support-residents-impacted-by-chiquita-canyon-landfill-conditions/?utm_source=rss&utm_medium=rss&utm_campaign=temporary-shelter-opens-to-support-residents-impacted-by-chiquita-canyon-landfill-conditions",
+      "publishedAt": "2026-12-07T21:25:58.000Z",
+      "firstSeenAt": "2026-12-08T00:40:00.167Z",
       "dateGuessed": false
     },
     {
@@ -723,24 +741,6 @@
       "dateGuessed": false
     },
     {
-      "id": "bb1a62212b1d66f9",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "LA County Officials Remind Public to Remain Vigilant In and Around Flood-Prone Areas",
-      "titleKo": "LA 카운티 관리들, 홍수 위험 지역 내외에서 경계 유지 당부",
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "machine",
-      "url": "https://lacounty.gov/2026/12/03/la-county-officials-remind-public-to-remain-vigilant-in-and-around-flood-prone-areas/?utm_source=rss&utm_medium=rss&utm_campaign=la-county-officials-remind-public-to-remain-vigilant-in-and-around-flood-prone-areas",
-      "publishedAt": "2026-12-03T21:11:34.000Z",
-      "firstSeenAt": "2026-12-03T21:40:00.134Z",
-      "dateGuessed": false
-    },
-    {
       "id": "b4281f18b7c12be6",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -857,7 +857,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-08T00:30:00.179Z",
+      "lastOkAt": "2026-12-08T00:40:00.167Z",
       "ok": true
     },
     {
@@ -867,7 +867,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-07T21:40:00.164Z",
+      "lastOkAt": "2026-12-08T00:40:00.167Z",
       "ok": true
     },
     {
