@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T12:00:00.150Z",
-  "heartbeatAt": "2026-12-08T12:00:00.150Z",
+  "generatedAt": "2026-12-08T12:20:00.134Z",
+  "heartbeatAt": "2026-12-08T12:20:00.134Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "9102b44ff8456f11bc597f1729e0f50b269ca7c2",
+  "contentHash": "653f5a49d31dabe9e76fd06fe90c16a961b3f5eb",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.4620f5fa5ee301955502d282c0a8f76ca0b5a03c.001.1",
@@ -104,6 +104,24 @@
     }
   ],
   "items": [
+    {
+      "id": "1bf31cb0495695b0",
+      "sourceId": "kff-health-news",
+      "source": "KFF Health News",
+      "sourceKo": "KFF Health News",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Getting Health Advice From Influencers? Here’s How You Know Who To Trust",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://kffhealthnews.org/health-industry/healthq-influencers-wellness-advice-risks-social-media-instagram-tiktok/",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "firstSeenAt": "2026-12-08T12:20:00.134Z",
+      "dateGuessed": false
+    },
     {
       "id": "509a0782f18d541c",
       "sourceId": "cms-newsroom",
@@ -851,7 +869,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-08T12:00:00.150Z",
+      "lastOkAt": "2026-12-08T12:20:00.134Z",
       "ok": true
     },
     {
@@ -871,7 +889,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T09:20:00.163Z",
+      "lastOkAt": "2026-12-08T12:20:00.134Z",
       "ok": true
     },
     {
@@ -881,7 +899,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-08T09:20:00.163Z",
+      "lastOkAt": "2026-12-08T12:20:00.134Z",
       "ok": true
     },
     {
@@ -891,7 +909,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-08T09:20:00.163Z",
+      "lastOkAt": "2026-12-08T12:20:00.134Z",
       "ok": true
     },
     {
@@ -901,7 +919,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-08T09:20:00.163Z",
+      "lastOkAt": "2026-12-08T12:20:00.134Z",
       "ok": true
     },
     {
@@ -911,7 +929,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T06:20:00.188Z",
+      "lastOkAt": "2026-12-08T12:20:00.134Z",
       "ok": true
     },
     {
@@ -921,7 +939,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T09:20:00.163Z",
+      "lastOkAt": "2026-12-08T12:20:00.134Z",
       "ok": true
     },
     {
@@ -931,7 +949,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T09:20:00.163Z",
+      "lastOkAt": "2026-12-08T12:20:00.134Z",
       "ok": true
     },
     {
@@ -941,7 +959,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T10:20:00.162Z",
+      "lastOkAt": "2026-12-08T12:20:00.134Z",
       "ok": true
     },
     {
@@ -951,7 +969,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T10:20:00.162Z",
+      "lastOkAt": "2026-12-08T12:20:00.134Z",
       "ok": true
     },
     {
@@ -961,7 +979,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T10:20:00.162Z",
+      "lastOkAt": "2026-12-08T12:20:00.134Z",
       "ok": true
     },
     {
@@ -971,7 +989,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T10:20:00.162Z",
+      "lastOkAt": "2026-12-08T12:20:00.134Z",
       "ok": true
     }
   ],
