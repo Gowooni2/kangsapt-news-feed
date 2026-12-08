@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T15:20:00.158Z",
-  "heartbeatAt": "2026-12-08T15:20:00.158Z",
+  "generatedAt": "2026-12-08T16:20:00.167Z",
+  "heartbeatAt": "2026-12-08T16:20:00.167Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "6bbc2d7d3af803c419e6b8dac537bce79b55ed91",
+  "contentHash": "f4a3f3ec15fb46c02424a903afd22220d73355d9",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.5991e6b7839a747950af092c46b9f8619edbe1a3.001.1",
@@ -128,6 +128,60 @@
     }
   ],
   "items": [
+    {
+      "id": "08fc090d4c10dae2",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[CIA 비밀해제 문건 ②] \"전쟁을 끝내달라\"…미군 포로 방송과 공산권 '세뇌' 공작 추적",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/cia-documents-north-korean-broadcasts-/8232505.html",
+      "publishedAt": "2026-12-08T16:11:50.000Z",
+      "firstSeenAt": "2026-12-08T16:20:00.167Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "e1a729beaad781e1",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "SIPRI “미한 군사 AI 협력, 북한 등 핵보유국 긴장 높일 가능성”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/sipri-u-s--south-korea-military/8232491.html",
+      "publishedAt": "2026-12-08T15:55:21.000Z",
+      "firstSeenAt": "2026-12-08T16:20:00.167Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "a2038209390bf292",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프 “셧다운, 한국·일본에도 영향”… 전문가들, 미군 대비태세·동맹 공약 우려",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/wh-shutdown/8232481.html",
+      "publishedAt": "2026-12-08T15:01:34.000Z",
+      "firstSeenAt": "2026-12-08T16:20:00.167Z",
+      "dateGuessed": false
+    },
     {
       "id": "681b76b9de915528",
       "sourceId": "calmatters",
@@ -525,60 +579,6 @@
       "dateGuessed": false
     },
     {
-      "id": "2abfad1d4059b9bf",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[한국은 지금] 서울중앙지법 판사들도 대법원장 탄핵 추진 반대 입장 표명",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/korea-now-120726/8232119.html",
-      "publishedAt": "2026-12-07T17:13:15.000Z",
-      "firstSeenAt": "2026-12-07T18:20:00.226Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "4443e21d30c5de2a",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "CIA 국장 “푸틴, 봄 이전 우크라이나와 평화협정 모색 가능성 낮아”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-russia-ukraine/8232114.html",
-      "publishedAt": "2026-12-07T16:57:49.000Z",
-      "firstSeenAt": "2026-12-07T18:20:00.226Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "3232cb1881309739",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "유럽안보협력기구 38개국, 북한에 “러시아 전쟁 지원 중단” 촉구",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/osce-joint-statement-north-korea-russia-ukraine/8232101.html",
-      "publishedAt": "2026-12-07T16:35:24.000Z",
-      "firstSeenAt": "2026-12-07T18:20:00.226Z",
-      "dateGuessed": false
-    },
-    {
       "id": "49e63ebc430a1395",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -893,7 +893,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-08T15:20:00.158Z",
+      "lastOkAt": "2026-12-08T16:20:00.167Z",
       "ok": true
     },
     {
@@ -903,7 +903,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T12:40:00.174Z",
+      "lastOkAt": "2026-12-08T15:40:00.178Z",
       "ok": true
     },
     {
@@ -983,7 +983,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T14:20:00.143Z",
+      "lastOkAt": "2026-12-08T16:20:00.167Z",
       "ok": true
     },
     {
@@ -993,7 +993,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T14:20:00.143Z",
+      "lastOkAt": "2026-12-08T16:20:00.167Z",
       "ok": true
     },
     {
@@ -1003,7 +1003,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T14:20:00.143Z",
+      "lastOkAt": "2026-12-08T16:20:00.167Z",
       "ok": true
     },
     {
@@ -1013,7 +1013,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T14:20:00.143Z",
+      "lastOkAt": "2026-12-08T16:20:00.167Z",
       "ok": true
     }
   ],
