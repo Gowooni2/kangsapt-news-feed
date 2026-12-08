@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T13:00:00.159Z",
-  "heartbeatAt": "2026-12-08T13:00:00.159Z",
+  "generatedAt": "2026-12-08T14:00:00.402Z",
+  "heartbeatAt": "2026-12-08T14:00:00.402Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "8f7d2b5e866ca5b3225507b0d8ac516c23e03f14",
+  "contentHash": "25745dd71f305770e77e15f812488ae159ca4729",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.5991e6b7839a747950af092c46b9f8619edbe1a3.001.1",
@@ -813,24 +813,6 @@
       "dateGuessed": false
     },
     {
-      "id": "e9fbe6dc325cbd5c",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Who’s teaching 4-year-olds in California’s newest grade?",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/newsletter/transitional-kindergarten-credential/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "firstSeenAt": "2026-12-03T14:20:00.144Z",
-      "dateGuessed": false
-    },
-    {
       "id": "4873bdcf26565113",
       "sourceId": "ca-governor",
       "source": "Office of the Governor of California",
@@ -875,7 +857,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-08T13:00:00.159Z",
+      "lastOkAt": "2026-12-08T14:00:00.402Z",
       "ok": true
     },
     {
