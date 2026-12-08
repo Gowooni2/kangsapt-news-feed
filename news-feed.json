@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T20:10:00.201Z",
-  "heartbeatAt": "2026-12-08T20:10:00.201Z",
+  "generatedAt": "2026-12-08T20:20:00.190Z",
+  "heartbeatAt": "2026-12-08T20:20:00.190Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "fa3bed41b1202587ad7daca21346cbd4ce64ec8c",
+  "contentHash": "ce24454bf0b779bd7643bedfaac8393c5b747d3e",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.cb9196d98680d7778af821708553b1eed0625ee2.001.1",
@@ -104,6 +104,24 @@
     }
   ],
   "items": [
+    {
+      "id": "9ff4c6c9a01d3e7c",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "독일, 수십 년 만에 '민족주의 정당' 주총리 선출",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/germany-politics-120826/8232557.html",
+      "publishedAt": "2026-12-08T18:21:10.000Z",
+      "firstSeenAt": "2026-12-08T20:20:00.190Z",
+      "dateGuessed": false
+    },
     {
       "id": "0058a881efaacaf6",
       "sourceId": "cms-newsroom",
@@ -537,24 +555,6 @@
       "dateGuessed": false
     },
     {
-      "id": "9af7e36d0eaf5291",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "“감시 기간 종료 후 나이지리아, 에볼라 종식 선언”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/ebola-nigeria-/8232133.html",
-      "publishedAt": "2026-12-07T17:57:30.000Z",
-      "firstSeenAt": "2026-12-07T18:20:00.226Z",
-      "dateGuessed": false
-    },
-    {
       "id": "3246fce9962ce31e",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
@@ -869,7 +869,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-08T20:10:00.201Z",
+      "lastOkAt": "2026-12-08T20:20:00.190Z",
       "ok": true
     },
     {
@@ -959,7 +959,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T18:20:00.226Z",
+      "lastOkAt": "2026-12-08T20:20:00.190Z",
       "ok": true
     },
     {
@@ -969,7 +969,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T18:20:00.226Z",
+      "lastOkAt": "2026-12-08T20:20:00.190Z",
       "ok": true
     },
     {
@@ -979,7 +979,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T18:20:00.226Z",
+      "lastOkAt": "2026-12-08T20:20:00.190Z",
       "ok": true
     },
     {
@@ -989,7 +989,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T18:20:00.226Z",
+      "lastOkAt": "2026-12-08T20:20:00.190Z",
       "ok": true
     }
   ],
