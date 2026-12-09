@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T21:20:00.181Z",
-  "heartbeatAt": "2026-12-09T21:20:00.181Z",
+  "generatedAt": "2026-12-09T22:20:00.215Z",
+  "heartbeatAt": "2026-12-09T22:20:00.215Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "2b15d49f5456a6be22459884a9830856d6f2a952",
+  "contentHash": "cec512b795157349865606a70eefa677f05b3767",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.46429ad683ede970ca09dc5b36decf145805e735.003.1",
@@ -105,6 +105,24 @@
   ],
   "items": [
     {
+      "id": "c66e7ee697c8b7ab",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 하원, 정부 셧다운 방지 임시 예산안 가결",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-government-funding/8233054.html",
+      "publishedAt": "2026-12-09T21:40:10.000Z",
+      "firstSeenAt": "2026-12-09T22:20:00.215Z",
+      "dateGuessed": false
+    },
+    {
       "id": "0058a881efaacaf6",
       "sourceId": "cms-newsroom",
       "source": "CMS Newsroom (Medicare)",
@@ -193,6 +211,42 @@
       "publishedAt": "2026-12-09T21:20:00.181Z",
       "firstSeenAt": "2026-12-09T21:20:00.181Z",
       "dateGuessed": true
+    },
+    {
+      "id": "2e7130ec99fdd053",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "연준 3개월만에 또 0.25%p 금리 인상",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/fed-interest/8233043.html",
+      "publishedAt": "2026-12-09T21:01:59.000Z",
+      "firstSeenAt": "2026-12-09T22:20:00.215Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "5618800d0c89271b",
+      "sourceId": "voa-ko-brief",
+      "source": "VOA 한국어 · 뉴스 브리핑",
+      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "VOA 뉴스 브리핑 12월 10일",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8233033.html",
+      "publishedAt": "2026-12-09T20:33:08.000Z",
+      "firstSeenAt": "2026-12-09T22:20:00.215Z",
+      "dateGuessed": false
     },
     {
       "id": "6c298cce435bf96a",
@@ -357,24 +411,6 @@
       "dateGuessed": false
     },
     {
-      "id": "a4f04d4ad4055979",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "‘배트맨’·‘300’ 만화 거장 프랭크 밀러 별세…향년 69세",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/frank-miller-legendary-comic-book-artist-behind-batman-and-300-dies-at-69/8232946.html",
-      "publishedAt": "2026-12-09T17:28:39.000Z",
-      "firstSeenAt": "2026-12-09T18:20:00.260Z",
-      "dateGuessed": false
-    },
-    {
       "id": "68a8e0fd0d150b56",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -390,24 +426,6 @@
       "url": "https://www.voakorea.com/a/dprk-missile-reactions-120926/8232934.html",
       "publishedAt": "2026-12-09T17:01:09.000Z",
       "firstSeenAt": "2026-12-09T18:20:00.260Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "b2bb6a59a884e368",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 의회 국방수권법 합의안 공개…'주한미군 감축''전작권 전환' 문턱 높여",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-ndaa-korea-troops-opcon/8232897.html",
-      "publishedAt": "2026-12-09T15:32:44.000Z",
-      "firstSeenAt": "2026-12-09T16:20:00.222Z",
       "dateGuessed": false
     },
     {
@@ -905,7 +923,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-09T21:20:00.181Z",
+      "lastOkAt": "2026-12-09T22:20:00.215Z",
       "ok": true
     },
     {
@@ -915,7 +933,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T18:40:00.230Z",
+      "lastOkAt": "2026-12-09T21:40:00.220Z",
       "ok": true
     },
     {
@@ -995,7 +1013,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T20:20:00.218Z",
+      "lastOkAt": "2026-12-09T22:20:00.215Z",
       "ok": true
     },
     {
@@ -1005,7 +1023,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T20:20:00.218Z",
+      "lastOkAt": "2026-12-09T22:20:00.215Z",
       "ok": true
     },
     {
@@ -1015,7 +1033,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T20:20:00.218Z",
+      "lastOkAt": "2026-12-09T22:20:00.215Z",
       "ok": true
     },
     {
@@ -1025,7 +1043,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T20:20:00.218Z",
+      "lastOkAt": "2026-12-09T22:20:00.215Z",
       "ok": true
     }
   ],
