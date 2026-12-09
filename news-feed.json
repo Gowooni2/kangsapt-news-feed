@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T22:20:00.178Z",
-  "heartbeatAt": "2026-12-09T00:20:00.220Z",
+  "generatedAt": "2026-12-09T00:40:00.253Z",
+  "heartbeatAt": "2026-12-09T00:40:00.253Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "f220bdfd4ac453bc11cf6a86fc67d616baea8934",
+  "contentHash": "bafcda987f745269b968c2cb66d28aefb901149e",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.36ed9c19cd1ee963958dded847ef4aa46d63af18.001.1",
@@ -303,6 +303,24 @@
       "dateGuessed": false
     },
     {
+      "id": "de6c9111fd56f69c",
+      "sourceId": "lacounty",
+      "source": "LA County",
+      "sourceKo": "LA 카운티",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Olive View–UCLA Medical Center Named Among Nation’s Best Hospitals for Maternity Care",
+      "titleKo": "올리뷰- UCLA 의료센터, 출산 진료 분야에서 미국 최우수 병원 선정",
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "machine",
+      "url": "https://lacounty.gov/2026/12/08/olive-view-ucla-medical-center-named-among-nations-best-hospitals-for-maternity-care-2/?utm_source=rss&utm_medium=rss&utm_campaign=olive-view-ucla-medical-center-named-among-nations-best-hospitals-for-maternity-care-2",
+      "publishedAt": "2026-12-08T19:45:48.000Z",
+      "firstSeenAt": "2026-12-09T00:40:00.253Z",
+      "dateGuessed": false
+    },
+    {
       "id": "9ff4c6c9a01d3e7c",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -519,6 +537,24 @@
       "dateGuessed": false
     },
     {
+      "id": "6d3eec19ed0e5ac2",
+      "sourceId": "lacounty",
+      "source": "LA County",
+      "sourceKo": "LA 카운티",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Rewriting the Narrative: LA County Launches Comic Book Inspired by Real Youth Stories",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://lacounty.gov/2026/12/07/rewriting-the-narrative-la-county-launches-comic-book-inspired-by-real-youth-stories/?utm_source=rss&utm_medium=rss&utm_campaign=rewriting-the-narrative-la-county-launches-comic-book-inspired-by-real-youth-stories",
+      "publishedAt": "2026-12-08T04:24:47.000Z",
+      "firstSeenAt": "2026-12-09T00:40:00.253Z",
+      "dateGuessed": false
+    },
+    {
       "id": "461e146cc315b1bc",
       "sourceId": "ca-governor",
       "source": "Office of the Governor of California",
@@ -570,6 +606,24 @@
       "url": "https://lacounty.gov/2026/12/07/temporary-shelter-opens-to-support-residents-impacted-by-chiquita-canyon-landfill-conditions/?utm_source=rss&utm_medium=rss&utm_campaign=temporary-shelter-opens-to-support-residents-impacted-by-chiquita-canyon-landfill-conditions",
       "publishedAt": "2026-12-07T21:25:58.000Z",
       "firstSeenAt": "2026-12-08T00:40:00.167Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "ca8583cde2480603",
+      "sourceId": "lacounty",
+      "source": "LA County",
+      "sourceKo": "LA 카운티",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Public Health Releases Community Survey Findings After Chiquita Canyon Landfill Incident",
+      "titleKo": "공중보건당국, 치키타 캐니언 매립지 사건 이후 지역사회 설문조사 결과 발표",
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "machine",
+      "url": "https://lacounty.gov/2026/12/07/public-health-releases-community-survey-findings-after-chiquita-canyon-landfill-incident/?utm_source=rss&utm_medium=rss&utm_campaign=public-health-releases-community-survey-findings-after-chiquita-canyon-landfill-incident",
+      "publishedAt": "2026-12-07T19:45:32.000Z",
+      "firstSeenAt": "2026-12-09T00:40:00.253Z",
       "dateGuessed": false
     },
     {
@@ -663,6 +717,24 @@
       "dateGuessed": false
     },
     {
+      "id": "1ce9444c3376f3b1",
+      "sourceId": "lacounty",
+      "source": "LA County",
+      "sourceKo": "LA 카운티",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Former Sheriff’s Deputy Sentenced for Smuggling Drugs into Jail",
+      "titleKo": "전 경찰관 보좌관, 교도소 내 마약 밀반입 혐의로 유죄 판결",
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "machine",
+      "url": "https://lacounty.gov/2026/12/04/former-sheriffs-deputy-sentenced-for-smuggling-drugs-into-jail/?utm_source=rss&utm_medium=rss&utm_campaign=former-sheriffs-deputy-sentenced-for-smuggling-drugs-into-jail",
+      "publishedAt": "2026-12-04T23:56:02.000Z",
+      "firstSeenAt": "2026-12-09T00:40:00.253Z",
+      "dateGuessed": false
+    },
+    {
       "id": "e8c4a858d08c2b95",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -677,60 +749,6 @@
       "koStatus": "machine",
       "url": "https://lacounty.gov/2026/12/04/cvs-pharmacy-ordered-to-pay-6-2-million-for-price-overcharges-and-misleading-price-practices/?utm_source=rss&utm_medium=rss&utm_campaign=cvs-pharmacy-ordered-to-pay-6-2-million-for-price-overcharges-and-misleading-price-practices",
       "publishedAt": "2026-12-04T23:54:13.000Z",
-      "firstSeenAt": "2026-12-07T21:40:00.164Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "0a428f4f81a6c6bb",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "LA County Secures $7.78 Million State Grant for Pedestrian Safety in East Rancho Dominguez",
-      "titleKo": "LA 카운티, 이스트 랭초 도밍게즈의 보행자 안전을 위해 778만 달러의 주 정부 보조금 확보",
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "machine",
-      "url": "https://lacounty.gov/2026/12/04/la-county-secures-7-78-million-state-grant-for-pedestrian-safety-in-east-rancho-dominguez/?utm_source=rss&utm_medium=rss&utm_campaign=la-county-secures-7-78-million-state-grant-for-pedestrian-safety-in-east-rancho-dominguez",
-      "publishedAt": "2026-12-04T22:21:45.000Z",
-      "firstSeenAt": "2026-12-07T21:40:00.164Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "4f95a2cc20aaaa88",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "LA County DEO Awards First-Ever Raw-to-Cooked Sidewalk Vending Carts, Expanding Economic Opportunities for Local Entrepreneurs",
-      "titleKo": "LA 카운티 DEO, 지역 기업가들의 경제적 기회 확대를 위해 최초로 생식에서 조리된 음식 판매용 보도 카트 배정",
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "machine",
-      "url": "https://lacounty.gov/2026/12/04/la-county-deo-awards-first-ever-raw-to-cooked-sidewalk-vending-carts-expanding-economic-opportunities-for-local-entrepreneurs/?utm_source=rss&utm_medium=rss&utm_campaign=la-county-deo-awards-first-ever-raw-to-cooked-sidewalk-vending-carts-expanding-economic-opportunities-for-local-entrepreneurs",
-      "publishedAt": "2026-12-04T21:02:04.000Z",
-      "firstSeenAt": "2026-12-07T21:40:00.164Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "fa7b5cf4b2d0ffe0",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "LA County Unincorporated East LA Pathway Home Operation Brings 16 People Experiencing Homelessness Indoors and On Path to Permanent Housing",
-      "titleKo": "LA 카운티 비통합 지역 이스트 LA 패스웨이 홈 운영, 노숙 상태에 있는 16명을 실내로 수용하고 영구 주택으로 가는 길에 올림",
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "machine",
-      "url": "https://lacounty.gov/2026/12/04/la-county-unincorporated-east-la-pathway-home-operation-brings-16-people-experiencing-homelessness-indoors-and-on-path-to-permanent-housing/?utm_source=rss&utm_medium=rss&utm_campaign=la-county-unincorporated-east-la-pathway-home-operation-brings-16-people-experiencing-homelessness-indoors-and-on-path-to-permanent-housing",
-      "publishedAt": "2026-12-04T16:01:51.000Z",
       "firstSeenAt": "2026-12-07T21:40:00.164Z",
       "dateGuessed": false
     },
@@ -807,24 +825,6 @@
       "dateGuessed": false
     },
     {
-      "id": "420cab827bdd3959",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Huntington Park Officials Charged With Embezzlement in Multimillion-Dollar Aquatic Center Corruption Scheme",
-      "titleKo": "헌팅턴파크 관리자들, 수백만 달러 규모의 수족관 센터 부패 스캔들에서 횡령 혐의로 기소됨",
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "machine",
-      "url": "https://lacounty.gov/2026/12/03/huntington-park-officials-charged-with-embezzlement-in-multimillion-dollar-aquatic-center-corruption-scheme/?utm_source=rss&utm_medium=rss&utm_campaign=huntington-park-officials-charged-with-embezzlement-in-multimillion-dollar-aquatic-center-corruption-scheme",
-      "publishedAt": "2026-12-03T21:26:10.000Z",
-      "firstSeenAt": "2026-12-07T21:40:00.164Z",
-      "dateGuessed": false
-    },
-    {
       "id": "3ccb0d0e7913d149",
       "sourceId": "fda-press",
       "source": "FDA Press Releases",
@@ -887,7 +887,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-09T00:20:00.220Z",
+      "lastOkAt": "2026-12-09T00:40:00.253Z",
       "ok": true
     },
     {
@@ -897,7 +897,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-08T21:40:00.185Z",
+      "lastOkAt": "2026-12-09T00:40:00.253Z",
       "ok": true
     },
     {
