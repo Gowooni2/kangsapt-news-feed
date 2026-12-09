@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T16:00:00.250Z",
-  "heartbeatAt": "2026-12-09T16:00:00.250Z",
+  "generatedAt": "2026-12-09T16:20:00.222Z",
+  "heartbeatAt": "2026-12-09T16:20:00.222Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "649fe892c85fc8e4390797401c2dfae674fc6630",
+  "contentHash": "bbc35524e8461b268c54375f419f2f8951cb955d",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.76fd9d546cc2ca12bd6911081c51d96e74c0f5ed.003.1",
@@ -128,6 +128,60 @@
     }
   ],
   "items": [
+    {
+      "id": "5ad8ddaf098e4b52",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "EU “북한 미사일 발사, 안보리 결의 위반…자제해야”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/dprk-missile-reactions/8232910.html",
+      "publishedAt": "2026-12-09T15:56:27.000Z",
+      "firstSeenAt": "2026-12-09T16:20:00.222Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "333ed7a7fc464c7c",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "“북핵 실험 연구 미 학자 부당 구금”…미 국무부, 중국에 즉각 석방 요구",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-state-china-wrongful-detention-seismologist-chen/8232903.html",
+      "publishedAt": "2026-12-09T15:46:07.000Z",
+      "firstSeenAt": "2026-12-09T16:20:00.222Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "b2bb6a59a884e368",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 의회 국방수권법 합의안 공개…'주한미군 감축''전작권 전환' 문턱 높여",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-ndaa-korea-troops-opcon/8232897.html",
+      "publishedAt": "2026-12-09T15:32:44.000Z",
+      "firstSeenAt": "2026-12-09T16:20:00.222Z",
+      "dateGuessed": false
+    },
     {
       "id": "3ad61e9103402a20",
       "sourceId": "voa-ko-world",
@@ -327,24 +381,6 @@
       "dateGuessed": false
     },
     {
-      "id": "0bb0f9f155c66b03",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미국 특사단, 크렘린궁 보좌관과 포로 교환·전후 안보 문제 논의",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/s-russia-ukraine-120826/8232619.html",
-      "publishedAt": "2026-12-08T20:35:09.000Z",
-      "firstSeenAt": "2026-12-08T22:20:00.178Z",
-      "dateGuessed": false
-    },
-    {
       "id": "998bc2890f60308f",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -450,42 +486,6 @@
       "url": "https://www.voakorea.com/a/across-nkor-120826/8232550.html",
       "publishedAt": "2026-12-08T18:09:47.000Z",
       "firstSeenAt": "2026-12-08T18:20:00.226Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "4c688234733f4349",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[한국은 지금] 한국 정부, 촉법소년 기준 연령 1살 낮추기로",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/korea-now-120826/8232547.html",
-      "publishedAt": "2026-12-08T18:03:12.000Z",
-      "firstSeenAt": "2026-12-08T18:20:00.226Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "08fc090d4c10dae2",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[CIA 비밀해제 문건 ②] \"전쟁을 끝내달라\"…미군 포로 방송과 공산권 '세뇌' 공작 추적",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/cia-documents-north-korean-broadcasts-/8232505.html",
-      "publishedAt": "2026-12-08T16:11:50.000Z",
-      "firstSeenAt": "2026-12-08T16:20:00.167Z",
       "dateGuessed": false
     },
     {
@@ -911,7 +911,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-09T16:00:00.250Z",
+      "lastOkAt": "2026-12-09T16:20:00.222Z",
       "ok": true
     },
     {
@@ -1001,7 +1001,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T14:20:00.248Z",
+      "lastOkAt": "2026-12-09T16:20:00.222Z",
       "ok": true
     },
     {
@@ -1011,7 +1011,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T14:20:00.248Z",
+      "lastOkAt": "2026-12-09T16:20:00.222Z",
       "ok": true
     },
     {
@@ -1021,7 +1021,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T14:20:00.248Z",
+      "lastOkAt": "2026-12-09T16:20:00.222Z",
       "ok": true
     },
     {
@@ -1031,7 +1031,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T14:20:00.248Z",
+      "lastOkAt": "2026-12-09T16:20:00.222Z",
       "ok": true
     }
   ],
