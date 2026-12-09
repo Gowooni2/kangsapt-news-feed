@@ -1,11 +1,59 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T03:10:00.154Z",
-  "heartbeatAt": "2026-12-09T03:10:00.154Z",
+  "generatedAt": "2026-12-09T03:30:00.164Z",
+  "heartbeatAt": "2026-12-09T03:30:00.164Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "c2e4edb971c7dd79535c7ac9d40e15d093591c30",
+  "contentHash": "670e7881eb2ef20047444388e5525ec0d433036c",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.fdc25b368d8c3a78ef2cdd87c6891b3445885f2a.002.1",
+      "event": "Wind Advisory",
+      "eventKo": "강풍 주의보",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "Santa Clarita Valley; Ventura County Inland Coast; Malibu Coast; Calabasas and Agoura Hills; Western San Fernando Valley; Southeastern Ventura County Valleys",
+      "areaDescKo": null,
+      "sent": "2026-12-09T03:23:00.000Z",
+      "effective": "2026-12-09T03:23:00.000Z",
+      "expires": "2026-12-09T16:00:00.000Z",
+      "onsetLocal": "12월 8일 오후 7:23",
+      "expiresLocal": "12월 9일 오전 8:00",
+      "headline": "Wind Advisory issued December 8 at 7:23PM PST until December 9 at 4:00PM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": "캘리포니아주 로스앤젤레스/옥스나드 국립기상청(NWS)이 12월 8일 오후 7:23 PST에 12월 9일 오후 4:00 PST까지 강풍 주의보를 발령했습니다.",
+      "description": "* WHAT...Northeast winds 15 to 25 mph with gusts up to 40 mph expected.\n* WHERE...Calabasas and Agoura Hills, Malibu Coast, Santa Clarita Valley, Southeastern Ventura County Valleys, Ventura County Inland Coast, and Western San Fernando Valley.\n* WHEN...Until 4 PM PST Wednesday.\n* IMPACTS...Due to soaked soils from recent rains, trees may be blown over more easily. Tree limbs could be blown down and a few power outages may result. Gusty winds will blow around unsecured objects.",
+      "descriptionKo": "* 내용... 북동풍 15~25mph, 돌풍 최대 40mph 예상.\n* 지역... 칼라바사스, 아고라 힐스, 말리부 해안, 산타클라리타 밸리, 벤투라 카운티 동부 밸리, 벤투라 카운티 내륙 해안, 서부 산페르난도 밸리.\n* 기간... 수요일 오후 4시 PST까지.\n* 영향... 최근 비로 인해 토양이 포화 상태이므로 나무가 쉽게 쓰러질 수 있습니다. 나뭇가지가 떨어지고 일부 정전 사태가 발생할 수 있습니다. 강한 바람은 고정되지 않은 물체들을 날려버릴 것입니다.",
+      "instruction": "Avoid parking under trees. Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
+      "instructionKo": "나무 아래 주차를 피하십시오. 이 정도의 강풍은 특히 대형 차량의 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
+      "koStatus": "machine",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.fdc25b368d8c3a78ef2cdd87c6891b3445885f2a.002.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.fdc25b368d8c3a78ef2cdd87c6891b3445885f2a.002.1"
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.fdc25b368d8c3a78ef2cdd87c6891b3445885f2a.003.1",
+      "event": "Wind Advisory",
+      "eventKo": "강풍 주의보",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "Western Santa Monica Mountains Recreational Area; Santa Susana Mountains; Western San Gabriel Mountains and Highway 14 Corridor; Eastern San Gabriel Mountains",
+      "areaDescKo": null,
+      "sent": "2026-12-09T03:23:00.000Z",
+      "effective": "2026-12-09T03:23:00.000Z",
+      "expires": "2026-12-09T16:00:00.000Z",
+      "onsetLocal": "12월 8일 오후 7:23",
+      "expiresLocal": "12월 9일 오전 8:00",
+      "headline": "Wind Advisory issued December 8 at 7:23PM PST until December 9 at 4:00PM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": "캘리포니아주 로스앤젤레스/옥스나드 국립기상청(NWS)이 12월 8일 오후 7:23 PST에 12월 9일 오후 4:00 PST까지 강풍 주의보를 발령했습니다.",
+      "description": "* WHAT...Northeast winds 20 to 30 mph with gusts up to 50 mph expected. Isolated gusts to 60 mph possible.\n* WHERE...Eastern San Gabriel Mountains, Santa Susana Mountains, Western San Gabriel Mountains and Highway 14 Corridor, and Western Santa Monica Mountains Recreational Area.\n* WHEN...Until 4 PM PST Wednesday.\n* IMPACTS...Due to soaked soils from recent rains, trees may be blown over more easily. Tree limbs could be blown down and a few power outages may result. Gusty winds will blow around unsecured objects.",
+      "descriptionKo": "* 내용... 북동풍 20~30mph, 돌풍 최대 50mph 예상. 일부 지역에서 돌풍 60mph 가능성.\n* 지역... 동부 산가브리엘 산맥, 산타수사나 산맥, 서부 산가브리엘 산맥 및 하이웨이 14 코리더, 서부 산타모니카 산맥 레크리에이션 지역.\n* 기간... 수요일 오후 4시 PST까지.\n* 영향... 최근 비로 인해 토양이 포화 상태이므로 나무가 쉽게 쓰러질 수 있습니다. 나뭇가지가 떨어지고 일부 정전 사태가 발생할 수 있습니다. 강한 바람은 고정되지 않은 물체들을 날려버릴 것입니다.",
+      "instruction": "Avoid parking under trees. Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
+      "instructionKo": "나무 아래 주차를 피하십시오. 이 정도의 강풍은 특히 대형 차량의 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
+      "koStatus": "machine",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.fdc25b368d8c3a78ef2cdd87c6891b3445885f2a.003.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.fdc25b368d8c3a78ef2cdd87c6891b3445885f2a.003.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.b824a450b939e5da9c795a42cd8be37055f0fc01.003.1",
       "event": "Beach Hazards Statement",
@@ -77,30 +125,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.cb9196d98680d7778af821708553b1eed0625ee2.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.cb9196d98680d7778af821708553b1eed0625ee2.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.442cd8779dd194f5f4c04e67efb8f3deb58ec305.002.1",
-      "event": "Wind Advisory",
-      "eventKo": "강풍 주의보",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "Santa Clarita Valley; Ventura County Inland Coast; Malibu Coast; Western Santa Monica Mountains Recreational Area; Calabasas and Agoura Hills; Western San Fernando Valley; Southeastern Ventura County Valleys; Santa Susana Mountains; Western San Gabriel Mountains and Highway 14 Corridor; Eastern San Gabriel Mountains",
-      "areaDescKo": null,
-      "sent": "2026-12-08T16:53:00.000Z",
-      "effective": "2026-12-08T16:53:00.000Z",
-      "expires": "2026-12-09T05:00:00.000Z",
-      "onsetLocal": "12월 8일 오전 8:53",
-      "expiresLocal": "12월 8일 오후 9:00",
-      "headline": "Wind Advisory issued December 8 at 8:53AM PST until December 9 at 4:00PM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": "국립기상청(NWS) 로스앤젤레스/옥스나드 CA에서 12월 8일 오전 8:53 PST에 12월 9일 오후 4:00 PST까지 강풍 주의보를 발령했습니다.",
-      "description": "* WHAT...Northeast winds 15 to 25 mph with gusts up to 40 mph expected.\n* WHERE...Calabasas and Agoura Hills, Malibu Coast, Santa Clarita Valley, Southeastern Ventura County Valleys, Ventura County Inland Coast, and Western San Fernando Valley.\n* WHEN...Until 4 PM PST Wednesday.\n* IMPACTS...Due to soaked soils from recent rains, trees may be blown over more easily. Tree limbs could be blown down and a few power outages may result. Gusty winds will blow around unsecured objects.",
-      "descriptionKo": "* 내용... 북동풍 15~25mph, 돌풍 최대 40mph 예상.\n* 지역... 칼라바사스, 아고라 힐스, 말리부 해안, 산타클라리타 밸리, 벤투라 카운티 동부 밸리, 벤투라 카운티 내륙 해안, 서부 산페르난도 밸리.\n* 기간... 수요일 오후 4시 PST까지.\n* 영향... 최근 비로 인해 토양이 포화 상태이므로 나무가 쉽게 쓰러질 수 있습니다. 나뭇가지가 떨어지고 일부 정전 사태가 발생할 수 있습니다. 강한 바람은 고정되지 않은 물체들을 날려버릴 것입니다.",
-      "instruction": "Avoid parking under trees. Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
-      "instructionKo": "나무 아래 주차를 피하십시오. 이 정도의 강풍은 특히 대형 차량의 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.442cd8779dd194f5f4c04e67efb8f3deb58ec305.002.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.442cd8779dd194f5f4c04e67efb8f3deb58ec305.002.1"
     }
   ],
   "items": [
@@ -887,7 +911,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-09T03:10:00.154Z",
+      "lastOkAt": "2026-12-09T03:30:00.164Z",
       "ok": true
     },
     {
@@ -907,7 +931,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T00:20:00.220Z",
+      "lastOkAt": "2026-12-09T03:20:00.187Z",
       "ok": true
     },
     {
@@ -917,7 +941,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-09T00:20:00.220Z",
+      "lastOkAt": "2026-12-09T03:20:00.187Z",
       "ok": true
     },
     {
@@ -927,7 +951,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-09T00:20:00.220Z",
+      "lastOkAt": "2026-12-09T03:20:00.187Z",
       "ok": true
     },
     {
@@ -937,7 +961,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-09T00:20:00.220Z",
+      "lastOkAt": "2026-12-09T03:20:00.187Z",
       "ok": true
     },
     {
@@ -957,7 +981,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T00:20:00.220Z",
+      "lastOkAt": "2026-12-09T03:20:00.187Z",
       "ok": true
     },
     {
@@ -967,7 +991,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T00:20:00.220Z",
+      "lastOkAt": "2026-12-09T03:20:00.187Z",
       "ok": true
     },
     {
