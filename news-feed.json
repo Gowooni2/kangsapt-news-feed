@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T12:20:00.244Z",
-  "heartbeatAt": "2026-12-09T13:20:00.247Z",
+  "generatedAt": "2026-12-09T14:20:00.248Z",
+  "heartbeatAt": "2026-12-09T14:20:00.248Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "53e4e3b81f6f639f7697f71ad4d55e35504690c6",
+  "contentHash": "8ec5ff54d63710cc153c2b717a85e6f7a41eb15d",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.e48dc10ae899bb756ebb520ed503e1fb06cc31dc.001.1",
@@ -128,6 +128,24 @@
     }
   ],
   "items": [
+    {
+      "id": "3ad61e9103402a20",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "허커비 주이스라엘 미국 대사 “서안지구 테러 행위 저지른 유대인 극단주의자들에 책임 물어야”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-israel-120926/8232867.html",
+      "publishedAt": "2026-12-09T13:38:53.000Z",
+      "firstSeenAt": "2026-12-09T14:20:00.248Z",
+      "dateGuessed": false
+    },
     {
       "id": "e9c4a632b9f8c8c2",
       "sourceId": "voa-ko-korea",
@@ -669,24 +687,6 @@
       "dateGuessed": false
     },
     {
-      "id": "e6d7c0350c158b62",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "이스라엘 의회, 야권 지도자 연립정부 구성안 신임 투표 실시 예정",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/israel-politics/8232185.html",
-      "publishedAt": "2026-12-07T19:37:10.000Z",
-      "firstSeenAt": "2026-12-07T20:20:00.198Z",
-      "dateGuessed": false
-    },
-    {
       "id": "49e63ebc430a1395",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -911,7 +911,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-09T13:20:00.247Z",
+      "lastOkAt": "2026-12-09T14:20:00.248Z",
       "ok": true
     },
     {
@@ -1001,7 +1001,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T12:20:00.244Z",
+      "lastOkAt": "2026-12-09T14:20:00.248Z",
       "ok": true
     },
     {
@@ -1011,7 +1011,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T12:20:00.244Z",
+      "lastOkAt": "2026-12-09T14:20:00.248Z",
       "ok": true
     },
     {
@@ -1021,7 +1021,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T12:20:00.244Z",
+      "lastOkAt": "2026-12-09T14:20:00.248Z",
       "ok": true
     },
     {
@@ -1031,7 +1031,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T12:20:00.244Z",
+      "lastOkAt": "2026-12-09T14:20:00.248Z",
       "ok": true
     }
   ],
