@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T09:50:00.184Z",
-  "heartbeatAt": "2026-12-09T09:50:00.184Z",
+  "generatedAt": "2026-12-09T10:00:00.181Z",
+  "heartbeatAt": "2026-12-09T10:00:00.181Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "e3bddc0550d7585266371adee9e9e80e670e4db8",
+  "contentHash": "0e9ff28680b531fdfc28f2e5dc87358b148b6583",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.f6a82be26042cf07548c404c5f561f1ca0c4a812.003.1",
@@ -883,24 +883,6 @@
       "publishedAt": "2026-12-03T00:46:30.000Z",
       "firstSeenAt": "2026-12-03T02:20:00.151Z",
       "dateGuessed": false
-    },
-    {
-      "id": "9968d0301e34e22f",
-      "sourceId": "kff-health-news",
-      "source": "KFF Health News",
-      "sourceKo": "KFF Health News",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Many IVF Clinics Set Age Limits. Doctors and Policymakers Are Pushing Back.",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://kffhealthnews.org/health-industry/ivf-clinics-age-limits-doctors-policymakers-push-back/",
-      "publishedAt": "2026-12-02T10:00:00.000Z",
-      "firstSeenAt": "2026-12-02T12:20:00.167Z",
-      "dateGuessed": false
     }
   ],
   "sources": [
@@ -911,7 +893,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-09T09:50:00.184Z",
+      "lastOkAt": "2026-12-09T10:00:00.181Z",
       "ok": true
     },
     {
