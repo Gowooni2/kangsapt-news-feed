@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-09T14:20:00.248Z",
-  "heartbeatAt": "2026-12-09T14:20:00.248Z",
+  "heartbeatAt": "2026-12-09T15:20:00.260Z",
   "mode": "normal",
   "alertsStale": false,
   "contentHash": "8ec5ff54d63710cc153c2b717a85e6f7a41eb15d",
@@ -911,7 +911,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-09T14:20:00.248Z",
+      "lastOkAt": "2026-12-09T15:20:00.260Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T12:20:00.244Z",
+      "lastOkAt": "2026-12-09T15:20:00.260Z",
       "ok": true
     },
     {
@@ -941,7 +941,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-09T12:20:00.244Z",
+      "lastOkAt": "2026-12-09T15:20:00.260Z",
       "ok": true
     },
     {
@@ -952,7 +952,7 @@
       "translate": true,
       "reuse": "summary",
       "lastOkAt": "2026-12-09T12:20:00.244Z",
-      "ok": true
+      "ok": false
     },
     {
       "id": "cms-newsroom",
@@ -961,7 +961,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-09T12:20:00.244Z",
+      "lastOkAt": "2026-12-09T15:20:00.260Z",
       "ok": true
     },
     {
@@ -981,7 +981,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T12:20:00.244Z",
+      "lastOkAt": "2026-12-09T15:20:00.260Z",
       "ok": true
     },
     {
@@ -991,7 +991,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T12:20:00.244Z",
+      "lastOkAt": "2026-12-09T15:20:00.260Z",
       "ok": true
     },
     {
