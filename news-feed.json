@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T06:00:00.167Z",
-  "heartbeatAt": "2026-12-09T09:10:00.185Z",
+  "generatedAt": "2026-12-09T09:20:00.208Z",
+  "heartbeatAt": "2026-12-09T09:20:00.208Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "822fc8ff29c86ad28a17637363bb708db4b0f007",
+  "contentHash": "4df66d21ef626e56d44af91feac493dd083dcbab",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.072b49704a23b49611139a4fcac64bad4c5c460b.001.1",
+      "event": "Beach Hazards Statement",
+      "eventKo": "해변 위험 안내",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-09T09:15:00.000Z",
+      "effective": "2026-12-09T09:15:00.000Z",
+      "expires": "2026-12-09T19:00:00.000Z",
+      "onsetLocal": "12월 9일 오전 1:15",
+      "expiresLocal": "12월 9일 오전 11:00",
+      "headline": "Beach Hazards Statement issued December 9 at 1:15AM PST until December 9 at 11:00AM PST by NWS San Diego CA",
+      "headlineKo": "국립기상청(NWS) 산디에고 지부는 12월 9일 오전 1:15 PST에 12월 9일 오전 11:00 PST까지 해변 위험 안내를 발령했습니다.",
+      "description": "* WHAT...Minor tidal overflow expected during high tide this morning.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through this morning.\n* IMPACTS...Low-lying parking lots and boardwalks may flood during morning high tides.\n* ADDITIONAL DETAILS...High tides peak around 7.0-7.1 ft MLLW between 800 AM and 830 AM today. Impacts may occur within a few hours before or after this period of highest tides.",
+      "descriptionKo": "* 내용... 오늘 아침 만조 시 소규모 조수 범람 예상.\n* 지역... 산디에고 군 해안 지역과 오렌지 군 해안 지역.\n* 기간... 오늘 아침까지.\n* 영향... 저지대 주차장과 보드워크가 아침 만조 시 침수될 수 있습니다.\n* 추가 정보... 만조는 오늘 오전 8:00에서 8:30 사이에 평균 최저 조위(MLLW) 기준 7.0-7.1피트로 정점에 달합니다. 가장 높은 조수 기간 전후 몇 시간 내에 영향이 발생할 수 있습니다.",
+      "instruction": "A beach hazards statement for minor tidal overflow means that high astronomical tides possibly in combination with above normal surf will likely produce minor flooding of low-lying areas along the beach such as beach parking lots. Coastal officials should take the necessary precautionary measures to safeguard their beaches.",
+      "instructionKo": "소규모 조수 범람에 대한 해변 위험 안내는 천문 조수가 정상 이상의 파도와 결합하여 해변 주차장 같은 해변의 저지대 지역에 소규모 침수를 일으킬 가능성이 있음을 의미합니다. 해안 관리 당국은 해변을 보호하기 위해 필요한 예방 조치를 취해야 합니다.",
+      "koStatus": "machine",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.072b49704a23b49611139a4fcac64bad4c5c460b.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.072b49704a23b49611139a4fcac64bad4c5c460b.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.1763ff541a95cbf47830b9a3008931c2146c90d8.001.1",
       "event": "Wind Advisory",
@@ -101,30 +125,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.b824a450b939e5da9c795a42cd8be37055f0fc01.003.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b824a450b939e5da9c795a42cd8be37055f0fc01.003.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.36ed9c19cd1ee963958dded847ef4aa46d63af18.001.1",
-      "event": "Beach Hazards Statement",
-      "eventKo": "해변 위험 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-08T22:04:00.000Z",
-      "effective": "2026-12-08T22:04:00.000Z",
-      "expires": "2026-12-09T12:45:00.000Z",
-      "onsetLocal": "12월 8일 오후 2:04",
-      "expiresLocal": "12월 9일 오전 4:45",
-      "headline": "Beach Hazards Statement issued December 8 at 2:04PM PST until December 9 at 11:00AM PST by NWS San Diego CA",
-      "headlineKo": "국립기상청(NWS) 산디에고 CA 지부는 12월 8일 오후 2:04 PST에 12월 9일 오전 11:00 PST까지 해변 위험 안내를 발령했습니다.",
-      "description": "* WHAT...Minor tidal overflow expected during morning high tides through Wednesday.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Through Wednesday morning.\n* IMPACTS...Low-lying parking lots and boardwalks may flood during morning high tides.\n* ADDITIONAL DETAILS...High tides peak around 7.0-7.1 ft MLLW during the morning between 800 AM and 830 AM Wednesday. Impacts may occur within a few hours before or after this period of highest tides.",
-      "descriptionKo": "* 내용... 수요일까지 아침 만조 시 소규모 조수 범람 예상.\n* 지역... 산디에고 카운티 해안 지역 및 오렌지 카운티 해안 지역.\n* 기간... 수요일 아침까지.\n* 영향... 아침 만조 시 저지대 주차장과 보드워크가 침수될 수 있습니다.\n* 추가 정보... 만조는 수요일 오전 8:00 AM에서 8:30 AM 사이에 최고 7.0-7.1 ft MLLW로 정점에 도달합니다. 가장 높은 조수 기간 전후 몇 시간 내에 영향이 발생할 수 있습니다.",
-      "instruction": "A beach hazards statement for minor tidal overflow means that high astronomical tides possibly in combination with above normal surf will likely produce minor flooding of low-lying areas along the beach such as beach parking lots. Coastal officials should take the necessary precautionary measures to safeguard their beaches.",
-      "instructionKo": "소규모 조수 범람에 대한 해변 위험 안내는 천문 조수가 정상 이상의 파도와 결합하여 해변 주차장 같은 해변의 저지대 지역에 소규모 침수를 일으킬 가능성이 있음을 의미합니다. 해안 관리 당국은 해변을 보호하기 위해 필요한 예방 조치를 취해야 합니다.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.36ed9c19cd1ee963958dded847ef4aa46d63af18.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.36ed9c19cd1ee963958dded847ef4aa46d63af18.001.1"
     }
   ],
   "items": [
@@ -911,7 +911,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-09T09:10:00.185Z",
+      "lastOkAt": "2026-12-09T09:20:00.208Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T06:20:00.169Z",
+      "lastOkAt": "2026-12-09T09:20:00.208Z",
       "ok": true
     },
     {
@@ -941,7 +941,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-09T06:20:00.169Z",
+      "lastOkAt": "2026-12-09T09:20:00.208Z",
       "ok": true
     },
     {
@@ -951,7 +951,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-09T06:20:00.169Z",
+      "lastOkAt": "2026-12-09T09:20:00.208Z",
       "ok": true
     },
     {
@@ -961,7 +961,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-09T06:20:00.169Z",
+      "lastOkAt": "2026-12-09T09:20:00.208Z",
       "ok": true
     },
     {
@@ -981,7 +981,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T06:20:00.169Z",
+      "lastOkAt": "2026-12-09T09:20:00.208Z",
       "ok": true
     },
     {
@@ -991,7 +991,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T06:20:00.169Z",
+      "lastOkAt": "2026-12-09T09:20:00.208Z",
       "ok": true
     },
     {
