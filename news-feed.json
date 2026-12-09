@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T10:00:00.181Z",
-  "heartbeatAt": "2026-12-09T10:00:00.181Z",
+  "generatedAt": "2026-12-09T10:50:00.268Z",
+  "heartbeatAt": "2026-12-09T10:50:00.268Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "0e9ff28680b531fdfc28f2e5dc87358b148b6583",
+  "contentHash": "96d25f8305ccb474a49915c0b8619cbedcd7bf35",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.e48dc10ae899bb756ebb520ed503e1fb06cc31dc.001.1",
+      "event": "Wind Advisory",
+      "eventKo": "강풍 주의보",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Bernardino and Riverside County Valleys-The Inland Empire; San Bernardino County Mountains; Santa Ana Mountains and Foothills; San Gorgonio Pass Near Banning; Orange County Inland",
+      "areaDescKo": null,
+      "sent": "2026-12-09T10:46:00.000Z",
+      "effective": "2026-12-09T10:46:00.000Z",
+      "expires": "2026-12-10T00:00:00.000Z",
+      "onsetLocal": "12월 9일 오전 2:46",
+      "expiresLocal": "12월 9일 오후 4:00",
+      "headline": "Wind Advisory issued December 9 at 2:46AM PST until December 9 at 4:00PM PST by NWS San Diego CA",
+      "headlineKo": "국립기상청(NWS) 산디에고 지부, 12월 9일 오전 2:46 PST에 12월 9일 오후 4:00 PST까지 강풍 주의보 발효",
+      "description": "* WHAT...Northeast winds 15 to 25 mph with gusts to 50 mph.\n* WHERE...Orange County Inland Areas, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire, San Gorgonio Pass near Banning, and Santa Ana Mountains and Foothills.\n* WHEN...Until 4 PM PST this afternoon.\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
+      "descriptionKo": "* 내용... 북동풍 시속 15~25마일, 순간 풍속 시속 50마일.\n* 지역... 오렌지 카운티 내륙 지역, 산베르나르디노 카운티 산악 지역, 산베르나르디노 및 리버사이드 카운티 계곡 지역(인랜드 엠파이어), 밴딩 근처 산고르곤고 고개, 산타아나 산맥 및 구릉지.\n* 기간... 오늘 오후 4시 PST까지.\n* 영향... 강풍으로 고정되지 않은 물체가 날아다닐 수 있습니다. 나뭇가지가 쓰러지고 일부 정전 사태가 발생할 수 있습니다.",
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
+      "instructionKo": "이렇게 강한 바람은 운전, 특히 고차량(고중량 차량) 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
+      "koStatus": "machine",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.e48dc10ae899bb756ebb520ed503e1fb06cc31dc.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.e48dc10ae899bb756ebb520ed503e1fb06cc31dc.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.f6a82be26042cf07548c404c5f561f1ca0c4a812.003.1",
       "event": "Beach Hazards Statement",
@@ -53,30 +77,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.072b49704a23b49611139a4fcac64bad4c5c460b.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.072b49704a23b49611139a4fcac64bad4c5c460b.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1763ff541a95cbf47830b9a3008931c2146c90d8.001.1",
-      "event": "Wind Advisory",
-      "eventKo": "강풍 주의보",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Bernardino and Riverside County Valleys-The Inland Empire; San Bernardino County Mountains; Santa Ana Mountains and Foothills; San Gorgonio Pass Near Banning; Orange County Inland",
-      "areaDescKo": null,
-      "sent": "2026-12-09T05:49:00.000Z",
-      "effective": "2026-12-09T05:49:00.000Z",
-      "expires": "2026-12-09T14:15:00.000Z",
-      "onsetLocal": "12월 8일 오후 9:49",
-      "expiresLocal": "12월 9일 오전 6:15",
-      "headline": "Wind Advisory issued December 8 at 9:49PM PST until December 9 at 4:00PM PST by NWS San Diego CA",
-      "headlineKo": "캘리포니아 샌디에고 국립기상청(NWS)이 12월 8일 오후 9:49 PST에 12월 9일 오후 4:00 PST까지 강풍 주의보를 발령했습니다.",
-      "description": "* WHAT...Northeast winds 25 to 35 mph with gusts 45 to 55 mph.\n* WHERE...Orange County Inland Areas, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire, San Gorgonio Pass near Banning, and Santa Ana Mountains and Foothills.\n* WHEN...Until 4 PM PST Wednesday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Hazardous driving conditions for high profile vehicles.",
-      "descriptionKo": "* 내용... 북동풍 시속 25~35마일, 돌풍 시속 45~55마일.\n* 지역... 오렌지 카운티 내륙 지역, 샌버나디노 카운티 산악 지역, 샌버나디노 및 리버사이드 카운티 계곡 지역(인랜드 엠파이어), 밴닝 근처 산고르곤고니오 고개, 산타애나 산맥 및 구릉지.\n* 기간... 수요일 오후 4시 PST까지.\n* 영향... 돌풍으로 고정되지 않은 물체가 날아다닐 수 있습니다. 고차량 운전에 위험한 운전 조건이 예상됩니다.",
-      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
-      "instructionKo": "이렇게 강한 바람은 운전, 특히 고차량(고중량 차량) 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
-      "koStatus": "machine",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.1763ff541a95cbf47830b9a3008931c2146c90d8.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.1763ff541a95cbf47830b9a3008931c2146c90d8.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.fdc25b368d8c3a78ef2cdd87c6891b3445885f2a.002.1",
@@ -893,7 +893,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-09T10:00:00.181Z",
+      "lastOkAt": "2026-12-09T10:50:00.268Z",
       "ok": true
     },
     {
@@ -983,7 +983,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T08:20:00.165Z",
+      "lastOkAt": "2026-12-09T10:20:00.250Z",
       "ok": true
     },
     {
@@ -993,7 +993,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T08:20:00.165Z",
+      "lastOkAt": "2026-12-09T10:20:00.250Z",
       "ok": true
     },
     {
@@ -1003,7 +1003,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T08:20:00.165Z",
+      "lastOkAt": "2026-12-09T10:20:00.250Z",
       "ok": true
     },
     {
@@ -1013,7 +1013,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T08:20:00.165Z",
+      "lastOkAt": "2026-12-09T10:20:00.250Z",
       "ok": true
     }
   ],
