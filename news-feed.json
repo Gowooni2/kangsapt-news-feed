@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T19:00:00.252Z",
-  "heartbeatAt": "2026-12-09T20:10:00.218Z",
+  "generatedAt": "2026-12-09T20:20:00.218Z",
+  "heartbeatAt": "2026-12-09T20:20:00.218Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "f28abe8b48a83b012281354c964c55444c36cf70",
+  "contentHash": "de99093d58d863b7037f8d0718d2b4c8cffbbae6",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.091f70ab4a1c3fc43cb250d10ccc242fc1fd15c1.002.1",
@@ -105,6 +105,96 @@
   ],
   "items": [
     {
+      "id": "6c298cce435bf96a",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "러시아, 우크라이나 자포리자·도네츠크 지역 진격 주장…미사일·드론 공격",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-russia-ukraine-1209/8233021.html",
+      "publishedAt": "2026-12-09T19:48:33.000Z",
+      "firstSeenAt": "2026-12-09T20:20:00.218Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "b3d1366e6f3bfb36",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "‘세계인권선언…78 년의 발자취와 오늘의 의미",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/the-history-of-the-universal-declaration-of-human-rights/8233009.html",
+      "publishedAt": "2026-12-09T19:33:21.000Z",
+      "firstSeenAt": "2026-12-09T20:20:00.218Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "8477f42a58d54612",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "오픈도어스 대표 “북한, 국가 차원에서 기독교 박해 자행…극심한 탄압 속에도 신앙 이어져”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/web-open-doors/8232999.html",
+      "publishedAt": "2026-12-09T19:07:08.000Z",
+      "firstSeenAt": "2026-12-09T20:20:00.218Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "dc309c84ca2126f9",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "루비오 “러·우 전쟁, 곧 끝날 단계 아냐…최악의 시나리오 대비해야”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8232996.html",
+      "publishedAt": "2026-12-09T19:02:24.000Z",
+      "firstSeenAt": "2026-12-09T20:20:00.218Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "89218f7b05769da5",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "이란, 압박 속 에너지 절약 위해 관공서 하루 폐쇄",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-iran-120926/8232993.html",
+      "publishedAt": "2026-12-09T18:54:44.000Z",
+      "firstSeenAt": "2026-12-09T20:20:00.218Z",
+      "dateGuessed": false
+    },
+    {
       "id": "5d21af85a36de1e6",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -195,24 +285,6 @@
       "dateGuessed": false
     },
     {
-      "id": "40ec988218f603a5",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "영국, 이란 사이버 공격·간첩 혐의에 이란 대사 초치",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/iran-uk/8232938.html",
-      "publishedAt": "2026-12-09T17:11:16.000Z",
-      "firstSeenAt": "2026-12-09T18:20:00.260Z",
-      "dateGuessed": false
-    },
-    {
       "id": "68a8e0fd0d150b56",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -227,24 +299,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/dprk-missile-reactions-120926/8232934.html",
       "publishedAt": "2026-12-09T17:01:09.000Z",
-      "firstSeenAt": "2026-12-09T18:20:00.260Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "6275ad294f919ea9",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[CIA 비밀해제 문건 ③] OSS 한국인 훈련부터 한국 정치 상황까지…CIA가 주목한 한반도",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/cia-u-s-intelligence-assessments-of-korea-/8232932.html",
-      "publishedAt": "2026-12-09T16:59:42.000Z",
       "firstSeenAt": "2026-12-09T18:20:00.260Z",
       "dateGuessed": false
     },
@@ -285,24 +339,6 @@
       "dateGuessed": false
     },
     {
-      "id": "3ad61e9103402a20",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "허커비 주이스라엘 미국 대사 “서안지구 테러 행위 저지른 유대인 극단주의자들에 책임 물어야”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-israel-120926/8232867.html",
-      "publishedAt": "2026-12-09T13:38:53.000Z",
-      "firstSeenAt": "2026-12-09T14:20:00.248Z",
-      "dateGuessed": false
-    },
-    {
       "id": "9817d393ff0742f6",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -318,24 +354,6 @@
       "url": "https://kffhealthnews.org/aging/telehealth-telemedicine-older-patients-virtual-care-congress-authorization-new-old-age/",
       "publishedAt": "2026-12-09T10:00:00.000Z",
       "firstSeenAt": "2026-12-09T12:20:00.244Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "2dee5ee9d5d5dce2",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미국, 엔비디아 초지능(SI) 기술 중국 불법 반출 공모 혐의로 3명 기소",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-china-nvidia/8232628.html",
-      "publishedAt": "2026-12-08T21:30:00.000Z",
-      "firstSeenAt": "2026-12-08T22:20:00.178Z",
       "dateGuessed": false
     },
     {
@@ -427,24 +445,6 @@
       "publishedAt": "2026-12-08T21:20:00.216Z",
       "firstSeenAt": "2026-12-08T21:20:00.216Z",
       "dateGuessed": true
-    },
-    {
-      "id": "998bc2890f60308f",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "카타르, 자국 가스 운반선에 대한 호르무즈 해협 공격은 '적대 행위' 규탄",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/hormuz-attacks/8232616.html",
-      "publishedAt": "2026-12-08T20:31:47.000Z",
-      "firstSeenAt": "2026-12-08T22:20:00.178Z",
-      "dateGuessed": false
     },
     {
       "id": "a44f7f24ad876b2c",
@@ -905,7 +905,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-09T20:10:00.218Z",
+      "lastOkAt": "2026-12-09T20:20:00.218Z",
       "ok": true
     },
     {
@@ -995,7 +995,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T18:20:00.260Z",
+      "lastOkAt": "2026-12-09T20:20:00.218Z",
       "ok": true
     },
     {
@@ -1005,7 +1005,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T18:20:00.260Z",
+      "lastOkAt": "2026-12-09T20:20:00.218Z",
       "ok": true
     },
     {
@@ -1015,7 +1015,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T18:20:00.260Z",
+      "lastOkAt": "2026-12-09T20:20:00.218Z",
       "ok": true
     },
     {
@@ -1025,7 +1025,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T18:20:00.260Z",
+      "lastOkAt": "2026-12-09T20:20:00.218Z",
       "ok": true
     }
   ],
