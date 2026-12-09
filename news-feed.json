@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T00:40:00.253Z",
-  "heartbeatAt": "2026-12-09T00:40:00.253Z",
+  "generatedAt": "2026-12-09T00:50:00.251Z",
+  "heartbeatAt": "2026-12-09T00:50:00.251Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "bafcda987f745269b968c2cb66d28aefb901149e",
+  "contentHash": "9015c397cc7c4453b74d29168d8229b83a493be4",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.36ed9c19cd1ee963958dded847ef4aa46d63af18.001.1",
@@ -545,10 +545,10 @@
       "lang": "en",
       "reuse": "headline",
       "title": "Rewriting the Narrative: LA County Launches Comic Book Inspired by Real Youth Stories",
-      "titleKo": null,
+      "titleKo": "서사 재구성: LA 카운티, 실제 청소년 이야기에서 영감을 받은 만화책 출시",
       "summary": null,
       "summaryKo": null,
-      "koStatus": "pending",
+      "koStatus": "machine",
       "url": "https://lacounty.gov/2026/12/07/rewriting-the-narrative-la-county-launches-comic-book-inspired-by-real-youth-stories/?utm_source=rss&utm_medium=rss&utm_campaign=rewriting-the-narrative-la-county-launches-comic-book-inspired-by-real-youth-stories",
       "publishedAt": "2026-12-08T04:24:47.000Z",
       "firstSeenAt": "2026-12-09T00:40:00.253Z",
@@ -887,7 +887,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-09T00:40:00.253Z",
+      "lastOkAt": "2026-12-09T00:50:00.251Z",
       "ok": true
     },
     {
