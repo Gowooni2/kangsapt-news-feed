@@ -1,12 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T09:20:00.149Z",
-  "heartbeatAt": "2026-12-10T11:40:00.159Z",
+  "generatedAt": "2026-12-10T12:20:00.158Z",
+  "heartbeatAt": "2026-12-10T12:20:00.158Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "433bc1771ed4e7837e2f3ad8cd6be859c8e6a9e9",
+  "contentHash": "8969990a28c7d0ad50a6816bc2d33cd362c492e5",
   "alerts": [],
   "items": [
+    {
+      "id": "97d6444dad48f166",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "북한 이틀 연속 탄도미사일 발사…미한일 “안보리 결의 위반·도발 중단 촉구”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-rok-japan-north-korea-second-missile-launch-20261210/8233267.html",
+      "publishedAt": "2026-12-10T11:59:19.000Z",
+      "firstSeenAt": "2026-12-10T12:20:00.158Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "68144892c9b77f2f",
+      "sourceId": "kff-health-news",
+      "source": "KFF Health News",
+      "sourceKo": "KFF Health News",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "In Election Focused on Affordability, Voters in This California City Doubled a Soda Tax",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://kffhealthnews.org/elections/berkeley-california-doubles-soda-tax-groceries-affordability-public-health/",
+      "publishedAt": "2026-12-10T10:00:00.000Z",
+      "firstSeenAt": "2026-12-10T12:20:00.158Z",
+      "dateGuessed": false
+    },
     {
       "id": "0058a881efaacaf6",
       "sourceId": "cms-newsroom",
@@ -346,24 +382,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/across-nkor-120926/8232952.html",
       "publishedAt": "2026-12-09T17:41:49.000Z",
-      "firstSeenAt": "2026-12-09T18:20:00.260Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "68a8e0fd0d150b56",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "UN, 북한 미사일 발사에 “한반도 긴장 완화 촉구”…EU “유엔 안보리 결의 위반”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/dprk-missile-reactions-120926/8232934.html",
-      "publishedAt": "2026-12-09T17:01:09.000Z",
       "firstSeenAt": "2026-12-09T18:20:00.260Z",
       "dateGuessed": false
     },
@@ -728,24 +746,6 @@
       "dateGuessed": false
     },
     {
-      "id": "588b43a33d1d7a3a",
-      "sourceId": "kff-health-news",
-      "source": "KFF Health News",
-      "sourceKo": "KFF Health News",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "How Shaq’s Company Piggybacked Onto a $16M Medicaid Contract",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/",
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "firstSeenAt": "2026-12-04T12:20:00.133Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1a97ee7ce1044088",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -808,7 +808,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-10T11:40:00.159Z",
+      "lastOkAt": "2026-12-10T12:20:00.158Z",
       "ok": true
     },
     {
@@ -828,7 +828,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T09:20:00.149Z",
+      "lastOkAt": "2026-12-10T12:20:00.158Z",
       "ok": true
     },
     {
@@ -838,7 +838,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-10T09:20:00.149Z",
+      "lastOkAt": "2026-12-10T12:20:00.158Z",
       "ok": true
     },
     {
@@ -848,7 +848,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-10T09:20:00.149Z",
+      "lastOkAt": "2026-12-10T12:20:00.158Z",
       "ok": true
     },
     {
@@ -858,7 +858,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-10T09:20:00.149Z",
+      "lastOkAt": "2026-12-10T12:20:00.158Z",
       "ok": true
     },
     {
@@ -868,7 +868,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T06:20:00.152Z",
+      "lastOkAt": "2026-12-10T12:20:00.158Z",
       "ok": true
     },
     {
@@ -878,7 +878,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T09:20:00.149Z",
+      "lastOkAt": "2026-12-10T12:20:00.158Z",
       "ok": true
     },
     {
@@ -888,7 +888,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T09:20:00.149Z",
+      "lastOkAt": "2026-12-10T12:20:00.158Z",
       "ok": true
     },
     {
@@ -898,7 +898,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T10:20:00.144Z",
+      "lastOkAt": "2026-12-10T12:20:00.158Z",
       "ok": true
     },
     {
@@ -908,7 +908,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T10:20:00.144Z",
+      "lastOkAt": "2026-12-10T12:20:00.158Z",
       "ok": true
     },
     {
@@ -918,7 +918,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T10:20:00.144Z",
+      "lastOkAt": "2026-12-10T12:20:00.158Z",
       "ok": true
     },
     {
@@ -928,7 +928,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T10:20:00.144Z",
+      "lastOkAt": "2026-12-10T12:20:00.158Z",
       "ok": true
     }
   ],
