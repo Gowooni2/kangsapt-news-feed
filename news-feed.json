@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T00:50:00.134Z",
-  "heartbeatAt": "2026-12-10T03:00:00.150Z",
+  "generatedAt": "2026-12-10T03:40:00.171Z",
+  "heartbeatAt": "2026-12-10T03:40:00.171Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "6794fe02a6c291e01318624fc6db95e0b091c5b0",
+  "contentHash": "a7f6a4255d6255aebfda817c46db9afd6e2a4347",
   "alerts": [],
   "items": [
     {
@@ -98,6 +98,24 @@
       "dateGuessed": true
     },
     {
+      "id": "d1715aa7bec9943e",
+      "sourceId": "lacounty",
+      "source": "LA County",
+      "sourceKo": "LA 카운티",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Convicted Child Killer Charged With 1977 Murder of 14-Year-Old Boy",
+      "titleKo": "유죄 판결을 받은 아동 살해범이 1977년 14세 소년 살해 혐의로 기소됨",
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "machine",
+      "url": "https://lacounty.gov/2026/12/09/convicted-child-killer-charged-with-1977-murder-of-14-year-old-boy/?utm_source=rss&utm_medium=rss&utm_campaign=convicted-child-killer-charged-with-1977-murder-of-14-year-old-boy",
+      "publishedAt": "2026-12-09T23:28:04.000Z",
+      "firstSeenAt": "2026-12-10T03:40:00.171Z",
+      "dateGuessed": false
+    },
+    {
       "id": "c66e7ee697c8b7ab",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
@@ -185,6 +203,24 @@
       "url": "https://www.voakorea.com/a/the-history-of-the-universal-declaration-of-human-rights/8233009.html",
       "publishedAt": "2026-12-09T19:33:21.000Z",
       "firstSeenAt": "2026-12-09T20:20:00.218Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "785edfd24682a834",
+      "sourceId": "lacounty",
+      "source": "LA County",
+      "sourceKo": "LA 카운티",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Los Angeles Firefighter Charged with Kidnapping, Sexual Assault of Unhoused Woman in Boyle Heights",
+      "titleKo": "로스앤젤레스 소방관이 보일 하이트에서 노숙 여성 납치 및 성폭행 혐의로 기소됨",
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "machine",
+      "url": "https://lacounty.gov/2026/12/09/los-angeles-firefighter-charged-with-kidnapping-sexual-assault-of-unhoused-woman-in-boyle-heights/?utm_source=rss&utm_medium=rss&utm_campaign=los-angeles-firefighter-charged-with-kidnapping-sexual-assault-of-unhoused-woman-in-boyle-heights",
+      "publishedAt": "2026-12-09T19:22:59.000Z",
+      "firstSeenAt": "2026-12-10T03:40:00.171Z",
       "dateGuessed": false
     },
     {
@@ -329,6 +365,24 @@
       "url": "https://www.voakorea.com/a/dprk-missile-reactions-120926/8232934.html",
       "publishedAt": "2026-12-09T17:01:09.000Z",
       "firstSeenAt": "2026-12-09T18:20:00.260Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "015d5033c905cd9c",
+      "sourceId": "lacounty",
+      "source": "LA County",
+      "sourceKo": "LA 카운티",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Culver City Man Charged With Making Antisemitic Threats",
+      "titleKo": "컬버 시티 남성이 반유대성 위협을 가한 혐의로 기소됨",
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "machine",
+      "url": "https://lacounty.gov/2026/12/09/culver-city-man-charged-with-making-antisemitic-threats/?utm_source=rss&utm_medium=rss&utm_campaign=culver-city-man-charged-with-making-antisemitic-threats",
+      "publishedAt": "2026-12-09T17:00:40.000Z",
+      "firstSeenAt": "2026-12-10T03:40:00.171Z",
       "dateGuessed": false
     },
     {
@@ -584,24 +638,6 @@
       "dateGuessed": false
     },
     {
-      "id": "ca8583cde2480603",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Public Health Releases Community Survey Findings After Chiquita Canyon Landfill Incident",
-      "titleKo": "공중보건당국, 치키타 캐니언 매립지 사건 이후 지역사회 설문조사 결과 발표",
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "machine",
-      "url": "https://lacounty.gov/2026/12/07/public-health-releases-community-survey-findings-after-chiquita-canyon-landfill-incident/?utm_source=rss&utm_medium=rss&utm_campaign=public-health-releases-community-survey-findings-after-chiquita-canyon-landfill-incident",
-      "publishedAt": "2026-12-07T19:45:32.000Z",
-      "firstSeenAt": "2026-12-09T00:40:00.253Z",
-      "dateGuessed": false
-    },
-    {
       "id": "49e63ebc430a1395",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -671,42 +707,6 @@
       "url": "https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/",
       "publishedAt": "2026-12-05T10:00:00.000Z",
       "firstSeenAt": "2026-12-05T12:20:00.156Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "1ce9444c3376f3b1",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Former Sheriff’s Deputy Sentenced for Smuggling Drugs into Jail",
-      "titleKo": "전 경찰관 보좌관, 교도소 내 마약 밀반입 혐의로 유죄 판결",
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "machine",
-      "url": "https://lacounty.gov/2026/12/04/former-sheriffs-deputy-sentenced-for-smuggling-drugs-into-jail/?utm_source=rss&utm_medium=rss&utm_campaign=former-sheriffs-deputy-sentenced-for-smuggling-drugs-into-jail",
-      "publishedAt": "2026-12-04T23:56:02.000Z",
-      "firstSeenAt": "2026-12-09T00:40:00.253Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "e8c4a858d08c2b95",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "CVS Pharmacy Ordered to Pay $6.2 Million for Price Overcharges and Misleading Price Practices",
-      "titleKo": "CVS 약국이 가격 과징금 및 오해의 소지가 있는 가격 관행으로 620만 달러를 지급하도록 명령받음",
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "machine",
-      "url": "https://lacounty.gov/2026/12/04/cvs-pharmacy-ordered-to-pay-6-2-million-for-price-overcharges-and-misleading-price-practices/?utm_source=rss&utm_medium=rss&utm_campaign=cvs-pharmacy-ordered-to-pay-6-2-million-for-price-overcharges-and-misleading-price-practices",
-      "publishedAt": "2026-12-04T23:54:13.000Z",
-      "firstSeenAt": "2026-12-07T21:40:00.164Z",
       "dateGuessed": false
     },
     {
@@ -808,7 +808,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-10T03:00:00.150Z",
+      "lastOkAt": "2026-12-10T03:40:00.171Z",
       "ok": true
     },
     {
@@ -818,7 +818,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T00:40:00.148Z",
+      "lastOkAt": "2026-12-10T03:40:00.171Z",
       "ok": true
     },
     {
@@ -828,7 +828,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T00:20:00.161Z",
+      "lastOkAt": "2026-12-10T03:20:00.155Z",
       "ok": true
     },
     {
@@ -838,7 +838,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-10T00:20:00.161Z",
+      "lastOkAt": "2026-12-10T03:20:00.155Z",
       "ok": true
     },
     {
@@ -848,7 +848,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-10T00:20:00.161Z",
+      "lastOkAt": "2026-12-10T03:20:00.155Z",
       "ok": true
     },
     {
@@ -858,7 +858,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-10T00:20:00.161Z",
+      "lastOkAt": "2026-12-10T03:20:00.155Z",
       "ok": true
     },
     {
@@ -878,7 +878,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T00:20:00.161Z",
+      "lastOkAt": "2026-12-10T03:20:00.155Z",
       "ok": true
     },
     {
@@ -888,7 +888,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T00:20:00.161Z",
+      "lastOkAt": "2026-12-10T03:20:00.155Z",
       "ok": true
     },
     {
