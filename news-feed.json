@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T00:20:00.161Z",
-  "heartbeatAt": "2026-12-10T00:20:00.161Z",
+  "generatedAt": "2026-12-10T00:50:00.134Z",
+  "heartbeatAt": "2026-12-10T00:50:00.134Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "b2c7f5e1f80676d8cfb8c266e83ef89a85a6b3b7",
+  "contentHash": "6794fe02a6c291e01318624fc6db95e0b091c5b0",
   "alerts": [],
   "items": [
     {
@@ -798,24 +798,6 @@
       "publishedAt": "2026-12-03T16:11:03.000Z",
       "firstSeenAt": "2026-12-03T21:20:00.136Z",
       "dateGuessed": false
-    },
-    {
-      "id": "4873bdcf26565113",
-      "sourceId": "ca-governor",
-      "source": "Office of the Governor of California",
-      "sourceKo": "캘리포니아 주지사실",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Governor Newsom proclaims state of emergency to support recovery in Los Angeles and Ventura counties as more storms approach",
-      "titleKo": "뉴스움 주지사, 로스앤젤레스 및 벤추라 카운티의 복구 지원을 위해 비상사태 선폰, 추가 폭풍 접근 중",
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "machine",
-      "url": "https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/",
-      "publishedAt": "2026-12-03T00:46:30.000Z",
-      "firstSeenAt": "2026-12-03T02:20:00.151Z",
-      "dateGuessed": false
     }
   ],
   "sources": [
@@ -826,7 +808,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-10T00:20:00.161Z",
+      "lastOkAt": "2026-12-10T00:50:00.134Z",
       "ok": true
     },
     {
@@ -836,7 +818,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-09T21:40:00.220Z",
+      "lastOkAt": "2026-12-10T00:40:00.148Z",
       "ok": true
     },
     {
