@@ -1,12 +1,66 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T21:50:00.136Z",
-  "heartbeatAt": "2026-12-10T21:50:00.136Z",
+  "generatedAt": "2026-12-10T22:20:00.140Z",
+  "heartbeatAt": "2026-12-10T22:20:00.140Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "9baf14276f545adff7c32bf7fa81d6445ddd0ffd",
+  "contentHash": "1848ca706de51ad89f575d734435f743e3d45236",
   "alerts": [],
   "items": [
+    {
+      "id": "2c142fc837ce7a62",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "유엔 \"전 세계 인권 위협 커지고 있다\" 경고",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/human-rights-day-/8233548.html",
+      "publishedAt": "2026-12-10T21:01:29.000Z",
+      "firstSeenAt": "2026-12-10T22:20:00.140Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "09bcdcf072a1175b",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미국, 콜롬비아 대통령 겨냥한 테러 의심 공격 규탄",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/colombia-president-attack-us-response-/8233543.html",
+      "publishedAt": "2026-12-10T20:49:41.000Z",
+      "firstSeenAt": "2026-12-10T22:20:00.140Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "ea3fb696f3630bd1",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "정 박 전 부차관보 “북한, 미북 대화 나설 가능성 낮아 ”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/global-korea-forum/8233541.html",
+      "publishedAt": "2026-12-10T20:43:03.000Z",
+      "firstSeenAt": "2026-12-10T22:20:00.140Z",
+      "dateGuessed": false
+    },
     {
       "id": "d4d7607c923ba1bc",
       "sourceId": "voa-ko-world",
@@ -152,24 +206,6 @@
       "dateGuessed": false
     },
     {
-      "id": "8a8b130dc12a62f8",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[한국은 지금] 한국 국회, 헌정 사상 첫 대법원장 탄핵 의결. 민주당 “사법 신뢰 회복.” 국민의힘 “법치 무너진 날”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/korean-peninsula-12-10-26/8233349.html",
-      "publishedAt": "2026-12-10T15:52:48.000Z",
-      "firstSeenAt": "2026-12-10T16:20:00.169Z",
-      "dateGuessed": false
-    },
-    {
       "id": "b35ffc813f2cdc9f",
       "sourceId": "ca-governor",
       "source": "Office of the Governor of California",
@@ -206,24 +242,6 @@
       "dateGuessed": false
     },
     {
-      "id": "253bab82a62c4843",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[세계 인권의 날] 미 정부 “북한 인권 상황 참담…강제노동에 신앙·정보까지 통제”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-north-korea-human-rights-day/8233329.html",
-      "publishedAt": "2026-12-10T15:07:57.000Z",
-      "firstSeenAt": "2026-12-10T16:20:00.169Z",
-      "dateGuessed": false
-    },
-    {
       "id": "447ae533193cbc13",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -238,24 +256,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/israel-politics/8233294.html",
       "publishedAt": "2026-12-10T13:22:43.000Z",
-      "firstSeenAt": "2026-12-10T14:20:00.142Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "394086130416f1a9",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "2026년 전 세계 언론자유 악화…언론인 사망자는 줄어",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/world-press-freedom-/8233285.html",
-      "publishedAt": "2026-12-10T13:05:51.000Z",
       "firstSeenAt": "2026-12-10T14:20:00.142Z",
       "dateGuessed": false
     },
@@ -826,7 +826,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-10T21:50:00.136Z",
+      "lastOkAt": "2026-12-10T22:20:00.140Z",
       "ok": true
     },
     {
@@ -916,7 +916,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T20:20:00.136Z",
+      "lastOkAt": "2026-12-10T22:20:00.140Z",
       "ok": true
     },
     {
@@ -926,7 +926,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T20:20:00.136Z",
+      "lastOkAt": "2026-12-10T22:20:00.140Z",
       "ok": true
     },
     {
@@ -936,7 +936,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T20:20:00.136Z",
+      "lastOkAt": "2026-12-10T22:20:00.140Z",
       "ok": true
     },
     {
@@ -946,7 +946,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T20:20:00.136Z",
+      "lastOkAt": "2026-12-10T22:20:00.140Z",
       "ok": true
     }
   ],
