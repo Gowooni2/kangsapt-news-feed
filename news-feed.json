@@ -1,12 +1,66 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T16:20:00.169Z",
-  "heartbeatAt": "2026-12-10T17:30:00.158Z",
+  "generatedAt": "2026-12-10T18:20:00.135Z",
+  "heartbeatAt": "2026-12-10T18:20:00.135Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "74680cf54c5caa290fb3dd968a32b2945ec5182f",
+  "contentHash": "f986687c9134c2dacfbd1a8f445f34691faf0756",
   "alerts": [],
   "items": [
+    {
+      "id": "5f0a01ea9c4c3328",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[뉴스 동서남북] 북한, 올해 미사일 20차례 발사…‘섞어 쏘기’로 미사일 방어망 교란",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8233457.html",
+      "publishedAt": "2026-12-10T17:43:30.000Z",
+      "firstSeenAt": "2026-12-10T18:20:00.135Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "f72b2d2e64ad476c",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 상원, 연방정부 셧다운 위기 속 하원 예산안 심의 예정",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-government-funding-/8233446.html",
+      "publishedAt": "2026-12-10T17:23:56.000Z",
+      "firstSeenAt": "2026-12-10T18:20:00.135Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "f6e66f7a96ae7473",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "북중 협력 강화 속 북한 유조선 12척 중국 연안 등서 포착…제재 선박 5척",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/north-korean-tankers-china-eastern-coast/8233380.html",
+      "publishedAt": "2026-12-10T16:48:56.000Z",
+      "firstSeenAt": "2026-12-10T18:20:00.135Z",
+      "dateGuessed": false
+    },
     {
       "id": "021800da079f923a",
       "sourceId": "voa-ko-korea",
@@ -44,6 +98,24 @@
       "dateGuessed": false
     },
     {
+      "id": "b35ffc813f2cdc9f",
+      "sourceId": "ca-governor",
+      "source": "Office of the Governor of California",
+      "sourceKo": "캘리포니아 주지사실",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Governor Newsom helps Californians keep essential benefits, building on California’s healthcare legacy",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://www.gov.ca.gov/2026/12/10/governor-newsom-helps-californians-keep-essential-benefits-building-on-californias-healthcare-legacy/",
+      "publishedAt": "2026-12-10T15:49:01.000Z",
+      "firstSeenAt": "2026-12-10T18:20:00.135Z",
+      "dateGuessed": false
+    },
+    {
       "id": "e33b51d14a7076b1",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
@@ -58,24 +130,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/religious-freedom/8233344.html",
       "publishedAt": "2026-12-10T15:47:23.000Z",
-      "firstSeenAt": "2026-12-10T16:20:00.169Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "55f5b0d9479e1e7c",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[세계 인권의 날] 서울 유엔인권사무소장 “북한 주민들 인권 누릴 자격 있어”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/heenan-s-message/8233336.html",
-      "publishedAt": "2026-12-10T15:22:00.000Z",
       "firstSeenAt": "2026-12-10T16:20:00.169Z",
       "dateGuessed": false
     },
@@ -130,24 +184,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/rubio-presser/8233292.html",
       "publishedAt": "2026-12-10T13:18:43.000Z",
-      "firstSeenAt": "2026-12-10T14:20:00.142Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "1c9d2dbc4383af19",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 국제종교자유위원 “북한, 종교 활동도 반국가 범죄…특별우려국 재지정해야”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/uscirf-dprk-121026/8233287.html",
-      "publishedAt": "2026-12-10T13:10:24.000Z",
       "firstSeenAt": "2026-12-10T14:20:00.142Z",
       "dateGuessed": false
     },
@@ -221,24 +257,6 @@
       "url": "https://calmatters.org/commentary/2026/12/new-california-taxes-becerra-favors/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
       "publishedAt": "2026-12-10T13:00:00.000Z",
       "firstSeenAt": "2026-12-10T15:20:00.136Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "b440bd3a41b731a2",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[세계 인권의 날] 대물림되는 북한의 ‘출신 성분’…태어날 때부터 정해진 삶",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/dprk-social-classification-system-20261210/8233271.html",
-      "publishedAt": "2026-12-10T12:23:50.000Z",
-      "firstSeenAt": "2026-12-10T14:20:00.142Z",
       "dateGuessed": false
     },
     {
@@ -808,7 +826,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-10T17:30:00.158Z",
+      "lastOkAt": "2026-12-10T18:20:00.135Z",
       "ok": true
     },
     {
@@ -828,7 +846,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T15:20:00.136Z",
+      "lastOkAt": "2026-12-10T18:20:00.135Z",
       "ok": true
     },
     {
@@ -838,7 +856,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-10T15:20:00.136Z",
+      "lastOkAt": "2026-12-10T18:20:00.135Z",
       "ok": true
     },
     {
@@ -848,7 +866,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-10T15:20:00.136Z",
+      "lastOkAt": "2026-12-10T18:20:00.135Z",
       "ok": true
     },
     {
@@ -858,7 +876,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-10T15:20:00.136Z",
+      "lastOkAt": "2026-12-10T18:20:00.135Z",
       "ok": true
     },
     {
@@ -868,7 +886,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T12:20:00.158Z",
+      "lastOkAt": "2026-12-10T18:20:00.135Z",
       "ok": true
     },
     {
@@ -878,7 +896,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T15:20:00.136Z",
+      "lastOkAt": "2026-12-10T18:20:00.135Z",
       "ok": true
     },
     {
@@ -888,7 +906,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T15:20:00.136Z",
+      "lastOkAt": "2026-12-10T18:20:00.135Z",
       "ok": true
     },
     {
@@ -898,7 +916,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T16:20:00.169Z",
+      "lastOkAt": "2026-12-10T18:20:00.135Z",
       "ok": true
     },
     {
@@ -908,7 +926,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T16:20:00.169Z",
+      "lastOkAt": "2026-12-10T18:20:00.135Z",
       "ok": true
     },
     {
@@ -918,7 +936,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T16:20:00.169Z",
+      "lastOkAt": "2026-12-10T18:20:00.135Z",
       "ok": true
     },
     {
@@ -928,7 +946,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T16:20:00.169Z",
+      "lastOkAt": "2026-12-10T18:20:00.135Z",
       "ok": true
     }
   ],
