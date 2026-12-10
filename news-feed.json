@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T14:20:00.142Z",
-  "heartbeatAt": "2026-12-10T14:20:00.142Z",
+  "generatedAt": "2026-12-10T15:20:00.136Z",
+  "heartbeatAt": "2026-12-10T15:20:00.136Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "d28cf535683aee8fdaacb122fcfe89b580d275f5",
+  "contentHash": "f5c00f68f2e36c9c0f3152e35e2d9221fc552c08",
   "alerts": [],
   "items": [
     {
@@ -95,6 +95,60 @@
       "url": "https://www.voakorea.com/a/us-fed-rate-hike-cx/8233284.html",
       "publishedAt": "2026-12-10T13:00:07.000Z",
       "firstSeenAt": "2026-12-10T14:20:00.142Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "1f568592b98351ec",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Half Moon Bay NIMBYs exposed how California’s most powerful leaders can’t get housing built",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/commentary/2026/12/housing-half-moon-bay-ballot/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-10T13:00:00.000Z",
+      "firstSeenAt": "2026-12-10T15:20:00.136Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "3e8dd414f83325cb",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "California’s homeless housing is running out of money",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/housing/homelessness/2026/12/permanent-supportive-housing-report/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-10T13:00:00.000Z",
+      "firstSeenAt": "2026-12-10T15:20:00.136Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "9ac1392047730126",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Which taxes will Becerra favor to resolve California’s budget deficits, service cuts?",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/commentary/2026/12/new-california-taxes-becerra-favors/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-10T13:00:00.000Z",
+      "firstSeenAt": "2026-12-10T15:20:00.136Z",
       "dateGuessed": false
     },
     {
@@ -512,60 +566,6 @@
       "dateGuessed": false
     },
     {
-      "id": "f39e59d1c5314750",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Why state prisons are a moneymaker for some California DA’s",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/newsletter/california-prison-prosecutors/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-08T14:00:00.000Z",
-      "firstSeenAt": "2026-12-08T15:20:00.158Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "329ab4928bbe4f9c",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Can Becerra and the Legislature really deliver affordability and curb inflation?",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/commentary/2026/12/affordability-california-politicians-curb-inflation/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-08T13:00:00.000Z",
-      "firstSeenAt": "2026-12-08T15:20:00.158Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "51c7693ead9f9b2b",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "How Nvidia’s Jensen Huang scandal affects all Californians",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/economy/2026/12/nvidia-california-tech-tax-revenue/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-08T13:00:00.000Z",
-      "firstSeenAt": "2026-12-08T15:20:00.158Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1bf31cb0495695b0",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -808,7 +808,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-10T14:20:00.142Z",
+      "lastOkAt": "2026-12-10T15:20:00.136Z",
       "ok": true
     },
     {
@@ -828,7 +828,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T12:20:00.158Z",
+      "lastOkAt": "2026-12-10T15:20:00.136Z",
       "ok": true
     },
     {
@@ -838,7 +838,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-10T12:20:00.158Z",
+      "lastOkAt": "2026-12-10T15:20:00.136Z",
       "ok": true
     },
     {
@@ -848,7 +848,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-10T12:20:00.158Z",
+      "lastOkAt": "2026-12-10T15:20:00.136Z",
       "ok": true
     },
     {
@@ -858,7 +858,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-10T12:20:00.158Z",
+      "lastOkAt": "2026-12-10T15:20:00.136Z",
       "ok": true
     },
     {
@@ -878,7 +878,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T12:20:00.158Z",
+      "lastOkAt": "2026-12-10T15:20:00.136Z",
       "ok": true
     },
     {
@@ -888,7 +888,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-10T12:20:00.158Z",
+      "lastOkAt": "2026-12-10T15:20:00.136Z",
       "ok": true
     },
     {
