@@ -1,12 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T02:20:00.130Z",
-  "heartbeatAt": "2026-12-11T03:20:00.134Z",
+  "generatedAt": "2026-12-11T04:20:00.133Z",
+  "heartbeatAt": "2026-12-11T04:20:00.133Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "db0a392c32c8d9f8847a30f2da8205e45a104e5c",
+  "contentHash": "aa6628332f4abd4928eab13aee9ebefc4c298002",
   "alerts": [],
   "items": [
+    {
+      "id": "e45a980a517f27b9",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "루비오 장관, '올해의 애국자상' 수상…\"미국은 개인의 자유로 정의되는 국가\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8233810.html",
+      "publishedAt": "2026-12-11T04:17:35.000Z",
+      "firstSeenAt": "2026-12-11T04:20:00.133Z",
+      "dateGuessed": false
+    },
     {
       "id": "a59740c673d9c93c",
       "sourceId": "voa-ko-world",
@@ -329,24 +347,6 @@
       "url": "https://www.gov.ca.gov/2026/12/10/governor-newsom-helps-californians-keep-essential-benefits-building-on-californias-healthcare-legacy/",
       "publishedAt": "2026-12-10T15:49:01.000Z",
       "firstSeenAt": "2026-12-10T18:20:00.135Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "e33b51d14a7076b1",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[세계 인권의 날] “북한, 국가 차원에서 종교 박해 자행…청년층·국경 지역 탄압 강화”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/religious-freedom/8233344.html",
-      "publishedAt": "2026-12-10T15:47:23.000Z",
-      "firstSeenAt": "2026-12-10T16:20:00.169Z",
       "dateGuessed": false
     },
     {
@@ -826,7 +826,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-11T03:20:00.134Z",
+      "lastOkAt": "2026-12-11T04:20:00.133Z",
       "ok": true
     },
     {
@@ -836,7 +836,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T00:40:00.133Z",
+      "lastOkAt": "2026-12-11T03:40:00.140Z",
       "ok": true
     },
     {
@@ -916,7 +916,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T02:20:00.130Z",
+      "lastOkAt": "2026-12-11T04:20:00.133Z",
       "ok": true
     },
     {
@@ -926,7 +926,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T02:20:00.130Z",
+      "lastOkAt": "2026-12-11T04:20:00.133Z",
       "ok": true
     },
     {
@@ -936,7 +936,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T02:20:00.130Z",
+      "lastOkAt": "2026-12-11T04:20:00.133Z",
       "ok": true
     },
     {
@@ -946,7 +946,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T02:20:00.130Z",
+      "lastOkAt": "2026-12-11T04:20:00.133Z",
       "ok": true
     }
   ],
