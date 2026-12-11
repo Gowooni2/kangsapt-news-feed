@@ -1,12 +1,66 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T04:20:00.133Z",
-  "heartbeatAt": "2026-12-11T14:20:00.183Z",
+  "generatedAt": "2026-12-11T15:20:00.134Z",
+  "heartbeatAt": "2026-12-11T15:20:00.134Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "aa6628332f4abd4928eab13aee9ebefc4c298002",
+  "contentHash": "92b153fce6b81f138306ac92d9a3cce68fd22aaf",
   "alerts": [],
   "items": [
+    {
+      "id": "e474ef07e085ccfb",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "The inside story on why the Legislature killed bills to make our roads safer",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/newsletter/dangerous-drivers-dui-laws/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "firstSeenAt": "2026-12-11T15:20:00.134Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "b62f9c788744fa61",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Medi-Cal is changing in 2027. 5 things you need to know about the new rules",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/health/2026/12/medi-cal-work-requirements-2027-changes/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-11T13:00:00.000Z",
+      "firstSeenAt": "2026-12-11T15:20:00.134Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "ed30d19c51ee8a3e",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Becerra promised to freeze utility and insurance rates. That would be popular but wrong",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/commentary/2026/12/becerra-freeze-utility-insurance-rates/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-11T13:00:00.000Z",
+      "firstSeenAt": "2026-12-11T15:20:00.134Z",
+      "dateGuessed": false
+    },
     {
       "id": "e45a980a517f27b9",
       "sourceId": "voa-ko-us",
@@ -386,24 +440,6 @@
       "dateGuessed": false
     },
     {
-      "id": "9ac1392047730126",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Which taxes will Becerra favor to resolve California’s budget deficits, service cuts?",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/commentary/2026/12/new-california-taxes-becerra-favors/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "firstSeenAt": "2026-12-10T15:20:00.136Z",
-      "dateGuessed": false
-    },
-    {
       "id": "68144892c9b77f2f",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -563,42 +599,6 @@
       "url": "https://lacounty.gov/2026/12/08/olive-view-ucla-medical-center-named-among-nations-best-hospitals-for-maternity-care-2/?utm_source=rss&utm_medium=rss&utm_campaign=olive-view-ucla-medical-center-named-among-nations-best-hospitals-for-maternity-care-2",
       "publishedAt": "2026-12-08T19:45:48.000Z",
       "firstSeenAt": "2026-12-09T00:40:00.253Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "681b76b9de915528",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "‘Scrappy’ California county defies behavioral health workforce shortage – by growing its own",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/health/2026/12/mental-health-workforce-lake-county/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-08T15:00:00.000Z",
-      "firstSeenAt": "2026-12-08T15:20:00.158Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "33b433865e9737cc",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "5 ways California’s mental health workforce is growing because of innovation",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/health/2026/12/mental-health-jobs-takeaways/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-08T14:58:00.000Z",
-      "firstSeenAt": "2026-12-08T15:20:00.158Z",
       "dateGuessed": false
     },
     {
@@ -826,7 +826,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-11T14:20:00.183Z",
+      "lastOkAt": "2026-12-11T15:20:00.134Z",
       "ok": true
     },
     {
@@ -846,7 +846,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T12:20:00.136Z",
+      "lastOkAt": "2026-12-11T15:20:00.134Z",
       "ok": true
     },
     {
@@ -856,7 +856,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-11T12:20:00.136Z",
+      "lastOkAt": "2026-12-11T15:20:00.134Z",
       "ok": true
     },
     {
@@ -866,7 +866,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-11T12:20:00.136Z",
+      "lastOkAt": "2026-12-11T15:20:00.134Z",
       "ok": true
     },
     {
@@ -876,7 +876,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-11T12:20:00.136Z",
+      "lastOkAt": "2026-12-11T15:20:00.134Z",
       "ok": true
     },
     {
@@ -896,7 +896,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T12:20:00.136Z",
+      "lastOkAt": "2026-12-11T15:20:00.134Z",
       "ok": true
     },
     {
@@ -906,7 +906,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T12:20:00.136Z",
+      "lastOkAt": "2026-12-11T15:20:00.134Z",
       "ok": true
     },
     {
