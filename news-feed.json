@@ -1,11 +1,60 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T18:20:00.154Z",
-  "heartbeatAt": "2026-12-11T18:20:00.154Z",
+  "generatedAt": "2026-12-11T19:10:00.153Z",
+  "heartbeatAt": "2026-12-11T19:10:00.153Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "e80772f704a7fedf074f02caafd7afd31d3489f0",
-  "alerts": [],
+  "contentHash": "a6a5840cb1f27dc9c8d263267c68d205cfae55eb",
+  "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d5bd8aaa5a4c7abdd0e2fc81b120ebd621afd02e.003.1",
+      "event": "Wind Advisory",
+      "eventKo": "강풍 주의보",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "Santa Ana Mountains and Foothills",
+      "areaDescKo": null,
+      "sent": "2026-12-11T19:06:00.000Z",
+      "effective": "2026-12-11T19:06:00.000Z",
+      "expires": "2026-12-12T06:30:00.000Z",
+      "onsetLocal": "12월 12일 오전 7:00",
+      "expiresLocal": "12월 11일 오후 10:30",
+      "headline": "Wind Advisory issued December 11 at 11:06AM PST until December 14 at 12:00PM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...Northeast winds 25 to 35 mph with gusts 45 to 60 mph expected, local gusts to 65 mph. Strongest winds will be below passes and canyons.\n* WHERE...Santa Ana Mountains and Foothills.\n* WHEN...From 7 AM Saturday to noon PST Monday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Use caution if driving high profile vehicles.\n* ADDITIONAL DETAILS...Strongest winds are expected Saturday night into Sunday morning.",
+      "descriptionKo": null,
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
+      "instructionKo": "이렇게 강한 바람은 운전, 특히 고차량(고중량 차량) 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.d5bd8aaa5a4c7abdd0e2fc81b120ebd621afd02e.003.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.d5bd8aaa5a4c7abdd0e2fc81b120ebd621afd02e.003.1"
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.d5bd8aaa5a4c7abdd0e2fc81b120ebd621afd02e.004.1",
+      "event": "Wind Advisory",
+      "eventKo": "강풍 주의보",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "Orange County Inland",
+      "areaDescKo": null,
+      "sent": "2026-12-11T19:06:00.000Z",
+      "effective": "2026-12-11T19:06:00.000Z",
+      "expires": "2026-12-12T06:30:00.000Z",
+      "onsetLocal": "12월 12일 오전 7:00",
+      "expiresLocal": "12월 11일 오후 10:30",
+      "headline": "Wind Advisory issued December 11 at 11:06AM PST until December 14 at 12:00PM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...Northeast winds 25 to 35 mph with gusts 45 to 55 mph expected. Strongest winds will be in places below canyons/passes in the Santa Ana mountains.\n* WHERE...Orange County Inland Areas.\n* WHEN...From 7 AM Saturday to noon PST Monday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Use caution if driving high profile vehicles.\n* ADDITIONAL DETAILS...Strongest winds are expected Saturday night into Sunday morning.",
+      "descriptionKo": null,
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
+      "instructionKo": "이렇게 강한 바람은 운전, 특히 고차량(고중량 차량) 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.d5bd8aaa5a4c7abdd0e2fc81b120ebd621afd02e.004.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.d5bd8aaa5a4c7abdd0e2fc81b120ebd621afd02e.004.1"
+    }
+  ],
   "items": [
     {
       "id": "b7b14e0a987b814f",
@@ -862,7 +911,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-11T18:20:00.154Z",
+      "lastOkAt": "2026-12-11T19:10:00.153Z",
       "ok": true
     },
     {
@@ -872,7 +921,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T15:40:00.132Z",
+      "lastOkAt": "2026-12-11T18:40:00.138Z",
       "ok": true
     },
     {
