@@ -1,12 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T00:20:00.161Z",
-  "heartbeatAt": "2026-12-11T01:30:00.162Z",
+  "generatedAt": "2026-12-11T02:20:00.130Z",
+  "heartbeatAt": "2026-12-11T02:20:00.130Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "6c90f7151c30304e6ab322415435535c63b98611",
+  "contentHash": "db0a392c32c8d9f8847a30f2da8205e45a104e5c",
   "alerts": [],
   "items": [
+    {
+      "id": "a59740c673d9c93c",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "이스라엘 의회, 아이젠코트의 중도좌파 정부 승인…네타냐후 축출",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/israel-new-government/8233803.html",
+      "publishedAt": "2026-12-11T02:17:45.000Z",
+      "firstSeenAt": "2026-12-11T02:20:00.130Z",
+      "dateGuessed": false
+    },
     {
       "id": "509a0782f18d541c",
       "sourceId": "cms-newsroom",
@@ -329,24 +347,6 @@
       "url": "https://www.voakorea.com/a/religious-freedom/8233344.html",
       "publishedAt": "2026-12-10T15:47:23.000Z",
       "firstSeenAt": "2026-12-10T16:20:00.169Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "447ae533193cbc13",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "이스라엘 언론 “중도 야사르당 아이젠코트, 초정통파 유대교 정당과 연정 합의…차기 총리 도전 탄력”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/israel-politics/8233294.html",
-      "publishedAt": "2026-12-10T13:22:43.000Z",
-      "firstSeenAt": "2026-12-10T14:20:00.142Z",
       "dateGuessed": false
     },
     {
@@ -826,7 +826,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-11T01:30:00.162Z",
+      "lastOkAt": "2026-12-11T02:20:00.130Z",
       "ok": true
     },
     {
@@ -916,7 +916,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T00:20:00.161Z",
+      "lastOkAt": "2026-12-11T02:20:00.130Z",
       "ok": true
     },
     {
@@ -926,7 +926,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T00:20:00.161Z",
+      "lastOkAt": "2026-12-11T02:20:00.130Z",
       "ok": true
     },
     {
@@ -936,7 +936,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T00:20:00.161Z",
+      "lastOkAt": "2026-12-11T02:20:00.130Z",
       "ok": true
     },
     {
@@ -946,7 +946,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T00:20:00.161Z",
+      "lastOkAt": "2026-12-11T02:20:00.130Z",
       "ok": true
     }
   ],
