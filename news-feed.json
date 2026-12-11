@@ -1,11 +1,59 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T19:10:00.153Z",
-  "heartbeatAt": "2026-12-11T20:10:00.162Z",
-  "mode": "normal",
+  "generatedAt": "2026-12-11T20:20:00.133Z",
+  "heartbeatAt": "2026-12-11T20:20:00.133Z",
+  "mode": "alert",
   "alertsStale": false,
-  "contentHash": "a6a5840cb1f27dc9c8d263267c68d205cfae55eb",
+  "contentHash": "35d945a3e4d738245610a7a9f301c34e361002b0",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5d3198634fc6dff4f68c1fdfa1a968833d1b0598.002.1",
+      "event": "Wind Advisory",
+      "eventKo": "강풍 주의보",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "Santa Clarita Valley; Ventura County Beaches; Ventura County Inland Coast; Central Ventura County Valleys; Malibu Coast; Calabasas and Agoura Hills; Western San Fernando Valley; Southeastern Ventura County Valleys",
+      "areaDescKo": null,
+      "sent": "2026-12-11T20:15:00.000Z",
+      "effective": "2026-12-11T20:15:00.000Z",
+      "expires": "2026-12-12T02:00:00.000Z",
+      "onsetLocal": "12월 12일 오후 7:00",
+      "expiresLocal": "12월 11일 오후 6:00",
+      "headline": "Wind Advisory issued December 11 at 12:15PM PST until December 13 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...Northeast winds 25 to 35 mph with gusts up to 50 mph expected.\n* WHERE...Calabasas and Agoura Hills, Central Ventura County Valleys, Malibu Coast, Santa Clarita Valley, Southeastern Ventura County Valleys, Ventura County Beaches, Ventura County Inland Coast, and Western San Fernando Valley.\n* WHEN...From 7 PM Saturday to 9 AM PST Sunday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
+      "descriptionKo": null,
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
+      "instructionKo": "이렇게 강한 바람은 운전, 특히 고차량(고중량 차량) 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.5d3198634fc6dff4f68c1fdfa1a968833d1b0598.002.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.5d3198634fc6dff4f68c1fdfa1a968833d1b0598.002.1"
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5d3198634fc6dff4f68c1fdfa1a968833d1b0598.005.1",
+      "event": "High Wind Watch",
+      "eventKo": "강풍 주의 예보",
+      "severity": "Severe",
+      "urgency": "Future",
+      "areaDesc": "Western Santa Monica Mountains Recreational Area; Eastern Santa Monica Mountains Recreational Area; Santa Susana Mountains; Western San Gabriel Mountains and Highway 14 Corridor; Eastern San Gabriel Mountains",
+      "areaDescKo": null,
+      "sent": "2026-12-11T20:15:00.000Z",
+      "effective": "2026-12-11T20:15:00.000Z",
+      "expires": "2026-12-12T02:00:00.000Z",
+      "onsetLocal": "12월 12일 오후 8:00",
+      "expiresLocal": "12월 11일 오후 6:00",
+      "headline": "High Wind Watch issued December 11 at 12:15PM PST until December 13 at 2:00PM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...Northeast winds 30 to 45 mph with gusts up to 60 mph possible.\n* WHERE...Eastern San Gabriel Mountains, Eastern Santa Monica Mountains Recreational Area, Santa Susana Mountains, Western San Gabriel Mountains and Highway 14 Corridor, and Western Santa Monica Mountains Recreational Area.\n* WHEN...From Saturday evening through Sunday afternoon.\n* IMPACTS...Damaging winds could blow down trees and power lines. Widespread power outages are possible. Travel could be difficult, especially for high profile vehicles.",
+      "descriptionKo": null,
+      "instruction": "Monitor the latest forecasts and warnings for updates.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.5d3198634fc6dff4f68c1fdfa1a968833d1b0598.005.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.5d3198634fc6dff4f68c1fdfa1a968833d1b0598.005.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.d5bd8aaa5a4c7abdd0e2fc81b120ebd621afd02e.003.1",
       "event": "Wind Advisory",
@@ -56,6 +104,60 @@
     }
   ],
   "items": [
+    {
+      "id": "4ec05a785509019e",
+      "sourceId": "lacounty",
+      "source": "LA County",
+      "sourceKo": "LA 카운티",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "REVISED: LA County Seeks Court Injunction to Stop State Farm from Canceling Living Expense Payments to Eaton and Palisades Fire Survivors",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://lacounty.gov/2026/12/11/revised-la-county-seeks-court-injunction-to-stop-state-farm-from-canceling-living-expense-payments-to-eaton-and-palisades-fire-survivors/?utm_source=rss&utm_medium=rss&utm_campaign=revised-la-county-seeks-court-injunction-to-stop-state-farm-from-canceling-living-expense-payments-to-eaton-and-palisades-fire-survivors",
+      "publishedAt": "2026-12-11T19:59:31.000Z",
+      "firstSeenAt": "2026-12-11T20:20:00.133Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "b833191a2328d143",
+      "sourceId": "voa-ko-brief",
+      "source": "VOA 한국어 · 뉴스 브리핑",
+      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "VOA 뉴스 브리핑 12월 12일",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8234019.html",
+      "publishedAt": "2026-12-11T18:40:03.000Z",
+      "firstSeenAt": "2026-12-11T20:20:00.133Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "049d09b99c420e02",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "엔비디아 CEO, 보안 관리 소홀 사과…SI 칩 중국 우회 반출 차단 약속",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-china-nvidia-/8234016.html",
+      "publishedAt": "2026-12-11T18:36:25.000Z",
+      "firstSeenAt": "2026-12-11T20:20:00.133Z",
+      "dateGuessed": false
+    },
     {
       "id": "b7b14e0a987b814f",
       "sourceId": "voa-ko-korea",
@@ -435,24 +537,6 @@
       "dateGuessed": false
     },
     {
-      "id": "20f6b582ec75d30f",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 태평양사령부, 연이틀 북한 미사일 발사에 “동맹 방어 공약 확고”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/pacom-dprk-missile/8233512.html",
-      "publishedAt": "2026-12-10T19:25:07.000Z",
-      "firstSeenAt": "2026-12-10T20:20:00.136Z",
-      "dateGuessed": false
-    },
-    {
       "id": "6b207ffe3fd9fca5",
       "sourceId": "voa-ko-brief",
       "source": "VOA 한국어 · 뉴스 브리핑",
@@ -741,24 +825,6 @@
       "dateGuessed": false
     },
     {
-      "id": "7769a0e686bef8f1",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Temporary Shelter Opens to Support Residents Impacted by Chiquita Canyon Landfill Conditions",
-      "titleKo": "치키타 캐년 매립지 환경으로 영향을 받은 주민들을 지원하기 위해 임시 대피소가 개설되었습니다",
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "machine",
-      "url": "https://lacounty.gov/2026/12/07/temporary-shelter-opens-to-support-residents-impacted-by-chiquita-canyon-landfill-conditions/?utm_source=rss&utm_medium=rss&utm_campaign=temporary-shelter-opens-to-support-residents-impacted-by-chiquita-canyon-landfill-conditions",
-      "publishedAt": "2026-12-07T21:25:58.000Z",
-      "firstSeenAt": "2026-12-08T00:40:00.167Z",
-      "dateGuessed": false
-    },
-    {
       "id": "49e63ebc430a1395",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -911,7 +977,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-11T20:10:00.162Z",
+      "lastOkAt": "2026-12-11T20:20:00.133Z",
       "ok": true
     },
     {
@@ -921,7 +987,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T18:40:00.138Z",
+      "lastOkAt": "2026-12-11T20:20:00.133Z",
       "ok": true
     },
     {
@@ -931,7 +997,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T18:20:00.154Z",
+      "lastOkAt": "2026-12-11T20:20:00.133Z",
       "ok": true
     },
     {
@@ -991,7 +1057,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T18:20:00.154Z",
+      "lastOkAt": "2026-12-11T20:20:00.133Z",
       "ok": true
     },
     {
@@ -1001,7 +1067,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T18:20:00.154Z",
+      "lastOkAt": "2026-12-11T20:20:00.133Z",
       "ok": true
     },
     {
@@ -1011,7 +1077,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T18:20:00.154Z",
+      "lastOkAt": "2026-12-11T20:20:00.133Z",
       "ok": true
     },
     {
@@ -1021,7 +1087,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T18:20:00.154Z",
+      "lastOkAt": "2026-12-11T20:20:00.133Z",
       "ok": true
     },
     {
@@ -1031,7 +1097,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T18:20:00.154Z",
+      "lastOkAt": "2026-12-11T20:20:00.133Z",
       "ok": true
     }
   ],
