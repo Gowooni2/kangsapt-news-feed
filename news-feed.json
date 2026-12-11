@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T21:20:00.168Z",
-  "heartbeatAt": "2026-12-11T21:20:00.168Z",
+  "generatedAt": "2026-12-11T22:20:00.155Z",
+  "heartbeatAt": "2026-12-11T22:20:00.155Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "0d0b6ba53ec152aa3affe21ef4459a7e763022c8",
+  "contentHash": "dd49ea41debd295c8fe528f0d8149bf2a67c9511",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.5d3198634fc6dff4f68c1fdfa1a968833d1b0598.002.1",
@@ -195,6 +195,78 @@
       "dateGuessed": true
     },
     {
+      "id": "f67a44efee517607",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "8만 명 몰리는 미국 대학 미식축구…127번째 아미-네이비 게임 오늘 개최",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8234053.html",
+      "publishedAt": "2026-12-11T21:14:34.000Z",
+      "firstSeenAt": "2026-12-11T22:20:00.155Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "a5abe0fb60cd1c86",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 상원, 연방정부 셧다운 시한 임박 속 임시 지출안 처리에 속도",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-government-funding-/8234052.html",
+      "publishedAt": "2026-12-11T20:40:32.000Z",
+      "firstSeenAt": "2026-12-11T22:20:00.155Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "8ae289ea814929e7",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 중재로 우크라전 역대 최대 포로 교환…연말·정교회 성탄절 일시 휴전도 추진",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8234051.html",
+      "publishedAt": "2026-12-11T20:35:32.000Z",
+      "firstSeenAt": "2026-12-11T22:20:00.155Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "924113c0c83606de",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "이란, 미국의 경제 압박 속 전국 관공서 또 폐쇄",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-iran/8234037.html",
+      "publishedAt": "2026-12-11T20:34:53.000Z",
+      "firstSeenAt": "2026-12-11T22:20:00.155Z",
+      "dateGuessed": false
+    },
+    {
       "id": "4ec05a785509019e",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -357,24 +429,6 @@
       "dateGuessed": false
     },
     {
-      "id": "b11e6d28821e9eb4",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "FBI “북한 사이버 범죄자 끝까지 추적”…공개수배 24명",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/fbi-korean-cyber-suspects/8233958.html",
-      "publishedAt": "2026-12-11T17:08:11.000Z",
-      "firstSeenAt": "2026-12-11T18:20:00.154Z",
-      "dateGuessed": false
-    },
-    {
       "id": "8e79540017e52b1a",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -480,60 +534,6 @@
       "url": "https://calmatters.org/commentary/2026/12/becerra-freeze-utility-insurance-rates/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
       "publishedAt": "2026-12-11T13:00:00.000Z",
       "firstSeenAt": "2026-12-11T15:20:00.134Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "e45a980a517f27b9",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "루비오 장관, '올해의 애국자상' 수상…\"미국은 개인의 자유로 정의되는 국가\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8233810.html",
-      "publishedAt": "2026-12-11T04:17:35.000Z",
-      "firstSeenAt": "2026-12-11T04:20:00.133Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "a59740c673d9c93c",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "이스라엘 의회, 아이젠코트의 중도좌파 정부 승인…네타냐후 축출",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/israel-new-government/8233803.html",
-      "publishedAt": "2026-12-11T02:17:45.000Z",
-      "firstSeenAt": "2026-12-11T02:20:00.130Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "09bcdcf072a1175b",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미국, 콜롬비아 대통령 겨냥한 테러 의심 공격 규탄",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/colombia-president-attack-us-response-/8233543.html",
-      "publishedAt": "2026-12-10T20:49:41.000Z",
-      "firstSeenAt": "2026-12-10T22:20:00.140Z",
       "dateGuessed": false
     },
     {
@@ -959,7 +959,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-11T21:20:00.168Z",
+      "lastOkAt": "2026-12-11T22:20:00.155Z",
       "ok": true
     },
     {
@@ -969,7 +969,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T21:20:00.168Z",
+      "lastOkAt": "2026-12-11T22:20:00.155Z",
       "ok": true
     },
     {
@@ -979,7 +979,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T21:20:00.168Z",
+      "lastOkAt": "2026-12-11T22:20:00.155Z",
       "ok": true
     },
     {
@@ -1039,7 +1039,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T21:20:00.168Z",
+      "lastOkAt": "2026-12-11T22:20:00.155Z",
       "ok": true
     },
     {
@@ -1049,7 +1049,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T20:20:00.133Z",
+      "lastOkAt": "2026-12-11T22:20:00.155Z",
       "ok": true
     },
     {
@@ -1059,7 +1059,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T20:20:00.133Z",
+      "lastOkAt": "2026-12-11T22:20:00.155Z",
       "ok": true
     },
     {
@@ -1069,7 +1069,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T20:20:00.133Z",
+      "lastOkAt": "2026-12-11T22:20:00.155Z",
       "ok": true
     },
     {
@@ -1079,7 +1079,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T20:20:00.133Z",
+      "lastOkAt": "2026-12-11T22:20:00.155Z",
       "ok": true
     }
   ],
