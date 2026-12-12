@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T08:20:00.179Z",
-  "heartbeatAt": "2026-12-12T08:20:00.179Z",
+  "generatedAt": "2026-12-12T09:20:00.163Z",
+  "heartbeatAt": "2026-12-12T09:20:00.163Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "2d7d5a8cce62bdc97ab5d617f1c69389160dd3b7",
+  "contentHash": "3c7d4054ab465facbb812f51cdb6225e731cdfa6",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.ac3effe0fade39caa8ec257b249f611a5daea021.003.1",
@@ -104,6 +104,24 @@
     }
   ],
   "items": [
+    {
+      "id": "264d9c20281cad1e",
+      "sourceId": "fda-press",
+      "source": "FDA Press Releases",
+      "sourceKo": "미국 식품의약국(FDA)",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
+      "titleKo": null,
+      "summary": "The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease.",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+      "publishedAt": "2026-12-11T22:29:40.000Z",
+      "firstSeenAt": "2026-12-12T09:20:00.163Z",
+      "dateGuessed": false
+    },
     {
       "id": "0058a881efaacaf6",
       "sourceId": "cms-newsroom",
@@ -959,7 +977,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-12T08:20:00.179Z",
+      "lastOkAt": "2026-12-12T09:20:00.163Z",
       "ok": true
     },
     {
@@ -969,7 +987,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T08:20:00.179Z",
+      "lastOkAt": "2026-12-12T09:20:00.163Z",
       "ok": true
     },
     {
@@ -979,7 +997,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T08:20:00.179Z",
+      "lastOkAt": "2026-12-12T09:20:00.163Z",
       "ok": true
     },
     {
@@ -989,7 +1007,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-12T06:20:00.151Z",
+      "lastOkAt": "2026-12-12T09:20:00.163Z",
       "ok": true
     },
     {
@@ -999,7 +1017,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-12T06:20:00.151Z",
+      "lastOkAt": "2026-12-12T09:20:00.163Z",
       "ok": true
     },
     {
@@ -1009,7 +1027,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-12T06:20:00.151Z",
+      "lastOkAt": "2026-12-12T09:20:00.163Z",
       "ok": true
     },
     {
@@ -1029,7 +1047,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T06:20:00.151Z",
+      "lastOkAt": "2026-12-12T09:20:00.163Z",
       "ok": true
     },
     {
@@ -1039,7 +1057,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T08:20:00.179Z",
+      "lastOkAt": "2026-12-12T09:20:00.163Z",
       "ok": true
     },
     {
