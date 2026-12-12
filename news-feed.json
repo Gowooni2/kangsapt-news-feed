@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T09:20:00.163Z",
-  "heartbeatAt": "2026-12-12T09:20:00.163Z",
+  "generatedAt": "2026-12-12T10:00:00.250Z",
+  "heartbeatAt": "2026-12-12T10:00:00.250Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "3c7d4054ab465facbb812f51cdb6225e731cdfa6",
+  "contentHash": "42b83465f869c1e91abe8c73828a58043857b11a",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.ac3effe0fade39caa8ec257b249f611a5daea021.003.1",
@@ -933,24 +933,6 @@
       "dateGuessed": false
     },
     {
-      "id": "871d9e45b48bbb75",
-      "sourceId": "kff-health-news",
-      "source": "KFF Health News",
-      "sourceKo": "KFF Health News",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/",
-      "publishedAt": "2026-12-05T10:00:00.000Z",
-      "firstSeenAt": "2026-12-05T12:20:00.156Z",
-      "dateGuessed": false
-    },
-    {
       "id": "3ccb0d0e7913d149",
       "sourceId": "fda-press",
       "source": "FDA Press Releases",
@@ -977,7 +959,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-12T09:20:00.163Z",
+      "lastOkAt": "2026-12-12T10:00:00.250Z",
       "ok": true
     },
     {
@@ -987,7 +969,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T09:20:00.163Z",
+      "lastOkAt": "2026-12-12T09:50:00.178Z",
       "ok": true
     },
     {
