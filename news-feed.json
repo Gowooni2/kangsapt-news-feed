@@ -1,11 +1,59 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T06:30:00.155Z",
-  "heartbeatAt": "2026-12-12T07:30:00.191Z",
+  "generatedAt": "2026-12-12T08:20:00.179Z",
+  "heartbeatAt": "2026-12-12T08:20:00.179Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "4409f6cd2c31e3d1243cfe5cc87b99130a53c0d1",
+  "contentHash": "2d7d5a8cce62bdc97ab5d617f1c69389160dd3b7",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ac3effe0fade39caa8ec257b249f611a5daea021.003.1",
+      "event": "Wind Advisory",
+      "eventKo": "강풍 주의보",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "Santa Ana Mountains and Foothills",
+      "areaDescKo": null,
+      "sent": "2026-12-12T08:18:00.000Z",
+      "effective": "2026-12-12T08:18:00.000Z",
+      "expires": "2026-12-13T00:15:00.000Z",
+      "onsetLocal": "12월 12일 오전 7:00",
+      "expiresLocal": "12월 12일 오후 4:15",
+      "headline": "Wind Advisory issued December 12 at 12:18AM PST until December 14 at 12:00PM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...Northeast winds 25 to 35 mph with gusts 45 to 60 mph expected, local gusts to 65 mph. Strongest winds will be below passes and canyons.\n* WHERE...Santa Ana Mountains and Foothills.\n* WHEN...From 7 AM this morning to noon PST Monday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.\n* ADDITIONAL DETAILS...Strongest winds are expected tonight into Sunday morning.",
+      "descriptionKo": null,
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
+      "instructionKo": "이렇게 강한 바람은 운전, 특히 고차량(고중량 차량) 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.ac3effe0fade39caa8ec257b249f611a5daea021.003.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.ac3effe0fade39caa8ec257b249f611a5daea021.003.1"
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ac3effe0fade39caa8ec257b249f611a5daea021.004.1",
+      "event": "Wind Advisory",
+      "eventKo": "강풍 주의보",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "Orange County Inland",
+      "areaDescKo": null,
+      "sent": "2026-12-12T08:18:00.000Z",
+      "effective": "2026-12-12T08:18:00.000Z",
+      "expires": "2026-12-13T00:15:00.000Z",
+      "onsetLocal": "12월 12일 오전 7:00",
+      "expiresLocal": "12월 12일 오후 4:15",
+      "headline": "Wind Advisory issued December 12 at 12:18AM PST until December 14 at 12:00PM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...Northeast winds 25 to 35 mph with gusts 45 to 60 mph expected. Strongest winds will be in places below canyons/passes in the Santa Ana mountains.\n* WHERE...Orange County Inland Areas.\n* WHEN...From 7 AM this morning to noon PST Monday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.\n* ADDITIONAL DETAILS...Strongest winds are expected tonight into Sunday morning.",
+      "descriptionKo": null,
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
+      "instructionKo": "이렇게 강한 바람은 운전, 특히 고차량(고중량 차량) 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.ac3effe0fade39caa8ec257b249f611a5daea021.004.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.ac3effe0fade39caa8ec257b249f611a5daea021.004.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.13606a88e2a44af7f4a6b7f592862c7c70e5000d.005.1",
       "event": "Wind Advisory",
@@ -911,7 +959,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-12T07:30:00.191Z",
+      "lastOkAt": "2026-12-12T08:20:00.179Z",
       "ok": true
     },
     {
@@ -921,7 +969,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T07:20:00.158Z",
+      "lastOkAt": "2026-12-12T08:20:00.179Z",
       "ok": true
     },
     {
@@ -931,7 +979,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T07:20:00.158Z",
+      "lastOkAt": "2026-12-12T08:20:00.179Z",
       "ok": true
     },
     {
@@ -991,7 +1039,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T07:20:00.158Z",
+      "lastOkAt": "2026-12-12T08:20:00.179Z",
       "ok": true
     },
     {
@@ -1001,7 +1049,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T06:20:00.151Z",
+      "lastOkAt": "2026-12-12T08:20:00.179Z",
       "ok": true
     },
     {
@@ -1011,7 +1059,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T06:20:00.151Z",
+      "lastOkAt": "2026-12-12T08:20:00.179Z",
       "ok": true
     },
     {
@@ -1021,7 +1069,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T06:20:00.151Z",
+      "lastOkAt": "2026-12-12T08:20:00.179Z",
       "ok": true
     },
     {
@@ -1031,7 +1079,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T06:20:00.151Z",
+      "lastOkAt": "2026-12-12T08:20:00.179Z",
       "ok": true
     }
   ],
