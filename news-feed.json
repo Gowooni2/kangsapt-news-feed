@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T18:40:00.176Z",
-  "heartbeatAt": "2026-12-12T18:40:00.176Z",
+  "generatedAt": "2026-12-12T18:50:00.198Z",
+  "heartbeatAt": "2026-12-12T18:50:00.198Z",
   "mode": "alert",
-  "alertsStale": true,
-  "contentHash": "1d5fc625c674c2e4e2b38b1e40d8da10da8cafc6",
+  "alertsStale": false,
+  "contentHash": "1bbabcf63c3aa1039f8a2deace2c4b02fad53cd0",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.1128ea266df5321c3366989d57bd7be765f439a7.003.1",
@@ -959,8 +959,8 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-12T18:30:00.160Z",
-      "ok": false
+      "lastOkAt": "2026-12-12T18:50:00.198Z",
+      "ok": true
     },
     {
       "id": "lacounty",
@@ -969,7 +969,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T18:20:00.168Z",
+      "lastOkAt": "2026-12-12T18:50:00.198Z",
       "ok": true
     },
     {
