@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T01:50:00.279Z",
-  "heartbeatAt": "2026-12-12T03:00:00.171Z",
+  "generatedAt": "2026-12-12T03:20:00.175Z",
+  "heartbeatAt": "2026-12-12T03:20:00.175Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "ae9e5383bd4e1ef1dba57a7dc0eac674259c3677",
+  "contentHash": "dca7fd70bd8cf2f32aebb1e7b4f29fd52a9b45b3",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.425536e7de80cc87aa16d730a0b139a9dda41faf.004.1",
@@ -282,6 +282,24 @@
       "url": "https://lacounty.gov/2026/12/11/revised-la-county-seeks-court-injunction-to-stop-state-farm-from-canceling-living-expense-payments-to-eaton-and-palisades-fire-survivors/?utm_source=rss&utm_medium=rss&utm_campaign=revised-la-county-seeks-court-injunction-to-stop-state-farm-from-canceling-living-expense-payments-to-eaton-and-palisades-fire-survivors",
       "publishedAt": "2026-12-11T19:59:31.000Z",
       "firstSeenAt": "2026-12-11T20:20:00.133Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "0ad72966052213b5",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "HANSCOMB & MARRA INC. DBA SAN FRANCISCO HERB COMPANY RECALLS YELLOW DOCK ROOT BECAUSE OF POSSIBLE HEALTH RISK",
+      "titleKo": null,
+      "summary": "Hanscomb & Marra Inc. DBA San Francisco Herb Company of San Francisco, California is recalling 226 one-pound packages of Yellow Dock Root, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in…",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767071",
+      "publishedAt": "2026-12-11T19:35:00.000Z",
+      "firstSeenAt": "2026-12-12T03:20:00.175Z",
       "dateGuessed": false
     },
     {
@@ -915,24 +933,6 @@
       "dateGuessed": false
     },
     {
-      "id": "c0843bb0f2a8d06a",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to Misbranding and Undeclared Allergenspha",
-      "titleKo": "FSIS, 표시 오류 및 표시되지 않은 알레르기 유발 성분으로 인해 즉석 섭취용 스위트 이탈리안 치킨 소시지 제품에 대한 공중보건 경보 발령",
-      "summary": "WASHINGTON, Dec. 4, 2026 - The U.S. Department of Agriculture's Food Safety and Inspection Service (FSIS) is issuing a public health alert for ready-to-eat (RTE) sweet Italian chicken sausage product...",
-      "summaryKo": "워싱턴, 2026년 12월 4일 - 미국 농무부 식품안전검사국(FSIS)은 즉석 섭취(RTE)용 스위트 이탈리안 치킨 소시지 제품에 대한 공중보건 경보를 발령하고 있습니다...",
-      "koStatus": "machine",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766997",
-      "publishedAt": "2026-12-04T15:00:00.000Z",
-      "firstSeenAt": "2026-12-05T03:20:00.134Z",
-      "dateGuessed": false
-    },
-    {
       "id": "3ccb0d0e7913d149",
       "sourceId": "fda-press",
       "source": "FDA Press Releases",
@@ -959,7 +959,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-12T03:00:00.171Z",
+      "lastOkAt": "2026-12-12T03:20:00.175Z",
       "ok": true
     },
     {
@@ -969,7 +969,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T02:50:00.181Z",
+      "lastOkAt": "2026-12-12T03:20:00.175Z",
       "ok": true
     },
     {
@@ -979,7 +979,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T02:20:00.142Z",
+      "lastOkAt": "2026-12-12T03:20:00.175Z",
       "ok": true
     },
     {
@@ -989,7 +989,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-12T00:20:00.240Z",
+      "lastOkAt": "2026-12-12T03:20:00.175Z",
       "ok": true
     },
     {
@@ -999,7 +999,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-12T00:20:00.240Z",
+      "lastOkAt": "2026-12-12T03:20:00.175Z",
       "ok": true
     },
     {
@@ -1009,7 +1009,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-12T00:20:00.240Z",
+      "lastOkAt": "2026-12-12T03:20:00.175Z",
       "ok": true
     },
     {
@@ -1029,7 +1029,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T00:20:00.240Z",
+      "lastOkAt": "2026-12-12T03:20:00.175Z",
       "ok": true
     },
     {
@@ -1039,7 +1039,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T02:20:00.142Z",
+      "lastOkAt": "2026-12-12T03:20:00.175Z",
       "ok": true
     },
     {
