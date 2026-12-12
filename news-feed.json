@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T20:40:00.188Z",
-  "heartbeatAt": "2026-12-12T21:50:00.169Z",
+  "generatedAt": "2026-12-12T22:20:00.213Z",
+  "heartbeatAt": "2026-12-12T22:20:00.213Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "1c82cfc9d557a739e8a08d7b9e9d03c7f7f70fec",
+  "contentHash": "9efc0e83e3d4a2a19b3071bcfc85307946f9673a",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.cbf3e717f94eb0ce06e218d8b8c7f76154e5f776.003.1",
@@ -128,6 +128,42 @@
     }
   ],
   "items": [
+    {
+      "id": "c801be97eedb9f85",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프, G20 정상회의서 시진핑과 만찬·에르도안과 회담",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8234325.html",
+      "publishedAt": "2026-12-12T22:16:11.000Z",
+      "firstSeenAt": "2026-12-12T22:20:00.213Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "6c5eac3f412fce16",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프, 마이애미서 34개국과 G20 정상회의…시진핑과 무역 갈등 해법 모색",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8234319.html",
+      "publishedAt": "2026-12-12T21:09:13.000Z",
+      "firstSeenAt": "2026-12-12T22:20:00.213Z",
+      "dateGuessed": false
+    },
     {
       "id": "c8b53712215cda0e",
       "sourceId": "voa-ko-us",
@@ -269,42 +305,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8234053.html",
       "publishedAt": "2026-12-11T21:14:34.000Z",
-      "firstSeenAt": "2026-12-11T22:20:00.155Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "a5abe0fb60cd1c86",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 상원, 연방정부 셧다운 시한 임박 속 임시 지출안 처리에 속도",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-government-funding-/8234052.html",
-      "publishedAt": "2026-12-11T20:40:32.000Z",
-      "firstSeenAt": "2026-12-11T22:20:00.155Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "8ae289ea814929e7",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 중재로 우크라전 역대 최대 포로 교환…연말·정교회 성탄절 일시 휴전도 추진",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8234051.html",
-      "publishedAt": "2026-12-11T20:35:32.000Z",
       "firstSeenAt": "2026-12-11T22:20:00.155Z",
       "dateGuessed": false
     },
@@ -965,7 +965,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-12T21:50:00.169Z",
+      "lastOkAt": "2026-12-12T22:20:00.213Z",
       "ok": true
     },
     {
@@ -975,7 +975,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T21:50:00.169Z",
+      "lastOkAt": "2026-12-12T22:20:00.213Z",
       "ok": true
     },
     {
@@ -985,7 +985,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T21:20:00.201Z",
+      "lastOkAt": "2026-12-12T22:20:00.213Z",
       "ok": true
     },
     {
@@ -1045,7 +1045,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T21:20:00.201Z",
+      "lastOkAt": "2026-12-12T22:20:00.213Z",
       "ok": true
     },
     {
@@ -1055,7 +1055,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T20:20:00.170Z",
+      "lastOkAt": "2026-12-12T22:20:00.213Z",
       "ok": true
     },
     {
@@ -1065,7 +1065,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T20:20:00.170Z",
+      "lastOkAt": "2026-12-12T22:20:00.213Z",
       "ok": true
     },
     {
@@ -1075,7 +1075,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T20:20:00.170Z",
+      "lastOkAt": "2026-12-12T22:20:00.213Z",
       "ok": true
     },
     {
@@ -1085,7 +1085,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T20:20:00.170Z",
+      "lastOkAt": "2026-12-12T22:20:00.213Z",
       "ok": true
     }
   ],
