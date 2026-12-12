@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T15:40:00.173Z",
-  "heartbeatAt": "2026-12-12T17:40:00.200Z",
+  "generatedAt": "2026-12-12T18:20:00.168Z",
+  "heartbeatAt": "2026-12-12T18:20:00.168Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "f619f9b2c6e23d4bfdbad300b2b097a2932ef6d5",
+  "contentHash": "1bbabcf63c3aa1039f8a2deace2c4b02fad53cd0",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.1128ea266df5321c3366989d57bd7be765f439a7.003.1",
@@ -104,6 +104,24 @@
     }
   ],
   "items": [
+    {
+      "id": "c8b53712215cda0e",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "알고 보면 두 배 재미있는 ARMY-NAVY 게임",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8234269.html",
+      "publishedAt": "2026-12-12T16:36:10.000Z",
+      "firstSeenAt": "2026-12-12T18:20:00.168Z",
+      "dateGuessed": false
+    },
     {
       "id": "264d9c20281cad1e",
       "sourceId": "fda-press",
@@ -335,24 +353,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8234019.html",
       "publishedAt": "2026-12-11T18:40:03.000Z",
-      "firstSeenAt": "2026-12-11T20:20:00.133Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "049d09b99c420e02",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "엔비디아 CEO, 보안 관리 소홀 사과…SI 칩 중국 우회 반출 차단 약속",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-china-nvidia-/8234016.html",
-      "publishedAt": "2026-12-11T18:36:25.000Z",
       "firstSeenAt": "2026-12-11T20:20:00.133Z",
       "dateGuessed": false
     },
@@ -959,7 +959,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-12T17:40:00.200Z",
+      "lastOkAt": "2026-12-12T18:20:00.168Z",
       "ok": true
     },
     {
@@ -969,7 +969,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T17:20:00.173Z",
+      "lastOkAt": "2026-12-12T18:20:00.168Z",
       "ok": true
     },
     {
@@ -979,7 +979,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T17:20:00.173Z",
+      "lastOkAt": "2026-12-12T18:20:00.168Z",
       "ok": true
     },
     {
@@ -989,7 +989,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-12T15:20:00.166Z",
+      "lastOkAt": "2026-12-12T18:20:00.168Z",
       "ok": true
     },
     {
@@ -999,7 +999,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-12T15:20:00.166Z",
+      "lastOkAt": "2026-12-12T18:20:00.168Z",
       "ok": true
     },
     {
@@ -1009,7 +1009,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-12T15:20:00.166Z",
+      "lastOkAt": "2026-12-12T18:20:00.168Z",
       "ok": true
     },
     {
@@ -1019,7 +1019,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T12:20:00.182Z",
+      "lastOkAt": "2026-12-12T18:20:00.168Z",
       "ok": true
     },
     {
@@ -1029,7 +1029,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T15:20:00.166Z",
+      "lastOkAt": "2026-12-12T18:20:00.168Z",
       "ok": true
     },
     {
@@ -1039,7 +1039,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T17:20:00.173Z",
+      "lastOkAt": "2026-12-12T18:20:00.168Z",
       "ok": true
     },
     {
@@ -1049,7 +1049,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T16:20:00.159Z",
+      "lastOkAt": "2026-12-12T18:20:00.168Z",
       "ok": true
     },
     {
@@ -1059,7 +1059,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T16:20:00.159Z",
+      "lastOkAt": "2026-12-12T18:20:00.168Z",
       "ok": true
     },
     {
@@ -1069,7 +1069,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T16:20:00.159Z",
+      "lastOkAt": "2026-12-12T18:20:00.168Z",
       "ok": true
     },
     {
@@ -1079,7 +1079,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T16:20:00.159Z",
+      "lastOkAt": "2026-12-12T18:20:00.168Z",
       "ok": true
     }
   ],
