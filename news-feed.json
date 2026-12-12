@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T22:20:00.155Z",
-  "heartbeatAt": "2026-12-11T23:20:00.205Z",
+  "generatedAt": "2026-12-12T00:20:00.240Z",
+  "heartbeatAt": "2026-12-12T00:20:00.240Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "dd49ea41debd295c8fe528f0d8149bf2a67c9511",
+  "contentHash": "64cc8aacdb918b5dd8eb5e7778e38dabf1649bac",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.5d3198634fc6dff4f68c1fdfa1a968833d1b0598.002.1",
@@ -735,6 +735,42 @@
       "dateGuessed": false
     },
     {
+      "id": "304be95ae5349381",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED \"BAKREU DRIED GOBY\"",
+      "titleKo": null,
+      "summary": "Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of \"BAKREU Dried Goby\" because the product was found to be improperly eviscerated. The recalled \"BAKREU Dried Goby\" was distributed nationwide in retail stores. The product comes in a 250 g plastic package…",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767063",
+      "publishedAt": "2026-12-09T03:00:00.000Z",
+      "firstSeenAt": "2026-12-12T00:20:00.240Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "702a8b43d7fb0d4c",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED \"BAKREU DRIED TARANKA WITH CAVIAR\"",
+      "titleKo": null,
+      "summary": "Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. \"BAKREU Dried Taranka with Caviar\" because the product was found to be improperly eviscerated. The recalled \"BAKREU Dried Taranka with Caviar\" was distributed nationwide in retail stores. The product comes in a…",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767062",
+      "publishedAt": "2026-12-09T03:00:00.000Z",
+      "firstSeenAt": "2026-12-12T00:20:00.240Z",
+      "dateGuessed": false
+    },
+    {
       "id": "de6c9111fd56f69c",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -897,42 +933,6 @@
       "dateGuessed": false
     },
     {
-      "id": "1a97ee7ce1044088",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AUGASON FARMS VEGETABLE MEDLEY",
-      "titleKo": "블루칩 그룹, 오거손 팜스 야채 믹스에 표시되지 않은 밀로 인한 알레르기 경고 발령",
-      "summary": "Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume…",
-      "summaryKo": "유타주 솔트레이크시티 소재 블루칩 그룹은 표시되지 않은 밀 알레르기 유발 성분이 포함되었을 수 있다는 이유로 아그슨팜 야채 믹스 2,091캔을 자진 리콜합니다. 밀에 알레르기가 있거나 민감한 사람들은 섭취 시 심각한 또는 생명을 위협하는 알레르기 반응을 일으킬 위험이 있습니다…",
-      "koStatus": "machine",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767001",
-      "publishedAt": "2026-12-04T03:00:00.000Z",
-      "firstSeenAt": "2026-12-05T18:20:00.134Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "df8c8b6cb6ac539b",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AF VEGETABLE MEDLEY",
-      "titleKo": "블루칩 그룹, 표시되지 않은 밀 알레르기 유발 성분 관련 알레르기 경보 발령",
-      "summary": "Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume…",
-      "summaryKo": "유타주 솔트레이크시티 소재 블루칩 그룹은 표시되지 않은 밀 알레르기 유발 성분이 포함되었을 수 있다는 이유로 아그슨팜 야채 믹스 2,091캔을 자진 리콜합니다. 밀에 알레르기가 있거나 민감한 사람들은 섭취 시 심각한 또는 생명을 위협하는 알레르기 반응을 일으킬 위험이 있습니다…",
-      "koStatus": "machine",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=766999",
-      "publishedAt": "2026-12-04T03:00:00.000Z",
-      "firstSeenAt": "2026-12-05T03:20:00.134Z",
-      "dateGuessed": false
-    },
-    {
       "id": "3ccb0d0e7913d149",
       "sourceId": "fda-press",
       "source": "FDA Press Releases",
@@ -959,7 +959,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-11T23:20:00.205Z",
+      "lastOkAt": "2026-12-12T00:20:00.240Z",
       "ok": true
     },
     {
@@ -969,7 +969,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T23:20:00.205Z",
+      "lastOkAt": "2026-12-12T00:20:00.240Z",
       "ok": true
     },
     {
@@ -979,7 +979,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T23:20:00.205Z",
+      "lastOkAt": "2026-12-12T00:20:00.240Z",
       "ok": true
     },
     {
@@ -989,7 +989,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-11T21:20:00.168Z",
+      "lastOkAt": "2026-12-12T00:20:00.240Z",
       "ok": true
     },
     {
@@ -999,7 +999,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-11T21:20:00.168Z",
+      "lastOkAt": "2026-12-12T00:20:00.240Z",
       "ok": true
     },
     {
@@ -1009,7 +1009,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-11T21:20:00.168Z",
+      "lastOkAt": "2026-12-12T00:20:00.240Z",
       "ok": true
     },
     {
@@ -1019,7 +1019,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T18:20:00.154Z",
+      "lastOkAt": "2026-12-12T00:20:00.240Z",
       "ok": true
     },
     {
@@ -1029,7 +1029,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T21:20:00.168Z",
+      "lastOkAt": "2026-12-12T00:20:00.240Z",
       "ok": true
     },
     {
@@ -1039,7 +1039,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T23:20:00.205Z",
+      "lastOkAt": "2026-12-12T00:20:00.240Z",
       "ok": true
     },
     {
@@ -1049,7 +1049,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T22:20:00.155Z",
+      "lastOkAt": "2026-12-12T00:20:00.240Z",
       "ok": true
     },
     {
@@ -1059,7 +1059,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T22:20:00.155Z",
+      "lastOkAt": "2026-12-12T00:20:00.240Z",
       "ok": true
     },
     {
@@ -1069,7 +1069,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T22:20:00.155Z",
+      "lastOkAt": "2026-12-12T00:20:00.240Z",
       "ok": true
     },
     {
@@ -1079,7 +1079,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-11T22:20:00.155Z",
+      "lastOkAt": "2026-12-12T00:20:00.240Z",
       "ok": true
     }
   ],
