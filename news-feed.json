@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T20:30:00.195Z",
-  "heartbeatAt": "2026-12-12T20:30:00.195Z",
+  "generatedAt": "2026-12-12T20:40:00.188Z",
+  "heartbeatAt": "2026-12-12T20:40:00.188Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "638f4e6df9737e0a754a411026799967b2b692c9",
+  "contentHash": "1c82cfc9d557a739e8a08d7b9e9d03c7f7f70fec",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.cbf3e717f94eb0ce06e218d8b8c7f76154e5f776.003.1",
@@ -705,24 +705,6 @@
       "dateGuessed": false
     },
     {
-      "id": "5618800d0c89271b",
-      "sourceId": "voa-ko-brief",
-      "source": "VOA 한국어 · 뉴스 브리핑",
-      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "VOA 뉴스 브리핑 12월 10일",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8233033.html",
-      "publishedAt": "2026-12-09T20:33:08.000Z",
-      "firstSeenAt": "2026-12-09T22:20:00.215Z",
-      "dateGuessed": false
-    },
-    {
       "id": "785edfd24682a834",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -983,7 +965,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-12T20:30:00.195Z",
+      "lastOkAt": "2026-12-12T20:40:00.188Z",
       "ok": true
     },
     {
