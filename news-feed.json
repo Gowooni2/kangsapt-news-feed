@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:20:00.213Z",
-  "heartbeatAt": "2026-12-12T23:30:00.176Z",
+  "generatedAt": "2026-12-13T00:20:00.182Z",
+  "heartbeatAt": "2026-12-13T00:20:00.182Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "9efc0e83e3d4a2a19b3071bcfc85307946f9673a",
+  "contentHash": "fd2791294406509addbd3eb5b92d8c575724f5d4",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.cbf3e717f94eb0ce06e218d8b8c7f76154e5f776.003.1",
@@ -128,6 +128,42 @@
     }
   ],
   "items": [
+    {
+      "id": "222da53b88e2c997",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "세르비아 군수시설 폭발…11명 사망·1천600여 명 부상",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8234328.html",
+      "publishedAt": "2026-12-12T22:30:04.000Z",
+      "firstSeenAt": "2026-12-13T00:20:00.182Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "6b648533b37aaaa3",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 상원, 임시지출안 통과…정부 셧다운 위기 모면",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8234327.html",
+      "publishedAt": "2026-12-12T22:22:34.000Z",
+      "firstSeenAt": "2026-12-13T00:20:00.182Z",
+      "dateGuessed": false
+    },
     {
       "id": "c801be97eedb9f85",
       "sourceId": "voa-ko-us",
@@ -291,24 +327,6 @@
       "dateGuessed": true
     },
     {
-      "id": "f67a44efee517607",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "8만 명 몰리는 미국 대학 미식축구…127번째 아미-네이비 게임 오늘 개최",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8234053.html",
-      "publishedAt": "2026-12-11T21:14:34.000Z",
-      "firstSeenAt": "2026-12-11T22:20:00.155Z",
-      "dateGuessed": false
-    },
-    {
       "id": "924113c0c83606de",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -467,24 +485,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/canada-reaction/8233965.html",
       "publishedAt": "2026-12-11T17:27:08.000Z",
-      "firstSeenAt": "2026-12-11T18:20:00.154Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "07fcdc31c78f57fd",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "아이젠코트 총리 체제의 새 이스라엘 정부 출범",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/israel-election/8233973.html",
-      "publishedAt": "2026-12-11T17:26:27.000Z",
       "firstSeenAt": "2026-12-11T18:20:00.154Z",
       "dateGuessed": false
     },
@@ -965,7 +965,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-12T23:30:00.176Z",
+      "lastOkAt": "2026-12-13T00:20:00.182Z",
       "ok": true
     },
     {
@@ -975,7 +975,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T23:20:00.167Z",
+      "lastOkAt": "2026-12-13T00:20:00.182Z",
       "ok": true
     },
     {
@@ -985,7 +985,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T23:20:00.167Z",
+      "lastOkAt": "2026-12-13T00:20:00.182Z",
       "ok": true
     },
     {
@@ -995,7 +995,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-12T21:20:00.201Z",
+      "lastOkAt": "2026-12-13T00:20:00.182Z",
       "ok": true
     },
     {
@@ -1005,7 +1005,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-12T21:20:00.201Z",
+      "lastOkAt": "2026-12-13T00:20:00.182Z",
       "ok": true
     },
     {
@@ -1015,7 +1015,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-12T21:20:00.201Z",
+      "lastOkAt": "2026-12-13T00:20:00.182Z",
       "ok": true
     },
     {
@@ -1025,7 +1025,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T18:20:00.168Z",
+      "lastOkAt": "2026-12-13T00:20:00.182Z",
       "ok": true
     },
     {
@@ -1035,7 +1035,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T21:20:00.201Z",
+      "lastOkAt": "2026-12-13T00:20:00.182Z",
       "ok": true
     },
     {
@@ -1045,7 +1045,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T23:20:00.167Z",
+      "lastOkAt": "2026-12-13T00:20:00.182Z",
       "ok": true
     },
     {
@@ -1055,7 +1055,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T22:20:00.213Z",
+      "lastOkAt": "2026-12-13T00:20:00.182Z",
       "ok": true
     },
     {
@@ -1065,7 +1065,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T22:20:00.213Z",
+      "lastOkAt": "2026-12-13T00:20:00.182Z",
       "ok": true
     },
     {
@@ -1075,7 +1075,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T22:20:00.213Z",
+      "lastOkAt": "2026-12-13T00:20:00.182Z",
       "ok": true
     },
     {
@@ -1085,7 +1085,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-12T22:20:00.213Z",
+      "lastOkAt": "2026-12-13T00:20:00.182Z",
       "ok": true
     }
   ],
