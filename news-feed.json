@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T21:10:00.133Z",
-  "heartbeatAt": "2026-12-14T21:10:00.133Z",
+  "generatedAt": "2026-12-14T22:00:00.330Z",
+  "heartbeatAt": "2026-12-14T22:00:00.330Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "976079edf5d34f1cdbc238e3cd0d16bcbfea72d0",
+  "contentHash": "344356bf34b2e97b5154f05b40cded3aa1c4a1ad",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.e851218e74d62768b3bef053d8a571496f4f6a09.002.1",
@@ -29,30 +29,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.e851218e74d62768b3bef053d8a571496f4f6a09.002.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.e851218e74d62768b3bef053d8a571496f4f6a09.002.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e851218e74d62768b3bef053d8a571496f4f6a09.003.1",
-      "event": "Wind Advisory",
-      "eventKo": "강풍 주의보",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "Santa Clarita Valley; Ventura County Inland Coast; Malibu Coast; Calabasas and Agoura Hills; Western San Fernando Valley; Southeastern Ventura County Valleys",
-      "areaDescKo": null,
-      "sent": "2026-12-14T21:03:00.000Z",
-      "effective": "2026-12-14T21:03:00.000Z",
-      "expires": "2026-12-14T22:15:00.000Z",
-      "onsetLocal": "12월 14일 오후 1:03",
-      "expiresLocal": "12월 14일 오후 2:15",
-      "headline": "Wind Advisory issued December 14 at 1:03PM PST until December 14 at 2:00PM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "* WHAT...Northeast winds 20 to 30 mph with gusts up to 40 mph.\n* WHERE...Calabasas and Agoura Hills, Malibu Coast, Santa Clarita Valley, Southeastern Ventura County Valleys, Ventura County Inland Coast, and Western San Fernando Valley.\n* WHEN...Until 2 PM PST this afternoon.\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
-      "descriptionKo": null,
-      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
-      "instructionKo": "이렇게 강한 바람은 운전, 특히 고차량(고중량 차량) 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.e851218e74d62768b3bef053d8a571496f4f6a09.003.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.e851218e74d62768b3bef053d8a571496f4f6a09.003.1"
     }
   ],
   "items": [
@@ -875,7 +851,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-14T21:10:00.133Z",
+      "lastOkAt": "2026-12-14T22:00:00.330Z",
       "ok": true
     },
     {
@@ -885,7 +861,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T18:50:00.136Z",
+      "lastOkAt": "2026-12-14T21:50:00.136Z",
       "ok": true
     },
     {
@@ -895,7 +871,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T18:20:00.142Z",
+      "lastOkAt": "2026-12-14T21:20:00.138Z",
       "ok": true
     },
     {
@@ -905,7 +881,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-14T18:20:00.142Z",
+      "lastOkAt": "2026-12-14T21:20:00.138Z",
       "ok": true
     },
     {
@@ -915,7 +891,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-14T18:20:00.142Z",
+      "lastOkAt": "2026-12-14T21:20:00.138Z",
       "ok": true
     },
     {
@@ -925,7 +901,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-14T18:20:00.142Z",
+      "lastOkAt": "2026-12-14T21:20:00.138Z",
       "ok": true
     },
     {
@@ -945,7 +921,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T18:20:00.142Z",
+      "lastOkAt": "2026-12-14T21:20:00.138Z",
       "ok": true
     },
     {
@@ -955,7 +931,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T18:20:00.142Z",
+      "lastOkAt": "2026-12-14T21:20:00.138Z",
       "ok": true
     },
     {
