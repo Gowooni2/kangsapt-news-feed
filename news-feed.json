@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T11:50:00.262Z",
-  "heartbeatAt": "2026-12-14T11:50:00.262Z",
+  "generatedAt": "2026-12-14T12:20:00.196Z",
+  "heartbeatAt": "2026-12-14T12:20:00.196Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "c026bd38f0c9848636efe241b494d9106868148f",
+  "contentHash": "801f7076143a01c7f5ecc51f929c444b61fce664",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.a431ddd6d708c0c3336acf0904d3460b48ae8a7e.007.1",
@@ -104,6 +104,42 @@
     }
   ],
   "items": [
+    {
+      "id": "63b7239c1bc7908b",
+      "sourceId": "kff-health-news",
+      "source": "KFF Health News",
+      "sourceKo": "KFF Health News",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Medicaid, a Key US Safety Net, Is Already Fraying Under Trump’s Work Rules",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://kffhealthnews.org/medicaid/medicaid-work-requirements-federal-delay-states-uninsured-red-tape/",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "firstSeenAt": "2026-12-14T12:20:00.196Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "ea725d2f8a2b7165",
+      "sourceId": "kff-health-news",
+      "source": "KFF Health News",
+      "sourceKo": "KFF Health News",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "First Responders Note More Calls About People With Dementia and Nowhere To Go",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://kffhealthnews.org/aging/dementia-crisis-response-involuntary-commitment-alzheimers-montana/",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "firstSeenAt": "2026-12-14T12:20:00.196Z",
+      "dateGuessed": false
+    },
     {
       "id": "0058a881efaacaf6",
       "sourceId": "cms-newsroom",
@@ -887,7 +923,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-14T11:50:00.262Z",
+      "lastOkAt": "2026-12-14T12:20:00.196Z",
       "ok": true
     },
     {
@@ -907,7 +943,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T09:20:00.201Z",
+      "lastOkAt": "2026-12-14T12:20:00.196Z",
       "ok": true
     },
     {
@@ -917,7 +953,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-14T09:20:00.201Z",
+      "lastOkAt": "2026-12-14T12:20:00.196Z",
       "ok": true
     },
     {
@@ -927,7 +963,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-14T09:20:00.201Z",
+      "lastOkAt": "2026-12-14T12:20:00.196Z",
       "ok": true
     },
     {
@@ -937,7 +973,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-14T09:20:00.201Z",
+      "lastOkAt": "2026-12-14T12:20:00.196Z",
       "ok": true
     },
     {
@@ -947,7 +983,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T06:20:00.189Z",
+      "lastOkAt": "2026-12-14T12:20:00.196Z",
       "ok": true
     },
     {
@@ -957,7 +993,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T09:20:00.201Z",
+      "lastOkAt": "2026-12-14T12:20:00.196Z",
       "ok": true
     },
     {
@@ -967,7 +1003,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T09:20:00.201Z",
+      "lastOkAt": "2026-12-14T12:20:00.196Z",
       "ok": true
     },
     {
@@ -977,7 +1013,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T10:20:00.332Z",
+      "lastOkAt": "2026-12-14T12:20:00.196Z",
       "ok": true
     },
     {
@@ -987,7 +1023,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T10:20:00.332Z",
+      "lastOkAt": "2026-12-14T12:20:00.196Z",
       "ok": true
     },
     {
@@ -997,7 +1033,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T10:20:00.332Z",
+      "lastOkAt": "2026-12-14T12:20:00.196Z",
       "ok": true
     },
     {
@@ -1007,7 +1043,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T10:20:00.332Z",
+      "lastOkAt": "2026-12-14T12:20:00.196Z",
       "ok": true
     }
   ],
