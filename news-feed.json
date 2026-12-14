@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T15:20:00.195Z",
-  "heartbeatAt": "2026-12-14T15:20:00.195Z",
+  "generatedAt": "2026-12-14T16:20:00.190Z",
+  "heartbeatAt": "2026-12-14T16:20:00.190Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "04712804f2b6a6a183f204348b99fd4ee39bc8d6",
+  "contentHash": "30b817b70f30bc3b76e877f8d75391d73c81201d",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.a431ddd6d708c0c3336acf0904d3460b48ae8a7e.007.1",
@@ -80,6 +80,42 @@
     }
   ],
   "items": [
+    {
+      "id": "011220ce3305f8aa",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[한국은 지금] [한국은 지금] 한국 언론들, G20서 한미 정상회담 개최 여부에 촉각. 대국민 AI 서비스 `모두아이’ 출시",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8234810.html",
+      "publishedAt": "2026-12-14T15:44:45.000Z",
+      "firstSeenAt": "2026-12-14T16:20:00.190Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "18650d424a841055",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "전문가들 “G20 계기로 에너지·AI 협력 넓혀야”…미한 SMR·반도체 협력 주목",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8234805.html",
+      "publishedAt": "2026-12-14T15:38:47.000Z",
+      "firstSeenAt": "2026-12-14T16:20:00.190Z",
+      "dateGuessed": false
+    },
     {
       "id": "120c1f28ee3afdc1",
       "sourceId": "cms-newsroom",
@@ -279,24 +315,6 @@
       "dateGuessed": false
     },
     {
-      "id": "f3fa1f912ff2e6b7",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "트럼프 대통령, G20 앞두고 “이재명 대통령 만날 것…우리는 좋은 관계”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/trump-lee-g20-miami-meeting-/8234562.html",
-      "publishedAt": "2026-12-13T23:48:06.000Z",
-      "firstSeenAt": "2026-12-14T00:20:00.246Z",
-      "dateGuessed": false
-    },
-    {
       "id": "723ea07abeb86259",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -491,24 +509,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/canada-reaction/8233965.html",
       "publishedAt": "2026-12-11T17:27:08.000Z",
-      "firstSeenAt": "2026-12-11T18:20:00.154Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "8e79540017e52b1a",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "한국 “미한 핵잠·농축 협의 신속 재개”…IAEA “연료 이전·생산 방식 미정”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-rok-nuclear-submarine-iaea-fuel/8233951.html",
-      "publishedAt": "2026-12-11T16:57:19.000Z",
       "firstSeenAt": "2026-12-11T18:20:00.154Z",
       "dateGuessed": false
     },
@@ -899,7 +899,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-14T15:20:00.195Z",
+      "lastOkAt": "2026-12-14T16:20:00.190Z",
       "ok": true
     },
     {
@@ -909,7 +909,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T12:50:00.174Z",
+      "lastOkAt": "2026-12-14T15:50:00.472Z",
       "ok": true
     },
     {
@@ -989,7 +989,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T14:20:00.231Z",
+      "lastOkAt": "2026-12-14T16:20:00.190Z",
       "ok": true
     },
     {
@@ -999,7 +999,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T14:20:00.231Z",
+      "lastOkAt": "2026-12-14T16:20:00.190Z",
       "ok": true
     },
     {
@@ -1009,7 +1009,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T14:20:00.231Z",
+      "lastOkAt": "2026-12-14T16:20:00.190Z",
       "ok": true
     },
     {
@@ -1019,7 +1019,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T14:20:00.231Z",
+      "lastOkAt": "2026-12-14T16:20:00.190Z",
       "ok": true
     }
   ],
