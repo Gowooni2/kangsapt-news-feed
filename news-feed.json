@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T12:20:00.196Z",
-  "heartbeatAt": "2026-12-14T13:30:00.186Z",
+  "generatedAt": "2026-12-14T14:20:00.231Z",
+  "heartbeatAt": "2026-12-14T14:20:00.231Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "801f7076143a01c7f5ecc51f929c444b61fce664",
+  "contentHash": "2835c83587ef334185cbf235e0550102500e9740",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.a431ddd6d708c0c3336acf0904d3460b48ae8a7e.007.1",
@@ -29,30 +29,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.a431ddd6d708c0c3336acf0904d3460b48ae8a7e.007.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.a431ddd6d708c0c3336acf0904d3460b48ae8a7e.007.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.9335930f660107deebe7066a1c97e71a434d5956.005.1",
-      "event": "Wind Advisory",
-      "eventKo": "강풍 주의보",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "Santa Ana Mountains and Foothills",
-      "areaDescKo": null,
-      "sent": "2026-12-14T05:17:00.000Z",
-      "effective": "2026-12-14T05:17:00.000Z",
-      "expires": "2026-12-14T14:15:00.000Z",
-      "onsetLocal": "12월 13일 오후 9:17",
-      "expiresLocal": "12월 14일 오전 6:15",
-      "headline": "Wind Advisory issued December 13 at 9:17PM PST until December 14 at 12:00PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...Northeast winds 15 to 25 mph with gusts up to 45 mph.\n* WHERE...Santa Ana Mountains and Foothills.\n* WHEN...Until noon PST Monday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Use caution if driving high profile vehicles.",
-      "descriptionKo": null,
-      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
-      "instructionKo": "이렇게 강한 바람은 운전, 특히 고차량(고중량 차량) 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.9335930f660107deebe7066a1c97e71a434d5956.005.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.9335930f660107deebe7066a1c97e71a434d5956.005.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.e8c36891460d9aca7982af5b8c40eb10dfb9786d.001.2",
@@ -104,6 +80,60 @@
     }
   ],
   "items": [
+    {
+      "id": "0df035a87aa191c7",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "여기가 미국이라고요? 마이애미 속 작은 '베네수엘라'",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8234757.html",
+      "publishedAt": "2026-12-14T13:57:20.000Z",
+      "firstSeenAt": "2026-12-14T14:20:00.231Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "f31fddeaae9d2262",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "파란불인데 갈 수 없다? G20 정상회의 현장",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8234756.html",
+      "publishedAt": "2026-12-14T13:57:07.000Z",
+      "firstSeenAt": "2026-12-14T14:20:00.231Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "7875e893bc5e1122",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "G20 마이애미 정상회의 개막…트럼프 “무역과 평화 논의”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8234741.html",
+      "publishedAt": "2026-12-14T12:30:09.000Z",
+      "firstSeenAt": "2026-12-14T14:20:00.231Z",
+      "dateGuessed": false
+    },
     {
       "id": "63b7239c1bc7908b",
       "sourceId": "kff-health-news",
@@ -318,60 +348,6 @@
       "url": "https://www.voakorea.com/a/8234504.html",
       "publishedAt": "2026-12-13T17:25:20.000Z",
       "firstSeenAt": "2026-12-13T18:20:00.163Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "3c6c48a1bbb43c2e",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "루이지애나 하원 결선서 공화당 승리…미 중간선거 의석 확정",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8234494.html",
-      "publishedAt": "2026-12-13T16:45:22.000Z",
-      "firstSeenAt": "2026-12-13T18:20:00.163Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "e3cbad629ceaa702",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "마이애미 G20 정상회의 내일 개막…미중 만찬·미한 정상회담 성사 주목",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8234489.html",
-      "publishedAt": "2026-12-13T16:32:46.000Z",
-      "firstSeenAt": "2026-12-13T18:20:00.163Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "6b648533b37aaaa3",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 상원, 임시지출안 통과…정부 셧다운 위기 모면",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8234327.html",
-      "publishedAt": "2026-12-12T22:22:34.000Z",
-      "firstSeenAt": "2026-12-13T00:20:00.182Z",
       "dateGuessed": false
     },
     {
@@ -923,7 +899,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-14T13:30:00.186Z",
+      "lastOkAt": "2026-12-14T14:20:00.231Z",
       "ok": true
     },
     {
@@ -1013,7 +989,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T12:20:00.196Z",
+      "lastOkAt": "2026-12-14T14:20:00.231Z",
       "ok": true
     },
     {
@@ -1023,7 +999,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T12:20:00.196Z",
+      "lastOkAt": "2026-12-14T14:20:00.231Z",
       "ok": true
     },
     {
@@ -1033,7 +1009,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T12:20:00.196Z",
+      "lastOkAt": "2026-12-14T14:20:00.231Z",
       "ok": true
     },
     {
@@ -1043,7 +1019,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T12:20:00.196Z",
+      "lastOkAt": "2026-12-14T14:20:00.231Z",
       "ok": true
     }
   ],
