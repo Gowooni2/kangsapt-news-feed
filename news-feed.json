@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T18:20:00.142Z",
-  "heartbeatAt": "2026-12-14T18:20:00.142Z",
+  "generatedAt": "2026-12-14T18:50:00.136Z",
+  "heartbeatAt": "2026-12-14T18:50:00.136Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "02055b9d92c2ef0efef4b53bc68ade2d295c9b55",
+  "contentHash": "1b8808ca68e3d10af4cbd77679fd9ce6f9ecf92e",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.a431ddd6d708c0c3336acf0904d3460b48ae8a7e.007.1",
@@ -477,24 +477,6 @@
       "dateGuessed": false
     },
     {
-      "id": "b833191a2328d143",
-      "sourceId": "voa-ko-brief",
-      "source": "VOA 한국어 · 뉴스 브리핑",
-      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "VOA 뉴스 브리핑 12월 12일",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8234019.html",
-      "publishedAt": "2026-12-11T18:40:03.000Z",
-      "firstSeenAt": "2026-12-11T20:20:00.133Z",
-      "dateGuessed": false
-    },
-    {
       "id": "c4530e9cc1a7fd31",
       "sourceId": "ca-governor",
       "source": "Office of the Governor of California",
@@ -881,7 +863,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-14T18:20:00.142Z",
+      "lastOkAt": "2026-12-14T18:50:00.136Z",
       "ok": true
     },
     {
@@ -891,7 +873,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T15:50:00.472Z",
+      "lastOkAt": "2026-12-14T18:50:00.136Z",
       "ok": true
     },
     {
