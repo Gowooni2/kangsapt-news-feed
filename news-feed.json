@@ -1,35 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T19:50:00.151Z",
-  "heartbeatAt": "2026-12-14T19:50:00.151Z",
+  "generatedAt": "2026-12-14T20:00:00.135Z",
+  "heartbeatAt": "2026-12-14T20:00:00.135Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "193194b5dccb3823c2ca6c497c3a850aa480e1b4",
+  "contentHash": "00e8ed61905bef71a91ee51a234e1da222ca779b",
   "alerts": [
-    {
-      "id": "urn:oid:2.49.0.1.840.0.37be5882077565a616d471c7e2927d75953a03d0.001.1",
-      "event": "Wind Advisory",
-      "eventKo": "강풍 주의보",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Bernardino and Riverside County Valleys-The Inland Empire; San Diego County Inland Valleys; San Bernardino County Mountains; Riverside County Mountains; Santa Ana Mountains and Foothills; San Diego County Mountains; San Gorgonio Pass Near Banning; Orange County Inland",
-      "areaDescKo": null,
-      "sent": "2026-12-14T19:48:00.000Z",
-      "effective": "2026-12-14T19:48:00.000Z",
-      "expires": "2026-12-14T21:00:00.000Z",
-      "onsetLocal": "12월 14일 오전 11:48",
-      "expiresLocal": "12월 14일 오후 1:00",
-      "headline": "Wind Advisory issued December 14 at 11:48AM PST until December 14 at 12:00PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "The offshore winds have weakened to below thresholds and will continue to trend weaker, although locally gusty northeast winds will persist into Tuesday in the wind-prone locations.",
-      "descriptionKo": null,
-      "instruction": null,
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.37be5882077565a616d471c7e2927d75953a03d0.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.37be5882077565a616d471c7e2927d75953a03d0.001.1"
-    },
     {
       "id": "urn:oid:2.49.0.1.840.0.e8c36891460d9aca7982af5b8c40eb10dfb9786d.001.2",
       "event": "Wind Advisory",
@@ -863,7 +839,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-14T19:50:00.151Z",
+      "lastOkAt": "2026-12-14T20:00:00.135Z",
       "ok": true
     },
     {
