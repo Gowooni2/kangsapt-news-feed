@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T17:50:00.133Z",
-  "heartbeatAt": "2026-12-14T17:50:00.133Z",
+  "generatedAt": "2026-12-14T18:00:00.142Z",
+  "heartbeatAt": "2026-12-14T18:00:00.142Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "e1518666a5593f48f121da3a2b13f5ec2d16b4f6",
+  "contentHash": "67a9851c9aeba36465499ff0e44085e05313b9c8",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.a431ddd6d708c0c3336acf0904d3460b48ae8a7e.007.1",
@@ -459,24 +459,6 @@
       "dateGuessed": false
     },
     {
-      "id": "b7b14e0a987b814f",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[한국은 지금] 대법원장 탄핵 비판 대학가 시국성명 잇따라...올 겨울 독감 급속 확산",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/campus-wall-posters/8233989.html",
-      "publishedAt": "2026-12-11T17:54:31.000Z",
-      "firstSeenAt": "2026-12-11T18:20:00.154Z",
-      "dateGuessed": false
-    },
-    {
       "id": "c4530e9cc1a7fd31",
       "sourceId": "ca-governor",
       "source": "Office of the Governor of California",
@@ -863,7 +845,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-14T17:50:00.133Z",
+      "lastOkAt": "2026-12-14T18:00:00.142Z",
       "ok": true
     },
     {
