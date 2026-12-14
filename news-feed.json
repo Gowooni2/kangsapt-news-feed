@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T05:20:00.196Z",
-  "heartbeatAt": "2026-12-14T09:50:00.190Z",
+  "generatedAt": "2026-12-14T10:00:00.194Z",
+  "heartbeatAt": "2026-12-14T10:00:00.194Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "ebf1d5354bfc8f3cdecae0d65029822b77126389",
+  "contentHash": "ee16f5e5496d33979c76b0a3c39d427b9855ff69",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.9335930f660107deebe7066a1c97e71a434d5956.005.1",
@@ -843,24 +843,6 @@
       "dateGuessed": false
     },
     {
-      "id": "49e63ebc430a1395",
-      "sourceId": "kff-health-news",
-      "source": "KFF Health News",
-      "sourceKo": "KFF Health News",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/",
-      "publishedAt": "2026-12-07T10:00:00.000Z",
-      "firstSeenAt": "2026-12-07T12:20:00.181Z",
-      "dateGuessed": false
-    },
-    {
       "id": "6ce5ac620e2dbada",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -905,7 +887,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-14T09:50:00.190Z",
+      "lastOkAt": "2026-12-14T10:00:00.194Z",
       "ok": true
     },
     {
