@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T22:10:00.146Z",
-  "heartbeatAt": "2026-12-14T22:10:00.146Z",
+  "generatedAt": "2026-12-14T22:20:00.151Z",
+  "heartbeatAt": "2026-12-14T22:20:00.151Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "7f829c14eeea348b2985adc9e20ebe8f8f1cbf9b",
+  "contentHash": "867fdc6faa9ec6771cd8da5521ac8cc109f3f74a",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.72ff317acfe694d27ac456e73915c29a05c6d622.002.1",
@@ -32,6 +32,24 @@
     }
   ],
   "items": [
+    {
+      "id": "4bb46e64088ce45d",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "G20 정상들, 관세·분쟁 해법 놓고 온도 차…우크라 성탄절 휴전 발표",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8234968.html",
+      "publishedAt": "2026-12-14T20:51:47.000Z",
+      "firstSeenAt": "2026-12-14T22:20:00.151Z",
+      "dateGuessed": false
+    },
     {
       "id": "fcf90fc7bdf6b98f",
       "sourceId": "voa-ko-world",
@@ -263,24 +281,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8234858.html",
       "publishedAt": "2026-12-14T17:23:07.000Z",
-      "firstSeenAt": "2026-12-14T18:20:00.142Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "0402a6efed3bf1ea",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "G20 정상회의 개막…트럼프 \"러·우크라 단기 휴전, 포로 교환 이뤄질 것\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8234840.html",
-      "publishedAt": "2026-12-14T16:53:51.000Z",
       "firstSeenAt": "2026-12-14T18:20:00.142Z",
       "dateGuessed": false
     },
@@ -851,7 +851,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-14T22:10:00.146Z",
+      "lastOkAt": "2026-12-14T22:20:00.151Z",
       "ok": true
     },
     {
@@ -941,7 +941,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T20:20:00.202Z",
+      "lastOkAt": "2026-12-14T22:20:00.151Z",
       "ok": true
     },
     {
@@ -951,7 +951,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T20:20:00.202Z",
+      "lastOkAt": "2026-12-14T22:20:00.151Z",
       "ok": true
     },
     {
@@ -961,7 +961,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T20:20:00.202Z",
+      "lastOkAt": "2026-12-14T22:20:00.151Z",
       "ok": true
     },
     {
@@ -971,7 +971,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T20:20:00.202Z",
+      "lastOkAt": "2026-12-14T22:20:00.151Z",
       "ok": true
     }
   ],
