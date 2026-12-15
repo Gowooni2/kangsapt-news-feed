@@ -1,12 +1,66 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T10:00:00.175Z",
-  "heartbeatAt": "2026-12-15T11:10:00.171Z",
+  "generatedAt": "2026-12-15T12:20:00.174Z",
+  "heartbeatAt": "2026-12-15T12:20:00.174Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "7a6fb28b6b41136afcb093a546ced73e88a14248",
+  "contentHash": "4aea88cdc067e950678b96f772808942c744e8bc",
   "alerts": [],
   "items": [
+    {
+      "id": "bfacaa4a896d6c2b",
+      "sourceId": "kff-health-news",
+      "source": "KFF Health News",
+      "sourceKo": "KFF Health News",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "¿Recibes consejos de salud de influencers? Así puedes saber en quién confiar – Yahoo Noticias",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://kffhealthnews.org/news/recibes-consejos-de-salud-de-influencers-asi-puedes-saber-en-quien-confiar-yahoo-noticias/",
+      "publishedAt": "2026-12-15T12:19:31.000Z",
+      "firstSeenAt": "2026-12-15T12:20:00.174Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "02a1b345ce8ecfe8",
+      "sourceId": "kff-health-news",
+      "source": "KFF Health News",
+      "sourceKo": "KFF Health News",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Confounded by Privacy Protections, RFK Jr. Is Setting Up New Vaccine Monitoring System",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://kffhealthnews.org/public-health/rfk-hhs-vaccine-surveillance-monitoring-autism-data-workaround/",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "firstSeenAt": "2026-12-15T12:20:00.174Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "8554a05ccc48c890",
+      "sourceId": "kff-health-news",
+      "source": "KFF Health News",
+      "sourceKo": "KFF Health News",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Dementia Fears Fuel an $11B Global Market for Unproven Brain Supplements",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://kffhealthnews.org/aging/dementia-supplements-brain-memory-unproven-older-people-rfk-oz-fda-neuroscience/",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "firstSeenAt": "2026-12-15T12:20:00.174Z",
+      "dateGuessed": false
+    },
     {
       "id": "0058a881efaacaf6",
       "sourceId": "cms-newsroom",
@@ -584,24 +638,6 @@
       "dateGuessed": false
     },
     {
-      "id": "68144892c9b77f2f",
-      "sourceId": "kff-health-news",
-      "source": "KFF Health News",
-      "sourceKo": "KFF Health News",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "In Election Focused on Affordability, Voters in This California City Doubled a Soda Tax",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://kffhealthnews.org/elections/berkeley-california-doubles-soda-tax-groceries-affordability-public-health/",
-      "publishedAt": "2026-12-10T10:00:00.000Z",
-      "firstSeenAt": "2026-12-10T12:20:00.158Z",
-      "dateGuessed": false
-    },
-    {
       "id": "d1715aa7bec9943e",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -671,24 +707,6 @@
       "url": "https://www.uscis.gov/newsroom/alerts/uscis-updated-guidance-on-address-reporting-requirements",
       "publishedAt": "2026-12-09T14:45:00.000Z",
       "firstSeenAt": "2026-12-09T18:20:00.260Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "9817d393ff0742f6",
-      "sourceId": "kff-health-news",
-      "source": "KFF Health News",
-      "sourceKo": "KFF Health News",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Telehealth Is a Boon for Older Patients, but Will It Get Taken Away?",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://kffhealthnews.org/aging/telehealth-telemedicine-older-patients-virtual-care-congress-authorization-new-old-age/",
-      "publishedAt": "2026-12-09T10:00:00.000Z",
-      "firstSeenAt": "2026-12-09T12:20:00.244Z",
       "dateGuessed": false
     },
     {
@@ -790,7 +808,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-15T11:10:00.171Z",
+      "lastOkAt": "2026-12-15T12:20:00.174Z",
       "ok": true
     },
     {
@@ -810,7 +828,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T09:20:00.174Z",
+      "lastOkAt": "2026-12-15T12:20:00.174Z",
       "ok": true
     },
     {
@@ -820,7 +838,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-15T09:20:00.174Z",
+      "lastOkAt": "2026-12-15T12:20:00.174Z",
       "ok": true
     },
     {
@@ -830,7 +848,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-15T09:20:00.174Z",
+      "lastOkAt": "2026-12-15T12:20:00.174Z",
       "ok": true
     },
     {
@@ -840,7 +858,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-15T09:20:00.174Z",
+      "lastOkAt": "2026-12-15T12:20:00.174Z",
       "ok": true
     },
     {
@@ -850,7 +868,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T06:20:00.133Z",
+      "lastOkAt": "2026-12-15T12:20:00.174Z",
       "ok": true
     },
     {
@@ -860,7 +878,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T09:20:00.174Z",
+      "lastOkAt": "2026-12-15T12:20:00.174Z",
       "ok": true
     },
     {
@@ -870,7 +888,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T09:20:00.174Z",
+      "lastOkAt": "2026-12-15T12:20:00.174Z",
       "ok": true
     },
     {
@@ -880,7 +898,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T10:20:00.310Z",
+      "lastOkAt": "2026-12-15T12:20:00.174Z",
       "ok": true
     },
     {
@@ -890,7 +908,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T10:20:00.310Z",
+      "lastOkAt": "2026-12-15T12:20:00.174Z",
       "ok": true
     },
     {
@@ -900,7 +918,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T10:20:00.310Z",
+      "lastOkAt": "2026-12-15T12:20:00.174Z",
       "ok": true
     },
     {
@@ -910,7 +928,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T10:20:00.310Z",
+      "lastOkAt": "2026-12-15T12:20:00.174Z",
       "ok": true
     }
   ],
