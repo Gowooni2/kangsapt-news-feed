@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T12:20:00.174Z",
-  "heartbeatAt": "2026-12-15T12:20:00.174Z",
+  "generatedAt": "2026-12-15T13:00:00.209Z",
+  "heartbeatAt": "2026-12-15T13:00:00.209Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "4aea88cdc067e950678b96f772808942c744e8bc",
+  "contentHash": "ab6cf3d2d8e53f266b6ae7250a3d1e8360e2472a",
   "alerts": [],
   "items": [
     {
@@ -620,24 +620,6 @@
       "dateGuessed": false
     },
     {
-      "id": "1f568592b98351ec",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Half Moon Bay NIMBYs exposed how California’s most powerful leaders can’t get housing built",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/commentary/2026/12/housing-half-moon-bay-ballot/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "firstSeenAt": "2026-12-10T15:20:00.136Z",
-      "dateGuessed": false
-    },
-    {
       "id": "d1715aa7bec9943e",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -808,7 +790,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-15T12:20:00.174Z",
+      "lastOkAt": "2026-12-15T13:00:00.209Z",
       "ok": true
     },
     {
@@ -818,7 +800,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T09:50:00.142Z",
+      "lastOkAt": "2026-12-15T12:50:00.142Z",
       "ok": true
     },
     {
