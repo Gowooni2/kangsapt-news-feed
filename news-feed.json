@@ -1,36 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T00:20:00.143Z",
-  "heartbeatAt": "2026-12-15T01:20:00.317Z",
+  "generatedAt": "2026-12-15T02:00:00.147Z",
+  "heartbeatAt": "2026-12-15T02:00:00.147Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "0a51fb5200fd35ef3093db90a04863239b8877bc",
-  "alerts": [
-    {
-      "id": "urn:oid:2.49.0.1.840.0.72ff317acfe694d27ac456e73915c29a05c6d622.002.1",
-      "event": "Wind Advisory",
-      "eventKo": "강풍 주의보",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "Western Santa Monica Mountains Recreational Area; Eastern Santa Monica Mountains Recreational Area; Santa Susana Mountains; Western San Gabriel Mountains and Highway 14 Corridor; Eastern San Gabriel Mountains",
-      "areaDescKo": null,
-      "sent": "2026-12-14T22:09:00.000Z",
-      "effective": "2026-12-14T22:09:00.000Z",
-      "expires": "2026-12-15T02:00:00.000Z",
-      "onsetLocal": "12월 14일 오후 2:09",
-      "expiresLocal": "12월 14일 오후 6:00",
-      "headline": "Wind Advisory issued December 14 at 2:09PM PST until December 14 at 6:00PM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "* WHAT...Northeast winds 25 to 35 mph with gusts up to 55 mph.\n* WHERE...Eastern San Gabriel Mountains, Eastern Santa Monica Mountains Recreational Area, Santa Susana Mountains, Western San Gabriel Mountains and Highway 14 Corridor, and Western Santa Monica Mountains Recreational Area.\n* WHEN...Until 6 PM PST this evening.\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
-      "descriptionKo": null,
-      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
-      "instructionKo": "이렇게 강한 바람은 운전, 특히 고차량(고중량 차량) 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.72ff317acfe694d27ac456e73915c29a05c6d622.002.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.72ff317acfe694d27ac456e73915c29a05c6d622.002.1"
-    }
-  ],
+  "contentHash": "9630d4865fd966663355d7b1e79a2dd159e03f91",
+  "alerts": [],
   "items": [
     {
       "id": "120c1f28ee3afdc1",
@@ -833,7 +808,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-15T01:20:00.317Z",
+      "lastOkAt": "2026-12-15T02:00:00.147Z",
       "ok": true
     },
     {
