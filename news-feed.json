@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T06:20:00.133Z",
-  "heartbeatAt": "2026-12-15T09:40:00.134Z",
+  "generatedAt": "2026-12-15T10:00:00.175Z",
+  "heartbeatAt": "2026-12-15T10:00:00.175Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "efa5f96cd2768fc5c5f1fb7e2c3d950a75582c46",
+  "contentHash": "7a6fb28b6b41136afcb093a546ced73e88a14248",
   "alerts": [],
   "items": [
     {
@@ -746,24 +746,6 @@
       "dateGuessed": false
     },
     {
-      "id": "1bf31cb0495695b0",
-      "sourceId": "kff-health-news",
-      "source": "KFF Health News",
-      "sourceKo": "KFF Health News",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Getting Health Advice From Influencers? Here’s How You Know Who To Trust",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://kffhealthnews.org/health-industry/healthq-influencers-wellness-advice-risks-social-media-instagram-tiktok/",
-      "publishedAt": "2026-12-08T10:00:00.000Z",
-      "firstSeenAt": "2026-12-08T12:20:00.134Z",
-      "dateGuessed": false
-    },
-    {
       "id": "6d3eec19ed0e5ac2",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -808,7 +790,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-15T09:40:00.134Z",
+      "lastOkAt": "2026-12-15T10:00:00.175Z",
       "ok": true
     },
     {
@@ -818,7 +800,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T06:50:00.143Z",
+      "lastOkAt": "2026-12-15T09:50:00.142Z",
       "ok": true
     },
     {
