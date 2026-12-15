@@ -1,12 +1,66 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T13:00:00.209Z",
-  "heartbeatAt": "2026-12-15T15:10:00.147Z",
+  "generatedAt": "2026-12-15T15:20:00.152Z",
+  "heartbeatAt": "2026-12-15T15:20:00.152Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "ab6cf3d2d8e53f266b6ae7250a3d1e8360e2472a",
+  "contentHash": "94eb1b7358ba15c2f7ae8faf2984106fe5c278fc",
   "alerts": [],
   "items": [
+    {
+      "id": "05fa46f9120a06d0",
+      "sourceId": "fda-press",
+      "source": "FDA Press Releases",
+      "sourceKo": "미국 식품의약국(FDA)",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+      "publishedAt": "2026-12-15T14:52:27.000Z",
+      "firstSeenAt": "2026-12-15T15:20:00.152Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "13ec2ad1f18407f7",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Can Becerra make the math work on utility bills and wildfire risk?",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/newsletter/xavier-becerra-wildfire-utility-bills/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "firstSeenAt": "2026-12-15T15:20:00.152Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "cb0bf83894cb6915",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Xavier Becerra ran on lowering power bills. Will he shield utilities from wildfire costs to do it?",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/politics/2026/12/california-wilfire-liability-package-new-legislature/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-15T13:00:00.000Z",
+      "firstSeenAt": "2026-12-15T15:20:00.152Z",
+      "dateGuessed": false
+    },
     {
       "id": "bfacaa4a896d6c2b",
       "sourceId": "kff-health-news",
@@ -584,24 +638,6 @@
       "dateGuessed": false
     },
     {
-      "id": "ed30d19c51ee8a3e",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Becerra promised to freeze utility and insurance rates. That would be popular but wrong",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/commentary/2026/12/becerra-freeze-utility-insurance-rates/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-11T13:00:00.000Z",
-      "firstSeenAt": "2026-12-11T15:20:00.134Z",
-      "dateGuessed": false
-    },
-    {
       "id": "b35ffc813f2cdc9f",
       "sourceId": "ca-governor",
       "source": "Office of the Governor of California",
@@ -790,7 +826,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-15T15:10:00.147Z",
+      "lastOkAt": "2026-12-15T15:20:00.152Z",
       "ok": true
     },
     {
@@ -810,7 +846,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T12:20:00.174Z",
+      "lastOkAt": "2026-12-15T15:20:00.152Z",
       "ok": true
     },
     {
@@ -820,7 +856,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-15T12:20:00.174Z",
+      "lastOkAt": "2026-12-15T15:20:00.152Z",
       "ok": true
     },
     {
@@ -830,7 +866,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-15T12:20:00.174Z",
+      "lastOkAt": "2026-12-15T15:20:00.152Z",
       "ok": true
     },
     {
@@ -840,7 +876,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-15T12:20:00.174Z",
+      "lastOkAt": "2026-12-15T15:20:00.152Z",
       "ok": true
     },
     {
@@ -860,7 +896,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T12:20:00.174Z",
+      "lastOkAt": "2026-12-15T15:20:00.152Z",
       "ok": true
     },
     {
@@ -870,7 +906,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T12:20:00.174Z",
+      "lastOkAt": "2026-12-15T15:20:00.152Z",
       "ok": true
     },
     {
