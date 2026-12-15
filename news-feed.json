@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-15T00:20:00.143Z",
-  "heartbeatAt": "2026-12-15T00:20:00.143Z",
+  "heartbeatAt": "2026-12-15T01:20:00.317Z",
   "mode": "normal",
   "alertsStale": false,
   "contentHash": "0a51fb5200fd35ef3093db90a04863239b8877bc",
@@ -833,7 +833,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-15T00:20:00.143Z",
+      "lastOkAt": "2026-12-15T01:20:00.317Z",
       "ok": true
     },
     {
@@ -843,7 +843,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-14T21:50:00.136Z",
+      "lastOkAt": "2026-12-15T00:50:00.172Z",
       "ok": true
     },
     {
