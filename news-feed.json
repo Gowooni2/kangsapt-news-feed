@@ -1,12 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T15:20:00.152Z",
-  "heartbeatAt": "2026-12-15T15:20:00.152Z",
+  "generatedAt": "2026-12-15T16:20:00.132Z",
+  "heartbeatAt": "2026-12-15T16:20:00.132Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "94eb1b7358ba15c2f7ae8faf2984106fe5c278fc",
+  "contentHash": "d9aea838ba35778d9aea51248c34e582e4f13dea",
   "alerts": [],
   "items": [
+    {
+      "id": "2fbd14b2ae44cef0",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "전문가들 \"G20 핵심은 미중 회담…무역 휴전 연장돼도 불안정\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8235259.html",
+      "publishedAt": "2026-12-15T15:48:17.000Z",
+      "firstSeenAt": "2026-12-15T16:20:00.132Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "db07fb8cd5a97478",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프 \"시진핑과 AI 안전장치 논의…중국과 에너지 협력 기대\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8235252.html",
+      "publishedAt": "2026-12-15T15:29:41.000Z",
+      "firstSeenAt": "2026-12-15T16:20:00.132Z",
+      "dateGuessed": false
+    },
     {
       "id": "05fa46f9120a06d0",
       "sourceId": "fda-press",
@@ -314,24 +350,6 @@
       "dateGuessed": false
     },
     {
-      "id": "cb3da7c929bc3577",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미한 국방장관, 15일 워싱턴서 회담…전작권 전환 조율 주목",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8234914.html",
-      "publishedAt": "2026-12-14T18:55:32.000Z",
-      "firstSeenAt": "2026-12-14T20:20:00.202Z",
-      "dateGuessed": false
-    },
-    {
       "id": "226946542cd05465",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -364,24 +382,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8234862.html",
       "publishedAt": "2026-12-14T17:29:39.000Z",
-      "firstSeenAt": "2026-12-14T18:20:00.142Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "7d7de95e5ed736d7",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "G20 정상회의 관전 포인트",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8234858.html",
-      "publishedAt": "2026-12-14T17:23:07.000Z",
       "firstSeenAt": "2026-12-14T18:20:00.142Z",
       "dateGuessed": false
     },
@@ -826,7 +826,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-15T15:20:00.152Z",
+      "lastOkAt": "2026-12-15T16:20:00.132Z",
       "ok": true
     },
     {
@@ -836,7 +836,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T12:50:00.142Z",
+      "lastOkAt": "2026-12-15T15:50:00.131Z",
       "ok": true
     },
     {
@@ -916,7 +916,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T14:20:00.142Z",
+      "lastOkAt": "2026-12-15T16:20:00.132Z",
       "ok": true
     },
     {
@@ -926,7 +926,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T14:20:00.142Z",
+      "lastOkAt": "2026-12-15T16:20:00.132Z",
       "ok": true
     },
     {
@@ -936,7 +936,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T14:20:00.142Z",
+      "lastOkAt": "2026-12-15T16:20:00.132Z",
       "ok": true
     },
     {
@@ -946,7 +946,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T14:20:00.142Z",
+      "lastOkAt": "2026-12-15T16:20:00.132Z",
       "ok": true
     }
   ],
