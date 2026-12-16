@@ -1,12 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T14:00:00.368Z",
-  "heartbeatAt": "2026-12-16T14:00:00.368Z",
+  "generatedAt": "2026-12-16T14:50:00.173Z",
+  "heartbeatAt": "2026-12-16T14:50:00.173Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "238c0aaf400037f7d06b81b405b687d8bfafd404",
+  "contentHash": "9498ebc73640a8a387500fc5f9257d5f47374cf3",
   "alerts": [],
   "items": [
+    {
+      "id": "e9ec6e87eee25578",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "California missed the deadline for testing drinking water for the presence of microplastics",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/commentary/2026/12/microplastics-testing-california-missed-deadline/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "firstSeenAt": "2026-12-16T14:50:00.173Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "46c1e64d48dbe2ba",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "북한, 엿새만에 탄도미사일 발사…미한 정상회담 발표 직후",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8236645.html",
+      "publishedAt": "2026-12-16T12:52:43.000Z",
+      "firstSeenAt": "2026-12-16T14:50:00.173Z",
+      "dateGuessed": false
+    },
     {
       "id": "e38ae18d00ae5322",
       "sourceId": "voa-ko-us",
@@ -476,24 +512,6 @@
       "dateGuessed": false
     },
     {
-      "id": "426a68b2b7a454be",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "EU 외교수장 “북한군 우크라이나전 참전…세계 안보 서로 연결돼”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8234826.html",
-      "publishedAt": "2026-12-14T16:29:11.000Z",
-      "firstSeenAt": "2026-12-14T18:20:00.142Z",
-      "dateGuessed": false
-    },
-    {
       "id": "fcad8d75018756a1",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -826,7 +844,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-16T14:00:00.368Z",
+      "lastOkAt": "2026-12-16T14:50:00.173Z",
       "ok": true
     },
     {
@@ -836,7 +854,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T11:50:00.189Z",
+      "lastOkAt": "2026-12-16T14:50:00.173Z",
       "ok": true
     },
     {
@@ -846,7 +864,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T11:50:00.189Z",
+      "lastOkAt": "2026-12-16T14:50:00.173Z",
       "ok": true
     },
     {
@@ -856,7 +874,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-16T11:50:00.189Z",
+      "lastOkAt": "2026-12-16T14:50:00.173Z",
       "ok": true
     },
     {
@@ -866,7 +884,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-16T11:50:00.189Z",
+      "lastOkAt": "2026-12-16T14:50:00.173Z",
       "ok": true
     },
     {
@@ -876,7 +894,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-16T11:50:00.189Z",
+      "lastOkAt": "2026-12-16T14:50:00.173Z",
       "ok": true
     },
     {
@@ -886,7 +904,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T08:50:00.312Z",
+      "lastOkAt": "2026-12-16T14:50:00.173Z",
       "ok": true
     },
     {
@@ -896,7 +914,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T11:50:00.189Z",
+      "lastOkAt": "2026-12-16T14:50:00.173Z",
       "ok": true
     },
     {
@@ -906,7 +924,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T11:50:00.189Z",
+      "lastOkAt": "2026-12-16T14:50:00.173Z",
       "ok": true
     },
     {
@@ -916,7 +934,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T12:50:00.208Z",
+      "lastOkAt": "2026-12-16T14:50:00.173Z",
       "ok": true
     },
     {
@@ -926,7 +944,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T12:50:00.208Z",
+      "lastOkAt": "2026-12-16T14:50:00.173Z",
       "ok": true
     },
     {
@@ -936,7 +954,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T12:50:00.208Z",
+      "lastOkAt": "2026-12-16T14:50:00.173Z",
       "ok": true
     },
     {
@@ -946,7 +964,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T12:50:00.208Z",
+      "lastOkAt": "2026-12-16T14:50:00.173Z",
       "ok": true
     }
   ],
