@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T20:40:00.194Z",
-  "heartbeatAt": "2026-12-16T20:40:00.194Z",
+  "generatedAt": "2026-12-16T20:50:00.179Z",
+  "heartbeatAt": "2026-12-16T20:50:00.179Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "bd07d3c435c9f9a44bfc6f596ee5fe93f98fee60",
+  "contentHash": "a65e1333190017fdc51e7793a514881219107cce",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.aac6c02246bcb7e33b0c4c77eaea7ecfdc5781c9.002.1",
@@ -57,6 +57,78 @@
   ],
   "items": [
     {
+      "id": "94732360cf98789e",
+      "sourceId": "voa-ko-brief",
+      "source": "VOA 한국어 · 뉴스 브리핑",
+      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "VOA 뉴스 브리핑 12월 17일",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8236817.html",
+      "publishedAt": "2026-12-16T20:43:09.000Z",
+      "firstSeenAt": "2026-12-16T20:50:00.179Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "4324a1610fad98ac",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "G20 정상회의, 무역·에너지·무역 합의 도출하며 폐막",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8236804.html",
+      "publishedAt": "2026-12-16T20:24:32.000Z",
+      "firstSeenAt": "2026-12-16T20:50:00.179Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "3b4685d8c75b3391",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "유엔 총회, 미국 기권 속에 22년 연속 북한인권결의안 채택",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8236799.html",
+      "publishedAt": "2026-12-16T19:56:44.000Z",
+      "firstSeenAt": "2026-12-16T20:50:00.179Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "c793cfcd700f95ae",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "바이낸스 계열사, 북한 해킹 탈취 11억 달러 소유권 주장…미 법원, 정부에 해명 요구",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8236790.html",
+      "publishedAt": "2026-12-16T18:50:51.000Z",
+      "firstSeenAt": "2026-12-16T20:50:00.179Z",
+      "dateGuessed": false
+    },
+    {
       "id": "7071612fad96b295",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
@@ -107,42 +179,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8236772.html",
       "publishedAt": "2026-12-16T18:11:54.000Z",
-      "firstSeenAt": "2026-12-16T18:50:00.166Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "1a1b73861d0174a3",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "트럼프 “이란 핵 활동 재개 시 곡괭이산 타격”…이란, 해상 봉쇄 ‘즉각 해제’ 요구",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8236770.html",
-      "publishedAt": "2026-12-16T18:00:43.000Z",
-      "firstSeenAt": "2026-12-16T18:50:00.166Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "67fe89fe40e059cf",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미·한 국방 “내년 초 SCM서 전작권 전환 목표 발표 논의 진전”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8236766.html",
-      "publishedAt": "2026-12-16T17:54:01.000Z",
       "firstSeenAt": "2026-12-16T18:50:00.166Z",
       "dateGuessed": false
     },
@@ -363,6 +399,24 @@
       "dateGuessed": false
     },
     {
+      "id": "d39a272bfecbf68e",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "Amy's Kitchen, LLC Recalls Gluten Free Breakfast Tofu Scramble Wrap Due to Undeclared Milk",
+      "titleKo": null,
+      "summary": "Amy's Kitchen, LLC of Petaluma, California is recalling 341 cases of Amy's Kitchen brand Gluten Free Breakfast Tofu Scramble Wraps, lot code 30I1626J, because it may contain undeclared milk. People who have a sensitivity or allergy to dairy may be at risk of a serious adverse…",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767142",
+      "publishedAt": "2026-12-15T14:32:00.000Z",
+      "firstSeenAt": "2026-12-16T20:50:00.179Z",
+      "dateGuessed": false
+    },
+    {
       "id": "13ec2ad1f18407f7",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -540,24 +594,6 @@
       "url": "https://www.voakorea.com/a/8234912.html",
       "publishedAt": "2026-12-14T18:51:15.000Z",
       "firstSeenAt": "2026-12-14T20:20:00.202Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "6dc854f63239b5a1",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "김정은의 지방발전 20×10 정책 3년… 성과와 한계",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8234831.html",
-      "publishedAt": "2026-12-14T16:34:47.000Z",
-      "firstSeenAt": "2026-12-14T18:20:00.142Z",
       "dateGuessed": false
     },
     {
@@ -865,24 +901,6 @@
       "publishedAt": "2026-12-09T03:00:00.000Z",
       "firstSeenAt": "2026-12-12T00:20:00.240Z",
       "dateGuessed": false
-    },
-    {
-      "id": "6ce5ac620e2dbada",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix due to Undeclared Peanut",
-      "titleKo": "해바라기 식품 회사, 표시되지 않은 땅콩으로 인해 래빗 크릭 프리미엄 버터스크래치 쿠키 믹스 리콜",
-      "summary": "Sunflower Food Company of Lenexa, Kansas is recalling 96 units of Rabbit Creek brand Butterscotch Cookie Mix because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic…",
-      "summaryKo": "캔자스주 레네사의 해바라기 식품 회사가 표시되지 않은 땅콩이 포함될 수 있다는 이유로 래빗 크릭 브랜드 버터스크래치 쿠키 믹스 96개를 자진 리콜합니다. 땅콩에 알레르기가 있거나 심한 민감성이 있는 사람들은 심각한 또는 생명을 위협하는 알레르기 반응을 경험할 위험이 있습니다…",
-      "koStatus": "machine",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767020",
-      "publishedAt": "2026-12-07T03:00:00.000Z",
-      "firstSeenAt": "2026-12-07T21:20:00.178Z",
-      "dateGuessed": false
     }
   ],
   "sources": [
@@ -893,7 +911,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-16T20:40:00.194Z",
+      "lastOkAt": "2026-12-16T20:50:00.179Z",
       "ok": true
     },
     {
@@ -903,7 +921,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T17:50:00.165Z",
+      "lastOkAt": "2026-12-16T20:50:00.179Z",
       "ok": true
     },
     {
@@ -913,7 +931,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T17:50:00.165Z",
+      "lastOkAt": "2026-12-16T20:50:00.179Z",
       "ok": true
     },
     {
@@ -923,7 +941,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-16T17:50:00.165Z",
+      "lastOkAt": "2026-12-16T20:50:00.179Z",
       "ok": true
     },
     {
@@ -933,7 +951,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-16T17:50:00.165Z",
+      "lastOkAt": "2026-12-16T20:50:00.179Z",
       "ok": true
     },
     {
@@ -943,7 +961,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-16T17:50:00.165Z",
+      "lastOkAt": "2026-12-16T20:50:00.179Z",
       "ok": true
     },
     {
@@ -953,7 +971,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T14:50:00.173Z",
+      "lastOkAt": "2026-12-16T20:50:00.179Z",
       "ok": true
     },
     {
@@ -963,7 +981,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T17:50:00.165Z",
+      "lastOkAt": "2026-12-16T20:50:00.179Z",
       "ok": true
     },
     {
@@ -973,7 +991,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T17:50:00.165Z",
+      "lastOkAt": "2026-12-16T20:50:00.179Z",
       "ok": true
     },
     {
@@ -983,7 +1001,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T18:50:00.166Z",
+      "lastOkAt": "2026-12-16T20:50:00.179Z",
       "ok": true
     },
     {
@@ -993,7 +1011,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T18:50:00.166Z",
+      "lastOkAt": "2026-12-16T20:50:00.179Z",
       "ok": true
     },
     {
@@ -1003,7 +1021,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T18:50:00.166Z",
+      "lastOkAt": "2026-12-16T20:50:00.179Z",
       "ok": true
     },
     {
@@ -1013,7 +1031,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-16T18:50:00.166Z",
+      "lastOkAt": "2026-12-16T20:50:00.179Z",
       "ok": true
     }
   ],
