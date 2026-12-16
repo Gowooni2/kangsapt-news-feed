@@ -1,11 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:50:00.166Z",
-  "heartbeatAt": "2026-12-16T18:50:00.166Z",
+  "generatedAt": "2026-12-16T19:40:00.175Z",
+  "heartbeatAt": "2026-12-16T19:40:00.175Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "db31e7fabcbd217e8f6c47db9417645e3d950707",
-  "alerts": [],
+  "contentHash": "12506f1eed0cca5524c4281568ca1d36a6c0decf",
+  "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.07127f5a4026f7e4663391b260ab6ddf40f5afad.003.1",
+      "event": "Beach Hazards Statement",
+      "eventKo": "해변 위험 안내",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "Malibu Coast; Los Angeles County Beaches",
+      "areaDescKo": null,
+      "sent": "2026-12-16T19:30:00.000Z",
+      "effective": "2026-12-16T19:30:00.000Z",
+      "expires": "2026-12-17T05:30:00.000Z",
+      "onsetLocal": "12월 17일 오후 9:00",
+      "expiresLocal": "12월 16일 오후 9:30",
+      "headline": "Beach Hazards Statement issued December 16 at 11:30AM PST until December 20 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...Dangerous rip currents and breaking waves due to elevated surf expected. Highest across west-facing beaches with local sets to 7 feet.\n* WHERE...Malibu Coast and Los Angeles County Beaches.\n* WHEN...From Thursday evening through Sunday morning.\n* IMPACTS...There is an increased risk of ocean drowning. Rip currents can pull swimmers and surfers out to sea. Waves can wash people off beaches and rocks, and capsize small boats nearshore.\n* ADDITIONAL DETAILS...Minor coastal flooding impacts are possible around the morning high tides. An upgrade to high surf advisory may be needed with future updates. Risk for coastal hazards will continue into next week.",
+      "descriptionKo": null,
+      "instruction": "Remain out of the water due to hazardous swimming conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
+      "instructionKo": "위험한 수영 조건으로 인해 물에서 멀리 떨어지거나, 점령된 구조탑 근처에 머물러야 합니다. 이러한 조건에서는 암초 제방이 치명적일 수 있으므로 바위 위에 올라가지 마십시오.",
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.07127f5a4026f7e4663391b260ab6ddf40f5afad.003.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.07127f5a4026f7e4663391b260ab6ddf40f5afad.003.1"
+    }
+  ],
   "items": [
     {
       "id": "7071612fad96b295",
@@ -844,7 +869,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-16T18:50:00.166Z",
+      "lastOkAt": "2026-12-16T19:40:00.175Z",
       "ok": true
     },
     {
