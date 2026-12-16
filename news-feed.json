@@ -1,12 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T21:20:00.156Z",
-  "heartbeatAt": "2026-12-15T23:40:00.148Z",
+  "generatedAt": "2026-12-16T00:20:00.145Z",
+  "heartbeatAt": "2026-12-16T00:20:00.145Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "bc40849181415dba3c735384913f3015009fc62d",
+  "contentHash": "198d0cf3f48a9d0971f1d0e17ae68cbbcb9b1c29",
   "alerts": [],
   "items": [
+    {
+      "id": "e38ae18d00ae5322",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프 G20 폐막 기자회견 \"역사적인 성과…미국 다시 존중받아\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8235437.html",
+      "publishedAt": "2026-12-15T23:07:22.000Z",
+      "firstSeenAt": "2026-12-16T00:20:00.145Z",
+      "dateGuessed": false
+    },
     {
       "id": "0058a881efaacaf6",
       "sourceId": "cms-newsroom",
@@ -185,24 +203,6 @@
       "url": "https://www.voakorea.com/a/8235331.html",
       "publishedAt": "2026-12-15T18:09:56.000Z",
       "firstSeenAt": "2026-12-15T20:20:00.149Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "84901c7dfa7de02f",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "트럼프 “미국, 한국과 많은 비즈니스 진행 중”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8235323.html",
-      "publishedAt": "2026-12-15T17:48:48.000Z",
-      "firstSeenAt": "2026-12-15T18:20:00.136Z",
       "dateGuessed": false
     },
     {
@@ -862,7 +862,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-15T23:40:00.148Z",
+      "lastOkAt": "2026-12-16T00:20:00.145Z",
       "ok": true
     },
     {
@@ -882,7 +882,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T21:20:00.156Z",
+      "lastOkAt": "2026-12-16T00:20:00.145Z",
       "ok": true
     },
     {
@@ -892,7 +892,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-15T21:20:00.156Z",
+      "lastOkAt": "2026-12-16T00:20:00.145Z",
       "ok": true
     },
     {
@@ -902,7 +902,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-15T21:20:00.156Z",
+      "lastOkAt": "2026-12-16T00:20:00.145Z",
       "ok": true
     },
     {
@@ -912,7 +912,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-15T21:20:00.156Z",
+      "lastOkAt": "2026-12-16T00:20:00.145Z",
       "ok": true
     },
     {
@@ -922,7 +922,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T18:20:00.136Z",
+      "lastOkAt": "2026-12-16T00:20:00.145Z",
       "ok": true
     },
     {
@@ -932,7 +932,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T21:20:00.156Z",
+      "lastOkAt": "2026-12-16T00:20:00.145Z",
       "ok": true
     },
     {
@@ -942,7 +942,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T21:20:00.156Z",
+      "lastOkAt": "2026-12-16T00:20:00.145Z",
       "ok": true
     },
     {
@@ -952,7 +952,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T22:20:00.126Z",
+      "lastOkAt": "2026-12-16T00:20:00.145Z",
       "ok": true
     },
     {
@@ -962,7 +962,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T22:20:00.126Z",
+      "lastOkAt": "2026-12-16T00:20:00.145Z",
       "ok": true
     },
     {
@@ -972,7 +972,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T22:20:00.126Z",
+      "lastOkAt": "2026-12-16T00:20:00.145Z",
       "ok": true
     },
     {
@@ -982,7 +982,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-15T22:20:00.126Z",
+      "lastOkAt": "2026-12-16T00:20:00.145Z",
       "ok": true
     }
   ],
