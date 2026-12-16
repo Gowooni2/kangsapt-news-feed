@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T19:40:00.175Z",
-  "heartbeatAt": "2026-12-16T19:40:00.175Z",
+  "generatedAt": "2026-12-16T20:40:00.194Z",
+  "heartbeatAt": "2026-12-16T20:40:00.194Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "12506f1eed0cca5524c4281568ca1d36a6c0decf",
+  "contentHash": "bd07d3c435c9f9a44bfc6f596ee5fe93f98fee60",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.aac6c02246bcb7e33b0c4c77eaea7ecfdc5781c9.002.1",
+      "event": "Beach Hazards Statement",
+      "eventKo": "해변 위험 안내",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-16T20:34:00.000Z",
+      "effective": "2026-12-16T20:34:00.000Z",
+      "expires": "2026-12-17T14:00:00.000Z",
+      "onsetLocal": "12월 17일 오후 9:00",
+      "expiresLocal": "12월 17일 오전 6:00",
+      "headline": "Beach Hazards Statement issued December 16 at 12:34PM PST until December 20 at 9:00AM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...Elevated surf of 4-6 ft with local sets to 7 ft expected.\n* WHERE...Orange County Coastal Areas.\n* WHEN...From Thursday evening through Sunday morning.\n* IMPACTS...Dangerous swimming and surfing conditions and localized beach erosion. Minor coastal flooding possible where waves are highest Saturday and Sunday morning during the high tide.\n* ADDITIONAL DETAILS...A west swell from 280-290 degrees with a period of 17-19 seconds. High tide on Saturday will be 6.5 ft MLLW and 7 ft MLLW on Sunday. Tides have been corrected based on current trends.",
+      "descriptionKo": null,
+      "instruction": "Remain out of the water to avoid hazardous swimming conditions.",
+      "instructionKo": "위험한 수영 조건을 피하기 위해 물에서 멀리 떨어져 있으십시오.",
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.aac6c02246bcb7e33b0c4c77eaea7ecfdc5781c9.002.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.aac6c02246bcb7e33b0c4c77eaea7ecfdc5781c9.002.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.07127f5a4026f7e4663391b260ab6ddf40f5afad.003.1",
       "event": "Beach Hazards Statement",
@@ -869,7 +893,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-16T19:40:00.175Z",
+      "lastOkAt": "2026-12-16T20:40:00.194Z",
       "ok": true
     },
     {
