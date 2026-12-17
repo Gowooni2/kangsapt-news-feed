@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-17T17:20:00.148Z",
-  "heartbeatAt": "2026-12-17T17:20:00.148Z",
+  "heartbeatAt": "2026-12-17T18:20:00.184Z",
   "mode": "normal",
   "alertsStale": false,
   "contentHash": "876feb35119c8fc391ef07b9867f9a0ef3316837",
@@ -911,7 +911,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-17T17:20:00.148Z",
+      "lastOkAt": "2026-12-17T18:20:00.184Z",
       "ok": true
     },
     {
@@ -921,7 +921,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T14:50:00.174Z",
+      "lastOkAt": "2026-12-17T17:50:00.157Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T14:50:00.174Z",
+      "lastOkAt": "2026-12-17T17:50:00.157Z",
       "ok": true
     },
     {
@@ -941,7 +941,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-17T14:50:00.174Z",
+      "lastOkAt": "2026-12-17T17:50:00.157Z",
       "ok": true
     },
     {
@@ -951,7 +951,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-17T14:50:00.174Z",
+      "lastOkAt": "2026-12-17T17:50:00.157Z",
       "ok": true
     },
     {
@@ -961,7 +961,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-17T14:50:00.174Z",
+      "lastOkAt": "2026-12-17T17:50:00.157Z",
       "ok": true
     },
     {
@@ -981,7 +981,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T14:50:00.174Z",
+      "lastOkAt": "2026-12-17T17:50:00.157Z",
       "ok": true
     },
     {
@@ -991,7 +991,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T14:50:00.174Z",
+      "lastOkAt": "2026-12-17T17:50:00.157Z",
       "ok": true
     },
     {
