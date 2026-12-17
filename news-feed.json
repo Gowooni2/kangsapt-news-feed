@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T08:50:00.151Z",
-  "heartbeatAt": "2026-12-17T14:20:00.177Z",
+  "generatedAt": "2026-12-17T14:50:00.174Z",
+  "heartbeatAt": "2026-12-17T14:50:00.174Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "e4f25c13fbe0d732555ccc6b33d5d46bbcaec21e",
+  "contentHash": "49e61a74d80e95a26442c4f7da67540a6cfd0ac2",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.895ade40be3bd95077af42b4ffd056f648270f7d.002.1",
@@ -56,6 +56,24 @@
     }
   ],
   "items": [
+    {
+      "id": "928291fb7c8a703b",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Newsom called out ‘massive failures’ in mental health. Will his own policies endure?",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/health/mental-health/2026/12/newsom-mental-health-laws/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-17T13:05:00.000Z",
+      "firstSeenAt": "2026-12-17T14:50:00.174Z",
+      "dateGuessed": false
+    },
     {
       "id": "0bc8d2fe87352fae",
       "sourceId": "voa-ko-korea",
@@ -911,7 +929,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-17T14:20:00.177Z",
+      "lastOkAt": "2026-12-17T14:50:00.174Z",
       "ok": true
     },
     {
@@ -921,7 +939,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T11:50:00.179Z",
+      "lastOkAt": "2026-12-17T14:50:00.174Z",
       "ok": true
     },
     {
@@ -931,7 +949,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T11:50:00.179Z",
+      "lastOkAt": "2026-12-17T14:50:00.174Z",
       "ok": true
     },
     {
@@ -941,7 +959,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-17T11:50:00.179Z",
+      "lastOkAt": "2026-12-17T14:50:00.174Z",
       "ok": true
     },
     {
@@ -951,7 +969,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-17T11:50:00.179Z",
+      "lastOkAt": "2026-12-17T14:50:00.174Z",
       "ok": true
     },
     {
@@ -961,7 +979,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-17T11:50:00.179Z",
+      "lastOkAt": "2026-12-17T14:50:00.174Z",
       "ok": true
     },
     {
@@ -971,7 +989,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T08:50:00.151Z",
+      "lastOkAt": "2026-12-17T14:50:00.174Z",
       "ok": true
     },
     {
@@ -981,7 +999,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T11:50:00.179Z",
+      "lastOkAt": "2026-12-17T14:50:00.174Z",
       "ok": true
     },
     {
@@ -991,7 +1009,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T11:50:00.179Z",
+      "lastOkAt": "2026-12-17T14:50:00.174Z",
       "ok": true
     },
     {
@@ -1001,7 +1019,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T12:50:00.206Z",
+      "lastOkAt": "2026-12-17T14:50:00.174Z",
       "ok": true
     },
     {
@@ -1011,7 +1029,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T12:50:00.206Z",
+      "lastOkAt": "2026-12-17T14:50:00.174Z",
       "ok": true
     },
     {
@@ -1021,7 +1039,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T12:50:00.206Z",
+      "lastOkAt": "2026-12-17T14:50:00.174Z",
       "ok": true
     },
     {
@@ -1031,7 +1049,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T12:50:00.206Z",
+      "lastOkAt": "2026-12-17T14:50:00.174Z",
       "ok": true
     }
   ],
