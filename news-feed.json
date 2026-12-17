@@ -1,58 +1,58 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T05:50:00.206Z",
-  "heartbeatAt": "2026-12-17T08:00:00.301Z",
+  "generatedAt": "2026-12-17T08:50:00.151Z",
+  "heartbeatAt": "2026-12-17T08:50:00.151Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "7dae9fce8e1778e04662bc80050234fd65c58039",
+  "contentHash": "e4f25c13fbe0d732555ccc6b33d5d46bbcaec21e",
   "alerts": [
     {
-      "id": "urn:oid:2.49.0.1.840.0.ca028a728be5ddebeb802478683252933eac2eae.003.1",
-      "event": "Beach Hazards Statement",
-      "eventKo": "해변 위험 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "Malibu Coast; Los Angeles County Beaches",
-      "areaDescKo": null,
-      "sent": "2026-12-17T05:16:00.000Z",
-      "effective": "2026-12-17T05:16:00.000Z",
-      "expires": "2026-12-17T19:00:00.000Z",
-      "onsetLocal": "12월 17일 오후 9:00",
-      "expiresLocal": "12월 17일 오전 11:00",
-      "headline": "Beach Hazards Statement issued December 16 at 9:16PM PST until December 20 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "* WHAT...Dangerous rip currents and breaking waves due to elevated surf expected. Highest across west-facing beaches with local sets to 7 feet.\n* WHERE...Malibu Coast and Los Angeles County Beaches.\n* WHEN...From Thursday evening through Sunday morning.\n* IMPACTS...There is an increased risk of ocean drowning. Rip currents can pull swimmers and surfers out to sea. Waves can wash people off beaches and rocks, and capsize small boats nearshore.\n* ADDITIONAL DETAILS...Minor coastal flooding impacts are possible around the morning high tides. An upgrade to high surf advisory may be needed with future updates. Risk for coastal hazards will continue into next week.",
-      "descriptionKo": null,
-      "instruction": "Remain out of the water due to hazardous swimming conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
-      "instructionKo": "위험한 수영 조건으로 인해 물에서 멀리 떨어지거나, 점령된 구조탑 근처에 머물러야 합니다. 이러한 조건에서는 암초 제방이 치명적일 수 있으므로 바위 위에 올라가지 마십시오.",
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.ca028a728be5ddebeb802478683252933eac2eae.003.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.ca028a728be5ddebeb802478683252933eac2eae.003.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.aac6c02246bcb7e33b0c4c77eaea7ecfdc5781c9.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.895ade40be3bd95077af42b4ffd056f648270f7d.002.1",
       "event": "Beach Hazards Statement",
       "eventKo": "해변 위험 안내",
       "severity": "Moderate",
       "urgency": "Expected",
       "areaDesc": "Orange County Coastal",
       "areaDescKo": null,
-      "sent": "2026-12-16T20:34:00.000Z",
-      "effective": "2026-12-16T20:34:00.000Z",
-      "expires": "2026-12-17T14:00:00.000Z",
+      "sent": "2026-12-17T08:47:00.000Z",
+      "effective": "2026-12-17T08:47:00.000Z",
+      "expires": "2026-12-17T22:15:00.000Z",
       "onsetLocal": "12월 17일 오후 9:00",
-      "expiresLocal": "12월 17일 오전 6:00",
-      "headline": "Beach Hazards Statement issued December 16 at 12:34PM PST until December 20 at 9:00AM PST by NWS San Diego CA",
+      "expiresLocal": "12월 17일 오후 2:15",
+      "headline": "Beach Hazards Statement issued December 17 at 12:47AM PST until December 20 at 9:00AM PST by NWS San Diego CA",
       "headlineKo": null,
-      "description": "* WHAT...Elevated surf of 4-6 ft with local sets to 7 ft expected.\n* WHERE...Orange County Coastal Areas.\n* WHEN...From Thursday evening through Sunday morning.\n* IMPACTS...Dangerous swimming and surfing conditions and localized beach erosion. Minor coastal flooding possible where waves are highest Saturday and Sunday morning during the high tide.\n* ADDITIONAL DETAILS...A west swell from 280-290 degrees with a period of 17-19 seconds. High tide on Saturday will be 6.5 ft MLLW and 7 ft MLLW on Sunday. Tides have been corrected based on current trends.",
+      "description": "* WHAT...Elevated surf of 4-6 ft with local sets to 7 ft expected.\n* WHERE...Orange County Coastal Areas.\n* WHEN...From Thursday evening through Sunday morning.\n* IMPACTS...Dangerous swimming and surfing conditions and localized beach erosion. Minor coastal flooding possible where waves are highest Saturday and Sunday morning during the high tide.\n* ADDITIONAL DETAILS...A west swell from 280-290 degrees with a period of 17-19 seconds. High tide on Saturday will be 6.5 ft MLLW and 7 ft MLLW on Sunday. Tides have been corrected based on current trends. Surf wanes a bit on Sunday but is expected to increase again Monday and Tuesday.",
       "descriptionKo": null,
       "instruction": "Remain out of the water to avoid hazardous swimming conditions.",
       "instructionKo": "위험한 수영 조건을 피하기 위해 물에서 멀리 떨어져 있으십시오.",
       "koStatus": "pending",
       "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.aac6c02246bcb7e33b0c4c77eaea7ecfdc5781c9.002.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.aac6c02246bcb7e33b0c4c77eaea7ecfdc5781c9.002.1"
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.895ade40be3bd95077af42b4ffd056f648270f7d.002.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.895ade40be3bd95077af42b4ffd056f648270f7d.002.1"
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9d02827f6da94efed89459624ef594d3ec327221.003.1",
+      "event": "Beach Hazards Statement",
+      "eventKo": "해변 위험 안내",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "Malibu Coast; Los Angeles County Beaches",
+      "areaDescKo": null,
+      "sent": "2026-12-17T08:43:00.000Z",
+      "effective": "2026-12-17T08:43:00.000Z",
+      "expires": "2026-12-17T23:00:00.000Z",
+      "onsetLocal": "12월 17일 오후 9:00",
+      "expiresLocal": "12월 17일 오후 3:00",
+      "headline": "Beach Hazards Statement issued December 17 at 12:43AM PST until December 20 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...Dangerous rip currents and breaking waves due to elevated surf. Local sets to 7 feet will be possible across west-facing beaches.\n* WHERE...Malibu Coast and Los Angeles County Beaches.\n* WHEN...From this evening through Sunday morning.\n* IMPACTS...There is an increased risk of ocean drowning. Rip currents can pull swimmers and surfers out to sea. Waves can wash people off beaches and rocks, and capsize small boats nearshore.\n* ADDITIONAL DETAILS...Minor coastal flooding impacts are possible around the morning high tides. An upgrade to high surf advisory may be needed with future updates. Risk for coastal hazards will continue into next week.",
+      "descriptionKo": null,
+      "instruction": "Remain out of the water due to hazardous swimming conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
+      "instructionKo": "위험한 수영 조건으로 인해 물에서 멀리 떨어지거나, 점령된 구조탑 근처에 머물러야 합니다. 이러한 조건에서는 암초 제방이 치명적일 수 있으므로 바위 위에 올라가지 마십시오.",
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.9d02827f6da94efed89459624ef594d3ec327221.003.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.9d02827f6da94efed89459624ef594d3ec327221.003.1"
     }
   ],
   "items": [
@@ -180,6 +180,24 @@
       "url": "https://www.voakorea.com/a/8236804.html",
       "publishedAt": "2026-12-16T20:24:32.000Z",
       "firstSeenAt": "2026-12-16T20:50:00.179Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "d37d6de5384eed5f",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy",
+      "titleKo": null,
+      "summary": "December 16, 2026 - Calabasas, California - South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because all three flavors contain undeclared milk and soy. The Shortcake Dream and Cookies and Cream lots also…",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767181",
+      "publishedAt": "2026-12-16T20:19:00.000Z",
+      "firstSeenAt": "2026-12-17T08:50:00.151Z",
       "dateGuessed": false
     },
     {
@@ -883,24 +901,6 @@
       "publishedAt": "2026-12-09T14:45:00.000Z",
       "firstSeenAt": "2026-12-09T18:20:00.260Z",
       "dateGuessed": false
-    },
-    {
-      "id": "304be95ae5349381",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED \"BAKREU DRIED GOBY\"",
-      "titleKo": null,
-      "summary": "Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of \"BAKREU Dried Goby\" because the product was found to be improperly eviscerated. The recalled \"BAKREU Dried Goby\" was distributed nationwide in retail stores. The product comes in a 250 g plastic package…",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767063",
-      "publishedAt": "2026-12-09T03:00:00.000Z",
-      "firstSeenAt": "2026-12-12T00:20:00.240Z",
-      "dateGuessed": false
     }
   ],
   "sources": [
@@ -911,7 +911,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-17T08:00:00.301Z",
+      "lastOkAt": "2026-12-17T08:50:00.151Z",
       "ok": true
     },
     {
@@ -921,7 +921,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T05:50:00.206Z",
+      "lastOkAt": "2026-12-17T08:50:00.151Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T05:50:00.206Z",
+      "lastOkAt": "2026-12-17T08:50:00.151Z",
       "ok": true
     },
     {
@@ -941,7 +941,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-17T05:50:00.206Z",
+      "lastOkAt": "2026-12-17T08:50:00.151Z",
       "ok": true
     },
     {
@@ -951,7 +951,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-17T05:50:00.206Z",
+      "lastOkAt": "2026-12-17T08:50:00.151Z",
       "ok": true
     },
     {
@@ -961,7 +961,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-17T05:50:00.206Z",
+      "lastOkAt": "2026-12-17T08:50:00.151Z",
       "ok": true
     },
     {
@@ -971,7 +971,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T02:50:00.164Z",
+      "lastOkAt": "2026-12-17T08:50:00.151Z",
       "ok": true
     },
     {
@@ -981,7 +981,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T05:50:00.206Z",
+      "lastOkAt": "2026-12-17T08:50:00.151Z",
       "ok": true
     },
     {
@@ -991,7 +991,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T05:50:00.206Z",
+      "lastOkAt": "2026-12-17T08:50:00.151Z",
       "ok": true
     },
     {
@@ -1001,7 +1001,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T06:50:00.171Z",
+      "lastOkAt": "2026-12-17T08:50:00.151Z",
       "ok": true
     },
     {
@@ -1011,7 +1011,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T06:50:00.171Z",
+      "lastOkAt": "2026-12-17T08:50:00.151Z",
       "ok": true
     },
     {
@@ -1021,7 +1021,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T06:50:00.171Z",
+      "lastOkAt": "2026-12-17T08:50:00.151Z",
       "ok": true
     },
     {
@@ -1031,7 +1031,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T06:50:00.171Z",
+      "lastOkAt": "2026-12-17T08:50:00.151Z",
       "ok": true
     }
   ],
