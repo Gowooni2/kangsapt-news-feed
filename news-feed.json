@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T20:50:00.187Z",
-  "heartbeatAt": "2026-12-17T22:00:00.389Z",
+  "generatedAt": "2026-12-17T22:50:00.152Z",
+  "heartbeatAt": "2026-12-17T22:50:00.152Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "74eb691bc29c1d06c1182edd3b4c6107ebcd9c3e",
+  "contentHash": "51aad64204e147ddbd733d8d62ad28707aa93874",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.6e66b47fea9f0a58367e20a2664144be1cd002cb.003.1",
@@ -128,6 +128,78 @@
     }
   ],
   "items": [
+    {
+      "id": "1c328ccdea378bb2",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "CSIS “북한 강제노동 제품, 중국 거쳐 세계 시장 유입”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237276.html",
+      "publishedAt": "2026-12-17T22:12:05.000Z",
+      "firstSeenAt": "2026-12-17T22:50:00.152Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "45725a303116a6a7",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "FATF “북한, 멕시코 교육기관과 과학기술 협력 추진…제재 위반 우려에 무산”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237275.html",
+      "publishedAt": "2026-12-17T22:09:17.000Z",
+      "firstSeenAt": "2026-12-17T22:50:00.152Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "63d96e40bcaa67cb",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 상하원, 트럼프 거부권 뒤집고 '엡스타인 공개법' 확정",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237274.html",
+      "publishedAt": "2026-12-17T22:00:24.000Z",
+      "firstSeenAt": "2026-12-17T22:50:00.152Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "04df042225fd567a",
+      "sourceId": "voa-ko-brief",
+      "source": "VOA 한국어 · 뉴스 브리핑",
+      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "VOA 뉴스 브리핑 12월 18일",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237260.html",
+      "publishedAt": "2026-12-17T20:52:21.000Z",
+      "firstSeenAt": "2026-12-17T22:50:00.152Z",
+      "dateGuessed": false
+    },
     {
       "id": "26334421e26f49b1",
       "sourceId": "voa-ko-us",
@@ -291,24 +363,6 @@
       "dateGuessed": false
     },
     {
-      "id": "c1598f8c2951c314",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "임기 마치는 유엔 사무총장 “국제사회, 북핵 더 강력히 관여했어야”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237131.html",
-      "publishedAt": "2026-12-17T15:38:46.000Z",
-      "firstSeenAt": "2026-12-17T16:50:00.186Z",
-      "dateGuessed": false
-    },
-    {
       "id": "928291fb7c8a703b",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -324,24 +378,6 @@
       "url": "https://calmatters.org/health/mental-health/2026/12/newsom-mental-health-laws/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
       "publishedAt": "2026-12-17T13:05:00.000Z",
       "firstSeenAt": "2026-12-17T14:50:00.174Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "b1667ad09bcf5518",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미국 4개 주, 안전 위험 이유로 미·중 초지능 기업 제소",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8236841.html",
-      "publishedAt": "2026-12-16T21:50:55.000Z",
-      "firstSeenAt": "2026-12-16T22:50:00.176Z",
       "dateGuessed": false
     },
     {
@@ -395,24 +431,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8236817.html",
       "publishedAt": "2026-12-16T20:43:09.000Z",
-      "firstSeenAt": "2026-12-16T20:50:00.179Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "4324a1610fad98ac",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "G20 정상회의, 무역·에너지·무역 합의 도출하며 폐막",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8236804.html",
-      "publishedAt": "2026-12-16T20:24:32.000Z",
       "firstSeenAt": "2026-12-16T20:50:00.179Z",
       "dateGuessed": false
     },
@@ -983,7 +1001,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-17T22:00:00.389Z",
+      "lastOkAt": "2026-12-17T22:50:00.152Z",
       "ok": true
     },
     {
@@ -1073,7 +1091,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T20:50:00.187Z",
+      "lastOkAt": "2026-12-17T22:50:00.152Z",
       "ok": true
     },
     {
@@ -1083,7 +1101,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T20:50:00.187Z",
+      "lastOkAt": "2026-12-17T22:50:00.152Z",
       "ok": true
     },
     {
@@ -1093,7 +1111,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T20:50:00.187Z",
+      "lastOkAt": "2026-12-17T22:50:00.152Z",
       "ok": true
     },
     {
@@ -1103,7 +1121,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T20:50:00.187Z",
+      "lastOkAt": "2026-12-17T22:50:00.152Z",
       "ok": true
     }
   ],
