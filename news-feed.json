@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T14:50:00.174Z",
-  "heartbeatAt": "2026-12-17T14:50:00.174Z",
+  "generatedAt": "2026-12-17T15:50:00.214Z",
+  "heartbeatAt": "2026-12-17T15:50:00.214Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "49e61a74d80e95a26442c4f7da67540a6cfd0ac2",
+  "contentHash": "448fa5cbbfa3be9f1d97ced78c70f3ef1cf630a6",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.895ade40be3bd95077af42b4ffd056f648270f7d.002.1",
@@ -849,24 +849,6 @@
       "dateGuessed": false
     },
     {
-      "id": "b35ffc813f2cdc9f",
-      "sourceId": "ca-governor",
-      "source": "Office of the Governor of California",
-      "sourceKo": "캘리포니아 주지사실",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Governor Newsom helps Californians keep essential benefits, building on California’s healthcare legacy",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://www.gov.ca.gov/2026/12/10/governor-newsom-helps-californians-keep-essential-benefits-building-on-californias-healthcare-legacy/",
-      "publishedAt": "2026-12-10T15:49:01.000Z",
-      "firstSeenAt": "2026-12-10T18:20:00.135Z",
-      "dateGuessed": false
-    },
-    {
       "id": "9d27c4b6428016b0",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -929,7 +911,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-17T14:50:00.174Z",
+      "lastOkAt": "2026-12-17T15:50:00.214Z",
       "ok": true
     },
     {
