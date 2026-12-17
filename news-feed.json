@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T15:50:00.214Z",
-  "heartbeatAt": "2026-12-17T15:50:00.214Z",
+  "generatedAt": "2026-12-17T16:50:00.186Z",
+  "heartbeatAt": "2026-12-17T16:50:00.186Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "448fa5cbbfa3be9f1d97ced78c70f3ef1cf630a6",
+  "contentHash": "876feb35119c8fc391ef07b9867f9a0ef3316837",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.895ade40be3bd95077af42b4ffd056f648270f7d.002.1",
@@ -56,6 +56,42 @@
     }
   ],
   "items": [
+    {
+      "id": "17ef884b92feb77a",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "EU 정상들 “북한군 파병 강력 규탄”…22차 대러 제재 채택",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237138.html",
+      "publishedAt": "2026-12-17T15:56:31.000Z",
+      "firstSeenAt": "2026-12-17T16:50:00.186Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "c1598f8c2951c314",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "임기 마치는 유엔 사무총장 “국제사회, 북핵 더 강력히 관여했어야”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237131.html",
+      "publishedAt": "2026-12-17T15:38:46.000Z",
+      "firstSeenAt": "2026-12-17T16:50:00.186Z",
+      "dateGuessed": false
+    },
     {
       "id": "928291fb7c8a703b",
       "sourceId": "calmatters",
@@ -219,24 +255,6 @@
       "dateGuessed": false
     },
     {
-      "id": "3b4685d8c75b3391",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "유엔 총회, 미국 기권 속에 22년 연속 북한인권결의안 채택",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8236799.html",
-      "publishedAt": "2026-12-16T19:56:44.000Z",
-      "firstSeenAt": "2026-12-16T20:50:00.179Z",
-      "dateGuessed": false
-    },
-    {
       "id": "c793cfcd700f95ae",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
@@ -305,24 +323,6 @@
       "koStatus": "not-allowed",
       "url": "https://calmatters.org/commentary/2026/12/microplastics-testing-california-missed-deadline/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
       "publishedAt": "2026-12-16T13:00:00.000Z",
-      "firstSeenAt": "2026-12-16T14:50:00.173Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "46c1e64d48dbe2ba",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "북한, 엿새만에 탄도미사일 발사…미한 정상회담 발표 직후",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8236645.html",
-      "publishedAt": "2026-12-16T12:52:43.000Z",
       "firstSeenAt": "2026-12-16T14:50:00.173Z",
       "dateGuessed": false
     },
@@ -911,7 +911,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-17T15:50:00.214Z",
+      "lastOkAt": "2026-12-17T16:50:00.186Z",
       "ok": true
     },
     {
@@ -1001,7 +1001,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T14:50:00.174Z",
+      "lastOkAt": "2026-12-17T16:50:00.186Z",
       "ok": true
     },
     {
@@ -1011,7 +1011,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T14:50:00.174Z",
+      "lastOkAt": "2026-12-17T16:50:00.186Z",
       "ok": true
     },
     {
@@ -1021,7 +1021,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T14:50:00.174Z",
+      "lastOkAt": "2026-12-17T16:50:00.186Z",
       "ok": true
     },
     {
@@ -1031,7 +1031,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T14:50:00.174Z",
+      "lastOkAt": "2026-12-17T16:50:00.186Z",
       "ok": true
     }
   ],
