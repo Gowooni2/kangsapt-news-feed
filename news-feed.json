@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T17:10:00.182Z",
-  "heartbeatAt": "2026-12-17T17:10:00.182Z",
+  "generatedAt": "2026-12-17T17:20:00.148Z",
+  "heartbeatAt": "2026-12-17T17:20:00.148Z",
   "mode": "normal",
-  "alertsStale": true,
-  "contentHash": "c8c7e1d1caa106f4b56405ada67fec0491519fde",
+  "alertsStale": false,
+  "contentHash": "876feb35119c8fc391ef07b9867f9a0ef3316837",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.895ade40be3bd95077af42b4ffd056f648270f7d.002.1",
@@ -911,8 +911,8 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-17T17:00:00.174Z",
-      "ok": false
+      "lastOkAt": "2026-12-17T17:20:00.148Z",
+      "ok": true
     },
     {
       "id": "lacounty",
