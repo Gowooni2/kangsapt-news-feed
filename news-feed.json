@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T16:40:00.206Z",
-  "heartbeatAt": "2026-12-18T16:40:00.206Z",
+  "generatedAt": "2026-12-18T16:50:00.174Z",
+  "heartbeatAt": "2026-12-18T16:50:00.174Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "1789c43205655e4dc2aa811931f8b09b59c4db04",
+  "contentHash": "3c249fda632903ddebdad6b3e1de3adab99f9257",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.3c9b7bafcb7dcee4c79f0d1bf3f2df122daff230.003.1",
@@ -152,6 +152,78 @@
     }
   ],
   "items": [
+    {
+      "id": "17e84bca24bc2aba",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 의원들 \"한국은 핵심 동맹\"…핵잠·농축 열쇠는 의회",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237590.html",
+      "publishedAt": "2026-12-18T16:44:01.000Z",
+      "firstSeenAt": "2026-12-18T16:50:00.174Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "0898d89971fc05d1",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "체이널리시스 “북한, 올해 가상화폐 80억 달러 탈취…사상 최대”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237586.html",
+      "publishedAt": "2026-12-18T16:36:30.000Z",
+      "firstSeenAt": "2026-12-18T16:50:00.174Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "d396a14bd64d6713",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[한국은 지금] 조 대법원장 탄핵 규탄 집단 행동 전국 대학으로 확산",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237583.html",
+      "publishedAt": "2026-12-18T16:33:38.000Z",
+      "firstSeenAt": "2026-12-18T16:50:00.174Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "e5cd9329fd9a1e8d",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "FBI “북한 해커, 가짜 회사 내세워 암호화폐 탈취 시도”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237559.html",
+      "publishedAt": "2026-12-18T15:35:43.000Z",
+      "firstSeenAt": "2026-12-18T16:50:00.174Z",
+      "dateGuessed": false
+    },
     {
       "id": "056c63ca8112a143",
       "sourceId": "calmatters",
@@ -423,24 +495,6 @@
       "dateGuessed": false
     },
     {
-      "id": "26334421e26f49b1",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 국무부 “북한 비핵화 정책 불변…트럼프, 대화를 양보로 여기지 않아”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237251.html",
-      "publishedAt": "2026-12-17T20:09:03.000Z",
-      "firstSeenAt": "2026-12-17T20:50:00.187Z",
-      "dateGuessed": false
-    },
-    {
       "id": "47446dca23cdb8b9",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -510,60 +564,6 @@
       "url": "https://www.voakorea.com/a/8237180.html",
       "publishedAt": "2026-12-17T17:30:08.000Z",
       "firstSeenAt": "2026-12-17T18:50:00.137Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "a26e47d834e080c9",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "올해 미 법원 대북 배상 판결 8.8억 달러…추가 소송·몰수 '사법 압박' 전방위 확대",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237179.html",
-      "publishedAt": "2026-12-17T17:27:56.000Z",
-      "firstSeenAt": "2026-12-17T18:50:00.137Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "7a8966f1d9e3eea4",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[한국은 지금] 신규채용 일자리 3년 연속 감소. 6.25 참전 여성 해병 태극기, 국가유산 등록",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237178.html",
-      "publishedAt": "2026-12-17T17:26:59.000Z",
-      "firstSeenAt": "2026-12-17T18:50:00.137Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "17ef884b92feb77a",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "EU 정상들 “북한군 파병 강력 규탄”…22차 대러 제재 채택",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237138.html",
-      "publishedAt": "2026-12-17T15:56:31.000Z",
-      "firstSeenAt": "2026-12-17T16:50:00.186Z",
       "dateGuessed": false
     },
     {
@@ -989,7 +989,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-18T16:40:00.206Z",
+      "lastOkAt": "2026-12-18T16:50:00.174Z",
       "ok": true
     },
     {
@@ -1079,7 +1079,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T14:50:00.182Z",
+      "lastOkAt": "2026-12-18T16:50:00.174Z",
       "ok": true
     },
     {
@@ -1089,7 +1089,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T14:50:00.182Z",
+      "lastOkAt": "2026-12-18T16:50:00.174Z",
       "ok": true
     },
     {
@@ -1099,7 +1099,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T14:50:00.182Z",
+      "lastOkAt": "2026-12-18T16:50:00.174Z",
       "ok": true
     },
     {
@@ -1109,7 +1109,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T14:50:00.182Z",
+      "lastOkAt": "2026-12-18T16:50:00.174Z",
       "ok": true
     }
   ],
