@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T22:20:00.188Z",
-  "heartbeatAt": "2026-12-18T22:20:00.188Z",
+  "generatedAt": "2026-12-18T22:50:00.174Z",
+  "heartbeatAt": "2026-12-18T22:50:00.174Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "b5a039bba733c2ae7997c123ea548df717edacef",
+  "contentHash": "ad131285055ece738aea07e8a6d3f9566fa6868e",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.59e64cad06a33d34237c35bc9fb98558aa1f4fb1.003.1",
@@ -128,6 +128,42 @@
     }
   ],
   "items": [
+    {
+      "id": "cbe806814b1297ef",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미한 정상회담 마러라고 개최…트럼프 “무역 합의 없으면 주한미군 철수할 수도”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237703.html",
+      "publishedAt": "2026-12-18T22:03:35.000Z",
+      "firstSeenAt": "2026-12-18T22:50:00.174Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "54dc8b94a1e5b18b",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "영국 의회, 북한 해외 노동자 실태 논의…인권단체 “미국식 규제 도입해야”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237694.html",
+      "publishedAt": "2026-12-18T21:34:15.000Z",
+      "firstSeenAt": "2026-12-18T22:50:00.174Z",
+      "dateGuessed": false
+    },
     {
       "id": "c12c345696273c11",
       "sourceId": "voa-ko-us",
@@ -287,24 +323,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8237583.html",
       "publishedAt": "2026-12-18T16:33:38.000Z",
-      "firstSeenAt": "2026-12-18T16:50:00.174Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "e5cd9329fd9a1e8d",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "FBI “북한 해커, 가짜 회사 내세워 암호화폐 탈취 시도”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237559.html",
-      "publishedAt": "2026-12-18T15:35:43.000Z",
       "firstSeenAt": "2026-12-18T16:50:00.174Z",
       "dateGuessed": false
     },
@@ -505,24 +523,6 @@
       "publishedAt": "2026-12-18T08:50:00.139Z",
       "firstSeenAt": "2026-12-18T08:50:00.139Z",
       "dateGuessed": true
-    },
-    {
-      "id": "1c328ccdea378bb2",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "CSIS “북한 강제노동 제품, 중국 거쳐 세계 시장 유입”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237276.html",
-      "publishedAt": "2026-12-17T22:12:05.000Z",
-      "firstSeenAt": "2026-12-17T22:50:00.152Z",
-      "dateGuessed": false
     },
     {
       "id": "04df042225fd567a",
@@ -1001,7 +1001,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-18T22:20:00.188Z",
+      "lastOkAt": "2026-12-18T22:50:00.174Z",
       "ok": true
     },
     {
@@ -1091,7 +1091,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T20:50:00.167Z",
+      "lastOkAt": "2026-12-18T22:50:00.174Z",
       "ok": true
     },
     {
@@ -1101,7 +1101,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T20:50:00.167Z",
+      "lastOkAt": "2026-12-18T22:50:00.174Z",
       "ok": true
     },
     {
@@ -1111,7 +1111,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T20:50:00.167Z",
+      "lastOkAt": "2026-12-18T22:50:00.174Z",
       "ok": true
     },
     {
@@ -1121,7 +1121,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T20:50:00.167Z",
+      "lastOkAt": "2026-12-18T22:50:00.174Z",
       "ok": true
     }
   ],
