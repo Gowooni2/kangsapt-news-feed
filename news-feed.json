@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T16:00:00.158Z",
-  "heartbeatAt": "2026-12-18T16:00:00.158Z",
+  "generatedAt": "2026-12-18T16:10:00.188Z",
+  "heartbeatAt": "2026-12-18T16:10:00.188Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "977602ddea911d4121988be66e323d41ae8b965b",
+  "contentHash": "20d14e44707213f26705bda439ec1493210a0c28",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.cdc325d5ae4bca6681ab85482a028125ee361e29.002.1",
@@ -843,24 +843,6 @@
       "dateGuessed": false
     },
     {
-      "id": "d2e6b0dc45e89b17",
-      "sourceId": "ca-governor",
-      "source": "Office of the Governor of California",
-      "sourceKo": "캘리포니아 주지사실",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
-      "publishedAt": "2026-12-11T16:01:01.000Z",
-      "firstSeenAt": "2026-12-11T18:20:00.154Z",
-      "dateGuessed": false
-    },
-    {
       "id": "3372311f9476aa28",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -977,7 +959,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-18T16:00:00.158Z",
+      "lastOkAt": "2026-12-18T16:10:00.188Z",
       "ok": true
     },
     {
