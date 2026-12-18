@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T23:50:00.184Z",
-  "heartbeatAt": "2026-12-17T23:50:00.184Z",
+  "generatedAt": "2026-12-18T00:50:00.174Z",
+  "heartbeatAt": "2026-12-18T00:50:00.174Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "bd48494435979cebfa5e6019653416f41e2877e2",
+  "contentHash": "7199646e121ae4530b14f572ce3e101db8a3ee0d",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.6e66b47fea9f0a58367e20a2664144be1cd002cb.003.1",
@@ -219,6 +219,24 @@
       "dateGuessed": true
     },
     {
+      "id": "7a4bce8b03802891",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[인터뷰: 피곳 국무부 대변인] \"북한 비핵화 정책 변함없어\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237288.html",
+      "publishedAt": "2026-12-17T23:06:26.000Z",
+      "firstSeenAt": "2026-12-18T00:50:00.174Z",
+      "dateGuessed": false
+    },
+    {
       "id": "1c328ccdea378bb2",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -323,24 +341,6 @@
       "koStatus": "not-allowed",
       "url": "https://calmatters.org/education/higher-education/2026/12/financial-aid-fraud-california-2/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
       "publishedAt": "2026-12-17T20:00:00.000Z",
-      "firstSeenAt": "2026-12-17T20:50:00.187Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "34f5358071f7c345",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 상원의원들, ‘엔비디아 칩 중국 밀수’ 러트닉 상무장관 추궁",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237237.html",
-      "publishedAt": "2026-12-17T19:31:37.000Z",
       "firstSeenAt": "2026-12-17T20:50:00.187Z",
       "dateGuessed": false
     },
@@ -1001,7 +1001,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-17T23:50:00.184Z",
+      "lastOkAt": "2026-12-18T00:50:00.174Z",
       "ok": true
     },
     {
@@ -1091,7 +1091,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T22:50:00.152Z",
+      "lastOkAt": "2026-12-18T00:50:00.174Z",
       "ok": true
     },
     {
@@ -1101,7 +1101,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T22:50:00.152Z",
+      "lastOkAt": "2026-12-18T00:50:00.174Z",
       "ok": true
     },
     {
@@ -1111,7 +1111,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T22:50:00.152Z",
+      "lastOkAt": "2026-12-18T00:50:00.174Z",
       "ok": true
     },
     {
@@ -1121,7 +1121,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-17T22:50:00.152Z",
+      "lastOkAt": "2026-12-18T00:50:00.174Z",
       "ok": true
     }
   ],
