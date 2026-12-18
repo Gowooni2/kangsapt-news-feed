@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T09:00:00.136Z",
-  "heartbeatAt": "2026-12-18T11:00:00.151Z",
+  "generatedAt": "2026-12-18T11:50:00.141Z",
+  "heartbeatAt": "2026-12-18T11:50:00.141Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "2989045b9f7ed80f70be4079be9fd93cf8ab36a3",
+  "contentHash": "cad16879b8c4dacf01fe7de713e8f435517feb27",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.64d05b74efb810fadfaa93647e8719997c71455e.003.1",
@@ -152,6 +152,42 @@
     }
   ],
   "items": [
+    {
+      "id": "652e29bc8202f386",
+      "sourceId": "kff-health-news",
+      "source": "KFF Health News",
+      "sourceKo": "KFF Health News",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Democrats Who Hyped ‘Medicare for All’ Now Face Financial and Political Hurdles",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://kffhealthnews.org/health-care-costs/medicare-for-all-m4a-democrats-midterms-legislation-obstacles/",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "firstSeenAt": "2026-12-18T11:50:00.141Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "b045a768724b20ee",
+      "sourceId": "kff-health-news",
+      "source": "KFF Health News",
+      "sourceKo": "KFF Health News",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "firstSeenAt": "2026-12-18T11:50:00.141Z",
+      "dateGuessed": false
+    },
     {
       "id": "0058a881efaacaf6",
       "sourceId": "cms-newsroom",
@@ -783,42 +819,6 @@
       "dateGuessed": false
     },
     {
-      "id": "63b7239c1bc7908b",
-      "sourceId": "kff-health-news",
-      "source": "KFF Health News",
-      "sourceKo": "KFF Health News",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Medicaid, a Key US Safety Net, Is Already Fraying Under Trump’s Work Rules",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://kffhealthnews.org/medicaid/medicaid-work-requirements-federal-delay-states-uninsured-red-tape/",
-      "publishedAt": "2026-12-14T10:00:00.000Z",
-      "firstSeenAt": "2026-12-14T12:20:00.196Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "ea725d2f8a2b7165",
-      "sourceId": "kff-health-news",
-      "source": "KFF Health News",
-      "sourceKo": "KFF Health News",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "First Responders Note More Calls About People With Dementia and Nowhere To Go",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://kffhealthnews.org/aging/dementia-crisis-response-involuntary-commitment-alzheimers-montana/",
-      "publishedAt": "2026-12-14T10:00:00.000Z",
-      "firstSeenAt": "2026-12-14T12:20:00.196Z",
-      "dateGuessed": false
-    },
-    {
       "id": "264d9c20281cad1e",
       "sourceId": "fda-press",
       "source": "FDA Press Releases",
@@ -1025,7 +1025,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-18T11:00:00.151Z",
+      "lastOkAt": "2026-12-18T11:50:00.141Z",
       "ok": true
     },
     {
@@ -1035,7 +1035,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T08:50:00.139Z",
+      "lastOkAt": "2026-12-18T11:50:00.141Z",
       "ok": true
     },
     {
@@ -1045,7 +1045,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T08:50:00.139Z",
+      "lastOkAt": "2026-12-18T11:50:00.141Z",
       "ok": true
     },
     {
@@ -1055,7 +1055,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-18T08:50:00.139Z",
+      "lastOkAt": "2026-12-18T11:50:00.141Z",
       "ok": true
     },
     {
@@ -1066,7 +1066,7 @@
       "translate": true,
       "reuse": "summary",
       "lastOkAt": "2026-12-18T08:50:00.139Z",
-      "ok": true
+      "ok": false
     },
     {
       "id": "cms-newsroom",
@@ -1075,7 +1075,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-18T08:50:00.139Z",
+      "lastOkAt": "2026-12-18T11:50:00.141Z",
       "ok": true
     },
     {
@@ -1095,7 +1095,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T08:50:00.139Z",
+      "lastOkAt": "2026-12-18T11:50:00.141Z",
       "ok": true
     },
     {
@@ -1105,7 +1105,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T08:50:00.139Z",
+      "lastOkAt": "2026-12-18T11:50:00.141Z",
       "ok": true
     },
     {
