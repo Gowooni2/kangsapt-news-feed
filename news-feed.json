@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T11:50:00.141Z",
-  "heartbeatAt": "2026-12-18T13:50:00.222Z",
+  "generatedAt": "2026-12-18T14:50:00.182Z",
+  "heartbeatAt": "2026-12-18T14:50:00.182Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "cad16879b8c4dacf01fe7de713e8f435517feb27",
+  "contentHash": "49d39e5cef06f10c5a824dc8da4f8c250f58c64e",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.64d05b74efb810fadfaa93647e8719997c71455e.003.1",
@@ -152,6 +152,60 @@
     }
   ],
   "items": [
+    {
+      "id": "056c63ca8112a143",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "California’s new booster seat law aims to keep older kids safe: ‘Kids are not small adults’",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/health/2026/12/booster-seat-law-california/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-18T13:00:00.000Z",
+      "firstSeenAt": "2026-12-18T14:50:00.182Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "b0c2b81852ab6372",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Newsom wanted to be a healthcare governor. Now Becerra has to pay for it",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/health/2026/12/newsom-healthcare-legacy-becerra-budget/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-18T13:00:00.000Z",
+      "firstSeenAt": "2026-12-18T14:50:00.182Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "c55e9e19a6c4d49b",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "California educators’ dense, indecipherable jargon alienates parents and voters",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/commentary/2026/12/educators-jargon-alienate-california-parents/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-18T13:00:00.000Z",
+      "firstSeenAt": "2026-12-18T14:50:00.182Z",
+      "dateGuessed": false
+    },
     {
       "id": "652e29bc8202f386",
       "sourceId": "kff-health-news",
@@ -603,24 +657,6 @@
       "dateGuessed": false
     },
     {
-      "id": "e9ec6e87eee25578",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "California missed the deadline for testing drinking water for the presence of microplastics",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/commentary/2026/12/microplastics-testing-california-missed-deadline/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-16T13:00:00.000Z",
-      "firstSeenAt": "2026-12-16T14:50:00.173Z",
-      "dateGuessed": false
-    },
-    {
       "id": "5b7bfdb79f08d1b8",
       "sourceId": "voa-ko-brief",
       "source": "VOA 한국어 · 뉴스 브리핑",
@@ -690,42 +726,6 @@
       "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767142",
       "publishedAt": "2026-12-15T14:32:00.000Z",
       "firstSeenAt": "2026-12-16T20:50:00.179Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "13ec2ad1f18407f7",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Can Becerra make the math work on utility bills and wildfire risk?",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/newsletter/xavier-becerra-wildfire-utility-bills/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "firstSeenAt": "2026-12-15T15:20:00.152Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "cb0bf83894cb6915",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Xavier Becerra ran on lowering power bills. Will he shield utilities from wildfire costs to do it?",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/politics/2026/12/california-wilfire-liability-package-new-legislature/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-15T13:00:00.000Z",
-      "firstSeenAt": "2026-12-15T15:20:00.152Z",
       "dateGuessed": false
     },
     {
@@ -1025,7 +1025,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-18T13:50:00.222Z",
+      "lastOkAt": "2026-12-18T14:50:00.182Z",
       "ok": true
     },
     {
@@ -1035,7 +1035,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T11:50:00.141Z",
+      "lastOkAt": "2026-12-18T14:50:00.182Z",
       "ok": true
     },
     {
@@ -1045,7 +1045,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T11:50:00.141Z",
+      "lastOkAt": "2026-12-18T14:50:00.182Z",
       "ok": true
     },
     {
@@ -1055,7 +1055,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-18T11:50:00.141Z",
+      "lastOkAt": "2026-12-18T14:50:00.182Z",
       "ok": true
     },
     {
@@ -1065,8 +1065,8 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-18T08:50:00.139Z",
-      "ok": false
+      "lastOkAt": "2026-12-18T14:50:00.182Z",
+      "ok": true
     },
     {
       "id": "cms-newsroom",
@@ -1075,7 +1075,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-18T11:50:00.141Z",
+      "lastOkAt": "2026-12-18T14:50:00.182Z",
       "ok": true
     },
     {
@@ -1086,7 +1086,7 @@
       "translate": true,
       "reuse": "headline",
       "lastOkAt": "2026-12-18T08:50:00.139Z",
-      "ok": true
+      "ok": false
     },
     {
       "id": "kff-health-news",
@@ -1095,7 +1095,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T11:50:00.141Z",
+      "lastOkAt": "2026-12-18T14:50:00.182Z",
       "ok": true
     },
     {
@@ -1105,7 +1105,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T11:50:00.141Z",
+      "lastOkAt": "2026-12-18T14:50:00.182Z",
       "ok": true
     },
     {
@@ -1115,7 +1115,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T12:50:00.149Z",
+      "lastOkAt": "2026-12-18T14:50:00.182Z",
       "ok": true
     },
     {
@@ -1125,7 +1125,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T12:50:00.149Z",
+      "lastOkAt": "2026-12-18T14:50:00.182Z",
       "ok": true
     },
     {
@@ -1135,7 +1135,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T12:50:00.149Z",
+      "lastOkAt": "2026-12-18T14:50:00.182Z",
       "ok": true
     },
     {
@@ -1145,7 +1145,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T12:50:00.149Z",
+      "lastOkAt": "2026-12-18T14:50:00.182Z",
       "ok": true
     }
   ],
