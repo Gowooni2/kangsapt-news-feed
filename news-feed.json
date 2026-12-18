@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T17:50:00.218Z",
-  "heartbeatAt": "2026-12-18T17:50:00.218Z",
+  "generatedAt": "2026-12-18T18:50:00.194Z",
+  "heartbeatAt": "2026-12-18T18:50:00.194Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "ed1fa00846f8fb36832e15763db49d90bef91056",
+  "contentHash": "d1fe2a3a6d5fe9d8c9f74311390077109c83dac5",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.3c9b7bafcb7dcee4c79f0d1bf3f2df122daff230.003.1",
@@ -152,6 +152,24 @@
     }
   ],
   "items": [
+    {
+      "id": "6d337f06fc2431ca",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "우크라 공습에 ‘크림대교 철도 운행’ 일시 중단",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237615.html",
+      "publishedAt": "2026-12-18T17:41:02.000Z",
+      "firstSeenAt": "2026-12-18T18:50:00.194Z",
+      "dateGuessed": false
+    },
     {
       "id": "2fb654d24b2029f7",
       "sourceId": "fda-press",
@@ -639,24 +657,6 @@
       "dateGuessed": false
     },
     {
-      "id": "5a8af40172221ecb",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "시리아 남부서 이스라엘군 포격으로 유엔 평화유지군 4명 사망",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8236840.html",
-      "publishedAt": "2026-12-16T21:47:20.000Z",
-      "firstSeenAt": "2026-12-16T22:50:00.176Z",
-      "dateGuessed": false
-    },
-    {
       "id": "94732360cf98789e",
       "sourceId": "voa-ko-brief",
       "source": "VOA 한국어 · 뉴스 브리핑",
@@ -690,24 +690,6 @@
       "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767181",
       "publishedAt": "2026-12-16T20:19:00.000Z",
       "firstSeenAt": "2026-12-17T08:50:00.151Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "5b7bfdb79f08d1b8",
-      "sourceId": "voa-ko-brief",
-      "source": "VOA 한국어 · 뉴스 브리핑",
-      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "VOA 한국어 12월 16일 주요 뉴스",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8235347.html",
-      "publishedAt": "2026-12-15T18:42:50.000Z",
-      "firstSeenAt": "2026-12-15T20:20:00.149Z",
       "dateGuessed": false
     },
     {
@@ -1025,7 +1007,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-18T17:50:00.218Z",
+      "lastOkAt": "2026-12-18T18:50:00.194Z",
       "ok": true
     },
     {
@@ -1115,7 +1097,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T16:50:00.174Z",
+      "lastOkAt": "2026-12-18T18:50:00.194Z",
       "ok": true
     },
     {
@@ -1125,7 +1107,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T16:50:00.174Z",
+      "lastOkAt": "2026-12-18T18:50:00.194Z",
       "ok": true
     },
     {
@@ -1135,7 +1117,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T16:50:00.174Z",
+      "lastOkAt": "2026-12-18T18:50:00.194Z",
       "ok": true
     },
     {
@@ -1145,7 +1127,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T16:50:00.174Z",
+      "lastOkAt": "2026-12-18T18:50:00.194Z",
       "ok": true
     }
   ],
