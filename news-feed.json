@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T22:50:00.174Z",
-  "heartbeatAt": "2026-12-18T22:50:00.174Z",
+  "generatedAt": "2026-12-18T23:50:00.149Z",
+  "heartbeatAt": "2026-12-18T23:50:00.149Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "ad131285055ece738aea07e8a6d3f9566fa6868e",
+  "contentHash": "8760de97f7f1d6c9af8f67fa09d38421ee1babf8",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.59e64cad06a33d34237c35bc9fb98558aa1f4fb1.003.1",
@@ -128,6 +128,24 @@
     }
   ],
   "items": [
+    {
+      "id": "41597f60af59a8fc",
+      "sourceId": "fda-press",
+      "source": "FDA Press Releases",
+      "sourceKo": "미국 식품의약국(FDA)",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
+      "titleKo": null,
+      "summary": "FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
+      "publishedAt": "2026-12-18T22:34:36.000Z",
+      "firstSeenAt": "2026-12-18T23:50:00.149Z",
+      "dateGuessed": false
+    },
     {
       "id": "cbe806814b1297ef",
       "sourceId": "voa-ko-korea",
@@ -324,6 +342,24 @@
       "url": "https://www.voakorea.com/a/8237583.html",
       "publishedAt": "2026-12-18T16:33:38.000Z",
       "firstSeenAt": "2026-12-18T16:50:00.174Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "6fe00b4a5e0f4317",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Meatloaf Products due to Misbranding and Undeclared Allergenspha",
+      "titleKo": null,
+      "summary": "WASHINGTON, Dec. 18, 2026 - The U.S. Department of Agriculture's Food Safety and Inspection Service (FSIS) is issuing a public health alert for ready-to-eat (RTE) meatloaf products due to misbranding...",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767203",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "firstSeenAt": "2026-12-18T23:50:00.149Z",
       "dateGuessed": false
     },
     {
@@ -831,24 +867,6 @@
       "dateGuessed": false
     },
     {
-      "id": "264d9c20281cad1e",
-      "sourceId": "fda-press",
-      "source": "FDA Press Releases",
-      "sourceKo": "미국 식품의약국(FDA)",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
-      "titleKo": null,
-      "summary": "The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease.",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
-      "publishedAt": "2026-12-11T22:29:40.000Z",
-      "firstSeenAt": "2026-12-12T09:20:00.163Z",
-      "dateGuessed": false
-    },
-    {
       "id": "4ec05a785509019e",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -864,24 +882,6 @@
       "url": "https://lacounty.gov/2026/12/11/revised-la-county-seeks-court-injunction-to-stop-state-farm-from-canceling-living-expense-payments-to-eaton-and-palisades-fire-survivors/?utm_source=rss&utm_medium=rss&utm_campaign=revised-la-county-seeks-court-injunction-to-stop-state-farm-from-canceling-living-expense-payments-to-eaton-and-palisades-fire-survivors",
       "publishedAt": "2026-12-11T19:59:31.000Z",
       "firstSeenAt": "2026-12-11T20:20:00.133Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "0ad72966052213b5",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "HANSCOMB & MARRA INC. DBA SAN FRANCISCO HERB COMPANY RECALLS YELLOW DOCK ROOT BECAUSE OF POSSIBLE HEALTH RISK",
-      "titleKo": null,
-      "summary": "Hanscomb & Marra Inc. DBA San Francisco Herb Company of San Francisco, California is recalling 226 one-pound packages of Yellow Dock Root, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in…",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767071",
-      "publishedAt": "2026-12-11T19:35:00.000Z",
-      "firstSeenAt": "2026-12-12T03:20:00.175Z",
       "dateGuessed": false
     },
     {
@@ -1001,7 +1001,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-18T22:50:00.174Z",
+      "lastOkAt": "2026-12-18T23:50:00.149Z",
       "ok": true
     },
     {
@@ -1011,7 +1011,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T20:50:00.167Z",
+      "lastOkAt": "2026-12-18T23:50:00.149Z",
       "ok": true
     },
     {
@@ -1021,7 +1021,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T20:50:00.167Z",
+      "lastOkAt": "2026-12-18T23:50:00.149Z",
       "ok": true
     },
     {
@@ -1031,7 +1031,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-18T20:50:00.167Z",
+      "lastOkAt": "2026-12-18T23:50:00.149Z",
       "ok": true
     },
     {
@@ -1041,7 +1041,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-18T20:50:00.167Z",
+      "lastOkAt": "2026-12-18T23:50:00.149Z",
       "ok": true
     },
     {
@@ -1051,7 +1051,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-18T20:50:00.167Z",
+      "lastOkAt": "2026-12-18T23:50:00.149Z",
       "ok": true
     },
     {
@@ -1071,7 +1071,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T20:50:00.167Z",
+      "lastOkAt": "2026-12-18T23:50:00.149Z",
       "ok": true
     },
     {
@@ -1081,7 +1081,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T20:50:00.167Z",
+      "lastOkAt": "2026-12-18T23:50:00.149Z",
       "ok": true
     },
     {
