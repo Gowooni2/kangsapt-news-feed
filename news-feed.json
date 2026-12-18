@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T19:30:00.130Z",
-  "heartbeatAt": "2026-12-18T20:30:00.151Z",
+  "generatedAt": "2026-12-18T20:50:00.167Z",
+  "heartbeatAt": "2026-12-18T20:50:00.167Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "ec2fc9fb450685bc762a06a8716e1f187804ad91",
+  "contentHash": "a82680e4f424d4b8e8a01c492116ae8252905add",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.3c9b7bafcb7dcee4c79f0d1bf3f2df122daff230.003.1",
@@ -128,6 +128,78 @@
     }
   ],
   "items": [
+    {
+      "id": "c12c345696273c11",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "백악관, 한국 대미 투자 성과 부각…“미국 에너지 패권 강화”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237679.html",
+      "publishedAt": "2026-12-18T20:49:54.000Z",
+      "firstSeenAt": "2026-12-18T20:50:00.167Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "20fde3c678c2de41",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프 \"명백한 위헌·피해자 보호\" 옹호에도…미 의회, 엡스타인 공개법 강행",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237670.html",
+      "publishedAt": "2026-12-18T20:17:13.000Z",
+      "firstSeenAt": "2026-12-18T20:50:00.167Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "63253da50f26440a",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "북 여자축구 '내고향' 내년 1월 방미 추진…미 국무부 \"개별 심사 원칙\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237665.html",
+      "publishedAt": "2026-12-18T20:00:24.000Z",
+      "firstSeenAt": "2026-12-18T20:50:00.167Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "0bc56f620c36b5c2",
+      "sourceId": "voa-ko-brief",
+      "source": "VOA 한국어 · 뉴스 브리핑",
+      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "VOA 뉴스 브리핑 12월 19일",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237645.html",
+      "publishedAt": "2026-12-18T19:03:48.000Z",
+      "firstSeenAt": "2026-12-18T20:50:00.167Z",
+      "dateGuessed": false
+    },
     {
       "id": "6d337f06fc2431ca",
       "sourceId": "voa-ko-world",
@@ -435,24 +507,6 @@
       "dateGuessed": true
     },
     {
-      "id": "7a4bce8b03802891",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[인터뷰: 피곳 국무부 대변인] \"북한 비핵화 정책 변함없어\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237288.html",
-      "publishedAt": "2026-12-17T23:06:26.000Z",
-      "firstSeenAt": "2026-12-18T00:50:00.174Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1c328ccdea378bb2",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -467,42 +521,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8237276.html",
       "publishedAt": "2026-12-17T22:12:05.000Z",
-      "firstSeenAt": "2026-12-17T22:50:00.152Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "45725a303116a6a7",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "FATF “북한, 멕시코 교육기관과 과학기술 협력 추진…제재 위반 우려에 무산”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237275.html",
-      "publishedAt": "2026-12-17T22:09:17.000Z",
-      "firstSeenAt": "2026-12-17T22:50:00.152Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "63d96e40bcaa67cb",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 상하원, 트럼프 거부권 뒤집고 '엡스타인 공개법' 확정",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237274.html",
-      "publishedAt": "2026-12-17T22:00:24.000Z",
       "firstSeenAt": "2026-12-17T22:50:00.152Z",
       "dateGuessed": false
     },
@@ -983,7 +1001,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-18T20:30:00.151Z",
+      "lastOkAt": "2026-12-18T20:50:00.167Z",
       "ok": true
     },
     {
@@ -993,7 +1011,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T17:50:00.218Z",
+      "lastOkAt": "2026-12-18T20:50:00.167Z",
       "ok": true
     },
     {
@@ -1003,7 +1021,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T17:50:00.218Z",
+      "lastOkAt": "2026-12-18T20:50:00.167Z",
       "ok": true
     },
     {
@@ -1013,7 +1031,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-18T17:50:00.218Z",
+      "lastOkAt": "2026-12-18T20:50:00.167Z",
       "ok": true
     },
     {
@@ -1023,7 +1041,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-18T17:50:00.218Z",
+      "lastOkAt": "2026-12-18T20:50:00.167Z",
       "ok": true
     },
     {
@@ -1033,7 +1051,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-18T17:50:00.218Z",
+      "lastOkAt": "2026-12-18T20:50:00.167Z",
       "ok": true
     },
     {
@@ -1043,8 +1061,8 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T08:50:00.139Z",
-      "ok": false
+      "lastOkAt": "2026-12-18T20:50:00.167Z",
+      "ok": true
     },
     {
       "id": "kff-health-news",
@@ -1053,7 +1071,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T17:50:00.218Z",
+      "lastOkAt": "2026-12-18T20:50:00.167Z",
       "ok": true
     },
     {
@@ -1063,7 +1081,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T17:50:00.218Z",
+      "lastOkAt": "2026-12-18T20:50:00.167Z",
       "ok": true
     },
     {
@@ -1073,7 +1091,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T18:50:00.194Z",
+      "lastOkAt": "2026-12-18T20:50:00.167Z",
       "ok": true
     },
     {
@@ -1083,7 +1101,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T18:50:00.194Z",
+      "lastOkAt": "2026-12-18T20:50:00.167Z",
       "ok": true
     },
     {
@@ -1093,7 +1111,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T18:50:00.194Z",
+      "lastOkAt": "2026-12-18T20:50:00.167Z",
       "ok": true
     },
     {
@@ -1103,7 +1121,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T18:50:00.194Z",
+      "lastOkAt": "2026-12-18T20:50:00.167Z",
       "ok": true
     }
   ],
