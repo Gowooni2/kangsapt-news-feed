@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T00:20:00.140Z",
-  "heartbeatAt": "2026-12-19T02:20:00.184Z",
+  "generatedAt": "2026-12-19T02:50:00.160Z",
+  "heartbeatAt": "2026-12-19T02:50:00.160Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "8760de97f7f1d6c9af8f67fa09d38421ee1babf8",
+  "contentHash": "4439b0c3db62cd07a46ed03568e51ef0222a070f",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.59e64cad06a33d34237c35bc9fb98558aa1f4fb1.003.1",
@@ -633,6 +633,24 @@
       "dateGuessed": false
     },
     {
+      "id": "5ed64d59f0c31ee7",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments",
+      "titleKo": null,
+      "summary": "December 17, 2026 - GoMacro, Viola, WI is voluntarily recalling four lots of its Cherries + Berries MacroBar (2 oz) and five lots of its Breakfast Variety Packs because the recalled Cherries + Berries MacroBars (including those in the recalled Breakfast Variety Packs) may…",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767205",
+      "publishedAt": "2026-12-17T17:57:00.000Z",
+      "firstSeenAt": "2026-12-19T02:50:00.160Z",
+      "dateGuessed": false
+    },
+    {
       "id": "0e55066878e6219e",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -849,24 +867,6 @@
       "dateGuessed": false
     },
     {
-      "id": "0ccff07f2277bfbe",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "Flowers Foods Issues Recall of Select Products Due to Possible Foreign Matter Contamination",
-      "titleKo": null,
-      "summary": "THOMASVILLE, GA., December 14, 2026 - Flowers Foods, Inc. (NYSE: FLO) is recalling multiple products produced at Lepage Bakeries - Cedar St. in Lewiston, Maine, due to the potential presence of aluminum fragments.",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767162",
-      "publishedAt": "2026-12-14T17:58:00.000Z",
-      "firstSeenAt": "2026-12-17T05:50:00.206Z",
-      "dateGuessed": false
-    },
-    {
       "id": "4ec05a785509019e",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -1001,7 +1001,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-19T02:20:00.184Z",
+      "lastOkAt": "2026-12-19T02:50:00.160Z",
       "ok": true
     },
     {
@@ -1011,7 +1011,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T23:50:00.149Z",
+      "lastOkAt": "2026-12-19T02:50:00.160Z",
       "ok": true
     },
     {
@@ -1021,7 +1021,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T23:50:00.149Z",
+      "lastOkAt": "2026-12-19T02:50:00.160Z",
       "ok": true
     },
     {
@@ -1031,7 +1031,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-18T23:50:00.149Z",
+      "lastOkAt": "2026-12-19T02:50:00.160Z",
       "ok": true
     },
     {
@@ -1041,7 +1041,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-18T23:50:00.149Z",
+      "lastOkAt": "2026-12-19T02:50:00.160Z",
       "ok": true
     },
     {
@@ -1051,7 +1051,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-18T23:50:00.149Z",
+      "lastOkAt": "2026-12-19T02:50:00.160Z",
       "ok": true
     },
     {
@@ -1061,7 +1061,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T20:50:00.167Z",
+      "lastOkAt": "2026-12-19T02:50:00.160Z",
       "ok": true
     },
     {
@@ -1071,7 +1071,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T23:50:00.149Z",
+      "lastOkAt": "2026-12-19T02:50:00.160Z",
       "ok": true
     },
     {
@@ -1081,7 +1081,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-18T23:50:00.149Z",
+      "lastOkAt": "2026-12-19T02:50:00.160Z",
       "ok": true
     },
     {
@@ -1091,7 +1091,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T00:50:00.182Z",
+      "lastOkAt": "2026-12-19T02:50:00.160Z",
       "ok": true
     },
     {
@@ -1101,7 +1101,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T00:50:00.182Z",
+      "lastOkAt": "2026-12-19T02:50:00.160Z",
       "ok": true
     },
     {
@@ -1111,7 +1111,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T00:50:00.182Z",
+      "lastOkAt": "2026-12-19T02:50:00.160Z",
       "ok": true
     },
     {
@@ -1121,7 +1121,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T00:50:00.182Z",
+      "lastOkAt": "2026-12-19T02:50:00.160Z",
       "ok": true
     }
   ],
