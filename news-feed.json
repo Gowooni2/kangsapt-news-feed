@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T18:40:00.148Z",
-  "heartbeatAt": "2026-12-19T18:40:00.148Z",
+  "generatedAt": "2026-12-19T18:50:00.148Z",
+  "heartbeatAt": "2026-12-19T18:50:00.148Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "081d83e2f50d6db1e5fb255e44db32c713c2e2cc",
+  "contentHash": "71f5dc7a4a3c2d012d5fd46af235563623238c47",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.6dc2d8ef80810e5dea6e3327049f584bdfc4dc20.001.1",
@@ -153,6 +153,24 @@
   ],
   "items": [
     {
+      "id": "cdb73847ff2e0269",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "프랑스서 생활비 상승 항의 시위…경찰 7만 명 배치",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237907.html",
+      "publishedAt": "2026-12-19T18:20:16.000Z",
+      "firstSeenAt": "2026-12-19T18:50:00.148Z",
+      "dateGuessed": false
+    },
+    {
       "id": "392936ec6e225721",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -295,24 +313,6 @@
       "publishedAt": "2026-12-19T14:50:00.130Z",
       "firstSeenAt": "2026-12-19T14:50:00.130Z",
       "dateGuessed": true
-    },
-    {
-      "id": "1c6f2778b27152bb",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "우크라이나, 군 지휘관 폭탄 테러 용의자 기소…러시아 정보기관 배후 지목",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237864.html",
-      "publishedAt": "2026-12-19T14:47:44.000Z",
-      "firstSeenAt": "2026-12-19T14:50:00.130Z",
-      "dateGuessed": false
     },
     {
       "id": "ad8e9d0f794c41d7",
@@ -1025,7 +1025,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-19T18:40:00.148Z",
+      "lastOkAt": "2026-12-19T18:50:00.148Z",
       "ok": true
     },
     {
@@ -1045,7 +1045,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T17:50:00.141Z",
+      "lastOkAt": "2026-12-19T18:50:00.148Z",
       "ok": true
     },
     {
@@ -1105,7 +1105,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T17:50:00.141Z",
+      "lastOkAt": "2026-12-19T18:50:00.148Z",
       "ok": true
     },
     {
@@ -1115,7 +1115,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T16:50:00.162Z",
+      "lastOkAt": "2026-12-19T18:50:00.148Z",
       "ok": true
     },
     {
@@ -1125,7 +1125,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T16:50:00.162Z",
+      "lastOkAt": "2026-12-19T18:50:00.148Z",
       "ok": true
     },
     {
@@ -1135,7 +1135,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T16:50:00.162Z",
+      "lastOkAt": "2026-12-19T18:50:00.148Z",
       "ok": true
     },
     {
@@ -1145,7 +1145,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T16:50:00.162Z",
+      "lastOkAt": "2026-12-19T18:50:00.148Z",
       "ok": true
     }
   ],
