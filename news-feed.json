@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T21:20:00.141Z",
-  "heartbeatAt": "2026-12-19T23:20:00.159Z",
+  "generatedAt": "2026-12-19T23:30:00.140Z",
+  "heartbeatAt": "2026-12-19T23:30:00.140Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "8540dd7eb44d395b8a0aecc8c27478688febc13b",
+  "contentHash": "56c1d3c88ba57a93a02eed7b35c0841786628bbf",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.e72c1fba2ac62e6dd17610033cf5f81d8a869053.001.1",
@@ -987,24 +987,6 @@
       "dateGuessed": false
     },
     {
-      "id": "d1715aa7bec9943e",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Convicted Child Killer Charged With 1977 Murder of 14-Year-Old Boy",
-      "titleKo": "유죄 판결을 받은 아동 살해범이 1977년 14세 소년 살해 혐의로 기소됨",
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "machine",
-      "url": "https://lacounty.gov/2026/12/09/convicted-child-killer-charged-with-1977-murder-of-14-year-old-boy/?utm_source=rss&utm_medium=rss&utm_campaign=convicted-child-killer-charged-with-1977-murder-of-14-year-old-boy",
-      "publishedAt": "2026-12-09T23:28:04.000Z",
-      "firstSeenAt": "2026-12-10T03:40:00.171Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1f35a77bec5d8781",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -1031,7 +1013,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-19T23:20:00.159Z",
+      "lastOkAt": "2026-12-19T23:30:00.140Z",
       "ok": true
     },
     {
