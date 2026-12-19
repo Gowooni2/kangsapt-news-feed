@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T14:50:00.130Z",
-  "heartbeatAt": "2026-12-19T15:50:00.158Z",
+  "generatedAt": "2026-12-19T16:50:00.162Z",
+  "heartbeatAt": "2026-12-19T16:50:00.162Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "c3f14a69d98692866a2264eb6041912a07010574",
+  "contentHash": "73e60088193b63d8b5c42171bfe10df15eaa0d40",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.d3f3691d8ce649c2092f3e1daf68a05390a05c94.002.1",
@@ -153,6 +153,60 @@
   ],
   "items": [
     {
+      "id": "392936ec6e225721",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "이스라엘 가자지구 공격으로 3명 사망…예멘서도 공습으로 7명 숨져",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237871.html",
+      "publishedAt": "2026-12-19T15:17:43.000Z",
+      "firstSeenAt": "2026-12-19T16:50:00.162Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "3733fa39e452d51b",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "유엔 안보리, 레바논 평화유지군 단계적 철수 결의안 채택",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237870.html",
+      "publishedAt": "2026-12-19T15:14:00.000Z",
+      "firstSeenAt": "2026-12-19T16:50:00.162Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "6378e4a2c3625bdb",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "루마니아, 흑해 상선 3척 무인기 공격 배후로 러시아 지목",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8237867.html",
+      "publishedAt": "2026-12-19T14:54:44.000Z",
+      "firstSeenAt": "2026-12-19T16:50:00.162Z",
+      "dateGuessed": false
+    },
+    {
       "id": "0cff66e44d1325ff",
       "sourceId": "cms-newsroom",
       "source": "CMS Newsroom (Medicare)",
@@ -257,24 +311,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8237864.html",
       "publishedAt": "2026-12-19T14:47:44.000Z",
-      "firstSeenAt": "2026-12-19T14:50:00.130Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "7a8116bdf33713ac",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "중국서 11년 만에 메르스 환자 발생…1명 사망",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237862.html",
-      "publishedAt": "2026-12-19T14:43:47.000Z",
       "firstSeenAt": "2026-12-19T14:50:00.130Z",
       "dateGuessed": false
     },
@@ -420,24 +456,6 @@
       "url": "https://www.voakorea.com/a/8237645.html",
       "publishedAt": "2026-12-18T19:03:48.000Z",
       "firstSeenAt": "2026-12-18T20:50:00.167Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "6d337f06fc2431ca",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "우크라 공습에 ‘크림대교 철도 운행’ 일시 중단",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237615.html",
-      "publishedAt": "2026-12-18T17:41:02.000Z",
-      "firstSeenAt": "2026-12-18T18:50:00.194Z",
       "dateGuessed": false
     },
     {
@@ -672,24 +690,6 @@
       "url": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information",
       "publishedAt": "2026-12-17T19:07:43.000Z",
       "firstSeenAt": "2026-12-17T20:50:00.187Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "326efcabe8b6e5a3",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "나토 사무총장 “우크라이나 지원은 여전히 최우선 과제”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237205.html",
-      "publishedAt": "2026-12-17T18:41:05.000Z",
-      "firstSeenAt": "2026-12-17T18:50:00.137Z",
       "dateGuessed": false
     },
     {
@@ -1025,7 +1025,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-19T15:50:00.158Z",
+      "lastOkAt": "2026-12-19T16:50:00.162Z",
       "ok": true
     },
     {
@@ -1035,7 +1035,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T15:50:00.158Z",
+      "lastOkAt": "2026-12-19T16:50:00.162Z",
       "ok": true
     },
     {
@@ -1045,7 +1045,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T15:50:00.158Z",
+      "lastOkAt": "2026-12-19T16:50:00.162Z",
       "ok": true
     },
     {
@@ -1105,7 +1105,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T15:50:00.158Z",
+      "lastOkAt": "2026-12-19T16:50:00.162Z",
       "ok": true
     },
     {
@@ -1115,7 +1115,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T14:50:00.130Z",
+      "lastOkAt": "2026-12-19T16:50:00.162Z",
       "ok": true
     },
     {
@@ -1125,7 +1125,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T14:50:00.130Z",
+      "lastOkAt": "2026-12-19T16:50:00.162Z",
       "ok": true
     },
     {
@@ -1135,7 +1135,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T14:50:00.130Z",
+      "lastOkAt": "2026-12-19T16:50:00.162Z",
       "ok": true
     },
     {
@@ -1145,7 +1145,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T14:50:00.130Z",
+      "lastOkAt": "2026-12-19T16:50:00.162Z",
       "ok": true
     }
   ],
