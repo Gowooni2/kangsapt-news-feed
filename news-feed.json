@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T04:50:00.152Z",
-  "heartbeatAt": "2026-12-19T05:50:00.169Z",
+  "generatedAt": "2026-12-19T06:50:00.154Z",
+  "heartbeatAt": "2026-12-19T06:50:00.154Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "7668a2508ef0ae4e1c747c682c6eef1971d41426",
+  "contentHash": "43f9319092885e50645b9a08d48913a42740ee81",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.5690cc20acb4ec684800c43c94e002abcd9da4f0.001.1",
@@ -152,6 +152,24 @@
     }
   ],
   "items": [
+    {
+      "id": "ad8e9d0f794c41d7",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미한 정상회담…트럼프 대통령, ‘무역적자·방위비 협력’ 강조· ‘북한 대화 의지’ 재확인",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/trump-lee-mar-a-lago-summit-wrap-/8237830.html",
+      "publishedAt": "2026-12-19T05:30:57.000Z",
+      "firstSeenAt": "2026-12-19T06:50:00.154Z",
+      "dateGuessed": false
+    },
     {
       "id": "41597f60af59a8fc",
       "sourceId": "fda-press",
@@ -312,24 +330,6 @@
       "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
       "publishedAt": "2026-12-18T16:47:26.000Z",
       "firstSeenAt": "2026-12-18T17:50:00.218Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "17e84bca24bc2aba",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 의원들 \"한국은 핵심 동맹\"…핵잠·농축 열쇠는 의회",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237590.html",
-      "publishedAt": "2026-12-18T16:44:01.000Z",
-      "firstSeenAt": "2026-12-18T16:50:00.174Z",
       "dateGuessed": false
     },
     {
@@ -1025,7 +1025,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-19T05:50:00.169Z",
+      "lastOkAt": "2026-12-19T06:50:00.154Z",
       "ok": true
     },
     {
@@ -1035,7 +1035,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T05:50:00.169Z",
+      "lastOkAt": "2026-12-19T06:50:00.154Z",
       "ok": true
     },
     {
@@ -1045,7 +1045,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T05:50:00.169Z",
+      "lastOkAt": "2026-12-19T06:50:00.154Z",
       "ok": true
     },
     {
@@ -1105,7 +1105,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T05:50:00.169Z",
+      "lastOkAt": "2026-12-19T06:50:00.154Z",
       "ok": true
     },
     {
@@ -1115,7 +1115,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T04:50:00.152Z",
+      "lastOkAt": "2026-12-19T06:50:00.154Z",
       "ok": true
     },
     {
@@ -1125,7 +1125,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T04:50:00.152Z",
+      "lastOkAt": "2026-12-19T06:50:00.154Z",
       "ok": true
     },
     {
@@ -1135,7 +1135,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T04:50:00.152Z",
+      "lastOkAt": "2026-12-19T06:50:00.154Z",
       "ok": true
     },
     {
@@ -1145,7 +1145,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-19T04:50:00.152Z",
+      "lastOkAt": "2026-12-19T06:50:00.154Z",
       "ok": true
     }
   ],
