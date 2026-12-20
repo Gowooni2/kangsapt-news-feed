@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T14:10:00.163Z",
-  "heartbeatAt": "2026-12-20T16:20:00.176Z",
+  "generatedAt": "2026-12-20T16:50:00.144Z",
+  "heartbeatAt": "2026-12-20T16:50:00.144Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "a02a6c5ccee301a35d74783d8fde7cc78a63ae2b",
+  "contentHash": "6a14611da849a4b9e027b85bb079abec2d3dc71b",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.dcec4307f3f71a66202f4d51a0dbb756e002323c.001.1",
@@ -345,6 +345,78 @@
   ],
   "items": [
     {
+      "id": "fcb58af213c8482d",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "인도·파키스탄, 국경 총격 사망 사건으로 외교관 맞초치",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8238116.html",
+      "publishedAt": "2026-12-20T16:44:44.000Z",
+      "firstSeenAt": "2026-12-20T16:50:00.144Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "c2af3ccf250ceeeb",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "우크라이나, 크림대교 또 공격…\"모든 통행 완전히 중단\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8238113.html",
+      "publishedAt": "2026-12-20T16:35:53.000Z",
+      "firstSeenAt": "2026-12-20T16:50:00.144Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "2903d4b9768bc699",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "이란 테헤란 인근서 차량 폭발로 2명 사망…반관영 매체 \"암살\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8238109.html",
+      "publishedAt": "2026-12-20T16:29:57.000Z",
+      "firstSeenAt": "2026-12-20T16:50:00.144Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "98521eb2d30b9224",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "북중 교역 11개월 만에 작년·2019년 연간 실적 추월…30억 달러 돌파 주목",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8238105.html",
+      "publishedAt": "2026-12-20T16:19:59.000Z",
+      "firstSeenAt": "2026-12-20T16:50:00.144Z",
+      "dateGuessed": false
+    },
+    {
       "id": "0058a881efaacaf6",
       "sourceId": "cms-newsroom",
       "source": "CMS Newsroom (Medicare)",
@@ -450,60 +522,6 @@
       "url": "https://www.voakorea.com/a/8237907.html",
       "publishedAt": "2026-12-19T18:20:16.000Z",
       "firstSeenAt": "2026-12-19T18:50:00.148Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "392936ec6e225721",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "이스라엘 가자지구 공격으로 3명 사망…예멘서도 공습으로 7명 숨져",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237871.html",
-      "publishedAt": "2026-12-19T15:17:43.000Z",
-      "firstSeenAt": "2026-12-19T16:50:00.162Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "3733fa39e452d51b",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "유엔 안보리, 레바논 평화유지군 단계적 철수 결의안 채택",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237870.html",
-      "publishedAt": "2026-12-19T15:14:00.000Z",
-      "firstSeenAt": "2026-12-19T16:50:00.162Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "6378e4a2c3625bdb",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "루마니아, 흑해 상선 3척 무인기 공격 배후로 러시아 지목",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237867.html",
-      "publishedAt": "2026-12-19T14:54:44.000Z",
-      "firstSeenAt": "2026-12-19T16:50:00.162Z",
       "dateGuessed": false
     },
     {
@@ -683,24 +701,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8237586.html",
       "publishedAt": "2026-12-18T16:36:30.000Z",
-      "firstSeenAt": "2026-12-18T16:50:00.174Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "d396a14bd64d6713",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[한국은 지금] 조 대법원장 탄핵 규탄 집단 행동 전국 대학으로 확산",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237583.html",
-      "publishedAt": "2026-12-18T16:33:38.000Z",
       "firstSeenAt": "2026-12-18T16:50:00.174Z",
       "dateGuessed": false
     },
@@ -1163,7 +1163,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-20T16:20:00.176Z",
+      "lastOkAt": "2026-12-20T16:50:00.144Z",
       "ok": true
     },
     {
@@ -1173,7 +1173,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T16:10:00.144Z",
+      "lastOkAt": "2026-12-20T16:40:00.147Z",
       "ok": true
     },
     {
@@ -1183,7 +1183,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T15:50:00.148Z",
+      "lastOkAt": "2026-12-20T16:50:00.144Z",
       "ok": true
     },
     {
@@ -1243,7 +1243,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T15:50:00.148Z",
+      "lastOkAt": "2026-12-20T16:50:00.144Z",
       "ok": true
     },
     {
@@ -1253,7 +1253,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T14:50:00.188Z",
+      "lastOkAt": "2026-12-20T16:50:00.144Z",
       "ok": true
     },
     {
@@ -1263,7 +1263,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T14:50:00.188Z",
+      "lastOkAt": "2026-12-20T16:50:00.144Z",
       "ok": true
     },
     {
@@ -1273,7 +1273,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T14:50:00.188Z",
+      "lastOkAt": "2026-12-20T16:50:00.144Z",
       "ok": true
     },
     {
@@ -1283,7 +1283,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T14:50:00.188Z",
+      "lastOkAt": "2026-12-20T16:50:00.144Z",
       "ok": true
     }
   ],
