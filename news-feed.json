@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-20T05:50:00.159Z",
-  "heartbeatAt": "2026-12-20T05:50:00.159Z",
+  "heartbeatAt": "2026-12-20T07:00:00.175Z",
   "mode": "alert",
   "alertsStale": false,
   "contentHash": "1c21faa9ce08747fde8800de071a08efbe3f0a95",
@@ -1181,7 +1181,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-20T05:50:00.159Z",
+      "lastOkAt": "2026-12-20T07:00:00.175Z",
       "ok": true
     },
     {
@@ -1191,7 +1191,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T05:40:00.133Z",
+      "lastOkAt": "2026-12-20T06:40:00.145Z",
       "ok": true
     },
     {
@@ -1201,7 +1201,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T05:50:00.159Z",
+      "lastOkAt": "2026-12-20T06:50:00.129Z",
       "ok": true
     },
     {
@@ -1261,7 +1261,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T05:50:00.159Z",
+      "lastOkAt": "2026-12-20T06:50:00.129Z",
       "ok": true
     },
     {
@@ -1271,7 +1271,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T04:50:00.135Z",
+      "lastOkAt": "2026-12-20T06:50:00.129Z",
       "ok": true
     },
     {
@@ -1281,7 +1281,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T04:50:00.135Z",
+      "lastOkAt": "2026-12-20T06:50:00.129Z",
       "ok": true
     },
     {
@@ -1291,7 +1291,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T04:50:00.135Z",
+      "lastOkAt": "2026-12-20T06:50:00.129Z",
       "ok": true
     },
     {
@@ -1301,7 +1301,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T04:50:00.135Z",
+      "lastOkAt": "2026-12-20T06:50:00.129Z",
       "ok": true
     }
   ],
