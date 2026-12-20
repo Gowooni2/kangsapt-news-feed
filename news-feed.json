@@ -1,11 +1,59 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T10:40:00.136Z",
-  "heartbeatAt": "2026-12-20T10:40:00.136Z",
+  "generatedAt": "2026-12-20T10:50:00.149Z",
+  "heartbeatAt": "2026-12-20T10:50:00.149Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "8f41ceaeb6e718dfb5cfc3a5ea558f5a0f1ee3b6",
+  "contentHash": "e93b8ffa7667e5e7857fec91393049b649e82092",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9ca5823b11d8020a6227819f0ffa9c42b25ce453.003.1",
+      "event": "High Surf Advisory",
+      "eventKo": "높은 파도 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Malibu Coast; Los Angeles County Beaches",
+      "areaDescKo": null,
+      "sent": "2026-12-20T10:48:00.000Z",
+      "effective": "2026-12-20T10:48:00.000Z",
+      "expires": "2026-12-21T05:00:00.000Z",
+      "onsetLocal": "12월 20일 오전 2:48",
+      "expiresLocal": "12월 20일 오후 9:00",
+      "headline": "High Surf Advisory issued December 20 at 2:48AM PST until December 22 at 3:00PM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5 to 7 feet and local sets to 9 feet, with dangerous rip currents. For the Coastal Flood Advisory, minor to locally moderate coastal flooding expected.\n* WHERE...Malibu Coast and Los Angeles County Beaches.\n* WHEN...For the High Surf Advisory, until 3 PM PST Tuesday. For the Coastal Flood Advisory, from 4 AM to 9 AM PST Monday.\n* IMPACTS...Moderate flooding of sea water is likely over some vulnerable low-lying coastal areas, especially around the time of high tide, including over beach parking lots, bike paths, and harbor walkways. Moderate beach erosion is likely. While not likely or widespread, isolated damage is possible. There is an increased risk for ocean drowning. Rip currents can pull swimmers and surfers out to sea. Large breaking waves can cause injury, wash people off beaches and rocks, and capsize small boats near shore.\n* ADDITIONAL DETAILS...Even outside the duration of the Coastal Flood Advisory, minor coastal flooding impacts will be possible around the morning high tides this weekend and through the upcoming week. Times of morning high tide will advance forward from around 530-6AM Sunday to 730-8AM Tuesday. A more significant high-surf and coastal-flooding event will be possible next weekend.",
+      "descriptionKo": null,
+      "instruction": "Take the necessary actions to protect flood-prone property. Do NOT drive around barricades or through water of unknown depth.\nRemain out of the water due to dangerous surf conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.9ca5823b11d8020a6227819f0ffa9c42b25ce453.003.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.9ca5823b11d8020a6227819f0ffa9c42b25ce453.003.1"
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9ca5823b11d8020a6227819f0ffa9c42b25ce453.003.2",
+      "event": "Coastal Flood Advisory",
+      "eventKo": "해안 침수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Malibu Coast; Los Angeles County Beaches",
+      "areaDescKo": null,
+      "sent": "2026-12-20T10:48:00.000Z",
+      "effective": "2026-12-20T10:48:00.000Z",
+      "expires": "2026-12-21T05:00:00.000Z",
+      "onsetLocal": "12월 21일 오전 4:00",
+      "expiresLocal": "12월 20일 오후 9:00",
+      "headline": "Coastal Flood Advisory issued December 20 at 2:48AM PST until December 21 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5 to 7 feet and local sets to 9 feet, with dangerous rip currents. For the Coastal Flood Advisory, minor to locally moderate coastal flooding expected.\n* WHERE...Malibu Coast and Los Angeles County Beaches.\n* WHEN...For the High Surf Advisory, until 3 PM PST Tuesday. For the Coastal Flood Advisory, from 4 AM to 9 AM PST Monday.\n* IMPACTS...Moderate flooding of sea water is likely over some vulnerable low-lying coastal areas, especially around the time of high tide, including over beach parking lots, bike paths, and harbor walkways. Moderate beach erosion is likely. While not likely or widespread, isolated damage is possible. There is an increased risk for ocean drowning. Rip currents can pull swimmers and surfers out to sea. Large breaking waves can cause injury, wash people off beaches and rocks, and capsize small boats near shore.\n* ADDITIONAL DETAILS...Even outside the duration of the Coastal Flood Advisory, minor coastal flooding impacts will be possible around the morning high tides this weekend and through the upcoming week. Times of morning high tide will advance forward from around 530-6AM Sunday to 730-8AM Tuesday. A more significant high-surf and coastal-flooding event will be possible next weekend.",
+      "descriptionKo": null,
+      "instruction": "Take the necessary actions to protect flood-prone property. Do NOT drive around barricades or through water of unknown depth.\nRemain out of the water due to dangerous surf conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.9ca5823b11d8020a6227819f0ffa9c42b25ce453.003.2",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.9ca5823b11d8020a6227819f0ffa9c42b25ce453.003.2"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.f1c874bfbfb4b79ec0f5ef2e484ba0aac7f970ff.002.1",
       "event": "Coastal Flood Advisory",
@@ -101,54 +149,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.a0c4e23aa9f3f0fe3c65119df3a2c55d3ed284aa.002.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.a0c4e23aa9f3f0fe3c65119df3a2c55d3ed284aa.002.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b971494152ac0dec6cac4613252568fe8763c61b.003.1",
-      "event": "High Surf Advisory",
-      "eventKo": "높은 파도 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Malibu Coast; Los Angeles County Beaches",
-      "areaDescKo": null,
-      "sent": "2026-12-20T05:04:00.000Z",
-      "effective": "2026-12-20T05:04:00.000Z",
-      "expires": "2026-12-20T23:15:00.000Z",
-      "onsetLocal": "12월 19일 오후 9:04",
-      "expiresLocal": "12월 20일 오후 3:15",
-      "headline": "High Surf Advisory issued December 19 at 9:04PM PST until December 22 at 3:00PM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5 to 7 feet and local sets to 9 feet, with dangerous rip currents. For the Coastal Flood Advisory, minor to locally moderate coastal flooding expected.\n* WHERE...Malibu Coast and Los Angeles County Beaches.\n* WHEN...For the High Surf Advisory, until 3 PM PST Tuesday. For the Coastal Flood Advisory, from 4 AM to 9 AM PST Monday.\n* IMPACTS...Moderate flooding of sea water is likely over some vulnerable low-lying coastal areas, especially around the time of high tide, including over beach parking lots, bike paths, and harbor walkways. Moderate beach erosion is likely. While not likely or widespread, isolated damage is possible. There is an increased risk for ocean drowning. Rip currents can pull swimmers and surfers out to sea. Large breaking waves can cause injury, wash people off beaches and rocks, and capsize small boats near shore.\n* ADDITIONAL DETAILS...Even outside the duration of the Coastal Flood Advisory, minor coastal flooding impacts will be possible around the morning high tides this weekend and through the upcoming week. Times of morning high tide will advance forward from around 530-6AM Sunday to 730-8AM Tuesday. A more significant high-surf and coastal-flooding event will be possible next weekend.",
-      "descriptionKo": null,
-      "instruction": "Take the necessary actions to protect flood-prone property. Do NOT drive around barricades or through water of unknown depth.\nRemain out of the water due to dangerous surf conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.b971494152ac0dec6cac4613252568fe8763c61b.003.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b971494152ac0dec6cac4613252568fe8763c61b.003.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b971494152ac0dec6cac4613252568fe8763c61b.003.2",
-      "event": "Coastal Flood Advisory",
-      "eventKo": "해안 침수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Malibu Coast; Los Angeles County Beaches",
-      "areaDescKo": null,
-      "sent": "2026-12-20T05:04:00.000Z",
-      "effective": "2026-12-20T05:04:00.000Z",
-      "expires": "2026-12-20T23:15:00.000Z",
-      "onsetLocal": "12월 21일 오전 4:00",
-      "expiresLocal": "12월 20일 오후 3:15",
-      "headline": "Coastal Flood Advisory issued December 19 at 9:04PM PST until December 21 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5 to 7 feet and local sets to 9 feet, with dangerous rip currents. For the Coastal Flood Advisory, minor to locally moderate coastal flooding expected.\n* WHERE...Malibu Coast and Los Angeles County Beaches.\n* WHEN...For the High Surf Advisory, until 3 PM PST Tuesday. For the Coastal Flood Advisory, from 4 AM to 9 AM PST Monday.\n* IMPACTS...Moderate flooding of sea water is likely over some vulnerable low-lying coastal areas, especially around the time of high tide, including over beach parking lots, bike paths, and harbor walkways. Moderate beach erosion is likely. While not likely or widespread, isolated damage is possible. There is an increased risk for ocean drowning. Rip currents can pull swimmers and surfers out to sea. Large breaking waves can cause injury, wash people off beaches and rocks, and capsize small boats near shore.\n* ADDITIONAL DETAILS...Even outside the duration of the Coastal Flood Advisory, minor coastal flooding impacts will be possible around the morning high tides this weekend and through the upcoming week. Times of morning high tide will advance forward from around 530-6AM Sunday to 730-8AM Tuesday. A more significant high-surf and coastal-flooding event will be possible next weekend.",
-      "descriptionKo": null,
-      "instruction": "Take the necessary actions to protect flood-prone property. Do NOT drive around barricades or through water of unknown depth.\nRemain out of the water due to dangerous surf conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.b971494152ac0dec6cac4613252568fe8763c61b.003.2",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b971494152ac0dec6cac4613252568fe8763c61b.003.2"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.9ecd327250109bf90a0a08ddea780522c95b2706.001.1",
@@ -1181,7 +1181,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-20T10:40:00.136Z",
+      "lastOkAt": "2026-12-20T10:50:00.149Z",
       "ok": true
     },
     {
@@ -1201,7 +1201,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T09:50:00.156Z",
+      "lastOkAt": "2026-12-20T10:50:00.149Z",
       "ok": true
     },
     {
@@ -1261,7 +1261,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T09:50:00.156Z",
+      "lastOkAt": "2026-12-20T10:50:00.149Z",
       "ok": true
     },
     {
@@ -1271,7 +1271,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T08:50:00.139Z",
+      "lastOkAt": "2026-12-20T10:50:00.149Z",
       "ok": true
     },
     {
@@ -1281,7 +1281,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T08:50:00.139Z",
+      "lastOkAt": "2026-12-20T10:50:00.149Z",
       "ok": true
     },
     {
@@ -1291,7 +1291,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T08:50:00.139Z",
+      "lastOkAt": "2026-12-20T10:50:00.149Z",
       "ok": true
     },
     {
@@ -1301,7 +1301,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T08:50:00.139Z",
+      "lastOkAt": "2026-12-20T10:50:00.149Z",
       "ok": true
     }
   ],
