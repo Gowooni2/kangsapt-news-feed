@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T10:50:00.149Z",
-  "heartbeatAt": "2026-12-20T13:00:00.148Z",
+  "generatedAt": "2026-12-20T13:50:00.167Z",
+  "heartbeatAt": "2026-12-20T13:50:00.167Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "e93b8ffa7667e5e7857fec91393049b649e82092",
+  "contentHash": "e5d27a6839c8911386218a503a771f51d1fda9aa",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.dcec4307f3f71a66202f4d51a0dbb756e002323c.001.1",
+      "event": "Wind Advisory",
+      "eventKo": "강풍 주의보",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; San Diego County Inland Valleys; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-20T13:45:00.000Z",
+      "effective": "2026-12-20T13:45:00.000Z",
+      "expires": "2026-12-20T22:15:00.000Z",
+      "onsetLocal": "12월 21일 오전 7:00",
+      "expiresLocal": "12월 20일 오후 2:15",
+      "headline": "Wind Advisory issued December 20 at 5:45AM PST until December 22 at 4:00AM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...West winds 10 to 20 mph with gusts up to 35 mph expected.\n* WHERE...Orange County Coastal Areas, San Diego County Coastal Areas, and San Diego County Valleys.\n* WHEN...From 7 AM Monday to 4 AM PST Tuesday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Minor tree damage possible.",
+      "descriptionKo": null,
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.\nSecure outdoor objects.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.dcec4307f3f71a66202f4d51a0dbb756e002323c.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.dcec4307f3f71a66202f4d51a0dbb756e002323c.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.9ca5823b11d8020a6227819f0ffa9c42b25ce453.003.1",
       "event": "High Surf Advisory",
@@ -125,30 +149,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.f1c874bfbfb4b79ec0f5ef2e484ba0aac7f970ff.002.3",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.f1c874bfbfb4b79ec0f5ef2e484ba0aac7f970ff.002.3"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a0c4e23aa9f3f0fe3c65119df3a2c55d3ed284aa.002.1",
-      "event": "Wind Advisory",
-      "eventKo": "강풍 주의보",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; San Diego County Inland Valleys; Riverside County Mountains; San Diego County Mountains; Coachella Valley; San Diego County Deserts; San Gorgonio Pass Near Banning; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-20T05:42:00.000Z",
-      "effective": "2026-12-20T05:42:00.000Z",
-      "expires": "2026-12-20T14:15:00.000Z",
-      "onsetLocal": "12월 21일 오전 4:00",
-      "expiresLocal": "12월 20일 오전 6:15",
-      "headline": "Wind Advisory issued December 19 at 9:42PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...For the coastal areas and lower deserts: west and northwest winds 20 to 30 MPH with gusts up to 45 MPH, near 35 MPH in the valleys. For the mountain areas: west winds 25-35 MPH with gusts up to 60 MPH along desert slopes.\n* WHERE...Apple and Lucerne Valleys and San Bernardino County Mountains, highest on Monday afternoon and evening.\n* WHEN...From 4 AM Monday to 4 AM PST Tuesday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
-      "descriptionKo": null,
-      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
-      "instructionKo": "이렇게 강한 바람은 운전, 특히 고차량(고중량 차량) 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.a0c4e23aa9f3f0fe3c65119df3a2c55d3ed284aa.002.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.a0c4e23aa9f3f0fe3c65119df3a2c55d3ed284aa.002.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.9ecd327250109bf90a0a08ddea780522c95b2706.001.1",
@@ -1181,7 +1181,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-20T13:00:00.148Z",
+      "lastOkAt": "2026-12-20T13:50:00.167Z",
       "ok": true
     },
     {
@@ -1191,7 +1191,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T12:40:00.151Z",
+      "lastOkAt": "2026-12-20T13:40:00.163Z",
       "ok": true
     },
     {
@@ -1201,7 +1201,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T12:50:00.178Z",
+      "lastOkAt": "2026-12-20T13:50:00.167Z",
       "ok": true
     },
     {
@@ -1261,7 +1261,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T12:50:00.178Z",
+      "lastOkAt": "2026-12-20T13:50:00.167Z",
       "ok": true
     },
     {
