@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T13:50:00.167Z",
-  "heartbeatAt": "2026-12-20T13:50:00.167Z",
+  "generatedAt": "2026-12-20T14:10:00.163Z",
+  "heartbeatAt": "2026-12-20T14:10:00.163Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "e5d27a6839c8911386218a503a771f51d1fda9aa",
+  "contentHash": "a02a6c5ccee301a35d74783d8fde7cc78a63ae2b",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.dcec4307f3f71a66202f4d51a0dbb756e002323c.001.1",
@@ -1137,24 +1137,6 @@
       "dateGuessed": false
     },
     {
-      "id": "9d27c4b6428016b0",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Applications Now Open for Altadena PATH Fund Housing Assistance",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://lacounty.gov/2026/12/10/applications-now-open-for-altadena-path-fund-housing-assistance/?utm_source=rss&utm_medium=rss&utm_campaign=applications-now-open-for-altadena-path-fund-housing-assistance",
-      "publishedAt": "2026-12-10T14:05:11.000Z",
-      "firstSeenAt": "2026-12-16T00:50:00.140Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1f35a77bec5d8781",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -1181,7 +1163,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-20T13:50:00.167Z",
+      "lastOkAt": "2026-12-20T14:10:00.163Z",
       "ok": true
     },
     {
@@ -1191,7 +1173,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T13:40:00.163Z",
+      "lastOkAt": "2026-12-20T14:10:00.163Z",
       "ok": true
     },
     {
