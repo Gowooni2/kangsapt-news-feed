@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T05:10:00.140Z",
-  "heartbeatAt": "2026-12-20T05:10:00.140Z",
+  "generatedAt": "2026-12-20T05:50:00.159Z",
+  "heartbeatAt": "2026-12-20T05:50:00.159Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "61fa212542bcc8471c86a7825e123bc2392094ce",
+  "contentHash": "1c21faa9ce08747fde8800de071a08efbe3f0a95",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.a0c4e23aa9f3f0fe3c65119df3a2c55d3ed284aa.002.1",
+      "event": "Wind Advisory",
+      "eventKo": "강풍 주의보",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; San Diego County Inland Valleys; Riverside County Mountains; San Diego County Mountains; Coachella Valley; San Diego County Deserts; San Gorgonio Pass Near Banning; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-20T05:42:00.000Z",
+      "effective": "2026-12-20T05:42:00.000Z",
+      "expires": "2026-12-20T14:15:00.000Z",
+      "onsetLocal": "12월 21일 오전 4:00",
+      "expiresLocal": "12월 20일 오전 6:15",
+      "headline": "Wind Advisory issued December 19 at 9:42PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...For the coastal areas and lower deserts: west and northwest winds 20 to 30 MPH with gusts up to 45 MPH, near 35 MPH in the valleys. For the mountain areas: west winds 25-35 MPH with gusts up to 60 MPH along desert slopes.\n* WHERE...Apple and Lucerne Valleys and San Bernardino County Mountains, highest on Monday afternoon and evening.\n* WHEN...From 4 AM Monday to 4 AM PST Tuesday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
+      "descriptionKo": null,
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
+      "instructionKo": "이렇게 강한 바람은 운전, 특히 고차량(고중량 차량) 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.a0c4e23aa9f3f0fe3c65119df3a2c55d3ed284aa.002.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.a0c4e23aa9f3f0fe3c65119df3a2c55d3ed284aa.002.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.b971494152ac0dec6cac4613252568fe8763c61b.003.1",
       "event": "High Surf Advisory",
@@ -293,30 +317,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.b351d6fbab5957a7636851f3dd9e93547d47fde1.002.3",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b351d6fbab5957a7636851f3dd9e93547d47fde1.002.3"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.e72c1fba2ac62e6dd17610033cf5f81d8a869053.001.1",
-      "event": "Wind Advisory",
-      "eventKo": "강풍 주의보",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; San Diego County Inland Valleys; Riverside County Mountains; San Diego County Mountains; Coachella Valley; San Diego County Deserts; San Gorgonio Pass Near Banning; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-19T21:12:00.000Z",
-      "effective": "2026-12-19T21:12:00.000Z",
-      "expires": "2026-12-20T06:00:00.000Z",
-      "onsetLocal": "12월 21일 오전 4:00",
-      "expiresLocal": "12월 19일 오후 10:00",
-      "headline": "Wind Advisory issued December 19 at 1:12PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...For the coastal areas and lower deserts: west and northwest winds 20 to 30 MPH with gusts up to 45 MPH, near 35 MPH in the valleys. For the mountain areas: west winds 25-35 MPH with gusts up to 60 MPH along desert slopes.\n* WHERE...Coachella Valley, Orange County Coastal Areas, Riverside County Mountains, San Diego County Coastal Areas, San Diego County Deserts, San Diego County Mountains, San Diego County Valleys, and San Gorgonio Pass near Banning.\n* WHEN...From 4 AM Monday to 4 AM PST Tuesday, highest on Monday afternoon and evening.\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
-      "descriptionKo": null,
-      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.",
-      "instructionKo": "이렇게 강한 바람은 운전, 특히 고차량(고중량 차량) 운전을 어렵게 만들 수 있습니다. 각별히 주의하십시오.",
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.e72c1fba2ac62e6dd17610033cf5f81d8a869053.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.e72c1fba2ac62e6dd17610033cf5f81d8a869053.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.6dc2d8ef80810e5dea6e3327049f584bdfc4dc20.001.1",
@@ -1181,7 +1181,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-20T05:10:00.140Z",
+      "lastOkAt": "2026-12-20T05:50:00.159Z",
       "ok": true
     },
     {
@@ -1191,7 +1191,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T05:10:00.140Z",
+      "lastOkAt": "2026-12-20T05:40:00.133Z",
       "ok": true
     },
     {
@@ -1201,7 +1201,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T04:50:00.135Z",
+      "lastOkAt": "2026-12-20T05:50:00.159Z",
       "ok": true
     },
     {
@@ -1211,7 +1211,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-20T02:50:00.140Z",
+      "lastOkAt": "2026-12-20T05:50:00.159Z",
       "ok": true
     },
     {
@@ -1221,7 +1221,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-20T02:50:00.140Z",
+      "lastOkAt": "2026-12-20T05:50:00.159Z",
       "ok": true
     },
     {
@@ -1231,7 +1231,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-20T02:50:00.140Z",
+      "lastOkAt": "2026-12-20T05:50:00.159Z",
       "ok": true
     },
     {
@@ -1251,7 +1251,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T02:50:00.140Z",
+      "lastOkAt": "2026-12-20T05:50:00.159Z",
       "ok": true
     },
     {
@@ -1261,7 +1261,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T04:50:00.135Z",
+      "lastOkAt": "2026-12-20T05:50:00.159Z",
       "ok": true
     },
     {
