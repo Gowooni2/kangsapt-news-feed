@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T17:40:00.200Z",
-  "heartbeatAt": "2026-12-20T17:40:00.200Z",
+  "generatedAt": "2026-12-20T18:50:00.194Z",
+  "heartbeatAt": "2026-12-20T18:50:00.194Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "4c619b1550680491fe1859fee2e705f45b5c4585",
+  "contentHash": "6fb448d687e2676d6cb8900b014edb6f7f7c1be0",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.dcec4307f3f71a66202f4d51a0dbb756e002323c.001.1",
@@ -345,6 +345,60 @@
   ],
   "items": [
     {
+      "id": "a2e208e00814d7c0",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프 “외국의 선거 개입 보고서 적시 제출…적절한 시기에 기밀 해제”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8238132.html",
+      "publishedAt": "2026-12-20T17:35:55.000Z",
+      "firstSeenAt": "2026-12-20T18:50:00.194Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "8643924b4483d318",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 상원, 트럼프 지명 항소법원 판사 인준",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8238130.html",
+      "publishedAt": "2026-12-20T17:32:44.000Z",
+      "firstSeenAt": "2026-12-20T18:50:00.194Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "0f8c5b1555f48952",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "이라크 바스라 항만서 유조선 드론 피격",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8238125.html",
+      "publishedAt": "2026-12-20T17:14:19.000Z",
+      "firstSeenAt": "2026-12-20T18:50:00.194Z",
+      "dateGuessed": false
+    },
+    {
       "id": "fcb58af213c8482d",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -507,24 +561,6 @@
       "dateGuessed": true
     },
     {
-      "id": "cdb73847ff2e0269",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "프랑스서 생활비 상승 항의 시위…경찰 7만 명 배치",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237907.html",
-      "publishedAt": "2026-12-19T18:20:16.000Z",
-      "firstSeenAt": "2026-12-19T18:50:00.148Z",
-      "dateGuessed": false
-    },
-    {
       "id": "ad8e9d0f794c41d7",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
@@ -611,42 +647,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8237679.html",
       "publishedAt": "2026-12-18T20:49:54.000Z",
-      "firstSeenAt": "2026-12-18T20:50:00.167Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "20fde3c678c2de41",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "트럼프 \"명백한 위헌·피해자 보호\" 옹호에도…미 의회, 엡스타인 공개법 강행",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237670.html",
-      "publishedAt": "2026-12-18T20:17:13.000Z",
-      "firstSeenAt": "2026-12-18T20:50:00.167Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "63253da50f26440a",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "북 여자축구 '내고향' 내년 1월 방미 추진…미 국무부 \"개별 심사 원칙\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237665.html",
-      "publishedAt": "2026-12-18T20:00:24.000Z",
       "firstSeenAt": "2026-12-18T20:50:00.167Z",
       "dateGuessed": false
     },
@@ -1145,7 +1145,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-20T17:40:00.200Z",
+      "lastOkAt": "2026-12-20T18:50:00.194Z",
       "ok": true
     },
     {
@@ -1155,7 +1155,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T17:40:00.200Z",
+      "lastOkAt": "2026-12-20T18:40:00.199Z",
       "ok": true
     },
     {
@@ -1165,7 +1165,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T16:50:00.144Z",
+      "lastOkAt": "2026-12-20T18:50:00.194Z",
       "ok": true
     },
     {
@@ -1175,7 +1175,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-20T14:50:00.188Z",
+      "lastOkAt": "2026-12-20T17:50:00.163Z",
       "ok": true
     },
     {
@@ -1185,7 +1185,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-20T14:50:00.188Z",
+      "lastOkAt": "2026-12-20T17:50:00.163Z",
       "ok": true
     },
     {
@@ -1195,7 +1195,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-20T14:50:00.188Z",
+      "lastOkAt": "2026-12-20T17:50:00.163Z",
       "ok": true
     },
     {
@@ -1215,7 +1215,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T14:50:00.188Z",
+      "lastOkAt": "2026-12-20T17:50:00.163Z",
       "ok": true
     },
     {
@@ -1225,7 +1225,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T16:50:00.144Z",
+      "lastOkAt": "2026-12-20T18:50:00.194Z",
       "ok": true
     },
     {
@@ -1235,7 +1235,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T16:50:00.144Z",
+      "lastOkAt": "2026-12-20T18:50:00.194Z",
       "ok": true
     },
     {
@@ -1245,7 +1245,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T16:50:00.144Z",
+      "lastOkAt": "2026-12-20T18:50:00.194Z",
       "ok": true
     },
     {
@@ -1255,7 +1255,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T16:50:00.144Z",
+      "lastOkAt": "2026-12-20T18:50:00.194Z",
       "ok": true
     },
     {
@@ -1265,7 +1265,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T16:50:00.144Z",
+      "lastOkAt": "2026-12-20T18:50:00.194Z",
       "ok": true
     }
   ],
