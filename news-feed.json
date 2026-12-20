@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T20:20:00.142Z",
-  "heartbeatAt": "2026-12-20T20:20:00.142Z",
+  "generatedAt": "2026-12-20T20:50:00.140Z",
+  "heartbeatAt": "2026-12-20T20:50:00.140Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "023f0331c47ef0b505eeb1cc57014794f0341ee3",
+  "contentHash": "d4a1a47a74a57afa410eeaa6aaa6df0f167643fc",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.f0c5c4a49a946945d7231e5b1fb9d5b0ec342484.003.1",
+      "event": "Wind Advisory",
+      "eventKo": "강풍 주의보",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; San Diego County Inland Valleys; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-20T20:44:00.000Z",
+      "effective": "2026-12-20T20:44:00.000Z",
+      "expires": "2026-12-21T06:00:00.000Z",
+      "onsetLocal": "12월 21일 오전 7:00",
+      "expiresLocal": "12월 20일 오후 10:00",
+      "headline": "Wind Advisory issued December 20 at 12:44PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...Northwest winds 15 to 25 mph with gusts up to 40 mph expected, especially along the immediate coast.\n* WHERE...Orange County Coastal Areas, San Diego County Coastal Areas, and San Diego County Valleys.\n* WHEN...From 7 AM Monday to 4 AM PST Tuesday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Minor tree damage possible.",
+      "descriptionKo": null,
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.\nSecure outdoor objects.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.f0c5c4a49a946945d7231e5b1fb9d5b0ec342484.003.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.f0c5c4a49a946945d7231e5b1fb9d5b0ec342484.003.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.43b94f5be121b688c304cc64a53500d92d555306.001.2",
       "event": "High Wind Warning",
@@ -293,30 +317,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.b4e8703a25f9ed7a5583565d3829c09ae7d13c0c.001.4",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b4e8703a25f9ed7a5583565d3829c09ae7d13c0c.001.4"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.dcec4307f3f71a66202f4d51a0dbb756e002323c.001.1",
-      "event": "Wind Advisory",
-      "eventKo": "강풍 주의보",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; San Diego County Inland Valleys; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-20T13:45:00.000Z",
-      "effective": "2026-12-20T13:45:00.000Z",
-      "expires": "2026-12-20T22:15:00.000Z",
-      "onsetLocal": "12월 21일 오전 7:00",
-      "expiresLocal": "12월 20일 오후 2:15",
-      "headline": "Wind Advisory issued December 20 at 5:45AM PST until December 22 at 4:00AM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...West winds 10 to 20 mph with gusts up to 35 mph expected.\n* WHERE...Orange County Coastal Areas, San Diego County Coastal Areas, and San Diego County Valleys.\n* WHEN...From 7 AM Monday to 4 AM PST Tuesday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Minor tree damage possible.",
-      "descriptionKo": null,
-      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.\nSecure outdoor objects.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.dcec4307f3f71a66202f4d51a0dbb756e002323c.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.dcec4307f3f71a66202f4d51a0dbb756e002323c.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.9ca5823b11d8020a6227819f0ffa9c42b25ce453.003.1",
@@ -1193,7 +1193,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-20T20:20:00.142Z",
+      "lastOkAt": "2026-12-20T20:50:00.140Z",
       "ok": true
     },
     {
@@ -1203,7 +1203,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T20:10:00.144Z",
+      "lastOkAt": "2026-12-20T20:40:00.138Z",
       "ok": true
     },
     {
@@ -1213,7 +1213,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T19:50:00.163Z",
+      "lastOkAt": "2026-12-20T20:50:00.140Z",
       "ok": true
     },
     {
@@ -1223,7 +1223,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-20T17:50:00.163Z",
+      "lastOkAt": "2026-12-20T20:50:00.140Z",
       "ok": true
     },
     {
@@ -1233,7 +1233,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-20T17:50:00.163Z",
+      "lastOkAt": "2026-12-20T20:50:00.140Z",
       "ok": true
     },
     {
@@ -1243,7 +1243,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-20T17:50:00.163Z",
+      "lastOkAt": "2026-12-20T20:50:00.140Z",
       "ok": true
     },
     {
@@ -1253,7 +1253,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T14:50:00.188Z",
+      "lastOkAt": "2026-12-20T20:50:00.140Z",
       "ok": true
     },
     {
@@ -1263,7 +1263,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T17:50:00.163Z",
+      "lastOkAt": "2026-12-20T20:50:00.140Z",
       "ok": true
     },
     {
@@ -1273,7 +1273,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T19:50:00.163Z",
+      "lastOkAt": "2026-12-20T20:50:00.140Z",
       "ok": true
     },
     {
@@ -1283,7 +1283,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T18:50:00.194Z",
+      "lastOkAt": "2026-12-20T20:50:00.140Z",
       "ok": true
     },
     {
@@ -1293,7 +1293,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T18:50:00.194Z",
+      "lastOkAt": "2026-12-20T20:50:00.140Z",
       "ok": true
     },
     {
@@ -1303,7 +1303,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T18:50:00.194Z",
+      "lastOkAt": "2026-12-20T20:50:00.140Z",
       "ok": true
     },
     {
@@ -1313,7 +1313,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T18:50:00.194Z",
+      "lastOkAt": "2026-12-20T20:50:00.140Z",
       "ok": true
     }
   ],
