@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T16:50:00.144Z",
-  "heartbeatAt": "2026-12-20T16:50:00.144Z",
+  "generatedAt": "2026-12-20T17:40:00.200Z",
+  "heartbeatAt": "2026-12-20T17:40:00.200Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "6a14611da849a4b9e027b85bb079abec2d3dc71b",
+  "contentHash": "4c619b1550680491fe1859fee2e705f45b5c4585",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.dcec4307f3f71a66202f4d51a0dbb756e002323c.001.1",
@@ -1119,24 +1119,6 @@
       "dateGuessed": false
     },
     {
-      "id": "f901dde10026df30",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "LA County Library Invites Adults to Find a Reading Tutor or Become One at Five Locations",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://lacounty.gov/2026/12/10/la-county-library-invites-adults-to-find-a-reading-tutor-or-become-one-at-five-locations/?utm_source=rss&utm_medium=rss&utm_campaign=la-county-library-invites-adults-to-find-a-reading-tutor-or-become-one-at-five-locations",
-      "publishedAt": "2026-12-10T17:33:13.000Z",
-      "firstSeenAt": "2026-12-16T00:50:00.140Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1f35a77bec5d8781",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -1163,7 +1145,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-20T16:50:00.144Z",
+      "lastOkAt": "2026-12-20T17:40:00.200Z",
       "ok": true
     },
     {
@@ -1173,7 +1155,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T16:40:00.147Z",
+      "lastOkAt": "2026-12-20T17:40:00.200Z",
       "ok": true
     },
     {
