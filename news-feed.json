@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T21:20:00.155Z",
-  "heartbeatAt": "2026-12-20T22:20:00.164Z",
+  "generatedAt": "2026-12-20T23:00:00.198Z",
+  "heartbeatAt": "2026-12-20T23:00:00.198Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "fc7d3a52d02995b13ff82c5b584ce5c9a0092281",
+  "contentHash": "f65d9ee212f98cddf2d1e45adf107c2cc808d668",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.79a348788be125c38aab73d2b49f44158428eb68.001.1",
@@ -1131,24 +1131,6 @@
       "dateGuessed": false
     },
     {
-      "id": "009359917e2f2442",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Public Health Reminds People to Take Precautions Following H5 Bird Flu Detections",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://lacounty.gov/2026/12/10/public-health-reminds-people-to-take-precautions-following-h5-bird-flu-detections/?utm_source=rss&utm_medium=rss&utm_campaign=public-health-reminds-people-to-take-precautions-following-h5-bird-flu-detections",
-      "publishedAt": "2026-12-10T22:55:07.000Z",
-      "firstSeenAt": "2026-12-16T00:50:00.140Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1f35a77bec5d8781",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -1175,7 +1157,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-20T22:20:00.164Z",
+      "lastOkAt": "2026-12-20T23:00:00.198Z",
       "ok": true
     },
     {
@@ -1185,7 +1167,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T22:10:00.176Z",
+      "lastOkAt": "2026-12-20T22:40:00.191Z",
       "ok": true
     },
     {
@@ -1195,7 +1177,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T21:50:00.166Z",
+      "lastOkAt": "2026-12-20T22:50:00.179Z",
       "ok": true
     },
     {
@@ -1255,7 +1237,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T21:50:00.166Z",
+      "lastOkAt": "2026-12-20T22:50:00.179Z",
       "ok": true
     },
     {
@@ -1265,7 +1247,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T20:50:00.140Z",
+      "lastOkAt": "2026-12-20T22:50:00.179Z",
       "ok": true
     },
     {
@@ -1275,7 +1257,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T20:50:00.140Z",
+      "lastOkAt": "2026-12-20T22:50:00.179Z",
       "ok": true
     },
     {
@@ -1285,7 +1267,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T20:50:00.140Z",
+      "lastOkAt": "2026-12-20T22:50:00.179Z",
       "ok": true
     },
     {
@@ -1295,7 +1277,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T20:50:00.140Z",
+      "lastOkAt": "2026-12-20T22:50:00.179Z",
       "ok": true
     }
   ],
