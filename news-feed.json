@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T16:40:00.243Z",
-  "heartbeatAt": "2026-12-21T16:40:00.243Z",
+  "generatedAt": "2026-12-21T16:50:00.190Z",
+  "heartbeatAt": "2026-12-21T16:50:00.190Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "522b073aeeda88f16750b0593aab2d3212bbcd5b",
+  "contentHash": "3dae14e6bce17349a9f0a0fac57c0ae1d6498d1b",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.27c370ce4ee5e1b8461a9fdb94e575b359d6fc79.003.1",
@@ -489,6 +489,96 @@
   ],
   "items": [
     {
+      "id": "ee580d61968228be",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "'오픈AI', '자체 목표' 앞세운 에이전트에 실험 모델 가동 중단",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8238443.html",
+      "publishedAt": "2026-12-21T16:45:26.000Z",
+      "firstSeenAt": "2026-12-21T16:50:00.190Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "d6d2dfe89196d9a3",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 상무부, 한국 PC 유통업체 수출통제 명단 추가…“중국 초지능 개발 전용 위험”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-china-export-controls-korea-mind-sj/8238438.html",
+      "publishedAt": "2026-12-21T16:36:27.000Z",
+      "firstSeenAt": "2026-12-21T16:50:00.190Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "1af2490ed253cf41",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프 '주한미군 철수' 시사…미 의회 ‘감축 제한’ 국방수권법 표류",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-congress-usfk-ndaa-web-122126-jel/8238434.html",
+      "publishedAt": "2026-12-21T16:31:56.000Z",
+      "firstSeenAt": "2026-12-21T16:50:00.190Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "28fcfc086889a7d4",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "IAEA·한국, 내년에도 핵추진 잠수함 검증 협의…북핵 검증 태세도 철저 유지",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-rok-iaea-nuclear-submarine-safeguards/8238423.html",
+      "publishedAt": "2026-12-21T16:17:07.000Z",
+      "firstSeenAt": "2026-12-21T16:50:00.190Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "66c1c4043887c157",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "북한, 11월 중국에 ‘가발’ 가장 많이 팔아…피아노 1천여 대 수입, 쌀 반입 올해 2위",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/nk-china-wig-export/8238414.html",
+      "publishedAt": "2026-12-21T15:48:02.000Z",
+      "firstSeenAt": "2026-12-21T16:50:00.190Z",
+      "dateGuessed": false
+    },
+    {
       "id": "472746728071f6e5",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -687,24 +777,6 @@
       "dateGuessed": false
     },
     {
-      "id": "8643924b4483d318",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 상원, 트럼프 지명 항소법원 판사 인준",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8238130.html",
-      "publishedAt": "2026-12-20T17:32:44.000Z",
-      "firstSeenAt": "2026-12-20T18:50:00.194Z",
-      "dateGuessed": false
-    },
-    {
       "id": "0f8c5b1555f48952",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -795,24 +867,6 @@
       "dateGuessed": false
     },
     {
-      "id": "ad8e9d0f794c41d7",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미한 정상회담…트럼프 대통령, ‘무역적자·방위비 협력’ 강조· ‘북한 대화 의지’ 재확인",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/trump-lee-mar-a-lago-summit-wrap-/8237830.html",
-      "publishedAt": "2026-12-19T05:30:57.000Z",
-      "firstSeenAt": "2026-12-19T06:50:00.154Z",
-      "dateGuessed": false
-    },
-    {
       "id": "d2698253d7899bf2",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -864,42 +918,6 @@
       "url": "https://www.voakorea.com/a/8237703.html",
       "publishedAt": "2026-12-18T22:03:35.000Z",
       "firstSeenAt": "2026-12-18T22:50:00.174Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "54dc8b94a1e5b18b",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "영국 의회, 북한 해외 노동자 실태 논의…인권단체 “미국식 규제 도입해야”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237694.html",
-      "publishedAt": "2026-12-18T21:34:15.000Z",
-      "firstSeenAt": "2026-12-18T22:50:00.174Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "c12c345696273c11",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "백악관, 한국 대미 투자 성과 부각…“미국 에너지 패권 강화”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237679.html",
-      "publishedAt": "2026-12-18T20:49:54.000Z",
-      "firstSeenAt": "2026-12-18T20:50:00.167Z",
       "dateGuessed": false
     },
     {
@@ -1217,7 +1235,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-21T16:40:00.243Z",
+      "lastOkAt": "2026-12-21T16:50:00.190Z",
       "ok": true
     },
     {
@@ -1237,7 +1255,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T15:50:00.156Z",
+      "lastOkAt": "2026-12-21T16:50:00.190Z",
       "ok": true
     },
     {
@@ -1297,7 +1315,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T15:50:00.156Z",
+      "lastOkAt": "2026-12-21T16:50:00.190Z",
       "ok": true
     },
     {
@@ -1307,7 +1325,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T14:50:00.144Z",
+      "lastOkAt": "2026-12-21T16:50:00.190Z",
       "ok": true
     },
     {
@@ -1317,7 +1335,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T14:50:00.144Z",
+      "lastOkAt": "2026-12-21T16:50:00.190Z",
       "ok": true
     },
     {
@@ -1327,7 +1345,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T14:50:00.144Z",
+      "lastOkAt": "2026-12-21T16:50:00.190Z",
       "ok": true
     },
     {
@@ -1337,7 +1355,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T14:50:00.144Z",
+      "lastOkAt": "2026-12-21T16:50:00.190Z",
       "ok": true
     }
   ],
