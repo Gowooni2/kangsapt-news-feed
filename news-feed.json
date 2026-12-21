@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T11:50:00.137Z",
-  "heartbeatAt": "2026-12-21T12:50:00.189Z",
+  "generatedAt": "2026-12-21T13:50:00.168Z",
+  "heartbeatAt": "2026-12-21T13:50:00.168Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "e606a33029a626ab93ae8af044f98b00acc77133",
+  "contentHash": "97a6ff227131ed5e2c8694f7ca70824506da41b4",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.27c370ce4ee5e1b8461a9fdb94e575b359d6fc79.003.1",
@@ -488,6 +488,42 @@
     }
   ],
   "items": [
+    {
+      "id": "fe1d3ecfd05d804a",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "On-the-ground mental health services lose funding in fallout from Newsom ballot measure",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/health/mental-health/2026/12/nami-cuts-after-prop-1/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-21T13:05:00.000Z",
+      "firstSeenAt": "2026-12-21T13:50:00.168Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "e82096770045d641",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "More clean energy, more electric cars: Newsom’s climate legacy in numbers",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/politics/2026/12/newsom-legacy-climate-environment/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-21T13:00:00.000Z",
+      "firstSeenAt": "2026-12-21T13:50:00.168Z",
+      "dateGuessed": false
+    },
     {
       "id": "0cff66e44d1325ff",
       "sourceId": "cms-newsroom",
@@ -1047,24 +1083,6 @@
       "dateGuessed": false
     },
     {
-      "id": "47446dca23cdb8b9",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Financial aid scams may be costing California community colleges more than reported",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/education/higher-education/2026/12/financial-aid-fraud-california-2/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-17T20:00:00.000Z",
-      "firstSeenAt": "2026-12-17T20:50:00.187Z",
-      "dateGuessed": false
-    },
-    {
       "id": "4775d48d67b33838",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -1098,24 +1116,6 @@
       "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767205",
       "publishedAt": "2026-12-17T17:57:00.000Z",
       "firstSeenAt": "2026-12-19T02:50:00.160Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "928291fb7c8a703b",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Newsom called out ‘massive failures’ in mental health. Will his own policies endure?",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/health/mental-health/2026/12/newsom-mental-health-laws/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-17T13:05:00.000Z",
-      "firstSeenAt": "2026-12-17T14:50:00.174Z",
       "dateGuessed": false
     },
     {
@@ -1235,7 +1235,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-21T12:50:00.189Z",
+      "lastOkAt": "2026-12-21T13:50:00.168Z",
       "ok": true
     },
     {
@@ -1245,7 +1245,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T12:40:00.165Z",
+      "lastOkAt": "2026-12-21T13:40:00.170Z",
       "ok": true
     },
     {
@@ -1255,7 +1255,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T12:50:00.189Z",
+      "lastOkAt": "2026-12-21T13:50:00.168Z",
       "ok": true
     },
     {
@@ -1315,7 +1315,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T12:50:00.189Z",
+      "lastOkAt": "2026-12-21T13:50:00.168Z",
       "ok": true
     },
     {
