@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T23:00:00.198Z",
-  "heartbeatAt": "2026-12-21T00:10:00.150Z",
+  "generatedAt": "2026-12-21T00:20:00.171Z",
+  "heartbeatAt": "2026-12-21T00:20:00.171Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "f65d9ee212f98cddf2d1e45adf107c2cc808d668",
+  "contentHash": "dd3c0d8c2410cadc898fefd41da5f56430ccc220",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.79a348788be125c38aab73d2b49f44158428eb68.001.1",
@@ -1113,24 +1113,6 @@
       "dateGuessed": false
     },
     {
-      "id": "3372311f9476aa28",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "LA County Leaders, Clergy, and Community Gather for Annual Ceremony Honoring the Unclaimed Dead",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://lacounty.gov/2026/12/10/la-county-leaders-clergy-and-community-gather-for-annual-ceremony-honoring-the-unclaimed-dead/?utm_source=rss&utm_medium=rss&utm_campaign=la-county-leaders-clergy-and-community-gather-for-annual-ceremony-honoring-the-unclaimed-dead",
-      "publishedAt": "2026-12-11T00:14:49.000Z",
-      "firstSeenAt": "2026-12-16T00:50:00.140Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1f35a77bec5d8781",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -1157,7 +1139,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-21T00:10:00.150Z",
+      "lastOkAt": "2026-12-21T00:20:00.171Z",
       "ok": true
     },
     {
