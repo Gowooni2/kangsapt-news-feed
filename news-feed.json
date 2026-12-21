@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T18:50:00.141Z",
-  "heartbeatAt": "2026-12-21T18:50:00.141Z",
+  "generatedAt": "2026-12-21T19:10:00.163Z",
+  "heartbeatAt": "2026-12-21T19:10:00.163Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "91db50f1f6136454d100c412806f51e5e8beb8e7",
+  "contentHash": "a22a99b42592c379e15c0140d5fe9beb77acca84",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.aad19569bac63beec43d02c78834e8e622704896.003.1",
@@ -825,24 +825,6 @@
       "dateGuessed": false
     },
     {
-      "id": "0bc56f620c36b5c2",
-      "sourceId": "voa-ko-brief",
-      "source": "VOA 한국어 · 뉴스 브리핑",
-      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "VOA 뉴스 브리핑 12월 19일",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8237645.html",
-      "publishedAt": "2026-12-18T19:03:48.000Z",
-      "firstSeenAt": "2026-12-18T20:50:00.167Z",
-      "dateGuessed": false
-    },
-    {
       "id": "2fb654d24b2029f7",
       "sourceId": "fda-press",
       "source": "FDA Press Releases",
@@ -1139,7 +1121,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-21T18:50:00.141Z",
+      "lastOkAt": "2026-12-21T19:10:00.163Z",
       "ok": true
     },
     {
@@ -1149,7 +1131,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T18:40:00.149Z",
+      "lastOkAt": "2026-12-21T19:10:00.163Z",
       "ok": true
     },
     {
