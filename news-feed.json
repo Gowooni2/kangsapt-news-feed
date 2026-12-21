@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T20:50:00.167Z",
-  "heartbeatAt": "2026-12-21T20:50:00.167Z",
+  "generatedAt": "2026-12-21T21:30:00.170Z",
+  "heartbeatAt": "2026-12-21T21:30:00.170Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "dca3a8e93662f76d01ee7bad327607229136737a",
+  "contentHash": "023503d9e7cdbc3d331003955c76e54f206c2ce3",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9590b4218f4a58440026185287275b7ad33f774e.001.1",
+      "event": "Wind Advisory",
+      "eventKo": "강풍 주의보",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; San Diego County Inland Valleys; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-21T21:24:00.000Z",
+      "effective": "2026-12-21T21:24:00.000Z",
+      "expires": "2026-12-22T06:15:00.000Z",
+      "onsetLocal": "12월 21일 오후 1:24",
+      "expiresLocal": "12월 21일 오후 10:15",
+      "headline": "Wind Advisory issued December 21 at 1:24PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...Northwest winds 10 to 20 mph with gusts to 35 mph expected. Gusts to 45 mph near the coast.\n* WHERE...Orange County Coastal Areas, San Diego County Coastal Areas, and San Diego County Valleys.\n* WHEN...Until 4 AM PST Tuesday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Minor tree damage possible.",
+      "descriptionKo": null,
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.\nSecure outdoor objects.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.9590b4218f4a58440026185287275b7ad33f774e.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.9590b4218f4a58440026185287275b7ad33f774e.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.f6a6194220c841db05352ec494f2e96e404347a8.001.1",
       "event": "Coastal Flood Advisory",
@@ -101,30 +125,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.aad19569bac63beec43d02c78834e8e622704896.003.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.aad19569bac63beec43d02c78834e8e622704896.003.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.27c370ce4ee5e1b8461a9fdb94e575b359d6fc79.003.1",
-      "event": "Wind Advisory",
-      "eventKo": "강풍 주의보",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; San Diego County Inland Valleys; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-21T10:19:00.000Z",
-      "effective": "2026-12-21T10:19:00.000Z",
-      "expires": "2026-12-21T22:30:00.000Z",
-      "onsetLocal": "12월 21일 오전 7:00",
-      "expiresLocal": "12월 21일 오후 2:30",
-      "headline": "Wind Advisory issued December 21 at 2:19AM PST until December 22 at 4:00AM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...Northwest winds 10 to 20 mph with gusts to 35 mph expected. Gusts to 45 mph near the coast.\n* WHERE...Orange County Coastal Areas, San Diego County Coastal Areas, and San Diego County Valleys.\n* WHEN...From 7 AM this morning to 4 AM PST Tuesday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
-      "descriptionKo": null,
-      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.\nSecure outdoor objects.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.27c370ce4ee5e1b8461a9fdb94e575b359d6fc79.003.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.27c370ce4ee5e1b8461a9fdb94e575b359d6fc79.003.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.cc41dbffcd7c29611b85b5c0951c93b91da5638d.001.1",
@@ -1193,7 +1193,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-21T20:50:00.167Z",
+      "lastOkAt": "2026-12-21T21:30:00.170Z",
       "ok": true
     },
     {
@@ -1203,7 +1203,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T20:40:00.182Z",
+      "lastOkAt": "2026-12-21T21:10:00.198Z",
       "ok": true
     },
     {
