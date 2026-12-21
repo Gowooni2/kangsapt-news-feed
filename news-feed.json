@@ -1,11 +1,83 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T05:20:00.183Z",
-  "heartbeatAt": "2026-12-21T08:40:00.159Z",
+  "generatedAt": "2026-12-21T09:00:00.161Z",
+  "heartbeatAt": "2026-12-21T09:00:00.161Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "508dde58dd0b647116e18a0d0401bd3ee9cf44b6",
+  "contentHash": "0c9cdbff50483bec5b5172edcb1846b811abe8fb",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.a0fd7d9c4581e222929808bcdaf522a2d384659a.001.1",
+      "event": "Coastal Flood Advisory",
+      "eventKo": "해안 침수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-21T08:57:00.000Z",
+      "effective": "2026-12-21T08:57:00.000Z",
+      "expires": "2026-12-21T17:00:00.000Z",
+      "onsetLocal": "12월 21일 오전 4:00",
+      "expiresLocal": "12월 21일 오전 9:00",
+      "headline": "Coastal Flood Advisory issued December 21 at 12:57AM PST until December 22 at 4:00AM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...For the High Surf Advisory starting Monday morning, large breaking waves 4 to 8 feet with local sets to around 10 feet, peaking late Monday into early Tuesday. For the Coastal Flood Advisory, minor to locally moderate coastal flooding expected due to high tides and elevated to high surf. For the Coastal Flood Watch, increased impacts with higher tides leading to moderate to locally significant coastal flooding possible.\n* WHERE...Orange County Coastal Areas.\n* WHEN...For the High Surf Advisory, from 4 AM Monday to 8 AM PST Tuesday. For the Coastal Flood Advisory, from 4 AM Monday to 4 AM PST Tuesday. For the Coastal Flood Watch, from early Tuesday morning through Thursday afternoon.\n* IMPACTS...Numerous roads may be closed. Low lying property including homes, businesses, and some critical infrastructure may be inundated. Some shoreline erosion may occur. Dangerous swimming and surfing conditions.\n* ADDITIONAL DETAILS...Surf briefly decreases this morning, but a high tide around 7.5 feet MLLW this morning will continue the minor coastal flood threat. Surf quickly increases again along with strong onshore winds for Monday afternoon into Tuesday morning. This, along with a further increase in tides, will exacerbate the coastal flood threat Tuesday. By Tuesday, tides are expected to be approaching 8.0 ft MLLW. While surf will be minimal Wed- Thu, tides over 8.0 ft MLLW are expected Wednesday Dec 23 through Friday Dec 25, peaking Thu Dec 24. Tide predictions have been corrected based on current trends.",
+      "descriptionKo": null,
+      "instruction": "If travel is required, allow extra time as some roads may be closed. Do not drive around barricades or through water of unknown depth. Take the necessary actions to protect flood-prone property.\nAvoid beaches during high tides. Beach-goers should stay back from the water during high and rising tide times due to the risk for sneaker waves, waves that move much farther up the beach than expected. These waves can knock people over and drag them into the ocean. Never turn your back on the ocean.\nInexperienced swimmers should remain out of the water due to dangerous surf conditions.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.a0fd7d9c4581e222929808bcdaf522a2d384659a.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.a0fd7d9c4581e222929808bcdaf522a2d384659a.001.1"
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.a0fd7d9c4581e222929808bcdaf522a2d384659a.001.2",
+      "event": "High Surf Advisory",
+      "eventKo": "높은 파도 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-21T08:57:00.000Z",
+      "effective": "2026-12-21T08:57:00.000Z",
+      "expires": "2026-12-21T17:00:00.000Z",
+      "onsetLocal": "12월 21일 오전 4:00",
+      "expiresLocal": "12월 21일 오전 9:00",
+      "headline": "High Surf Advisory issued December 21 at 12:57AM PST until December 22 at 8:00AM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...For the High Surf Advisory starting Monday morning, large breaking waves 4 to 8 feet with local sets to around 10 feet, peaking late Monday into early Tuesday. For the Coastal Flood Advisory, minor to locally moderate coastal flooding expected due to high tides and elevated to high surf. For the Coastal Flood Watch, increased impacts with higher tides leading to moderate to locally significant coastal flooding possible.\n* WHERE...Orange County Coastal Areas.\n* WHEN...For the High Surf Advisory, from 4 AM Monday to 8 AM PST Tuesday. For the Coastal Flood Advisory, from 4 AM Monday to 4 AM PST Tuesday. For the Coastal Flood Watch, from early Tuesday morning through Thursday afternoon.\n* IMPACTS...Numerous roads may be closed. Low lying property including homes, businesses, and some critical infrastructure may be inundated. Some shoreline erosion may occur. Dangerous swimming and surfing conditions.\n* ADDITIONAL DETAILS...Surf briefly decreases this morning, but a high tide around 7.5 feet MLLW this morning will continue the minor coastal flood threat. Surf quickly increases again along with strong onshore winds for Monday afternoon into Tuesday morning. This, along with a further increase in tides, will exacerbate the coastal flood threat Tuesday. By Tuesday, tides are expected to be approaching 8.0 ft MLLW. While surf will be minimal Wed- Thu, tides over 8.0 ft MLLW are expected Wednesday Dec 23 through Friday Dec 25, peaking Thu Dec 24. Tide predictions have been corrected based on current trends.",
+      "descriptionKo": null,
+      "instruction": "If travel is required, allow extra time as some roads may be closed. Do not drive around barricades or through water of unknown depth. Take the necessary actions to protect flood-prone property.\nAvoid beaches during high tides. Beach-goers should stay back from the water during high and rising tide times due to the risk for sneaker waves, waves that move much farther up the beach than expected. These waves can knock people over and drag them into the ocean. Never turn your back on the ocean.\nInexperienced swimmers should remain out of the water due to dangerous surf conditions.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.a0fd7d9c4581e222929808bcdaf522a2d384659a.001.2",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.a0fd7d9c4581e222929808bcdaf522a2d384659a.001.2"
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.a0fd7d9c4581e222929808bcdaf522a2d384659a.001.3",
+      "event": "Coastal Flood Watch",
+      "eventKo": null,
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areaDesc": "Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-21T08:57:00.000Z",
+      "effective": "2026-12-21T08:57:00.000Z",
+      "expires": "2026-12-21T17:00:00.000Z",
+      "onsetLocal": "12월 22일 오전 4:00",
+      "expiresLocal": "12월 21일 오전 9:00",
+      "headline": "Coastal Flood Watch issued December 21 at 12:57AM PST until December 24 at 3:00PM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...For the High Surf Advisory starting Monday morning, large breaking waves 4 to 8 feet with local sets to around 10 feet, peaking late Monday into early Tuesday. For the Coastal Flood Advisory, minor to locally moderate coastal flooding expected due to high tides and elevated to high surf. For the Coastal Flood Watch, increased impacts with higher tides leading to moderate to locally significant coastal flooding possible.\n* WHERE...Orange County Coastal Areas.\n* WHEN...For the High Surf Advisory, from 4 AM Monday to 8 AM PST Tuesday. For the Coastal Flood Advisory, from 4 AM Monday to 4 AM PST Tuesday. For the Coastal Flood Watch, from early Tuesday morning through Thursday afternoon.\n* IMPACTS...Numerous roads may be closed. Low lying property including homes, businesses, and some critical infrastructure may be inundated. Some shoreline erosion may occur. Dangerous swimming and surfing conditions.\n* ADDITIONAL DETAILS...Surf briefly decreases this morning, but a high tide around 7.5 feet MLLW this morning will continue the minor coastal flood threat. Surf quickly increases again along with strong onshore winds for Monday afternoon into Tuesday morning. This, along with a further increase in tides, will exacerbate the coastal flood threat Tuesday. By Tuesday, tides are expected to be approaching 8.0 ft MLLW. While surf will be minimal Wed- Thu, tides over 8.0 ft MLLW are expected Wednesday Dec 23 through Friday Dec 25, peaking Thu Dec 24. Tide predictions have been corrected based on current trends.",
+      "descriptionKo": null,
+      "instruction": "If travel is required, allow extra time as some roads may be closed. Do not drive around barricades or through water of unknown depth. Take the necessary actions to protect flood-prone property.\nAvoid beaches during high tides. Beach-goers should stay back from the water during high and rising tide times due to the risk for sneaker waves, waves that move much farther up the beach than expected. These waves can knock people over and drag them into the ocean. Never turn your back on the ocean.\nInexperienced swimmers should remain out of the water due to dangerous surf conditions.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.a0fd7d9c4581e222929808bcdaf522a2d384659a.001.3",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.a0fd7d9c4581e222929808bcdaf522a2d384659a.001.3"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.884e7e252d88b36d9d64797e2ee814880be079f7.003.1",
       "event": "Wind Advisory",
@@ -437,78 +509,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.a3008b75ce8a1eefd0e2e5255e6ae901cbab1fa3.018.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.a3008b75ce8a1eefd0e2e5255e6ae901cbab1fa3.018.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b4e8703a25f9ed7a5583565d3829c09ae7d13c0c.001.2",
-      "event": "High Surf Advisory",
-      "eventKo": "높은 파도 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-20T19:41:00.000Z",
-      "effective": "2026-12-20T19:41:00.000Z",
-      "expires": "2026-12-21T12:15:00.000Z",
-      "onsetLocal": "12월 21일 오전 4:00",
-      "expiresLocal": "12월 21일 오전 4:15",
-      "headline": "High Surf Advisory issued December 20 at 11:41AM PST until December 22 at 8:00AM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...For the High Surf Advisory starting Monday morning, large breaking waves 4 to 8 feet with local sets to around 10 feet, peaking late Monday into early Tuesday. For the Coastal Flood Advisory, minor to locally moderate coastal flooding expected due to high tides and elevated to high surf. For the Coastal Flood Watch, increased impacts with higher tides leading to moderate to locally significant coastal flooding possible.\n* WHERE...Orange County Coastal Areas.\n* WHEN...For the High Surf Advisory, from 4 AM Monday to 8 AM PST Tuesday. For the Coastal Flood Advisory, from 4 AM Monday to 4 AM PST Tuesday. For the Coastal Flood Watch, from early Tuesday morning through Thursday afternoon.\n* IMPACTS...Numerous roads may be closed. Low lying property including homes, businesses, and some critical infrastructure may be inundated. Some shoreline erosion may occur. Dangerous swimming and surfing conditions.\n* ADDITIONAL DETAILS...Surf briefly decreases through Monday morning, but a high tide around 7.5 feet MLLW Monday morning will continue the minor coastal flood threat. Surf quickly increases again along with strong onshore winds for Monday afternoon into Tuesday morning. This, along with a further increase in tides, will exacerbate the coastal flood threat Tuesday. By Tuesday, tides are expected to be approaching 8.0 ft MLLW. While surf will be minimal Wed-Thu, tides over 8.0 ft MLLW are expected Wednesday Dec 23 through Friday Dec 25, peaking Thu Dec 24. Tide predictions have been corrected based on current trends.",
-      "descriptionKo": null,
-      "instruction": "If travel is required, allow extra time as some roads may be closed. Do not drive around barricades or through water of unknown depth. Take the necessary actions to protect flood-prone property.\nAvoid beaches during high tides. Beach-goers should stay back from the water during high and rising tide times due to the risk for sneaker waves, waves that move much farther up the beach than expected. These waves can knock people over and drag them into the ocean. Never turn your back on the ocean.\nInexperienced swimmers should remain out of the water due to dangerous surf conditions.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.b4e8703a25f9ed7a5583565d3829c09ae7d13c0c.001.2",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b4e8703a25f9ed7a5583565d3829c09ae7d13c0c.001.2"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b4e8703a25f9ed7a5583565d3829c09ae7d13c0c.001.3",
-      "event": "Coastal Flood Advisory",
-      "eventKo": "해안 침수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-20T19:41:00.000Z",
-      "effective": "2026-12-20T19:41:00.000Z",
-      "expires": "2026-12-21T12:15:00.000Z",
-      "onsetLocal": "12월 21일 오전 4:00",
-      "expiresLocal": "12월 21일 오전 4:15",
-      "headline": "Coastal Flood Advisory issued December 20 at 11:41AM PST until December 22 at 4:00AM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...For the High Surf Advisory starting Monday morning, large breaking waves 4 to 8 feet with local sets to around 10 feet, peaking late Monday into early Tuesday. For the Coastal Flood Advisory, minor to locally moderate coastal flooding expected due to high tides and elevated to high surf. For the Coastal Flood Watch, increased impacts with higher tides leading to moderate to locally significant coastal flooding possible.\n* WHERE...Orange County Coastal Areas.\n* WHEN...For the High Surf Advisory, from 4 AM Monday to 8 AM PST Tuesday. For the Coastal Flood Advisory, from 4 AM Monday to 4 AM PST Tuesday. For the Coastal Flood Watch, from early Tuesday morning through Thursday afternoon.\n* IMPACTS...Numerous roads may be closed. Low lying property including homes, businesses, and some critical infrastructure may be inundated. Some shoreline erosion may occur. Dangerous swimming and surfing conditions.\n* ADDITIONAL DETAILS...Surf briefly decreases through Monday morning, but a high tide around 7.5 feet MLLW Monday morning will continue the minor coastal flood threat. Surf quickly increases again along with strong onshore winds for Monday afternoon into Tuesday morning. This, along with a further increase in tides, will exacerbate the coastal flood threat Tuesday. By Tuesday, tides are expected to be approaching 8.0 ft MLLW. While surf will be minimal Wed-Thu, tides over 8.0 ft MLLW are expected Wednesday Dec 23 through Friday Dec 25, peaking Thu Dec 24. Tide predictions have been corrected based on current trends.",
-      "descriptionKo": null,
-      "instruction": "If travel is required, allow extra time as some roads may be closed. Do not drive around barricades or through water of unknown depth. Take the necessary actions to protect flood-prone property.\nAvoid beaches during high tides. Beach-goers should stay back from the water during high and rising tide times due to the risk for sneaker waves, waves that move much farther up the beach than expected. These waves can knock people over and drag them into the ocean. Never turn your back on the ocean.\nInexperienced swimmers should remain out of the water due to dangerous surf conditions.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.b4e8703a25f9ed7a5583565d3829c09ae7d13c0c.001.3",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b4e8703a25f9ed7a5583565d3829c09ae7d13c0c.001.3"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b4e8703a25f9ed7a5583565d3829c09ae7d13c0c.001.4",
-      "event": "Coastal Flood Watch",
-      "eventKo": null,
-      "severity": "Moderate",
-      "urgency": "Future",
-      "areaDesc": "Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-20T19:41:00.000Z",
-      "effective": "2026-12-20T19:41:00.000Z",
-      "expires": "2026-12-21T12:15:00.000Z",
-      "onsetLocal": "12월 22일 오전 4:00",
-      "expiresLocal": "12월 21일 오전 4:15",
-      "headline": "Coastal Flood Watch issued December 20 at 11:41AM PST until December 24 at 3:00PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...For the High Surf Advisory starting Monday morning, large breaking waves 4 to 8 feet with local sets to around 10 feet, peaking late Monday into early Tuesday. For the Coastal Flood Advisory, minor to locally moderate coastal flooding expected due to high tides and elevated to high surf. For the Coastal Flood Watch, increased impacts with higher tides leading to moderate to locally significant coastal flooding possible.\n* WHERE...Orange County Coastal Areas.\n* WHEN...For the High Surf Advisory, from 4 AM Monday to 8 AM PST Tuesday. For the Coastal Flood Advisory, from 4 AM Monday to 4 AM PST Tuesday. For the Coastal Flood Watch, from early Tuesday morning through Thursday afternoon.\n* IMPACTS...Numerous roads may be closed. Low lying property including homes, businesses, and some critical infrastructure may be inundated. Some shoreline erosion may occur. Dangerous swimming and surfing conditions.\n* ADDITIONAL DETAILS...Surf briefly decreases through Monday morning, but a high tide around 7.5 feet MLLW Monday morning will continue the minor coastal flood threat. Surf quickly increases again along with strong onshore winds for Monday afternoon into Tuesday morning. This, along with a further increase in tides, will exacerbate the coastal flood threat Tuesday. By Tuesday, tides are expected to be approaching 8.0 ft MLLW. While surf will be minimal Wed-Thu, tides over 8.0 ft MLLW are expected Wednesday Dec 23 through Friday Dec 25, peaking Thu Dec 24. Tide predictions have been corrected based on current trends.",
-      "descriptionKo": null,
-      "instruction": "If travel is required, allow extra time as some roads may be closed. Do not drive around barricades or through water of unknown depth. Take the necessary actions to protect flood-prone property.\nAvoid beaches during high tides. Beach-goers should stay back from the water during high and rising tide times due to the risk for sneaker waves, waves that move much farther up the beach than expected. These waves can knock people over and drag them into the ocean. Never turn your back on the ocean.\nInexperienced swimmers should remain out of the water due to dangerous surf conditions.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.b4e8703a25f9ed7a5583565d3829c09ae7d13c0c.001.4",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b4e8703a25f9ed7a5583565d3829c09ae7d13c0c.001.4"
     }
   ],
   "items": [
@@ -1259,7 +1259,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-21T08:40:00.159Z",
+      "lastOkAt": "2026-12-21T09:00:00.161Z",
       "ok": true
     },
     {
@@ -1279,7 +1279,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T07:50:00.141Z",
+      "lastOkAt": "2026-12-21T08:50:00.131Z",
       "ok": true
     },
     {
@@ -1289,7 +1289,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-21T05:50:00.204Z",
+      "lastOkAt": "2026-12-21T08:50:00.131Z",
       "ok": true
     },
     {
@@ -1299,7 +1299,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-21T05:50:00.204Z",
+      "lastOkAt": "2026-12-21T08:50:00.131Z",
       "ok": true
     },
     {
@@ -1309,7 +1309,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-21T05:50:00.204Z",
+      "lastOkAt": "2026-12-21T08:50:00.131Z",
       "ok": true
     },
     {
@@ -1319,7 +1319,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T02:50:00.142Z",
+      "lastOkAt": "2026-12-21T08:50:00.131Z",
       "ok": true
     },
     {
@@ -1329,7 +1329,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T05:50:00.204Z",
+      "lastOkAt": "2026-12-21T08:50:00.131Z",
       "ok": true
     },
     {
@@ -1339,7 +1339,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T07:50:00.141Z",
+      "lastOkAt": "2026-12-21T08:50:00.131Z",
       "ok": true
     },
     {
@@ -1349,7 +1349,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T06:50:00.134Z",
+      "lastOkAt": "2026-12-21T08:50:00.131Z",
       "ok": true
     },
     {
@@ -1359,7 +1359,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T06:50:00.134Z",
+      "lastOkAt": "2026-12-21T08:50:00.131Z",
       "ok": true
     },
     {
@@ -1369,7 +1369,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T06:50:00.134Z",
+      "lastOkAt": "2026-12-21T08:50:00.131Z",
       "ok": true
     },
     {
@@ -1379,7 +1379,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T06:50:00.134Z",
+      "lastOkAt": "2026-12-21T08:50:00.131Z",
       "ok": true
     }
   ],
