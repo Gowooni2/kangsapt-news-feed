@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T09:20:00.132Z",
-  "heartbeatAt": "2026-12-21T09:20:00.132Z",
+  "generatedAt": "2026-12-21T10:20:00.143Z",
+  "heartbeatAt": "2026-12-21T10:20:00.143Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "18cacc9b65174ef779caf125cdbb30c9f9416a95",
+  "contentHash": "f5c577a2aa48dfc5469419b88c85910aacc3d18d",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.27c370ce4ee5e1b8461a9fdb94e575b359d6fc79.003.1",
+      "event": "Wind Advisory",
+      "eventKo": "강풍 주의보",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; San Diego County Inland Valleys; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-21T10:19:00.000Z",
+      "effective": "2026-12-21T10:19:00.000Z",
+      "expires": "2026-12-21T22:30:00.000Z",
+      "onsetLocal": "12월 21일 오전 7:00",
+      "expiresLocal": "12월 21일 오후 2:30",
+      "headline": "Wind Advisory issued December 21 at 2:19AM PST until December 22 at 4:00AM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...Northwest winds 10 to 20 mph with gusts to 35 mph expected. Gusts to 45 mph near the coast.\n* WHERE...Orange County Coastal Areas, San Diego County Coastal Areas, and San Diego County Valleys.\n* WHEN...From 7 AM this morning to 4 AM PST Tuesday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree limbs could be blown down and a few power outages may result.",
+      "descriptionKo": null,
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.\nSecure outdoor objects.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.27c370ce4ee5e1b8461a9fdb94e575b359d6fc79.003.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.27c370ce4ee5e1b8461a9fdb94e575b359d6fc79.003.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.cc41dbffcd7c29611b85b5c0951c93b91da5638d.001.1",
       "event": "High Wind Warning",
@@ -413,30 +437,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.a0fd7d9c4581e222929808bcdaf522a2d384659a.001.3",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.a0fd7d9c4581e222929808bcdaf522a2d384659a.001.3"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.884e7e252d88b36d9d64797e2ee814880be079f7.003.1",
-      "event": "Wind Advisory",
-      "eventKo": "강풍 주의보",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; San Diego County Inland Valleys; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-21T05:18:00.000Z",
-      "effective": "2026-12-21T05:18:00.000Z",
-      "expires": "2026-12-21T14:15:00.000Z",
-      "onsetLocal": "12월 21일 오전 7:00",
-      "expiresLocal": "12월 21일 오전 6:15",
-      "headline": "Wind Advisory issued December 20 at 9:18PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...Northwest winds 15 to 25 mph with gusts up to 40 mph expected, especially along the immediate coast.\n* WHERE...Apple and Lucerne Valleys and San Bernardino County Mountains, highest on Monday afternoon and evening.\n* WHEN...From 7 AM Monday to 4 AM PST Tuesday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Minor tree damage possible.",
-      "descriptionKo": null,
-      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.\nSecure outdoor objects.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.884e7e252d88b36d9d64797e2ee814880be079f7.003.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.884e7e252d88b36d9d64797e2ee814880be079f7.003.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.f51280a8eba720778664341f597aeb976dd26a08.003.1",
@@ -1235,7 +1235,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-21T09:20:00.132Z",
+      "lastOkAt": "2026-12-21T10:20:00.143Z",
       "ok": true
     },
     {
@@ -1245,7 +1245,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T09:10:00.151Z",
+      "lastOkAt": "2026-12-21T10:10:00.130Z",
       "ok": true
     },
     {
@@ -1255,7 +1255,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T08:50:00.131Z",
+      "lastOkAt": "2026-12-21T09:50:00.147Z",
       "ok": true
     },
     {
@@ -1315,7 +1315,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T08:50:00.131Z",
+      "lastOkAt": "2026-12-21T09:50:00.147Z",
       "ok": true
     },
     {
