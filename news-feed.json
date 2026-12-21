@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T22:10:00.141Z",
-  "heartbeatAt": "2026-12-21T22:10:00.141Z",
+  "generatedAt": "2026-12-21T22:50:00.151Z",
+  "heartbeatAt": "2026-12-21T22:50:00.151Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "b3726c9b8df20dc3737b066177bfbf8394afc412",
+  "contentHash": "1fe1a3ac5181ea8943de23033181ecf870ad38ec",
   "alerts": [
     {
-      "id": "urn:oid:2.49.0.1.840.0.35433f6dcba8436d930216a0eb7da87086a95751.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.e58c748ac84d782a62f114e5a10495148b19de56.004.1",
       "event": "Cold Weather Advisory",
       "eventKo": "추위 주의보",
       "severity": "Moderate",
       "urgency": "Expected",
       "areaDesc": "San Bernardino and Riverside County Valleys-The Inland Empire; Santa Ana Mountains and Foothills",
       "areaDescKo": null,
-      "sent": "2026-12-21T21:58:00.000Z",
-      "effective": "2026-12-21T21:58:00.000Z",
+      "sent": "2026-12-21T22:44:00.000Z",
+      "effective": "2026-12-21T22:44:00.000Z",
       "expires": "2026-12-22T06:45:00.000Z",
       "onsetLocal": "12월 21일 오후 11:00",
       "expiresLocal": "12월 21일 오후 10:45",
-      "headline": "Cold Weather Advisory issued December 21 at 1:58PM PST until December 22 at 9:00AM PST by NWS San Diego CA",
+      "headline": "Cold Weather Advisory issued December 21 at 2:44PM PST until December 22 at 9:00AM PST by NWS San Diego CA",
       "headlineKo": null,
-      "description": "* WHAT...Very cold temperatures as low as 28 expected.\n* WHERE...San Bernardino and Riverside County Valleys-The Inland Empire and Santa Ana Mountains and Foothills.\n* WHEN...From 11 PM this evening to 9 AM PST Tuesday.\n* IMPACTS...Very cold temperatures can lead to hypothermia with prolonged exposure.\n* ADDITIONAL DETAILS...Temperatures overnight will likely drop into the low to mid 30s across the Inland Empire, with areas reaching into the upper 20s (Hemet, Temecula).",
+      "description": "* WHAT...Very cold temperatures as low as 28 expected.\n* WHERE...San Bernardino and Riverside County Valleys-The Inland Empire and Santa Ana Mountains and Foothills.\n* WHEN...From 11 PM this evening to 9 AM PST Tuesday.\n* IMPACTS...Very cold temperatures can lead to hypothermia with prolonged exposure. Unusual cold temperatures and areas of frost can damage sensitive vegetation and plants.\n* ADDITIONAL DETAILS...Temperatures overnight will likely drop into the low to mid 30s across the Inland Empire, with areas reaching into the upper 20s (Hemet, Temecula).",
       "descriptionKo": null,
       "instruction": "Use caution while traveling outside. Wear appropriate clothing, a hat, and gloves.\nMake sure outdoor animals have a warm, dry shelter, food, and unfrozen water.\nMake frequent checks on older family, friends, and neighbors. Ensure portable heaters are used correctly. Do not use generators or grills inside.\nIf you do not have heat in your home or lack shelter, you can call 211 or visit 211ca.org for assistance locating appropriate shelter from the cold.",
       "instructionKo": null,
       "koStatus": "pending",
       "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.35433f6dcba8436d930216a0eb7da87086a95751.002.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.35433f6dcba8436d930216a0eb7da87086a95751.002.1"
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.e58c748ac84d782a62f114e5a10495148b19de56.004.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.e58c748ac84d782a62f114e5a10495148b19de56.004.1"
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.35433f6dcba8436d930216a0eb7da87086a95751.005.1",
+      "id": "urn:oid:2.49.0.1.840.0.e58c748ac84d782a62f114e5a10495148b19de56.007.1",
       "event": "Wind Advisory",
       "eventKo": "강풍 주의보",
       "severity": "Moderate",
       "urgency": "Expected",
       "areaDesc": "Orange County Coastal",
       "areaDescKo": null,
-      "sent": "2026-12-21T21:58:00.000Z",
-      "effective": "2026-12-21T21:58:00.000Z",
+      "sent": "2026-12-21T22:44:00.000Z",
+      "effective": "2026-12-21T22:44:00.000Z",
       "expires": "2026-12-22T06:45:00.000Z",
-      "onsetLocal": "12월 21일 오후 1:58",
+      "onsetLocal": "12월 21일 오후 2:44",
       "expiresLocal": "12월 21일 오후 10:45",
-      "headline": "Wind Advisory issued December 21 at 1:58PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
+      "headline": "Wind Advisory issued December 21 at 2:44PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
       "headlineKo": null,
       "description": "* WHAT...Northwest winds 10 to 20 mph with gusts to 35 mph expected. Gusts to 45 mph near the coast.\n* WHERE...Orange County Coastal Areas.\n* WHEN...Until 4 AM PST Tuesday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Minor tree damage possible.",
       "descriptionKo": null,
@@ -51,8 +51,8 @@
       "instructionKo": null,
       "koStatus": "pending",
       "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.35433f6dcba8436d930216a0eb7da87086a95751.005.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.35433f6dcba8436d930216a0eb7da87086a95751.005.1"
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.e58c748ac84d782a62f114e5a10495148b19de56.007.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.e58c748ac84d782a62f114e5a10495148b19de56.007.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.b60d69eb207a0298d5f7968e0afb2df91720525e.003.1",
@@ -1265,7 +1265,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-21T22:10:00.141Z",
+      "lastOkAt": "2026-12-21T22:50:00.151Z",
       "ok": true
     },
     {
@@ -1275,7 +1275,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T22:10:00.141Z",
+      "lastOkAt": "2026-12-21T22:40:00.158Z",
       "ok": true
     },
     {
@@ -1285,7 +1285,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T21:50:00.171Z",
+      "lastOkAt": "2026-12-21T22:50:00.151Z",
       "ok": true
     },
     {
@@ -1345,7 +1345,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T21:50:00.171Z",
+      "lastOkAt": "2026-12-21T22:50:00.151Z",
       "ok": true
     },
     {
@@ -1355,7 +1355,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T20:50:00.167Z",
+      "lastOkAt": "2026-12-21T22:50:00.151Z",
       "ok": true
     },
     {
@@ -1365,7 +1365,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T20:50:00.167Z",
+      "lastOkAt": "2026-12-21T22:50:00.151Z",
       "ok": true
     },
     {
@@ -1375,7 +1375,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T20:50:00.167Z",
+      "lastOkAt": "2026-12-21T22:50:00.151Z",
       "ok": true
     },
     {
@@ -1385,7 +1385,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T20:50:00.167Z",
+      "lastOkAt": "2026-12-21T22:50:00.151Z",
       "ok": true
     }
   ],
