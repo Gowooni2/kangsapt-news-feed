@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T00:20:00.171Z",
-  "heartbeatAt": "2026-12-21T02:40:00.226Z",
+  "generatedAt": "2026-12-21T02:50:00.142Z",
+  "heartbeatAt": "2026-12-21T02:50:00.142Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "dd3c0d8c2410cadc898fefd41da5f56430ccc220",
+  "contentHash": "692bf583a689ccebb20b68a99799357805914ac8",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.79a348788be125c38aab73d2b49f44158428eb68.001.1",
@@ -627,6 +627,24 @@
       "dateGuessed": false
     },
     {
+      "id": "d2698253d7899bf2",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "organicgirl Recalls Limited Quantity of 16-ounce Baby Spring Mix due to Possible Health Risk",
+      "titleKo": null,
+      "summary": "SALINAS, Calif., Dec. 19, 2026 /PRNewswire/ -- Out of an abundance of caution, organicgirl is recalling 400 cases of organicgirl 16 oz. Baby Spring Mix due to the potential for adulteration by Listeria monocytogenes, an organism that can cause serious and sometimes fatal…",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767238",
+      "publishedAt": "2026-12-19T03:00:00.000Z",
+      "firstSeenAt": "2026-12-21T02:50:00.142Z",
+      "dateGuessed": false
+    },
+    {
       "id": "41597f60af59a8fc",
       "sourceId": "fda-press",
       "source": "FDA Press Releases",
@@ -879,6 +897,24 @@
       "dateGuessed": false
     },
     {
+      "id": "ec6d19c83a351198",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "Raley's Voluntarily Recalls Raley's Fruit Cocktail in Peach and Pear Juice Because of Possible Health Risk",
+      "titleKo": null,
+      "summary": "Raley's is voluntarily recalling Raley's Fruit Cocktail in Peach and Pear Juice from Concentrate, 15 oz, from one lot because it may contain elevated levels of lead.",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767239",
+      "publishedAt": "2026-12-18T03:00:00.000Z",
+      "firstSeenAt": "2026-12-21T02:50:00.142Z",
+      "dateGuessed": false
+    },
+    {
       "id": "47446dca23cdb8b9",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -1005,24 +1041,6 @@
       "dateGuessed": false
     },
     {
-      "id": "d39a272bfecbf68e",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "Amy's Kitchen, LLC Recalls Gluten Free Breakfast Tofu Scramble Wrap Due to Undeclared Milk",
-      "titleKo": null,
-      "summary": "Amy's Kitchen, LLC of Petaluma, California is recalling 341 cases of Amy's Kitchen brand Gluten Free Breakfast Tofu Scramble Wraps, lot code 30I1626J, because it may contain undeclared milk. People who have a sensitivity or allergy to dairy may be at risk of a serious adverse…",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767142",
-      "publishedAt": "2026-12-15T14:32:00.000Z",
-      "firstSeenAt": "2026-12-16T20:50:00.179Z",
-      "dateGuessed": false
-    },
-    {
       "id": "bfacaa4a896d6c2b",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -1077,24 +1095,6 @@
       "dateGuessed": false
     },
     {
-      "id": "e5b607509608040d",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk",
-      "titleKo": null,
-      "summary": "December 8, 2026 - Calabasas, California - South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because the bars contain undeclared milk. People who have a milk allergy or severe sensitivity to milk run the risk…",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767125",
-      "publishedAt": "2026-12-14T22:41:00.000Z",
-      "firstSeenAt": "2026-12-15T06:20:00.133Z",
-      "dateGuessed": false
-    },
-    {
       "id": "4ec05a785509019e",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -1139,7 +1139,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-21T02:40:00.226Z",
+      "lastOkAt": "2026-12-21T02:50:00.142Z",
       "ok": true
     },
     {
@@ -1159,7 +1159,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T01:50:00.353Z",
+      "lastOkAt": "2026-12-21T02:50:00.142Z",
       "ok": true
     },
     {
@@ -1169,7 +1169,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-20T23:50:00.143Z",
+      "lastOkAt": "2026-12-21T02:50:00.142Z",
       "ok": true
     },
     {
@@ -1179,7 +1179,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-20T23:50:00.143Z",
+      "lastOkAt": "2026-12-21T02:50:00.142Z",
       "ok": true
     },
     {
@@ -1189,7 +1189,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-20T23:50:00.143Z",
+      "lastOkAt": "2026-12-21T02:50:00.142Z",
       "ok": true
     },
     {
@@ -1199,7 +1199,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T20:50:00.140Z",
+      "lastOkAt": "2026-12-21T02:50:00.142Z",
       "ok": true
     },
     {
@@ -1209,7 +1209,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-20T23:50:00.143Z",
+      "lastOkAt": "2026-12-21T02:50:00.142Z",
       "ok": true
     },
     {
@@ -1219,7 +1219,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T01:50:00.353Z",
+      "lastOkAt": "2026-12-21T02:50:00.142Z",
       "ok": true
     },
     {
@@ -1229,7 +1229,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T00:50:00.175Z",
+      "lastOkAt": "2026-12-21T02:50:00.142Z",
       "ok": true
     },
     {
@@ -1239,7 +1239,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T00:50:00.175Z",
+      "lastOkAt": "2026-12-21T02:50:00.142Z",
       "ok": true
     },
     {
@@ -1249,7 +1249,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T00:50:00.175Z",
+      "lastOkAt": "2026-12-21T02:50:00.142Z",
       "ok": true
     },
     {
@@ -1259,7 +1259,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T00:50:00.175Z",
+      "lastOkAt": "2026-12-21T02:50:00.142Z",
       "ok": true
     }
   ],
