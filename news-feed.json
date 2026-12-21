@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T17:00:00.175Z",
-  "heartbeatAt": "2026-12-21T17:00:00.175Z",
+  "generatedAt": "2026-12-21T17:20:00.201Z",
+  "heartbeatAt": "2026-12-21T17:20:00.201Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "b5b8e0188d29f0b95c8d753816b4b6c3ff949dd6",
+  "contentHash": "dad9d9c92fd5bc7d7d9133acbea872d18a388c75",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.363d2ad98f33f8c061d4aefbd0da2850f0645f59.002.2",
+      "event": "High Surf Advisory",
+      "eventKo": "높은 파도 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Malibu Coast; Los Angeles County Beaches",
+      "areaDescKo": null,
+      "sent": "2026-12-21T17:10:00.000Z",
+      "effective": "2026-12-21T17:10:00.000Z",
+      "expires": "2026-12-22T01:15:00.000Z",
+      "onsetLocal": "12월 21일 오전 9:10",
+      "expiresLocal": "12월 21일 오후 5:15",
+      "headline": "High Surf Advisory issued December 21 at 9:10AM PST until December 22 at 3:00PM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...Large breaking waves of 5 to 7 feet and local sets to 9 feet with dangerous rip currents.\n* WHERE...Malibu Coast and Los Angeles County Beaches.\n* WHEN...Until 3 PM PST Tuesday.\n* IMPACTS...There is an increased risk for ocean drowning. Rip currents can pull swimmers and surfers out to sea. Large breaking waves can cause injury, wash people off beaches and rocks, and capsize small boats near shore.\n* ADDITIONAL DETAILS...Minor coastal flooding impacts will be possible around the morning high tides through this week. A more significant high surf and coastal flooding event will be possible during the upcoming holiday weekend.",
+      "descriptionKo": null,
+      "instruction": "Remain out of the water due to dangerous surf conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.363d2ad98f33f8c061d4aefbd0da2850f0645f59.002.2",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.363d2ad98f33f8c061d4aefbd0da2850f0645f59.002.2"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.27c370ce4ee5e1b8461a9fdb94e575b359d6fc79.003.1",
       "event": "Wind Advisory",
@@ -1115,7 +1139,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-21T17:00:00.175Z",
+      "lastOkAt": "2026-12-21T17:20:00.201Z",
       "ok": true
     },
     {
@@ -1125,7 +1149,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T16:40:00.243Z",
+      "lastOkAt": "2026-12-21T17:10:00.188Z",
       "ok": true
     },
     {
