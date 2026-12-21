@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T04:20:00.133Z",
-  "heartbeatAt": "2026-12-21T04:20:00.133Z",
+  "generatedAt": "2026-12-21T05:20:00.183Z",
+  "heartbeatAt": "2026-12-21T05:20:00.183Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "96c8fc96c3f4534a1014d2f0e894fdc47f50a8b6",
+  "contentHash": "508dde58dd0b647116e18a0d0401bd3ee9cf44b6",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.884e7e252d88b36d9d64797e2ee814880be079f7.003.1",
+      "event": "Wind Advisory",
+      "eventKo": "강풍 주의보",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; San Diego County Inland Valleys; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-21T05:18:00.000Z",
+      "effective": "2026-12-21T05:18:00.000Z",
+      "expires": "2026-12-21T14:15:00.000Z",
+      "onsetLocal": "12월 21일 오전 7:00",
+      "expiresLocal": "12월 21일 오전 6:15",
+      "headline": "Wind Advisory issued December 20 at 9:18PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...Northwest winds 15 to 25 mph with gusts up to 40 mph expected, especially along the immediate coast.\n* WHERE...Apple and Lucerne Valleys and San Bernardino County Mountains, highest on Monday afternoon and evening.\n* WHEN...From 7 AM Monday to 4 AM PST Tuesday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Minor tree damage possible.",
+      "descriptionKo": null,
+      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.\nSecure outdoor objects.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.884e7e252d88b36d9d64797e2ee814880be079f7.003.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.884e7e252d88b36d9d64797e2ee814880be079f7.003.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.f51280a8eba720778664341f597aeb976dd26a08.003.1",
       "event": "High Surf Advisory",
@@ -413,54 +437,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.a3008b75ce8a1eefd0e2e5255e6ae901cbab1fa3.018.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.a3008b75ce8a1eefd0e2e5255e6ae901cbab1fa3.018.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.79a348788be125c38aab73d2b49f44158428eb68.001.1",
-      "event": "Winter Storm Warning",
-      "eventKo": "겨울 폭풍 경보",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "areaDesc": "Northern Ventura County Mountains; Interstate 5 Corridor",
-      "areaDescKo": null,
-      "sent": "2026-12-20T21:13:00.000Z",
-      "effective": "2026-12-20T21:13:00.000Z",
-      "expires": "2026-12-21T05:15:00.000Z",
-      "onsetLocal": "12월 21일 오전 12:00",
-      "expiresLocal": "12월 20일 오후 9:15",
-      "headline": "Winter Storm Warning issued December 20 at 1:13PM PST until December 22 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "* WHAT...Heavy snow expected. Total snow accumulations up to six inches at high elevations, with 1-2 inches possible on the Tejon Pass. Damaging winds gusting as high as 60 to 70 mph.As colder air moves in Monday into Tuesday morning, higher mountain roads will have an increased risk for icy conditions, including Interstate 5 near the Grapevine.\n* WHERE...Interstate 5 Corridor and Northern Ventura County Mountains.\n* WHEN...From midnight tonight to 9 AM PST Tuesday.\n* IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Monday morning and evening commutes. Very strong winds could cause extensive damage to trees and power lines as well as very dangerous driving conditions for high profile vehicles. Roads, and especially bridges and overpasses, will likely become slick and hazardous with the risk of icy conditions. Visibilities may drop below 1/4 mile due to falling and blowing snow. Whiteout conditions are expected and will make travel treacherous and potentially life-threatening. There will be the potential for significant travel delays and possible road closures.",
-      "descriptionKo": null,
-      "instruction": "If you must travel, keep an extra flashlight, food, and water in your vehicle in case of an emergency. The latest road conditions for the state you are calling from can be obtained by calling 5 1 1.\nPersons should delay all travel if possible. If travel is absolutely necessary, drive with extreme caution and be prepared for sudden changes in visibility. Leave plenty of room between you and the motorist ahead of you, and allow extra time to reach your destination. Avoid sudden braking or acceleration, and be especially cautious on hills or when making turns. Make sure your car is winterized and in good working order.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.79a348788be125c38aab73d2b49f44158428eb68.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.79a348788be125c38aab73d2b49f44158428eb68.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.f0c5c4a49a946945d7231e5b1fb9d5b0ec342484.003.1",
-      "event": "Wind Advisory",
-      "eventKo": "강풍 주의보",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; San Diego County Inland Valleys; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-20T20:44:00.000Z",
-      "effective": "2026-12-20T20:44:00.000Z",
-      "expires": "2026-12-21T06:00:00.000Z",
-      "onsetLocal": "12월 21일 오전 7:00",
-      "expiresLocal": "12월 20일 오후 10:00",
-      "headline": "Wind Advisory issued December 20 at 12:44PM PST until December 22 at 4:00AM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...Northwest winds 15 to 25 mph with gusts up to 40 mph expected, especially along the immediate coast.\n* WHERE...Orange County Coastal Areas, San Diego County Coastal Areas, and San Diego County Valleys.\n* WHEN...From 7 AM Monday to 4 AM PST Tuesday.\n* IMPACTS...Gusty winds will blow around unsecured objects. Minor tree damage possible.",
-      "descriptionKo": null,
-      "instruction": "Winds this strong can make driving difficult, especially for high profile vehicles. Use extra caution.\nSecure outdoor objects.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.f0c5c4a49a946945d7231e5b1fb9d5b0ec342484.003.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.f0c5c4a49a946945d7231e5b1fb9d5b0ec342484.003.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.b4e8703a25f9ed7a5583565d3829c09ae7d13c0c.001.2",
@@ -1283,7 +1259,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-21T04:20:00.133Z",
+      "lastOkAt": "2026-12-21T05:20:00.183Z",
       "ok": true
     },
     {
@@ -1293,7 +1269,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T04:10:00.165Z",
+      "lastOkAt": "2026-12-21T05:10:00.132Z",
       "ok": true
     },
     {
@@ -1303,7 +1279,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T03:50:00.160Z",
+      "lastOkAt": "2026-12-21T04:50:00.137Z",
       "ok": true
     },
     {
@@ -1363,7 +1339,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T03:50:00.160Z",
+      "lastOkAt": "2026-12-21T04:50:00.137Z",
       "ok": true
     },
     {
@@ -1373,7 +1349,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T02:50:00.142Z",
+      "lastOkAt": "2026-12-21T04:50:00.137Z",
       "ok": true
     },
     {
@@ -1383,7 +1359,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T02:50:00.142Z",
+      "lastOkAt": "2026-12-21T04:50:00.137Z",
       "ok": true
     },
     {
@@ -1393,7 +1369,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T02:50:00.142Z",
+      "lastOkAt": "2026-12-21T04:50:00.137Z",
       "ok": true
     },
     {
@@ -1403,7 +1379,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T02:50:00.142Z",
+      "lastOkAt": "2026-12-21T04:50:00.137Z",
       "ok": true
     }
   ],
