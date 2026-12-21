@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T19:10:00.163Z",
-  "heartbeatAt": "2026-12-21T19:10:00.163Z",
+  "generatedAt": "2026-12-21T20:00:00.188Z",
+  "heartbeatAt": "2026-12-21T20:00:00.188Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "a22a99b42592c379e15c0140d5fe9beb77acca84",
+  "contentHash": "d0ce861b2556273f0686a84300677b17dbc1b0bc",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.aad19569bac63beec43d02c78834e8e622704896.003.1",
@@ -1077,24 +1077,6 @@
       "dateGuessed": false
     },
     {
-      "id": "4ec05a785509019e",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "REVISED: LA County Seeks Court Injunction to Stop State Farm from Canceling Living Expense Payments to Eaton and Palisades Fire Survivors",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://lacounty.gov/2026/12/11/revised-la-county-seeks-court-injunction-to-stop-state-farm-from-canceling-living-expense-payments-to-eaton-and-palisades-fire-survivors/?utm_source=rss&utm_medium=rss&utm_campaign=revised-la-county-seeks-court-injunction-to-stop-state-farm-from-canceling-living-expense-payments-to-eaton-and-palisades-fire-survivors",
-      "publishedAt": "2026-12-11T19:59:31.000Z",
-      "firstSeenAt": "2026-12-11T20:20:00.133Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1f35a77bec5d8781",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -1121,7 +1103,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-21T19:10:00.163Z",
+      "lastOkAt": "2026-12-21T20:00:00.188Z",
       "ok": true
     },
     {
@@ -1131,7 +1113,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T19:10:00.163Z",
+      "lastOkAt": "2026-12-21T19:40:00.134Z",
       "ok": true
     },
     {
@@ -1141,7 +1123,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T18:50:00.141Z",
+      "lastOkAt": "2026-12-21T19:50:00.183Z",
       "ok": true
     },
     {
@@ -1201,7 +1183,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T18:50:00.141Z",
+      "lastOkAt": "2026-12-21T19:50:00.183Z",
       "ok": true
     },
     {
