@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T18:40:00.146Z",
-  "heartbeatAt": "2026-12-22T18:40:00.146Z",
+  "generatedAt": "2026-12-22T18:50:00.157Z",
+  "heartbeatAt": "2026-12-22T18:50:00.157Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "e769d5382c66e088bd4b94e5d0ba736899fca046",
+  "contentHash": "b1969e652c4286a7757561c6c6fd3d2a4b580024",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.01abf8eed76a314040fd8855113ef51e70ac2ee5.001.1",
@@ -417,6 +417,60 @@
   ],
   "items": [
     {
+      "id": "354f1a92f095a299",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[심층: 한반도 분쟁과 중러 개입] 2. 중러 개입 대비하는 미한…억제엔 '한계'",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/third-party-intervention-part-2-/8238549.html",
+      "publishedAt": "2026-12-22T17:55:51.000Z",
+      "firstSeenAt": "2026-12-22T18:50:00.157Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "14ae15ba5de668ab",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[2026 연말기획] 1. 트럼프 2기 대북정책 2년 차…커진 정상외교 의지, 멀어진 비핵화",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8238882.html",
+      "publishedAt": "2026-12-22T17:50:24.000Z",
+      "firstSeenAt": "2026-12-22T18:50:00.157Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "fb3b8ad6ab9820f8",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "\"미한, 전작권 전환 목표연도 공감대…내년 초 SCM서 공식 발표\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8238849.html",
+      "publishedAt": "2026-12-22T17:11:32.000Z",
+      "firstSeenAt": "2026-12-22T18:50:00.157Z",
+      "dateGuessed": false
+    },
+    {
       "id": "4bd3ab3539599aeb",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -453,24 +507,6 @@
       "dateGuessed": false
     },
     {
-      "id": "8029effd2bd76b2a",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "바이낸스 63억 달러 해킹, 미 FBI 지목 북한 위장기업 ‘시타랩’ 소행으로 드러나",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/fbi-north-korea-cita-lab-binance-hack-/8238825.html",
-      "publishedAt": "2026-12-22T16:26:05.000Z",
-      "firstSeenAt": "2026-12-22T16:50:00.199Z",
-      "dateGuessed": false
-    },
-    {
       "id": "a213fbf8378ce241",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
@@ -485,24 +521,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/us-trump-visas/8238822.html",
       "publishedAt": "2026-12-22T16:21:33.000Z",
-      "firstSeenAt": "2026-12-22T16:50:00.199Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "36fe4b4e30a91211",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "주한미군, 무인정찰기 한반도 비행에 “강력한 대비 태세·방위 공약 확고”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8238813.html",
-      "publishedAt": "2026-12-22T15:42:41.000Z",
       "firstSeenAt": "2026-12-22T16:50:00.199Z",
       "dateGuessed": false
     },
@@ -774,24 +792,6 @@
       "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767271",
       "publishedAt": "2026-12-21T20:29:00.000Z",
       "firstSeenAt": "2026-12-22T05:50:00.173Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "98a554c29bdfd0cb",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[심층: 한반도 분쟁과 중러 개입] 1. 미군 북상은 중국 개입 변수…북한 피격 땐 러시아 군사 지원 가능성",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/third-party-intervention-part-1-/8238546.html",
-      "publishedAt": "2026-12-21T20:13:20.000Z",
-      "firstSeenAt": "2026-12-21T20:50:00.167Z",
       "dateGuessed": false
     },
     {
@@ -1181,7 +1181,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-22T18:40:00.146Z",
+      "lastOkAt": "2026-12-22T18:50:00.157Z",
       "ok": true
     },
     {
@@ -1201,7 +1201,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T17:50:00.152Z",
+      "lastOkAt": "2026-12-22T18:50:00.157Z",
       "ok": true
     },
     {
@@ -1261,7 +1261,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T17:50:00.152Z",
+      "lastOkAt": "2026-12-22T18:50:00.157Z",
       "ok": true
     },
     {
@@ -1271,7 +1271,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T16:50:00.199Z",
+      "lastOkAt": "2026-12-22T18:50:00.157Z",
       "ok": true
     },
     {
@@ -1281,7 +1281,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T16:50:00.199Z",
+      "lastOkAt": "2026-12-22T18:50:00.157Z",
       "ok": true
     },
     {
@@ -1291,7 +1291,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T16:50:00.199Z",
+      "lastOkAt": "2026-12-22T18:50:00.157Z",
       "ok": true
     },
     {
@@ -1301,7 +1301,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T16:50:00.199Z",
+      "lastOkAt": "2026-12-22T18:50:00.157Z",
       "ok": true
     }
   ],
