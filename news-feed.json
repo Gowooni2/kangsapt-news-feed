@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T22:50:00.151Z",
-  "heartbeatAt": "2026-12-21T23:50:00.161Z",
+  "generatedAt": "2026-12-22T00:50:00.216Z",
+  "heartbeatAt": "2026-12-22T00:50:00.216Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "1fe1a3ac5181ea8943de23033181ecf870ad38ec",
+  "contentHash": "7d522bd12bd7f1e3e16ad7998645fd010949b1b9",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.e58c748ac84d782a62f114e5a10495148b19de56.004.1",
@@ -536,6 +536,24 @@
     }
   ],
   "items": [
+    {
+      "id": "64b208b66ac94aa1",
+      "sourceId": "ca-governor",
+      "source": "Office of the Governor of California",
+      "sourceKo": "캘리포니아 주지사실",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "First Partner Jennifer Siebel Newsom Reflects on Eight Years of Partnership to Advance Health and Belonging Across California",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://www.gov.ca.gov/2026/12/21/first-partner-jennifer-siebel-newsom-reflects-on-eight-years-of-partnership-to-advance-health-and-belonging-across-california/",
+      "publishedAt": "2026-12-22T00:16:45.000Z",
+      "firstSeenAt": "2026-12-22T00:50:00.216Z",
+      "dateGuessed": false
+    },
     {
       "id": "0058a881efaacaf6",
       "sourceId": "cms-newsroom",
@@ -1265,7 +1283,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-21T23:50:00.161Z",
+      "lastOkAt": "2026-12-22T00:50:00.216Z",
       "ok": true
     },
     {
@@ -1275,7 +1293,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T23:40:00.209Z",
+      "lastOkAt": "2026-12-22T00:40:00.174Z",
       "ok": true
     },
     {
@@ -1285,7 +1303,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T23:50:00.161Z",
+      "lastOkAt": "2026-12-22T00:50:00.216Z",
       "ok": true
     },
     {
@@ -1345,7 +1363,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T23:50:00.161Z",
+      "lastOkAt": "2026-12-22T00:50:00.216Z",
       "ok": true
     },
     {
@@ -1355,7 +1373,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T22:50:00.151Z",
+      "lastOkAt": "2026-12-22T00:50:00.216Z",
       "ok": true
     },
     {
@@ -1365,7 +1383,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T22:50:00.151Z",
+      "lastOkAt": "2026-12-22T00:50:00.216Z",
       "ok": true
     },
     {
@@ -1375,7 +1393,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T22:50:00.151Z",
+      "lastOkAt": "2026-12-22T00:50:00.216Z",
       "ok": true
     },
     {
@@ -1385,7 +1403,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-21T22:50:00.151Z",
+      "lastOkAt": "2026-12-22T00:50:00.216Z",
       "ok": true
     }
   ],
