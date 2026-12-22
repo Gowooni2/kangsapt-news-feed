@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T12:00:00.133Z",
-  "heartbeatAt": "2026-12-22T12:00:00.133Z",
+  "generatedAt": "2026-12-22T12:10:00.144Z",
+  "heartbeatAt": "2026-12-22T12:10:00.144Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "52aa3dfec38a4697c31967548ad7a7b3c687acd1",
+  "contentHash": "8668e09ed2047d414f05f9504662302a21ac89c9",
   "alerts": [
     {
-      "id": "urn:oid:2.49.0.1.840.0.5afbc31a7e4b554c43c84567b0c572d10647697a.004.1",
+      "id": "urn:oid:2.49.0.1.840.0.1849f4c24a2543c3a52197321f216c698cd91309.005.1",
       "event": "Cold Weather Advisory",
       "eventKo": "추위 주의보",
       "severity": "Moderate",
       "urgency": "Expected",
       "areaDesc": "San Bernardino and Riverside County Valleys-The Inland Empire; Santa Ana Mountains and Foothills",
       "areaDescKo": null,
-      "sent": "2026-12-22T09:28:00.000Z",
-      "effective": "2026-12-22T09:28:00.000Z",
+      "sent": "2026-12-22T12:05:00.000Z",
+      "effective": "2026-12-22T12:05:00.000Z",
       "expires": "2026-12-22T17:00:00.000Z",
-      "onsetLocal": "12월 22일 오전 1:28",
+      "onsetLocal": "12월 22일 오전 4:05",
       "expiresLocal": "12월 22일 오전 9:00",
-      "headline": "Cold Weather Advisory issued December 22 at 1:28AM PST until December 22 at 9:00AM PST by NWS San Diego CA",
+      "headline": "Cold Weather Advisory issued December 22 at 4:05AM PST until December 22 at 9:00AM PST by NWS San Diego CA",
       "headlineKo": null,
       "description": "* WHAT...Very cold temperatures as low as 28 expected.\n* WHERE...San Bernardino and Riverside County Valleys-The Inland Empire and Santa Ana Mountains and Foothills.\n* WHEN...Until 9 AM PST this morning.\n* IMPACTS...Very cold temperatures can lead to hypothermia with prolonged exposure and damage to sensitive vegetation and plants.",
       "descriptionKo": null,
@@ -27,8 +27,8 @@
       "instructionKo": null,
       "koStatus": "pending",
       "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.5afbc31a7e4b554c43c84567b0c572d10647697a.004.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.5afbc31a7e4b554c43c84567b0c572d10647697a.004.1"
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.1849f4c24a2543c3a52197321f216c698cd91309.005.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.1849f4c24a2543c3a52197321f216c698cd91309.005.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.c88612d4ce89a1b685b303d5af359730789d61e4.001.2",
@@ -1235,7 +1235,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-22T12:00:00.133Z",
+      "lastOkAt": "2026-12-22T12:10:00.144Z",
       "ok": true
     },
     {
@@ -1245,7 +1245,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T11:40:00.135Z",
+      "lastOkAt": "2026-12-22T12:10:00.144Z",
       "ok": true
     },
     {
