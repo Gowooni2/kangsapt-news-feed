@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T04:30:00.191Z",
-  "heartbeatAt": "2026-12-22T04:30:00.191Z",
+  "generatedAt": "2026-12-22T04:50:00.168Z",
+  "heartbeatAt": "2026-12-22T04:50:00.168Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "e9d9edac81f7cfab61c3335aad5acf42374ada09",
+  "contentHash": "943458538bdca36d74ed74ef891abd19e7e08cb2",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.093a8373f743a1617c5af5aab209e269214c4a54.001.1",
+      "event": "Winter Storm Warning",
+      "eventKo": "겨울 폭풍 경보",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "areaDesc": "Northern Ventura County Mountains; Interstate 5 Corridor",
+      "areaDescKo": null,
+      "sent": "2026-12-22T04:49:00.000Z",
+      "effective": "2026-12-22T04:49:00.000Z",
+      "expires": "2026-12-22T17:00:00.000Z",
+      "onsetLocal": "12월 21일 오후 8:49",
+      "expiresLocal": "12월 22일 오전 9:00",
+      "headline": "Winter Storm Warning issued December 21 at 8:49PM PST until December 22 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...Heavy snow. Additional snow accumulations up to two inches. Additional snow accumulations up to three inches at high elevations, with one inch possible on the Tejon Pass. Damaging winds gusting as high as 60 to 70 mph. Higher mountain roads will have an increased risk for icy conditions tonight through Monday morning due to colder air, including Interstate 5 near the Grapevine.\n* WHERE...Interstate 5 Corridor and Northern Ventura County Mountains.\n* WHEN...Until 9 AM PST Tuesday.\n* IMPACTS...Plan on slippery road conditions. The hazardous conditions will impact the Tuesday morning commute. Strong winds could cause extensive damage to trees and power lines. Roads, and especially bridges and overpasses, will likely become slick and hazardous. Visibilities may drop below 1/4 mile due to falling and blowing snow. Whiteout conditions are expected and will make travel treacherous and potentially life-threatening.",
+      "descriptionKo": null,
+      "instruction": "If you must travel, keep an extra flashlight, food, and water in your vehicle in case of an emergency. The latest road conditions for the state you are calling from can be obtained by calling 5 1 1.\nPersons should delay all travel if possible. If travel is absolutely necessary, drive with extreme caution and be prepared for sudden changes in visibility. Leave plenty of room between you and the motorist ahead of you, and allow extra time to reach your destination. Avoid sudden braking or acceleration, and be especially cautious on hills or when making turns. Make sure your car is winterized and in good working order.\nPersons should consider delaying all travel. Motorists should use extreme caution if travel is absolutely necessary.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.093a8373f743a1617c5af5aab209e269214c4a54.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.093a8373f743a1617c5af5aab209e269214c4a54.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.2ad2a0c9c936988cb2ca0818d6fb6fcb4d6f0270.001.1",
       "event": "High Wind Warning",
@@ -1259,7 +1283,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-22T04:30:00.191Z",
+      "lastOkAt": "2026-12-22T04:50:00.168Z",
       "ok": true
     },
     {
@@ -1269,7 +1293,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T04:10:00.203Z",
+      "lastOkAt": "2026-12-22T04:40:00.212Z",
       "ok": true
     },
     {
@@ -1279,7 +1303,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T03:50:00.194Z",
+      "lastOkAt": "2026-12-22T04:50:00.168Z",
       "ok": true
     },
     {
@@ -1339,7 +1363,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T03:50:00.194Z",
+      "lastOkAt": "2026-12-22T04:50:00.168Z",
       "ok": true
     },
     {
@@ -1349,7 +1373,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T02:50:00.147Z",
+      "lastOkAt": "2026-12-22T04:50:00.168Z",
       "ok": true
     },
     {
@@ -1359,7 +1383,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T02:50:00.147Z",
+      "lastOkAt": "2026-12-22T04:50:00.168Z",
       "ok": true
     },
     {
@@ -1369,7 +1393,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T02:50:00.147Z",
+      "lastOkAt": "2026-12-22T04:50:00.168Z",
       "ok": true
     },
     {
@@ -1379,7 +1403,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T02:50:00.147Z",
+      "lastOkAt": "2026-12-22T04:50:00.168Z",
       "ok": true
     }
   ],
