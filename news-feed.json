@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:50:00.142Z",
-  "heartbeatAt": "2026-12-22T13:50:00.142Z",
+  "generatedAt": "2026-12-22T14:50:00.132Z",
+  "heartbeatAt": "2026-12-22T14:50:00.132Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "63d631a3bf041892f0188ca3c02eef3e285874eb",
+  "contentHash": "2945740da69f4a8e24b49f950618010bfd4ebf48",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.1849f4c24a2543c3a52197321f216c698cd91309.005.1",
@@ -489,6 +489,42 @@
   ],
   "items": [
     {
+      "id": "86db684c58fb28b1",
+      "sourceId": "ca-governor",
+      "source": "Office of the Governor of California",
+      "sourceKo": "캘리포니아 주지사실",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Governor Newsom’s administration fines 30 mortgage lenders $15.75 million for stonewalling LA fire survivors",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://www.gov.ca.gov/2026/12/22/governor-newsoms-administration-fines-30-mortgage-lenders-15-75-million-for-stonewalling-la-fire-survivors/",
+      "publishedAt": "2026-12-22T14:09:26.000Z",
+      "firstSeenAt": "2026-12-22T14:50:00.132Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "a96482cb6d6b512b",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Newsom oversaw big changes to housing policy. What does California have to show for it?",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/housing/2026/12/gavin-newsom-housing-homelessness-policies/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-22T14:00:00.000Z",
+      "firstSeenAt": "2026-12-22T14:50:00.132Z",
+      "dateGuessed": false
+    },
+    {
       "id": "dabfba55b3a8f7d3",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -921,24 +957,6 @@
       "dateGuessed": false
     },
     {
-      "id": "e82096770045d641",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "More clean energy, more electric cars: Newsom’s climate legacy in numbers",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/politics/2026/12/newsom-legacy-climate-environment/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-21T13:00:00.000Z",
-      "firstSeenAt": "2026-12-21T13:50:00.168Z",
-      "dateGuessed": false
-    },
-    {
       "id": "2f84d449f967ae5d",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -1235,7 +1253,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-22T13:50:00.142Z",
+      "lastOkAt": "2026-12-22T14:50:00.132Z",
       "ok": true
     },
     {
@@ -1245,7 +1263,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T13:40:00.142Z",
+      "lastOkAt": "2026-12-22T14:40:00.171Z",
       "ok": true
     },
     {
@@ -1255,7 +1273,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T13:50:00.142Z",
+      "lastOkAt": "2026-12-22T14:50:00.132Z",
       "ok": true
     },
     {
@@ -1265,7 +1283,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-22T11:50:00.151Z",
+      "lastOkAt": "2026-12-22T14:50:00.132Z",
       "ok": true
     },
     {
@@ -1275,7 +1293,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-22T11:50:00.151Z",
+      "lastOkAt": "2026-12-22T14:50:00.132Z",
       "ok": true
     },
     {
@@ -1285,7 +1303,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-22T11:50:00.151Z",
+      "lastOkAt": "2026-12-22T14:50:00.132Z",
       "ok": true
     },
     {
@@ -1295,7 +1313,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T08:50:00.246Z",
+      "lastOkAt": "2026-12-22T14:50:00.132Z",
       "ok": true
     },
     {
@@ -1305,7 +1323,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T11:50:00.151Z",
+      "lastOkAt": "2026-12-22T14:50:00.132Z",
       "ok": true
     },
     {
@@ -1315,7 +1333,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T13:50:00.142Z",
+      "lastOkAt": "2026-12-22T14:50:00.132Z",
       "ok": true
     },
     {
@@ -1325,7 +1343,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T12:50:00.190Z",
+      "lastOkAt": "2026-12-22T14:50:00.132Z",
       "ok": true
     },
     {
@@ -1335,7 +1353,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T12:50:00.190Z",
+      "lastOkAt": "2026-12-22T14:50:00.132Z",
       "ok": true
     },
     {
@@ -1345,7 +1363,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T12:50:00.190Z",
+      "lastOkAt": "2026-12-22T14:50:00.132Z",
       "ok": true
     },
     {
@@ -1355,7 +1373,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T12:50:00.190Z",
+      "lastOkAt": "2026-12-22T14:50:00.132Z",
       "ok": true
     }
   ],
