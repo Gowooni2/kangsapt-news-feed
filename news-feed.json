@@ -1,35 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T08:10:00.231Z",
-  "heartbeatAt": "2026-12-22T08:10:00.231Z",
+  "generatedAt": "2026-12-22T08:20:00.233Z",
+  "heartbeatAt": "2026-12-22T08:20:00.233Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "dafdf7ae15aa8a99a7a8b98658d84c5f02c8493a",
+  "contentHash": "3f925809ac313fe60a333a62015ad4ae96ecd8fe",
   "alerts": [
-    {
-      "id": "urn:oid:2.49.0.1.840.0.c88612d4ce89a1b685b303d5af359730789d61e4.001.1",
-      "event": "Coastal Flood Watch",
-      "eventKo": null,
-      "severity": "Moderate",
-      "urgency": "Past",
-      "areaDesc": "Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-22T08:00:00.000Z",
-      "effective": "2026-12-22T08:00:00.000Z",
-      "expires": "2026-12-22T08:15:27.000Z",
-      "onsetLocal": "12월 22일 오전 4:00",
-      "expiresLocal": "12월 22일 오전 12:15",
-      "headline": "The Coastal Flood Watch has been replaced. Please see the latest information from NWS San Diego CA on this developing situation.",
-      "headlineKo": null,
-      "description": "The Coastal Flood Watch has been replaced. Please see the latest information from NWS San Diego CA on this developing situation.",
-      "descriptionKo": null,
-      "instruction": "Take the necessary actions to protect flood-prone property. If travel is required, do not drive around barricades or through water of unknown depth.\nInexperienced swimmers should remain out of the water due to dangerous surf conditions.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.c88612d4ce89a1b685b303d5af359730789d61e4.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.c88612d4ce89a1b685b303d5af359730789d61e4.001.1"
-    },
     {
       "id": "urn:oid:2.49.0.1.840.0.c88612d4ce89a1b685b303d5af359730789d61e4.001.2",
       "event": "Coastal Flood Warning",
@@ -1307,7 +1283,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-22T08:10:00.231Z",
+      "lastOkAt": "2026-12-22T08:20:00.233Z",
       "ok": true
     },
     {
