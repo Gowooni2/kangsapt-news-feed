@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T21:40:00.184Z",
-  "heartbeatAt": "2026-12-22T21:40:00.184Z",
+  "generatedAt": "2026-12-22T22:50:00.187Z",
+  "heartbeatAt": "2026-12-22T22:50:00.187Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "38309ad4b76c82c3fa6e91f3c22157f7edfe25c1",
+  "contentHash": "da597789bf73094a55759fc89e8aeae8b1651fd2",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.b3b089cef0199473499a45024daea7f4d6356aff.002.1",
@@ -417,6 +417,42 @@
   ],
   "items": [
     {
+      "id": "9d80eaf6bf4e46e7",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "아르헨티나 법원, 마라도나 의료진 6명에 징역형 선고",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/maradona-death-/8238975.html",
+      "publishedAt": "2026-12-22T22:07:46.000Z",
+      "firstSeenAt": "2026-12-22T22:50:00.187Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "2fd79c1c6f3108d8",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "머스크·스페이스X, 미국 어린이 투자 계좌에 28억 달러 상당 주식 기부",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-trump-accounts-spacex-/8238974.html",
+      "publishedAt": "2026-12-22T22:02:04.000Z",
+      "firstSeenAt": "2026-12-22T22:50:00.187Z",
+      "dateGuessed": false
+    },
+    {
       "id": "1b9dc148eb0efb8f",
       "sourceId": "voa-ko-brief",
       "source": "VOA 한국어 · 뉴스 브리핑",
@@ -576,24 +612,6 @@
       "url": "https://www.voakorea.com/a/8238882.html",
       "publishedAt": "2026-12-22T17:50:24.000Z",
       "firstSeenAt": "2026-12-22T18:50:00.157Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "fa387b8442c846fd",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "북 여자축구단 방미 앞두고…미 CBP “입국 지연 가능”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/cbp-nk-women-s-soccer-team/8238827.html",
-      "publishedAt": "2026-12-22T16:28:43.000Z",
-      "firstSeenAt": "2026-12-22T16:50:00.199Z",
       "dateGuessed": false
     },
     {
@@ -863,24 +881,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/us-russia-ukraine/8238487.html",
       "publishedAt": "2026-12-21T18:11:18.000Z",
-      "firstSeenAt": "2026-12-21T18:50:00.141Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "1187e19c829a8287",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "롤러스케이트 타고 새벽 미사, 60살 짚 염소…세계의 이색 크리스마스",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/world---christmas-traditions/8238481.html",
-      "publishedAt": "2026-12-21T18:04:03.000Z",
       "firstSeenAt": "2026-12-21T18:50:00.141Z",
       "dateGuessed": false
     },
@@ -1199,7 +1199,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-22T21:40:00.184Z",
+      "lastOkAt": "2026-12-22T22:50:00.187Z",
       "ok": true
     },
     {
@@ -1209,7 +1209,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T21:40:00.184Z",
+      "lastOkAt": "2026-12-22T22:40:00.150Z",
       "ok": true
     },
     {
@@ -1219,7 +1219,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T20:50:00.187Z",
+      "lastOkAt": "2026-12-22T22:50:00.187Z",
       "ok": true
     },
     {
@@ -1279,7 +1279,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T20:50:00.187Z",
+      "lastOkAt": "2026-12-22T22:50:00.187Z",
       "ok": true
     },
     {
@@ -1289,7 +1289,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T20:50:00.187Z",
+      "lastOkAt": "2026-12-22T22:50:00.187Z",
       "ok": true
     },
     {
@@ -1299,7 +1299,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T20:50:00.187Z",
+      "lastOkAt": "2026-12-22T22:50:00.187Z",
       "ok": true
     },
     {
@@ -1309,7 +1309,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T20:50:00.187Z",
+      "lastOkAt": "2026-12-22T22:50:00.187Z",
       "ok": true
     },
     {
@@ -1319,7 +1319,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T20:50:00.187Z",
+      "lastOkAt": "2026-12-22T22:50:00.187Z",
       "ok": true
     }
   ],
