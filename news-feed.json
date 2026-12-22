@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T18:50:00.157Z",
-  "heartbeatAt": "2026-12-22T19:50:00.188Z",
+  "generatedAt": "2026-12-22T20:50:00.187Z",
+  "heartbeatAt": "2026-12-22T20:50:00.187Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "b1969e652c4286a7757561c6c6fd3d2a4b580024",
+  "contentHash": "9d53b96f9788cb89ffc37fc93d12e9a17300b539",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.01abf8eed76a314040fd8855113ef51e70ac2ee5.001.1",
@@ -417,6 +417,132 @@
   ],
   "items": [
     {
+      "id": "1b9dc148eb0efb8f",
+      "sourceId": "voa-ko-brief",
+      "source": "VOA 한국어 · 뉴스 브리핑",
+      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "VOA 뉴스 브리핑 12월 23일",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8238954.html",
+      "publishedAt": "2026-12-22T20:18:36.000Z",
+      "firstSeenAt": "2026-12-22T20:50:00.187Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "9606c4bbcd7582a0",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 의회, 초지능(SI) 반도체 수출 포괄적 제한 법안 통과",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-congress-nvidia-chips-/8238942.html",
+      "publishedAt": "2026-12-22T19:56:01.000Z",
+      "firstSeenAt": "2026-12-22T20:50:00.187Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "b7a188958d5e4b1a",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "2026년 북한 경제의 역설…경제는 성장하는데도 나아지지 않는 주민들 생활",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/across-nkor-wkc/8238931.html",
+      "publishedAt": "2026-12-22T19:30:11.000Z",
+      "firstSeenAt": "2026-12-22T20:50:00.187Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "956cc14ec556cea2",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "스틸 주한미국대사 \"이산가족 상봉 기회 꼭 만들고 싶어\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/steel-divided-families-122226-jel/8238920.html",
+      "publishedAt": "2026-12-22T19:14:45.000Z",
+      "firstSeenAt": "2026-12-22T20:50:00.187Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "8c6aa92bbad7857b",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 시민권 신청 심사 강화…5년간 소셜 계정 적어야",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/uscis-citizenship-sns/8238918.html",
+      "publishedAt": "2026-12-22T19:09:23.000Z",
+      "firstSeenAt": "2026-12-22T20:50:00.187Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "60cb2aa4fcf4f0fb",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "젤렌스키 \"우크라 개발 탄도미사일로 러 군사 목표물 첫 타격 성공\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-russia-ukraine/8238915.html",
+      "publishedAt": "2026-12-22T19:04:58.000Z",
+      "firstSeenAt": "2026-12-22T20:50:00.187Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "7eea47d81e4cb151",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "북한인권법 재승인 결국 무산…공백 4년 넘어 최장기화",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8238903.html",
+      "publishedAt": "2026-12-22T18:40:23.000Z",
+      "firstSeenAt": "2026-12-22T20:50:00.187Z",
+      "dateGuessed": false
+    },
+    {
       "id": "354f1a92f095a299",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -453,42 +579,6 @@
       "dateGuessed": false
     },
     {
-      "id": "fb3b8ad6ab9820f8",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "\"미한, 전작권 전환 목표연도 공감대…내년 초 SCM서 공식 발표\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8238849.html",
-      "publishedAt": "2026-12-22T17:11:32.000Z",
-      "firstSeenAt": "2026-12-22T18:50:00.157Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "4bd3ab3539599aeb",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "신압록강대교 개통 첫 달, 랴오닝성 교역 14.6% 반등",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/liaoning-november-nk-china-trade/8238832.html",
-      "publishedAt": "2026-12-22T16:36:06.000Z",
-      "firstSeenAt": "2026-12-22T16:50:00.199Z",
-      "dateGuessed": false
-    },
-    {
       "id": "fa387b8442c846fd",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
@@ -503,42 +593,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/cbp-nk-women-s-soccer-team/8238827.html",
       "publishedAt": "2026-12-22T16:28:43.000Z",
-      "firstSeenAt": "2026-12-22T16:50:00.199Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "a213fbf8378ce241",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미국, ‘중국 대리 활동’ 중남미 인사 9명 비자 취소",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-trump-visas/8238822.html",
-      "publishedAt": "2026-12-22T16:21:33.000Z",
-      "firstSeenAt": "2026-12-22T16:50:00.199Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "e99c7357988ac8d3",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8238807.html",
-      "publishedAt": "2026-12-22T15:29:09.000Z",
       "firstSeenAt": "2026-12-22T16:50:00.199Z",
       "dateGuessed": false
     },
@@ -795,24 +849,6 @@
       "dateGuessed": false
     },
     {
-      "id": "e3a052a4679e63e7",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미·이스라엘 정상, 22일 플로리다서 회담… 하마스 무장 해제·가자 철수 의제",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8238511.html",
-      "publishedAt": "2026-12-21T19:01:01.000Z",
-      "firstSeenAt": "2026-12-21T20:50:00.167Z",
-      "dateGuessed": false
-    },
-    {
       "id": "c1d571366aa07857",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -918,24 +954,6 @@
       "url": "https://kffhealthnews.org/public-health/listen-rfk-jr-measles-vaccine-safety-misleading-claim-hawaii-governor/",
       "publishedAt": "2026-12-21T10:00:00.000Z",
       "firstSeenAt": "2026-12-21T11:50:00.137Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "0f8c5b1555f48952",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "이라크 바스라 항만서 유조선 드론 피격",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8238125.html",
-      "publishedAt": "2026-12-20T17:14:19.000Z",
-      "firstSeenAt": "2026-12-20T18:50:00.194Z",
       "dateGuessed": false
     },
     {
@@ -1181,7 +1199,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-22T19:50:00.188Z",
+      "lastOkAt": "2026-12-22T20:50:00.187Z",
       "ok": true
     },
     {
@@ -1191,7 +1209,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T19:40:00.181Z",
+      "lastOkAt": "2026-12-22T20:40:00.189Z",
       "ok": true
     },
     {
@@ -1201,7 +1219,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T19:50:00.188Z",
+      "lastOkAt": "2026-12-22T20:50:00.187Z",
       "ok": true
     },
     {
@@ -1211,7 +1229,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-22T17:50:00.152Z",
+      "lastOkAt": "2026-12-22T20:50:00.187Z",
       "ok": true
     },
     {
@@ -1221,7 +1239,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-22T17:50:00.152Z",
+      "lastOkAt": "2026-12-22T20:50:00.187Z",
       "ok": true
     },
     {
@@ -1231,7 +1249,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-22T17:50:00.152Z",
+      "lastOkAt": "2026-12-22T20:50:00.187Z",
       "ok": true
     },
     {
@@ -1241,7 +1259,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T14:50:00.132Z",
+      "lastOkAt": "2026-12-22T20:50:00.187Z",
       "ok": true
     },
     {
@@ -1251,7 +1269,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T17:50:00.152Z",
+      "lastOkAt": "2026-12-22T20:50:00.187Z",
       "ok": true
     },
     {
@@ -1261,7 +1279,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T19:50:00.188Z",
+      "lastOkAt": "2026-12-22T20:50:00.187Z",
       "ok": true
     },
     {
@@ -1271,7 +1289,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T18:50:00.157Z",
+      "lastOkAt": "2026-12-22T20:50:00.187Z",
       "ok": true
     },
     {
@@ -1281,7 +1299,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T18:50:00.157Z",
+      "lastOkAt": "2026-12-22T20:50:00.187Z",
       "ok": true
     },
     {
@@ -1291,7 +1309,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T18:50:00.157Z",
+      "lastOkAt": "2026-12-22T20:50:00.187Z",
       "ok": true
     },
     {
@@ -1301,7 +1319,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T18:50:00.157Z",
+      "lastOkAt": "2026-12-22T20:50:00.187Z",
       "ok": true
     }
   ],
