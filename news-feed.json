@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T22:50:00.187Z",
-  "heartbeatAt": "2026-12-22T22:50:00.187Z",
+  "generatedAt": "2026-12-22T23:50:00.215Z",
+  "heartbeatAt": "2026-12-22T23:50:00.215Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "da597789bf73094a55759fc89e8aeae8b1651fd2",
+  "contentHash": "53874bbb20b8c6a77209f65b3502b2227066ee81",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.b3b089cef0199473499a45024daea7f4d6356aff.002.1",
@@ -615,6 +615,24 @@
       "dateGuessed": false
     },
     {
+      "id": "18a41dc5385a2681",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "California Snax Issues Allergy Alert on Undeclared Sesame in Raw Sprouted Organic Hummus and Flavor Variants",
+      "titleKo": null,
+      "summary": "December 22, 2026, Calif Snax of Pacific Palisades, CA is recalling their Original Raw Sprouted Hummus, Kalamata Olive Hummus, Zattar Hummus, and Cilantro Jalapeno Hummus, because they may contain undeclared sesame. People who have an allergy or severe sensitivity to sesame run…",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767283",
+      "publishedAt": "2026-12-22T17:06:00.000Z",
+      "firstSeenAt": "2026-12-22T23:50:00.215Z",
+      "dateGuessed": false
+    },
+    {
       "id": "86db684c58fb28b1",
       "sourceId": "ca-governor",
       "source": "Office of the Governor of California",
@@ -1119,24 +1137,6 @@
       "dateGuessed": false
     },
     {
-      "id": "5ed64d59f0c31ee7",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments",
-      "titleKo": null,
-      "summary": "December 17, 2026 - GoMacro, Viola, WI is voluntarily recalling four lots of its Cherries + Berries MacroBar (2 oz) and five lots of its Breakfast Variety Packs because the recalled Cherries + Berries MacroBars (including those in the recalled Breakfast Variety Packs) may…",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767205",
-      "publishedAt": "2026-12-17T17:57:00.000Z",
-      "firstSeenAt": "2026-12-19T02:50:00.160Z",
-      "dateGuessed": false
-    },
-    {
       "id": "c8dbfde74e30ba22",
       "sourceId": "fda-press",
       "source": "FDA Press Releases",
@@ -1199,7 +1199,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-22T22:50:00.187Z",
+      "lastOkAt": "2026-12-22T23:50:00.215Z",
       "ok": true
     },
     {
@@ -1209,7 +1209,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T22:40:00.150Z",
+      "lastOkAt": "2026-12-22T23:40:00.174Z",
       "ok": true
     },
     {
@@ -1219,7 +1219,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T22:50:00.187Z",
+      "lastOkAt": "2026-12-22T23:50:00.215Z",
       "ok": true
     },
     {
@@ -1229,7 +1229,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-22T20:50:00.187Z",
+      "lastOkAt": "2026-12-22T23:50:00.215Z",
       "ok": true
     },
     {
@@ -1239,7 +1239,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-22T20:50:00.187Z",
+      "lastOkAt": "2026-12-22T23:50:00.215Z",
       "ok": true
     },
     {
@@ -1249,7 +1249,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-22T20:50:00.187Z",
+      "lastOkAt": "2026-12-22T23:50:00.215Z",
       "ok": true
     },
     {
@@ -1269,7 +1269,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T20:50:00.187Z",
+      "lastOkAt": "2026-12-22T23:50:00.215Z",
       "ok": true
     },
     {
@@ -1279,7 +1279,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T22:50:00.187Z",
+      "lastOkAt": "2026-12-22T23:50:00.215Z",
       "ok": true
     },
     {
