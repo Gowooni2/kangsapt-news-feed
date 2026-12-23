@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T09:20:00.446Z",
-  "heartbeatAt": "2026-12-23T13:40:00.209Z",
+  "generatedAt": "2026-12-23T13:50:00.163Z",
+  "heartbeatAt": "2026-12-23T13:50:00.163Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "a66be2deae472bf8c65e75b4a4edcc9430d0cd43",
+  "contentHash": "9e085ce2a0c5e18034506658831617af8092dac0",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.36e884d0dd3355f98c53a7907c506793b2f59eec.001.1",
@@ -128,6 +128,60 @@
     }
   ],
   "items": [
+    {
+      "id": "3b8189427f5cd17b",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "A new California tax will have you paying more for software in 2027",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/economy/2026/12/new-law-to-tax-software-in-california/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-23T13:00:00.000Z",
+      "firstSeenAt": "2026-12-23T13:50:00.163Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "58db067cf3dff79a",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "California’s Hollywood tax credit overlooks the type of productions that launch careers",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/commentary/2026/12/hollywood-tax-credit-independent-filmmakers/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-23T13:00:00.000Z",
+      "firstSeenAt": "2026-12-23T13:50:00.163Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "cdbfd14bdca49ce3",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "New California law bans sale of weight-loss and muscle-building supplements to minors",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/health/2026/12/muscle-building-supplement-ban-minors-california-2027/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-23T13:00:00.000Z",
+      "firstSeenAt": "2026-12-23T13:50:00.163Z",
+      "dateGuessed": false
+    },
     {
       "id": "af6ffae5afa7deb6",
       "sourceId": "voa-ko-world",
@@ -453,24 +507,6 @@
       "dateGuessed": false
     },
     {
-      "id": "5d97f43d42238be9",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "A by-the-numbers look at California’s economy at the end of the Newsom era",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/economy/2026/12/gavin-newsom-record-economy/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-22T12:55:00.000Z",
-      "firstSeenAt": "2026-12-22T13:50:00.142Z",
-      "dateGuessed": false
-    },
-    {
       "id": "65040de04584a07d",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -648,42 +684,6 @@
       "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767271",
       "publishedAt": "2026-12-21T20:29:00.000Z",
       "firstSeenAt": "2026-12-22T05:50:00.173Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "472746728071f6e5",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Kaiser nurses set to strike across the state over union’s AI concerns",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/newsletter/kaiser-nurses-strike-artificial-intelligence/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "firstSeenAt": "2026-12-21T14:50:00.144Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "fe1d3ecfd05d804a",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "On-the-ground mental health services lose funding in fallout from Newsom ballot measure",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/health/mental-health/2026/12/nami-cuts-after-prop-1/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-21T13:05:00.000Z",
-      "firstSeenAt": "2026-12-21T13:50:00.168Z",
       "dateGuessed": false
     },
     {
@@ -911,7 +911,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-23T13:40:00.209Z",
+      "lastOkAt": "2026-12-23T13:50:00.163Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T12:50:00.187Z",
+      "lastOkAt": "2026-12-23T13:50:00.163Z",
       "ok": true
     },
     {
@@ -991,7 +991,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T12:50:00.187Z",
+      "lastOkAt": "2026-12-23T13:50:00.163Z",
       "ok": true
     },
     {
