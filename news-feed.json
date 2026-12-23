@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T18:50:00.133Z",
-  "heartbeatAt": "2026-12-23T18:50:00.133Z",
+  "generatedAt": "2026-12-23T19:50:00.191Z",
+  "heartbeatAt": "2026-12-23T19:50:00.191Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "d25cd11d49bd7c562c4e29c45b0766515da650fe",
+  "contentHash": "816febd3d7c6df52864680769bcd2e67dbf7a619",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.8d2444ebc044bc03b0844f031b58f26d881bf36e.004.1",
@@ -32,6 +32,24 @@
     }
   ],
   "items": [
+    {
+      "id": "bbda455b196809d5",
+      "sourceId": "ca-governor",
+      "source": "Office of the Governor of California",
+      "sourceKo": "캘리포니아 주지사실",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "State’s behavioral health program a success, 12,000 Californians connected to providers",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://www.gov.ca.gov/2026/12/23/states-behavioral-health-program-a-success-12000-californians-connected-to-providers/",
+      "publishedAt": "2026-12-23T19:09:13.000Z",
+      "firstSeenAt": "2026-12-23T19:50:00.191Z",
+      "dateGuessed": false
+    },
     {
       "id": "783b715e6dd11284",
       "sourceId": "voa-ko-us",
@@ -815,7 +833,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-23T18:50:00.133Z",
+      "lastOkAt": "2026-12-23T19:50:00.191Z",
       "ok": true
     },
     {
@@ -835,7 +853,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T16:50:00.162Z",
+      "lastOkAt": "2026-12-23T19:50:00.191Z",
       "ok": true
     },
     {
@@ -895,7 +913,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T16:50:00.162Z",
+      "lastOkAt": "2026-12-23T19:50:00.191Z",
       "ok": true
     },
     {
