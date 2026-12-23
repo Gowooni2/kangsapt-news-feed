@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:50:00.163Z",
-  "heartbeatAt": "2026-12-23T13:50:00.163Z",
+  "generatedAt": "2026-12-23T14:50:00.147Z",
+  "heartbeatAt": "2026-12-23T14:50:00.147Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "9e085ce2a0c5e18034506658831617af8092dac0",
+  "contentHash": "a6374bceeaec9ac6b7dc75b26248352ac6307315",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.36e884d0dd3355f98c53a7907c506793b2f59eec.001.1",
@@ -128,6 +128,24 @@
     }
   ],
   "items": [
+    {
+      "id": "643d9cf308748f95",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[2026 연말기획] 2. 북러 군사협력과 북중 밀착…한반도 안보 환경 변화",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8239198.html",
+      "publishedAt": "2026-12-23T13:09:34.000Z",
+      "firstSeenAt": "2026-12-23T14:50:00.147Z",
+      "dateGuessed": false
+    },
     {
       "id": "3b8189427f5cd17b",
       "sourceId": "calmatters",
@@ -395,24 +413,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/third-party-intervention-part-2-/8238549.html",
       "publishedAt": "2026-12-22T17:55:51.000Z",
-      "firstSeenAt": "2026-12-22T18:50:00.157Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "14ae15ba5de668ab",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[2026 연말기획] 1. 트럼프 2기 대북정책 2년 차…커진 정상외교 의지, 멀어진 비핵화",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8238882.html",
-      "publishedAt": "2026-12-22T17:50:24.000Z",
       "firstSeenAt": "2026-12-22T18:50:00.157Z",
       "dateGuessed": false
     },
@@ -911,7 +911,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-23T13:50:00.163Z",
+      "lastOkAt": "2026-12-23T14:50:00.147Z",
       "ok": true
     },
     {
@@ -921,7 +921,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T13:40:00.209Z",
+      "lastOkAt": "2026-12-23T14:40:00.171Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T13:50:00.163Z",
+      "lastOkAt": "2026-12-23T14:50:00.147Z",
       "ok": true
     },
     {
@@ -941,7 +941,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-23T11:50:00.168Z",
+      "lastOkAt": "2026-12-23T14:50:00.147Z",
       "ok": true
     },
     {
@@ -951,7 +951,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-23T11:50:00.168Z",
+      "lastOkAt": "2026-12-23T14:50:00.147Z",
       "ok": true
     },
     {
@@ -961,7 +961,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-23T11:50:00.168Z",
+      "lastOkAt": "2026-12-23T14:50:00.147Z",
       "ok": true
     },
     {
@@ -971,7 +971,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T08:50:00.394Z",
+      "lastOkAt": "2026-12-23T14:50:00.147Z",
       "ok": true
     },
     {
@@ -981,7 +981,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T11:50:00.168Z",
+      "lastOkAt": "2026-12-23T14:50:00.147Z",
       "ok": true
     },
     {
@@ -991,7 +991,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T13:50:00.163Z",
+      "lastOkAt": "2026-12-23T14:50:00.147Z",
       "ok": true
     },
     {
@@ -1001,7 +1001,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T12:50:00.187Z",
+      "lastOkAt": "2026-12-23T14:50:00.147Z",
       "ok": true
     },
     {
@@ -1011,7 +1011,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T12:50:00.187Z",
+      "lastOkAt": "2026-12-23T14:50:00.147Z",
       "ok": true
     },
     {
@@ -1021,7 +1021,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T12:50:00.187Z",
+      "lastOkAt": "2026-12-23T14:50:00.147Z",
       "ok": true
     },
     {
@@ -1031,7 +1031,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T12:50:00.187Z",
+      "lastOkAt": "2026-12-23T14:50:00.147Z",
       "ok": true
     }
   ],
