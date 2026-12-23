@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T14:50:00.147Z",
-  "heartbeatAt": "2026-12-23T15:50:00.218Z",
+  "generatedAt": "2026-12-23T16:50:00.162Z",
+  "heartbeatAt": "2026-12-23T16:50:00.162Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "a6374bceeaec9ac6b7dc75b26248352ac6307315",
+  "contentHash": "53da4ffaddc9141fa85d324dbd5846b1efa730e4",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.36e884d0dd3355f98c53a7907c506793b2f59eec.001.1",
@@ -129,6 +129,96 @@
   ],
   "items": [
     {
+      "id": "190158972a7b4715",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프 대통령 \"이란 즉각 타격 계획 없어\" 발언에 국제 유가 약 3% 하락",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-iran-/8239274.html",
+      "publishedAt": "2026-12-23T16:41:09.000Z",
+      "firstSeenAt": "2026-12-23T16:50:00.162Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "6f654876ec080375",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 119대 의회 마무리…한반도 법안 줄줄이 사실상 폐기",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-congress-korea-bills-web-122326-jel/8239270.html",
+      "publishedAt": "2026-12-23T16:35:44.000Z",
+      "firstSeenAt": "2026-12-23T16:50:00.162Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "5ac043f2725785a0",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "MS, ‘한국대사관∙VOA 사칭’ 북 해커 법원 정기 보고 중단 요청",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/microsoft-nk-hackers/8239265.html",
+      "publishedAt": "2026-12-23T16:25:51.000Z",
+      "firstSeenAt": "2026-12-23T16:50:00.162Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "de8f5c997887d46d",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 법원, 북한 IT 노동자 위장 취업 도운 미국인에 4개 혐의 유죄 판결",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-court-north-korea-it-workers-nolte-guilty-plea/8239257.html",
+      "publishedAt": "2026-12-23T16:18:29.000Z",
+      "firstSeenAt": "2026-12-23T16:50:00.162Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "d0abdbf3917bc1fe",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "올해 유엔 통한 대북 인도지원금 214만 달러…2019년의 5% 수준",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/un-humanitarian-aid-north-korea-2026/8239248.html",
+      "publishedAt": "2026-12-23T16:03:02.000Z",
+      "firstSeenAt": "2026-12-23T16:50:00.162Z",
+      "dateGuessed": false
+    },
+    {
       "id": "643d9cf308748f95",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -237,24 +327,6 @@
       "dateGuessed": false
     },
     {
-      "id": "2fd79c1c6f3108d8",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "머스크·스페이스X, 미국 어린이 투자 계좌에 28억 달러 상당 주식 기부",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-trump-accounts-spacex-/8238974.html",
-      "publishedAt": "2026-12-22T22:02:04.000Z",
-      "firstSeenAt": "2026-12-22T22:50:00.187Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1b9dc148eb0efb8f",
       "sourceId": "voa-ko-brief",
       "source": "VOA 한국어 · 뉴스 브리핑",
@@ -269,24 +341,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8238954.html",
       "publishedAt": "2026-12-22T20:18:36.000Z",
-      "firstSeenAt": "2026-12-22T20:50:00.187Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "9606c4bbcd7582a0",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 의회, 초지능(SI) 반도체 수출 포괄적 제한 법안 통과",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-congress-nvidia-chips-/8238942.html",
-      "publishedAt": "2026-12-22T19:56:01.000Z",
       "firstSeenAt": "2026-12-22T20:50:00.187Z",
       "dateGuessed": false
     },
@@ -327,42 +381,6 @@
       "dateGuessed": false
     },
     {
-      "id": "956cc14ec556cea2",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "스틸 주한미국대사 \"이산가족 상봉 기회 꼭 만들고 싶어\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/steel-divided-families-122226-jel/8238920.html",
-      "publishedAt": "2026-12-22T19:14:45.000Z",
-      "firstSeenAt": "2026-12-22T20:50:00.187Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "8c6aa92bbad7857b",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 시민권 신청 심사 강화…5년간 소셜 계정 적어야",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/uscis-citizenship-sns/8238918.html",
-      "publishedAt": "2026-12-22T19:09:23.000Z",
-      "firstSeenAt": "2026-12-22T20:50:00.187Z",
-      "dateGuessed": false
-    },
-    {
       "id": "60cb2aa4fcf4f0fb",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -396,24 +414,6 @@
       "url": "https://www.voakorea.com/a/8238903.html",
       "publishedAt": "2026-12-22T18:40:23.000Z",
       "firstSeenAt": "2026-12-22T20:50:00.187Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "354f1a92f095a299",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[심층: 한반도 분쟁과 중러 개입] 2. 중러 개입 대비하는 미한…억제엔 '한계'",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/third-party-intervention-part-2-/8238549.html",
-      "publishedAt": "2026-12-22T17:55:51.000Z",
-      "firstSeenAt": "2026-12-22T18:50:00.157Z",
       "dateGuessed": false
     },
     {
@@ -911,7 +911,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-23T15:50:00.218Z",
+      "lastOkAt": "2026-12-23T16:50:00.162Z",
       "ok": true
     },
     {
@@ -921,7 +921,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T15:40:00.165Z",
+      "lastOkAt": "2026-12-23T16:40:00.146Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T15:50:00.218Z",
+      "lastOkAt": "2026-12-23T16:50:00.162Z",
       "ok": true
     },
     {
@@ -991,7 +991,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T15:50:00.218Z",
+      "lastOkAt": "2026-12-23T16:50:00.162Z",
       "ok": true
     },
     {
@@ -1001,7 +1001,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T14:50:00.147Z",
+      "lastOkAt": "2026-12-23T16:50:00.162Z",
       "ok": true
     },
     {
@@ -1011,7 +1011,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T14:50:00.147Z",
+      "lastOkAt": "2026-12-23T16:50:00.162Z",
       "ok": true
     },
     {
@@ -1021,7 +1021,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T14:50:00.147Z",
+      "lastOkAt": "2026-12-23T16:50:00.162Z",
       "ok": true
     },
     {
@@ -1031,7 +1031,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T14:50:00.147Z",
+      "lastOkAt": "2026-12-23T16:50:00.162Z",
       "ok": true
     }
   ],
