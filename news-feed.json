@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T02:30:00.137Z",
-  "heartbeatAt": "2026-12-23T02:30:00.137Z",
+  "generatedAt": "2026-12-23T02:50:00.136Z",
+  "heartbeatAt": "2026-12-23T02:50:00.136Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "252a3d4312be97271759489d5fe4933e5bc2fcb1",
+  "contentHash": "0d07cbc88395077618cca89c6533135d6d632e0c",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.bc3cbe996880180987637475e4f976bfd7643a63.003.1",
@@ -105,6 +105,24 @@
   ],
   "items": [
     {
+      "id": "af6ffae5afa7deb6",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프, 플로리다 자택서 아이젠코트 신임 이스라엘 총리와 회동…이란 정권의 운명 논의",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8239156.html",
+      "publishedAt": "2026-12-23T00:54:30.000Z",
+      "firstSeenAt": "2026-12-23T02:50:00.136Z",
+      "dateGuessed": false
+    },
+    {
       "id": "9d80eaf6bf4e46e7",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -192,6 +210,24 @@
       "url": "https://www.voakorea.com/a/across-nkor-wkc/8238931.html",
       "publishedAt": "2026-12-22T19:30:11.000Z",
       "firstSeenAt": "2026-12-22T20:50:00.187Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "481e430a88efc608",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg",
+      "titleKo": null,
+      "summary": "Church Brothers Farms of Salinas, California is voluntarily recalling 295 cases of Little Gems Salad Kit, Champagne because it may contain undeclared egg. People who have an allergy or severe sensitivity to eggs run the risk of serious or life-threatening allergic reaction if…",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767290",
+      "publishedAt": "2026-12-22T19:24:00.000Z",
+      "firstSeenAt": "2026-12-23T02:50:00.136Z",
       "dateGuessed": false
     },
     {
@@ -318,6 +354,24 @@
       "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767283",
       "publishedAt": "2026-12-22T17:06:00.000Z",
       "firstSeenAt": "2026-12-22T23:50:00.215Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "4641f28887abf606",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "FSIS Issues Public Health Alert For Bean, Rice & Cheese Burrito Product That May Contain Turkey Breakfast Burrito Filling and An Undeclared Allergenpha",
+      "titleKo": null,
+      "summary": "WASHINGTON, Dec. 22, 2026 - The U.S. Department of Agriculture's Food Safety and Inspection Service (FSIS) is issuing a public health alert for a bean, rice &amp; cheese burrito product...",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767286",
+      "publishedAt": "2026-12-22T15:00:00.000Z",
+      "firstSeenAt": "2026-12-23T02:50:00.136Z",
       "dateGuessed": false
     },
     {
@@ -573,24 +627,6 @@
       "dateGuessed": false
     },
     {
-      "id": "c1d571366aa07857",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "우크라이나 공격으로 크림대교 철도 운행 전면 중단",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-russia-ukraine/8238487.html",
-      "publishedAt": "2026-12-21T18:11:18.000Z",
-      "firstSeenAt": "2026-12-21T18:50:00.141Z",
-      "dateGuessed": false
-    },
-    {
       "id": "472746728071f6e5",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -717,24 +753,6 @@
       "dateGuessed": false
     },
     {
-      "id": "6fe00b4a5e0f4317",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Meatloaf Products due to Misbranding and Undeclared Allergenspha",
-      "titleKo": null,
-      "summary": "WASHINGTON, Dec. 18, 2026 - The U.S. Department of Agriculture's Food Safety and Inspection Service (FSIS) is issuing a public health alert for ready-to-eat (RTE) meatloaf products due to misbranding...",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767203",
-      "publishedAt": "2026-12-18T15:00:00.000Z",
-      "firstSeenAt": "2026-12-18T23:50:00.149Z",
-      "dateGuessed": false
-    },
-    {
       "id": "fb1890f6189e475f",
       "sourceId": "fda-press",
       "source": "FDA Press Releases",
@@ -786,24 +804,6 @@
       "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
       "publishedAt": "2026-12-18T10:00:00.000Z",
       "firstSeenAt": "2026-12-18T11:50:00.141Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "ec6d19c83a351198",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "Raley's Voluntarily Recalls Raley's Fruit Cocktail in Peach and Pear Juice Because of Possible Health Risk",
-      "titleKo": null,
-      "summary": "Raley's is voluntarily recalling Raley's Fruit Cocktail in Peach and Pear Juice from Concentrate, 15 oz, from one lot because it may contain elevated levels of lead.",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767239",
-      "publishedAt": "2026-12-18T03:00:00.000Z",
-      "firstSeenAt": "2026-12-21T02:50:00.142Z",
       "dateGuessed": false
     },
     {
@@ -887,7 +887,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-23T02:30:00.137Z",
+      "lastOkAt": "2026-12-23T02:50:00.136Z",
       "ok": true
     },
     {
@@ -897,7 +897,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T02:10:00.171Z",
+      "lastOkAt": "2026-12-23T02:40:00.148Z",
       "ok": true
     },
     {
@@ -907,7 +907,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T01:50:00.313Z",
+      "lastOkAt": "2026-12-23T02:50:00.136Z",
       "ok": true
     },
     {
@@ -917,7 +917,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-22T23:50:00.215Z",
+      "lastOkAt": "2026-12-23T02:50:00.136Z",
       "ok": true
     },
     {
@@ -927,7 +927,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-22T23:50:00.215Z",
+      "lastOkAt": "2026-12-23T02:50:00.136Z",
       "ok": true
     },
     {
@@ -937,7 +937,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-22T23:50:00.215Z",
+      "lastOkAt": "2026-12-23T02:50:00.136Z",
       "ok": true
     },
     {
@@ -947,7 +947,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T20:50:00.187Z",
+      "lastOkAt": "2026-12-23T02:50:00.136Z",
       "ok": true
     },
     {
@@ -957,7 +957,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-22T23:50:00.215Z",
+      "lastOkAt": "2026-12-23T02:50:00.136Z",
       "ok": true
     },
     {
@@ -967,7 +967,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T01:50:00.313Z",
+      "lastOkAt": "2026-12-23T02:50:00.136Z",
       "ok": true
     },
     {
@@ -977,7 +977,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T00:50:00.177Z",
+      "lastOkAt": "2026-12-23T02:50:00.136Z",
       "ok": true
     },
     {
@@ -987,7 +987,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T00:50:00.177Z",
+      "lastOkAt": "2026-12-23T02:50:00.136Z",
       "ok": true
     },
     {
@@ -997,7 +997,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T00:50:00.177Z",
+      "lastOkAt": "2026-12-23T02:50:00.136Z",
       "ok": true
     },
     {
@@ -1007,7 +1007,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T00:50:00.177Z",
+      "lastOkAt": "2026-12-23T02:50:00.136Z",
       "ok": true
     }
   ],
