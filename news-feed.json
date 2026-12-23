@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T17:40:00.143Z",
-  "heartbeatAt": "2026-12-23T17:40:00.143Z",
+  "generatedAt": "2026-12-23T17:50:00.149Z",
+  "heartbeatAt": "2026-12-23T17:50:00.149Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "1cfa8f66d013788d0a3fd8a602b2435ba76b9e82",
+  "contentHash": "869d307159d8651f79d40e606b2147055994145c",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.8d2444ebc044bc03b0844f031b58f26d881bf36e.004.1",
@@ -120,6 +120,24 @@
       "url": "https://www.voakorea.com/a/un-humanitarian-aid-north-korea-2026/8239248.html",
       "publishedAt": "2026-12-23T16:03:02.000Z",
       "firstSeenAt": "2026-12-23T16:50:00.162Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "dc9d4adf294d5c98",
+      "sourceId": "kff-health-news",
+      "source": "KFF Health News",
+      "sourceKo": "KFF Health News",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Taking Stock of the Trump Administration’s Impact on America’s Health",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://kffhealthnews.org/public-health/trump-health-policies-effects-rfk-transgender-hiv-dei-vaccines-abortion-immigrants-food/",
+      "publishedAt": "2026-12-23T15:53:30.000Z",
+      "firstSeenAt": "2026-12-23T17:50:00.149Z",
       "dateGuessed": false
     },
     {
@@ -717,24 +735,6 @@
       "dateGuessed": false
     },
     {
-      "id": "b045a768724b20ee",
-      "sourceId": "kff-health-news",
-      "source": "KFF Health News",
-      "sourceKo": "KFF Health News",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
-      "firstSeenAt": "2026-12-18T11:50:00.141Z",
-      "dateGuessed": false
-    },
-    {
       "id": "4775d48d67b33838",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -815,7 +815,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-23T17:40:00.143Z",
+      "lastOkAt": "2026-12-23T17:50:00.149Z",
       "ok": true
     },
     {
@@ -845,7 +845,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-23T14:50:00.147Z",
+      "lastOkAt": "2026-12-23T17:50:00.149Z",
       "ok": true
     },
     {
@@ -855,7 +855,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-23T14:50:00.147Z",
+      "lastOkAt": "2026-12-23T17:50:00.149Z",
       "ok": true
     },
     {
@@ -865,7 +865,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-23T14:50:00.147Z",
+      "lastOkAt": "2026-12-23T17:50:00.149Z",
       "ok": true
     },
     {
@@ -885,7 +885,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T14:50:00.147Z",
+      "lastOkAt": "2026-12-23T17:50:00.149Z",
       "ok": true
     },
     {
