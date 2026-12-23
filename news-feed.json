@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T22:50:00.136Z",
-  "heartbeatAt": "2026-12-23T22:50:00.136Z",
+  "generatedAt": "2026-12-23T23:50:00.199Z",
+  "heartbeatAt": "2026-12-23T23:50:00.199Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "bca833b84fc4e1d16fee8d043f2a6c43aba9a7f2",
+  "contentHash": "04be49932ebb205ae06f202e96021e43accfd77d",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.c30f428a4b8cd4024f2d8cf829db7d5f778c51a3.001.1",
@@ -603,6 +603,24 @@
       "dateGuessed": false
     },
     {
+      "id": "7f8acfe98e432991",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "RAWR Recalls One Lot of Chicken Eats Frozen Raw Cat Food Because of Possible Salmonella Health Risk",
+      "titleKo": null,
+      "summary": "Like A Lion LLC DBA RAWR of Grass Valley, California, is voluntarily recalling one lot of its Chicken Eats frozen raw cat food because it has the potential to be contaminated with Salmonella, based on a test result from the U.S. Food and Drug Administration (FDA).",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767307",
+      "publishedAt": "2026-12-22T19:14:00.000Z",
+      "firstSeenAt": "2026-12-23T23:50:00.199Z",
+      "dateGuessed": false
+    },
+    {
       "id": "18a41dc5385a2681",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -762,24 +780,6 @@
       "url": "https://www.voakorea.com/a/8238556.html",
       "publishedAt": "2026-12-21T20:32:03.000Z",
       "firstSeenAt": "2026-12-21T20:50:00.167Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "b23f763416b51883",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "Klein's Naturals Issues Allergy Alert on Traces of Milk Allergen in Non-Dairy Chocolate Lentils",
-      "titleKo": null,
-      "summary": "Kleins Naturals in Brooklyn, NY is recalling their Chocolate Lentil Line because it may contain traces of milk. People who have an allergy or severe sensitivity to milk run the risk of serious or life-threatening allergic reaction if they consume these products.",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767271",
-      "publishedAt": "2026-12-21T20:29:00.000Z",
-      "firstSeenAt": "2026-12-22T05:50:00.173Z",
       "dateGuessed": false
     },
     {
@@ -1079,7 +1079,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-23T22:50:00.136Z",
+      "lastOkAt": "2026-12-23T23:50:00.199Z",
       "ok": true
     },
     {
@@ -1089,7 +1089,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T22:40:00.157Z",
+      "lastOkAt": "2026-12-23T23:40:00.133Z",
       "ok": true
     },
     {
@@ -1099,7 +1099,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T22:50:00.136Z",
+      "lastOkAt": "2026-12-23T23:50:00.199Z",
       "ok": true
     },
     {
@@ -1109,7 +1109,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-23T20:50:00.141Z",
+      "lastOkAt": "2026-12-23T23:50:00.199Z",
       "ok": true
     },
     {
@@ -1119,7 +1119,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-23T20:50:00.141Z",
+      "lastOkAt": "2026-12-23T23:50:00.199Z",
       "ok": true
     },
     {
@@ -1129,7 +1129,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-23T20:50:00.141Z",
+      "lastOkAt": "2026-12-23T23:50:00.199Z",
       "ok": true
     },
     {
@@ -1149,7 +1149,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T20:50:00.141Z",
+      "lastOkAt": "2026-12-23T23:50:00.199Z",
       "ok": true
     },
     {
@@ -1159,7 +1159,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T22:50:00.136Z",
+      "lastOkAt": "2026-12-23T23:50:00.199Z",
       "ok": true
     },
     {
