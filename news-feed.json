@@ -1,35 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T17:30:00.146Z",
-  "heartbeatAt": "2026-12-23T17:30:00.146Z",
+  "generatedAt": "2026-12-23T17:40:00.143Z",
+  "heartbeatAt": "2026-12-23T17:40:00.143Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "ffba0a44d6a41a27e2a136e8ab5be0134692743a",
+  "contentHash": "1cfa8f66d013788d0a3fd8a602b2435ba76b9e82",
   "alerts": [
-    {
-      "id": "urn:oid:2.49.0.1.840.0.84a83c2915c88cb96dc80658ad91433fc77c8204.001.1",
-      "event": "Freeze Warning",
-      "eventKo": "영하 추위 경보",
-      "severity": "Minor",
-      "urgency": "Past",
-      "areaDesc": "Santa Clarita Valley; San Luis Obispo County Beaches; San Luis Obispo County Inland Central Coast; Santa Barbara County Central Coast Beaches; Santa Barbara County Inland Central Coast; Lake Casitas; Ojai Valley; Central Ventura County Valleys; Calabasas and Agoura Hills; Southeastern Ventura County Valleys",
-      "areaDescKo": null,
-      "sent": "2026-12-23T17:21:00.000Z",
-      "effective": "2026-12-23T17:21:00.000Z",
-      "expires": "2026-12-23T17:36:15.000Z",
-      "onsetLocal": "12월 23일 오전 9:21",
-      "expiresLocal": "12월 23일 오전 9:36",
-      "headline": "The Freeze Warning has been cancelled.",
-      "headlineKo": null,
-      "description": "The Freeze Warning has been cancelled and is no longer in effect.",
-      "descriptionKo": null,
-      "instruction": null,
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.84a83c2915c88cb96dc80658ad91433fc77c8204.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.84a83c2915c88cb96dc80658ad91433fc77c8204.001.1"
-    },
     {
       "id": "urn:oid:2.49.0.1.840.0.8d2444ebc044bc03b0844f031b58f26d881bf36e.004.1",
       "event": "Coastal Flood Advisory",
@@ -839,7 +815,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-23T17:30:00.146Z",
+      "lastOkAt": "2026-12-23T17:40:00.143Z",
       "ok": true
     },
     {
