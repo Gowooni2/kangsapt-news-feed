@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T10:20:00.186Z",
-  "heartbeatAt": "2026-12-24T12:40:00.222Z",
+  "generatedAt": "2026-12-24T13:50:00.199Z",
+  "heartbeatAt": "2026-12-24T13:50:00.199Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "f729c7a7a22b4ce4e5736a5ecde9005431ea730e",
+  "contentHash": "ad2e27847a12f5615c16e1fe5e272b2b71ec95ed",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.dbaff2489e6c81fa0e657309ee4ca76fbfb631c1.001.1",
@@ -152,6 +152,42 @@
     }
   ],
   "items": [
+    {
+      "id": "58165de5b7019bff",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "There’s too much at stake in California for Newsom to spurn Trump’s education tax credit",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/commentary/2026/12/newsom-trump-education-tax-credit/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-24T13:00:00.000Z",
+      "firstSeenAt": "2026-12-24T13:50:00.199Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "dc791bd8a1380378",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "How Newsom reshaped California’s relationship with tribes — and where he drew the line",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/politics/2026/12/newsom-tribal-legacy-apology-vetoes/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-24T13:00:00.000Z",
+      "firstSeenAt": "2026-12-24T13:50:00.199Z",
+      "dateGuessed": false
+    },
     {
       "id": "4d73c9a0fccfc34b",
       "sourceId": "lacounty",
@@ -711,42 +747,6 @@
       "dateGuessed": false
     },
     {
-      "id": "a96482cb6d6b512b",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Newsom oversaw big changes to housing policy. What does California have to show for it?",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/housing/2026/12/gavin-newsom-housing-homelessness-policies/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-22T14:00:00.000Z",
-      "firstSeenAt": "2026-12-22T14:50:00.132Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "dabfba55b3a8f7d3",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "California in 2026: The year in pictures",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/politics/2026/12/california-in-2026-the-year-in-pictures/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-22T13:00:00.000Z",
-      "firstSeenAt": "2026-12-22T13:50:00.142Z",
-      "dateGuessed": false
-    },
-    {
       "id": "65040de04584a07d",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -1079,7 +1079,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-24T12:40:00.222Z",
+      "lastOkAt": "2026-12-24T13:50:00.199Z",
       "ok": true
     },
     {
@@ -1089,7 +1089,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T12:40:00.222Z",
+      "lastOkAt": "2026-12-24T13:40:00.139Z",
       "ok": true
     },
     {
@@ -1099,7 +1099,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T11:50:00.155Z",
+      "lastOkAt": "2026-12-24T13:50:00.199Z",
       "ok": true
     },
     {
@@ -1159,7 +1159,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T11:50:00.155Z",
+      "lastOkAt": "2026-12-24T13:50:00.199Z",
       "ok": true
     },
     {
@@ -1169,7 +1169,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T10:50:00.149Z",
+      "lastOkAt": "2026-12-24T12:50:00.152Z",
       "ok": true
     },
     {
@@ -1179,7 +1179,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T10:50:00.149Z",
+      "lastOkAt": "2026-12-24T12:50:00.152Z",
       "ok": true
     },
     {
@@ -1189,7 +1189,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T10:50:00.149Z",
+      "lastOkAt": "2026-12-24T12:50:00.152Z",
       "ok": true
     },
     {
@@ -1199,7 +1199,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T10:50:00.149Z",
+      "lastOkAt": "2026-12-24T12:50:00.152Z",
       "ok": true
     }
   ],
