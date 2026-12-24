@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T00:40:00.143Z",
-  "heartbeatAt": "2026-12-24T00:40:00.143Z",
+  "generatedAt": "2026-12-24T00:50:00.156Z",
+  "heartbeatAt": "2026-12-24T00:50:00.156Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "e9e1a5ed4d03f965a727706b74851864b82cd6f4",
+  "contentHash": "50b9678ba53274b0952dcab432658d3c15a132d9",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.c30f428a4b8cd4024f2d8cf829db7d5f778c51a3.001.1",
@@ -168,6 +168,24 @@
       "url": "https://lacounty.gov/2026/12/23/state-farm-agrees-to-extend-living-expense-payments-to-eaton-and-palisades-fire-survivors-to-january-24/?utm_source=rss&utm_medium=rss&utm_campaign=state-farm-agrees-to-extend-living-expense-payments-to-eaton-and-palisades-fire-survivors-to-january-24",
       "publishedAt": "2026-12-24T00:17:29.000Z",
       "firstSeenAt": "2026-12-24T00:40:00.143Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "602da111be7561a3",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미국과 중국, 무역 휴전 6개월 추가 연장 합의",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8239402.html",
+      "publishedAt": "2026-12-23T23:26:29.000Z",
+      "firstSeenAt": "2026-12-24T00:50:00.156Z",
       "dateGuessed": false
     },
     {
@@ -437,24 +455,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/us-iran-/8239274.html",
       "publishedAt": "2026-12-23T16:41:09.000Z",
-      "firstSeenAt": "2026-12-23T16:50:00.162Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "6f654876ec080375",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 119대 의회 마무리…한반도 법안 줄줄이 사실상 폐기",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-congress-korea-bills-web-122326-jel/8239270.html",
-      "publishedAt": "2026-12-23T16:35:44.000Z",
       "firstSeenAt": "2026-12-23T16:50:00.162Z",
       "dateGuessed": false
     },
@@ -1079,7 +1079,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-24T00:40:00.143Z",
+      "lastOkAt": "2026-12-24T00:50:00.156Z",
       "ok": true
     },
     {
@@ -1099,7 +1099,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T23:50:00.199Z",
+      "lastOkAt": "2026-12-24T00:50:00.156Z",
       "ok": true
     },
     {
@@ -1159,7 +1159,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T23:50:00.199Z",
+      "lastOkAt": "2026-12-24T00:50:00.156Z",
       "ok": true
     },
     {
@@ -1169,7 +1169,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T22:50:00.136Z",
+      "lastOkAt": "2026-12-24T00:50:00.156Z",
       "ok": true
     },
     {
@@ -1179,7 +1179,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T22:50:00.136Z",
+      "lastOkAt": "2026-12-24T00:50:00.156Z",
       "ok": true
     },
     {
@@ -1189,7 +1189,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T22:50:00.136Z",
+      "lastOkAt": "2026-12-24T00:50:00.156Z",
       "ok": true
     },
     {
@@ -1199,7 +1199,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T22:50:00.136Z",
+      "lastOkAt": "2026-12-24T00:50:00.156Z",
       "ok": true
     }
   ],
