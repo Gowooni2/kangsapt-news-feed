@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T16:40:00.158Z",
-  "heartbeatAt": "2026-12-24T16:40:00.158Z",
+  "generatedAt": "2026-12-24T16:50:00.164Z",
+  "heartbeatAt": "2026-12-24T16:50:00.164Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "6ff5011c31766d4f094fe13fa0ea557462fdd9be",
+  "contentHash": "fd45d63f1a593cc27ff9bd5a07aa888624c86337",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.8b659258dba6a2afe75d5187d827978981d8a11f.004.1",
@@ -104,6 +104,78 @@
     }
   ],
   "items": [
+    {
+      "id": "c035b38ac8470448",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "탈북민 남한생활 만족도 85%…역대 최고",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/survey-north-korean-defectors/8239660.html",
+      "publishedAt": "2026-12-24T15:59:07.000Z",
+      "firstSeenAt": "2026-12-24T16:50:00.164Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "dff08c4f1478d3b6",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "“북한 해킹 자금 59만 달러, 러시아 결제망 통해 세탁”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/trm-labs-north-korea/8239656.html",
+      "publishedAt": "2026-12-24T15:54:41.000Z",
+      "firstSeenAt": "2026-12-24T16:50:00.164Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "f5ce006d461c6070",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "올해 미 신규 대북제재 19건, 지난해 절반…표적은 IT·가상화폐로 이동",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/u-s-north-korea-sanctions/8239654.html",
+      "publishedAt": "2026-12-24T15:46:25.000Z",
+      "firstSeenAt": "2026-12-24T16:50:00.164Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "56dde7ed77588d06",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "루비오 국무장관, 신임 한국 외교장관과 첫 통화…\"철통같은 미한동맹 재확인\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us---skorea-call/8239650.html",
+      "publishedAt": "2026-12-24T15:39:33.000Z",
+      "firstSeenAt": "2026-12-24T16:50:00.164Z",
+      "dateGuessed": false
+    },
     {
       "id": "58165de5b7019bff",
       "sourceId": "calmatters",
@@ -227,24 +299,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8239373.html",
       "publishedAt": "2026-12-23T21:04:30.000Z",
-      "firstSeenAt": "2026-12-23T22:50:00.136Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "29dccce261f3af3e",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "김정은, 핵 태세 ‘결정적 추가 조치’…대미 노선은 “변화 없다”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8239374.html",
-      "publishedAt": "2026-12-23T20:59:08.000Z",
       "firstSeenAt": "2026-12-23T22:50:00.136Z",
       "dateGuessed": false
     },
@@ -429,42 +483,6 @@
       "dateGuessed": false
     },
     {
-      "id": "190158972a7b4715",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "트럼프 대통령 \"이란 즉각 타격 계획 없어\" 발언에 국제 유가 약 3% 하락",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-iran-/8239274.html",
-      "publishedAt": "2026-12-23T16:41:09.000Z",
-      "firstSeenAt": "2026-12-23T16:50:00.162Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "d0abdbf3917bc1fe",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "올해 유엔 통한 대북 인도지원금 214만 달러…2019년의 5% 수준",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/un-humanitarian-aid-north-korea-2026/8239248.html",
-      "publishedAt": "2026-12-23T16:03:02.000Z",
-      "firstSeenAt": "2026-12-23T16:50:00.162Z",
-      "dateGuessed": false
-    },
-    {
       "id": "dc9d4adf294d5c98",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -480,24 +498,6 @@
       "url": "https://kffhealthnews.org/public-health/trump-health-policies-effects-rfk-transgender-hiv-dei-vaccines-abortion-immigrants-food/",
       "publishedAt": "2026-12-23T15:53:30.000Z",
       "firstSeenAt": "2026-12-23T17:50:00.149Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "643d9cf308748f95",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[2026 연말기획] 2. 북러 군사협력과 북중 밀착…한반도 안보 환경 변화",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8239198.html",
-      "publishedAt": "2026-12-23T13:09:34.000Z",
-      "firstSeenAt": "2026-12-23T14:50:00.147Z",
       "dateGuessed": false
     },
     {
@@ -1031,7 +1031,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-24T16:40:00.158Z",
+      "lastOkAt": "2026-12-24T16:50:00.164Z",
       "ok": true
     },
     {
@@ -1051,7 +1051,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T15:50:00.163Z",
+      "lastOkAt": "2026-12-24T16:50:00.164Z",
       "ok": true
     },
     {
@@ -1111,7 +1111,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T15:50:00.163Z",
+      "lastOkAt": "2026-12-24T16:50:00.164Z",
       "ok": true
     },
     {
@@ -1121,7 +1121,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T14:50:00.163Z",
+      "lastOkAt": "2026-12-24T16:50:00.164Z",
       "ok": true
     },
     {
@@ -1131,7 +1131,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T14:50:00.163Z",
+      "lastOkAt": "2026-12-24T16:50:00.164Z",
       "ok": true
     },
     {
@@ -1141,7 +1141,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T14:50:00.163Z",
+      "lastOkAt": "2026-12-24T16:50:00.164Z",
       "ok": true
     },
     {
@@ -1151,7 +1151,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T14:50:00.163Z",
+      "lastOkAt": "2026-12-24T16:50:00.164Z",
       "ok": true
     }
   ],
