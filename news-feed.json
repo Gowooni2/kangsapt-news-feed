@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T23:50:00.199Z",
-  "heartbeatAt": "2026-12-23T23:50:00.199Z",
+  "generatedAt": "2026-12-24T00:40:00.143Z",
+  "heartbeatAt": "2026-12-24T00:40:00.143Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "04be49932ebb205ae06f202e96021e43accfd77d",
+  "contentHash": "e9e1a5ed4d03f965a727706b74851864b82cd6f4",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.c30f428a4b8cd4024f2d8cf829db7d5f778c51a3.001.1",
@@ -152,6 +152,24 @@
     }
   ],
   "items": [
+    {
+      "id": "4d73c9a0fccfc34b",
+      "sourceId": "lacounty",
+      "source": "LA County",
+      "sourceKo": "LA 카운티",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "State Farm Agrees to Extend Living Expense Payments to Eaton and Palisades Fire Survivors to January 24",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://lacounty.gov/2026/12/23/state-farm-agrees-to-extend-living-expense-payments-to-eaton-and-palisades-fire-survivors-to-january-24/?utm_source=rss&utm_medium=rss&utm_campaign=state-farm-agrees-to-extend-living-expense-payments-to-eaton-and-palisades-fire-survivors-to-january-24",
+      "publishedAt": "2026-12-24T00:17:29.000Z",
+      "firstSeenAt": "2026-12-24T00:40:00.143Z",
+      "dateGuessed": false
+    },
     {
       "id": "9eee8ea5fff809c1",
       "sourceId": "voa-ko-world",
@@ -999,24 +1017,6 @@
       "dateGuessed": false
     },
     {
-      "id": "75cb7ec7528b6cdf",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Public Defender, ACLU, and Coalition of Elected Officials, Civil Rights Leaders and Survivors Challenge District Attorney’s Continued Pursuit of Death Penalty",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://lacounty.gov/2026/12/15/public-defender-aclu-and-coalition-of-elected-officials-civil-rights-leaders-and-survivors-challenge-district-attorneys-continued-pursuit-of-death-penalty/?utm_source=rss&utm_medium=rss&utm_campaign=public-defender-aclu-and-coalition-of-elected-officials-civil-rights-leaders-and-survivors-challenge-district-attorneys-continued-pursuit-of-death-penalty",
-      "publishedAt": "2026-12-15T17:37:02.000Z",
-      "firstSeenAt": "2026-12-23T20:10:00.144Z",
-      "dateGuessed": false
-    },
-    {
       "id": "c8dbfde74e30ba22",
       "sourceId": "fda-press",
       "source": "FDA Press Releases",
@@ -1079,7 +1079,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-23T23:50:00.199Z",
+      "lastOkAt": "2026-12-24T00:40:00.143Z",
       "ok": true
     },
     {
@@ -1089,7 +1089,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-23T23:40:00.133Z",
+      "lastOkAt": "2026-12-24T00:40:00.143Z",
       "ok": true
     },
     {
