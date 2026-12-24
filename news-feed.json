@@ -1,59 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:50:00.199Z",
-  "heartbeatAt": "2026-12-24T15:00:00.216Z",
+  "generatedAt": "2026-12-24T16:00:00.202Z",
+  "heartbeatAt": "2026-12-24T16:00:00.202Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "ad2e27847a12f5615c16e1fe5e272b2b71ec95ed",
+  "contentHash": "2ee3d363fe215d97ed896cbe99e16859445b0c6e",
   "alerts": [
-    {
-      "id": "urn:oid:2.49.0.1.840.0.dbaff2489e6c81fa0e657309ee4ca76fbfb631c1.001.1",
-      "event": "Freeze Warning",
-      "eventKo": "영하 추위 경보",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "areaDesc": "Ojai Valley; Calabasas and Agoura Hills",
-      "areaDescKo": null,
-      "sent": "2026-12-24T10:18:00.000Z",
-      "effective": "2026-12-24T10:18:00.000Z",
-      "expires": "2026-12-24T16:00:00.000Z",
-      "onsetLocal": "12월 24일 오전 2:18",
-      "expiresLocal": "12월 24일 오전 8:00",
-      "headline": "Freeze Warning issued December 24 at 2:18AM PST until December 24 at 8:00AM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "* WHAT...Sub-freezing temperatures as low as 28 expected.\n* WHERE...Calabasas and Agoura Hills and Ojai Valley.\n* WHEN...Until 8 AM PST this morning.\n* IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation. Very cold temperatures can lead to hypothermia with prolonged exposure.",
-      "descriptionKo": null,
-      "instruction": "Take steps now to protect tender plants from the cold.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.dbaff2489e6c81fa0e657309ee4ca76fbfb631c1.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.dbaff2489e6c81fa0e657309ee4ca76fbfb631c1.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.dbaff2489e6c81fa0e657309ee4ca76fbfb631c1.002.1",
-      "event": "Freeze Warning",
-      "eventKo": "영하 추위 경보",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "areaDesc": "Antelope Valley",
-      "areaDescKo": null,
-      "sent": "2026-12-24T10:18:00.000Z",
-      "effective": "2026-12-24T10:18:00.000Z",
-      "expires": "2026-12-24T16:00:00.000Z",
-      "onsetLocal": "12월 24일 오전 2:18",
-      "expiresLocal": "12월 24일 오전 8:00",
-      "headline": "Freeze Warning issued December 24 at 2:18AM PST until December 24 at 8:00AM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "* WHAT...Sub-freezing temperatures as low as 21.\n* WHERE...Antelope Valley.\n* WHEN...Until 8 AM PST this morning.\n* IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation. Very cold temperatures can lead to hypothermia with prolonged exposure.",
-      "descriptionKo": null,
-      "instruction": "Take steps now to protect tender plants from the cold.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.dbaff2489e6c81fa0e657309ee4ca76fbfb631c1.002.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.dbaff2489e6c81fa0e657309ee4ca76fbfb631c1.002.1"
-    },
     {
       "id": "urn:oid:2.49.0.1.840.0.75a1456e677c146a0090e1ea43ee0ec99214490d.001.1",
       "event": "Coastal Flood Warning",
@@ -1079,7 +1031,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-24T15:00:00.216Z",
+      "lastOkAt": "2026-12-24T16:00:00.202Z",
       "ok": true
     },
     {
@@ -1089,7 +1041,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T14:40:00.237Z",
+      "lastOkAt": "2026-12-24T15:40:00.194Z",
       "ok": true
     },
     {
@@ -1099,7 +1051,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T14:50:00.163Z",
+      "lastOkAt": "2026-12-24T15:50:00.163Z",
       "ok": true
     },
     {
@@ -1159,7 +1111,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T14:50:00.163Z",
+      "lastOkAt": "2026-12-24T15:50:00.163Z",
       "ok": true
     },
     {
