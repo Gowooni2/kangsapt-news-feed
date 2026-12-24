@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T20:40:00.172Z",
-  "heartbeatAt": "2026-12-24T20:40:00.172Z",
+  "generatedAt": "2026-12-24T20:50:00.182Z",
+  "heartbeatAt": "2026-12-24T20:50:00.182Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "6ea6e6c1aad11b3c3d6c90aa9638c76b4c579286",
+  "contentHash": "7f9a643ad75932e5bc7cf4cbe3ae9e59e0a72756",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.9423155e28c4cd02a02c7976d8ac4585b724c30d.001.1",
@@ -200,6 +200,42 @@
     }
   ],
   "items": [
+    {
+      "id": "fd89b2517ff1b4ac",
+      "sourceId": "voa-ko-brief",
+      "source": "VOA 한국어 · 뉴스 브리핑",
+      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "VOA 뉴스 브리핑 12월 25일",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8239739.html",
+      "publishedAt": "2026-12-24T19:37:16.000Z",
+      "firstSeenAt": "2026-12-24T20:50:00.182Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "8b25ca9e08d31efb",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "러시아, 전 자유유럽방송 기자에 징역 13년 선고",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/russia-rfe-rl-journalist-sentence/8239737.html",
+      "publishedAt": "2026-12-24T19:26:50.000Z",
+      "firstSeenAt": "2026-12-24T20:50:00.182Z",
+      "dateGuessed": false
+    },
     {
       "id": "373df46ee26df807",
       "sourceId": "ca-governor",
@@ -594,24 +630,6 @@
       "url": "https://www.gov.ca.gov/2026/12/23/states-behavioral-health-program-a-success-12000-californians-connected-to-providers/",
       "publishedAt": "2026-12-23T19:09:13.000Z",
       "firstSeenAt": "2026-12-23T19:50:00.191Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "3841556616f5245d",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "러시아, 성탄절 휴전 몇 시간 앞두고 우크라 대규모 공습…최소 19명 사망",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-russia-ukraine/8239284.html",
-      "publishedAt": "2026-12-23T16:55:00.000Z",
-      "firstSeenAt": "2026-12-23T18:50:00.133Z",
       "dateGuessed": false
     },
     {
@@ -1127,7 +1145,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-24T20:40:00.172Z",
+      "lastOkAt": "2026-12-24T20:50:00.182Z",
       "ok": true
     },
     {
@@ -1147,7 +1165,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T19:50:00.197Z",
+      "lastOkAt": "2026-12-24T20:50:00.182Z",
       "ok": true
     },
     {
@@ -1157,7 +1175,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-24T17:50:00.161Z",
+      "lastOkAt": "2026-12-24T20:50:00.182Z",
       "ok": true
     },
     {
@@ -1167,7 +1185,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-24T17:50:00.161Z",
+      "lastOkAt": "2026-12-24T20:50:00.182Z",
       "ok": true
     },
     {
@@ -1177,7 +1195,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-24T17:50:00.161Z",
+      "lastOkAt": "2026-12-24T20:50:00.182Z",
       "ok": true
     },
     {
@@ -1187,7 +1205,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T14:50:00.163Z",
+      "lastOkAt": "2026-12-24T20:50:00.182Z",
       "ok": true
     },
     {
@@ -1197,7 +1215,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T17:50:00.161Z",
+      "lastOkAt": "2026-12-24T20:50:00.182Z",
       "ok": true
     },
     {
@@ -1207,7 +1225,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T19:50:00.197Z",
+      "lastOkAt": "2026-12-24T20:50:00.182Z",
       "ok": true
     },
     {
@@ -1217,7 +1235,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T18:50:00.227Z",
+      "lastOkAt": "2026-12-24T20:50:00.182Z",
       "ok": true
     },
     {
@@ -1227,7 +1245,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T18:50:00.227Z",
+      "lastOkAt": "2026-12-24T20:50:00.182Z",
       "ok": true
     },
     {
@@ -1237,7 +1255,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T18:50:00.227Z",
+      "lastOkAt": "2026-12-24T20:50:00.182Z",
       "ok": true
     },
     {
@@ -1247,7 +1265,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-24T18:50:00.227Z",
+      "lastOkAt": "2026-12-24T20:50:00.182Z",
       "ok": true
     }
   ],
