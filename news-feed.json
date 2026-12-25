@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T10:00:00.171Z",
-  "heartbeatAt": "2026-12-25T14:10:00.183Z",
+  "generatedAt": "2026-12-25T15:00:00.195Z",
+  "heartbeatAt": "2026-12-25T15:00:00.195Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "d32c4567e59d0b772139c5c8b35dd07ce7249e35",
+  "contentHash": "e43ecf23f9e76e82ff9d6860c17d2de931f379e0",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.76c8c57f038240d4a2a6e54b726c856be345499d.001.1",
@@ -1083,24 +1083,6 @@
       "dateGuessed": false
     },
     {
-      "id": "05fa46f9120a06d0",
-      "sourceId": "fda-press",
-      "source": "FDA Press Releases",
-      "sourceKo": "미국 식품의약국(FDA)",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
-      "publishedAt": "2026-12-15T14:52:27.000Z",
-      "firstSeenAt": "2026-12-15T15:20:00.152Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1f35a77bec5d8781",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -1127,7 +1109,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-25T14:10:00.183Z",
+      "lastOkAt": "2026-12-25T15:00:00.195Z",
       "ok": true
     },
     {
@@ -1137,7 +1119,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T14:10:00.183Z",
+      "lastOkAt": "2026-12-25T14:40:00.189Z",
       "ok": true
     },
     {
@@ -1147,7 +1129,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T13:50:00.236Z",
+      "lastOkAt": "2026-12-25T14:50:00.193Z",
       "ok": true
     },
     {
@@ -1157,7 +1139,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-25T11:50:00.178Z",
+      "lastOkAt": "2026-12-25T14:50:00.193Z",
       "ok": true
     },
     {
@@ -1167,7 +1149,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-25T11:50:00.178Z",
+      "lastOkAt": "2026-12-25T14:50:00.193Z",
       "ok": true
     },
     {
@@ -1177,7 +1159,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-25T11:50:00.178Z",
+      "lastOkAt": "2026-12-25T14:50:00.193Z",
       "ok": true
     },
     {
@@ -1187,7 +1169,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T08:50:00.187Z",
+      "lastOkAt": "2026-12-25T14:50:00.193Z",
       "ok": true
     },
     {
@@ -1197,7 +1179,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T11:50:00.178Z",
+      "lastOkAt": "2026-12-25T14:50:00.193Z",
       "ok": true
     },
     {
@@ -1207,7 +1189,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T13:50:00.236Z",
+      "lastOkAt": "2026-12-25T14:50:00.193Z",
       "ok": true
     },
     {
@@ -1217,7 +1199,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T12:50:00.196Z",
+      "lastOkAt": "2026-12-25T14:50:00.193Z",
       "ok": true
     },
     {
@@ -1227,7 +1209,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T12:50:00.196Z",
+      "lastOkAt": "2026-12-25T14:50:00.193Z",
       "ok": true
     },
     {
@@ -1237,7 +1219,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T12:50:00.196Z",
+      "lastOkAt": "2026-12-25T14:50:00.193Z",
       "ok": true
     },
     {
@@ -1247,7 +1229,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T12:50:00.196Z",
+      "lastOkAt": "2026-12-25T14:50:00.193Z",
       "ok": true
     }
   ],
