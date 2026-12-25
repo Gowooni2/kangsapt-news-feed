@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T20:20:00.166Z",
-  "heartbeatAt": "2026-12-25T20:20:00.166Z",
+  "generatedAt": "2026-12-25T20:50:00.183Z",
+  "heartbeatAt": "2026-12-25T20:50:00.183Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "3c3683b1929ad96b7c16c207ce5e987d8f7fd3b5",
+  "contentHash": "2d326f6fd3677b8f77bca145c1fca01f9df2c3f5",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.08cd5ac232140cf4b15bc69d9bb14225c8dae23d.002.1",
@@ -201,6 +201,78 @@
   ],
   "items": [
     {
+      "id": "6596d822fde9db99",
+      "sourceId": "voa-ko-brief",
+      "source": "VOA 한국어 · 뉴스 브리핑",
+      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "VOA 뉴스 브리핑 12월 26일",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8240145.html",
+      "publishedAt": "2026-12-25T20:45:06.000Z",
+      "firstSeenAt": "2026-12-25T20:50:00.183Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "c0ede9db0a58223a",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "평화 기대 속 베들레헴에서 수천 명 성탄절 기념",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/bethlehem-celebrations/8240141.html",
+      "publishedAt": "2026-12-25T20:23:52.000Z",
+      "firstSeenAt": "2026-12-25T20:50:00.183Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "b79c1ad183d9157c",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "교황, 성탄 메시지서 “인류애를 발휘하자” 촉구",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8240122.html",
+      "publishedAt": "2026-12-25T19:14:33.000Z",
+      "firstSeenAt": "2026-12-25T20:50:00.183Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "7efcfc508a32fd58",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프 “‘대중 반도체 수출통제법’ 서명할 것” … 중국은 '보복' 위협",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-trump-si-chips/8240120.html",
+      "publishedAt": "2026-12-25T19:07:47.000Z",
+      "firstSeenAt": "2026-12-25T20:50:00.183Z",
+      "dateGuessed": false
+    },
+    {
       "id": "4b2272b690a68c08",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -273,24 +345,6 @@
       "dateGuessed": false
     },
     {
-      "id": "da4e2c06d8a16cd0",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "러시아·우크라이나, 각각 성탄절 휴전 위반 보고",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-russia-ukraine-ceasefire/8240037.html",
-      "publishedAt": "2026-12-25T15:57:24.000Z",
-      "firstSeenAt": "2026-12-25T16:50:00.163Z",
-      "dateGuessed": false
-    },
-    {
       "id": "9d883b653e31dbdf",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
@@ -324,24 +378,6 @@
       "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767346",
       "publishedAt": "2026-12-24T22:23:00.000Z",
       "firstSeenAt": "2026-12-25T17:50:00.207Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "79414f2ba5889322",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "우크라이나·러시아, 미국 중재 연휴 휴전 첫날 \"대규모 공습 보고 없어\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-russia-ukraine-ceasefire-/8239780.html",
-      "publishedAt": "2026-12-24T22:22:59.000Z",
-      "firstSeenAt": "2026-12-24T22:50:00.175Z",
       "dateGuessed": false
     },
     {
@@ -449,24 +485,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/political-scientists-impeachment/8239707.html",
       "publishedAt": "2026-12-24T18:01:30.000Z",
-      "firstSeenAt": "2026-12-24T18:50:00.227Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "586d0a6a80586961",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "유엔, 폴라드 임시 사무총장 임명…사상 첫 여성 수장",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/un-caretaker-secretary-general/8239704.html",
-      "publishedAt": "2026-12-24T17:51:06.000Z",
       "firstSeenAt": "2026-12-24T18:50:00.227Z",
       "dateGuessed": false
     },
@@ -1019,7 +1037,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-25T20:20:00.166Z",
+      "lastOkAt": "2026-12-25T20:50:00.183Z",
       "ok": true
     },
     {
@@ -1029,7 +1047,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T20:10:00.207Z",
+      "lastOkAt": "2026-12-25T20:40:00.171Z",
       "ok": true
     },
     {
@@ -1039,7 +1057,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T19:50:00.191Z",
+      "lastOkAt": "2026-12-25T20:50:00.183Z",
       "ok": true
     },
     {
@@ -1049,7 +1067,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-25T17:50:00.207Z",
+      "lastOkAt": "2026-12-25T20:50:00.183Z",
       "ok": true
     },
     {
@@ -1059,7 +1077,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-25T17:50:00.207Z",
+      "lastOkAt": "2026-12-25T20:50:00.183Z",
       "ok": true
     },
     {
@@ -1069,7 +1087,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-25T17:50:00.207Z",
+      "lastOkAt": "2026-12-25T20:50:00.183Z",
       "ok": true
     },
     {
@@ -1079,7 +1097,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T14:50:00.193Z",
+      "lastOkAt": "2026-12-25T20:50:00.183Z",
       "ok": true
     },
     {
@@ -1089,7 +1107,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T17:50:00.207Z",
+      "lastOkAt": "2026-12-25T20:50:00.183Z",
       "ok": true
     },
     {
@@ -1099,7 +1117,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T19:50:00.191Z",
+      "lastOkAt": "2026-12-25T20:50:00.183Z",
       "ok": true
     },
     {
@@ -1109,7 +1127,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T18:50:00.207Z",
+      "lastOkAt": "2026-12-25T20:50:00.183Z",
       "ok": true
     },
     {
@@ -1119,7 +1137,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T18:50:00.207Z",
+      "lastOkAt": "2026-12-25T20:50:00.183Z",
       "ok": true
     },
     {
@@ -1129,7 +1147,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T18:50:00.207Z",
+      "lastOkAt": "2026-12-25T20:50:00.183Z",
       "ok": true
     },
     {
@@ -1139,7 +1157,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T18:50:00.207Z",
+      "lastOkAt": "2026-12-25T20:50:00.183Z",
       "ok": true
     }
   ],
