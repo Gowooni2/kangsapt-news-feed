@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T16:50:00.163Z",
-  "heartbeatAt": "2026-12-25T16:50:00.163Z",
+  "generatedAt": "2026-12-25T17:40:00.185Z",
+  "heartbeatAt": "2026-12-25T17:40:00.185Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "5dc856c74b5cae9d5337093b1d7b388e16d6e8d6",
+  "contentHash": "45a788d6645bc7ea89710b67965dadeb6ee5108d",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.9ee9fbfb1ed4b7cd141ed0831ea4f6b203959005.001.1",
@@ -1047,24 +1047,6 @@
       "dateGuessed": false
     },
     {
-      "id": "68927e0788fee47c",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Nearly $1 Million Paid to Catalina Island Wage Theft Victims Following Conviction of Hotel, Restaurant Owner",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://lacounty.gov/2026/12/15/nearly-1-million-paid-to-catalina-island-wage-theft-victims-following-conviction-of-hotel-restaurant-owner/?utm_source=rss&utm_medium=rss&utm_campaign=nearly-1-million-paid-to-catalina-island-wage-theft-victims-following-conviction-of-hotel-restaurant-owner",
-      "publishedAt": "2026-12-15T17:39:10.000Z",
-      "firstSeenAt": "2026-12-23T20:10:00.144Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1f35a77bec5d8781",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -1091,7 +1073,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-25T16:50:00.163Z",
+      "lastOkAt": "2026-12-25T17:40:00.185Z",
       "ok": true
     },
     {
@@ -1101,7 +1083,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T16:40:00.192Z",
+      "lastOkAt": "2026-12-25T17:40:00.185Z",
       "ok": true
     },
     {
