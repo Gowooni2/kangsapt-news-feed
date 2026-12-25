@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T17:50:00.207Z",
-  "heartbeatAt": "2026-12-25T17:50:00.207Z",
+  "generatedAt": "2026-12-25T18:50:00.207Z",
+  "heartbeatAt": "2026-12-25T18:50:00.207Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "18f9305a2c9d9a866506278ff4cfad6d361d5c92",
+  "contentHash": "b5067c03ad1becbdaa54d7fa29c65eea319e9933",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.9ee9fbfb1ed4b7cd141ed0831ea4f6b203959005.001.1",
@@ -201,6 +201,42 @@
   ],
   "items": [
     {
+      "id": "4b2272b690a68c08",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "수단 군부 “에티오피아 국경 넘어온 반군과 교전 중”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/sudan-conflict-/8240108.html",
+      "publishedAt": "2026-12-25T18:34:03.000Z",
+      "firstSeenAt": "2026-12-25T18:50:00.207Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "3d5fccfa6c539f5f",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[한국은 지금] 경남 거제시, 6.25 전쟁 중 흥남 철수 때 피란민 구조한 `매러디스 빅토리호’ 기적 기념행사",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/christmas-meredith-victory/8240067.html",
+      "publishedAt": "2026-12-25T16:48:25.000Z",
+      "firstSeenAt": "2026-12-25T18:50:00.207Z",
+      "dateGuessed": false
+    },
+    {
       "id": "7db3dcd92f90754e",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -305,24 +341,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/us-russia-ukraine-ceasefire-/8239780.html",
       "publishedAt": "2026-12-24T22:22:59.000Z",
-      "firstSeenAt": "2026-12-24T22:50:00.175Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "042facb7cf82d396",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "쿠웨이트군, 적대적 드론 요격…아랍권 “이란 공격 규탄”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/iran-regional-attacks/8239779.html",
-      "publishedAt": "2026-12-24T22:19:23.000Z",
       "firstSeenAt": "2026-12-24T22:50:00.175Z",
       "dateGuessed": false
     },
@@ -467,24 +485,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/survey-north-korean-defectors/8239660.html",
       "publishedAt": "2026-12-24T15:59:07.000Z",
-      "firstSeenAt": "2026-12-24T16:50:00.164Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "dff08c4f1478d3b6",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "“북한 해킹 자금 59만 달러, 러시아 결제망 통해 세탁”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/trm-labs-north-korea/8239656.html",
-      "publishedAt": "2026-12-24T15:54:41.000Z",
       "firstSeenAt": "2026-12-24T16:50:00.164Z",
       "dateGuessed": false
     },
@@ -1037,7 +1037,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-25T17:50:00.207Z",
+      "lastOkAt": "2026-12-25T18:50:00.207Z",
       "ok": true
     },
     {
@@ -1047,7 +1047,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T17:40:00.185Z",
+      "lastOkAt": "2026-12-25T18:40:00.170Z",
       "ok": true
     },
     {
@@ -1057,7 +1057,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T17:50:00.207Z",
+      "lastOkAt": "2026-12-25T18:50:00.207Z",
       "ok": true
     },
     {
@@ -1117,7 +1117,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T17:50:00.207Z",
+      "lastOkAt": "2026-12-25T18:50:00.207Z",
       "ok": true
     },
     {
@@ -1127,7 +1127,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T16:50:00.163Z",
+      "lastOkAt": "2026-12-25T18:50:00.207Z",
       "ok": true
     },
     {
@@ -1137,7 +1137,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T16:50:00.163Z",
+      "lastOkAt": "2026-12-25T18:50:00.207Z",
       "ok": true
     },
     {
@@ -1147,7 +1147,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T16:50:00.163Z",
+      "lastOkAt": "2026-12-25T18:50:00.207Z",
       "ok": true
     },
     {
@@ -1157,7 +1157,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T16:50:00.163Z",
+      "lastOkAt": "2026-12-25T18:50:00.207Z",
       "ok": true
     }
   ],
