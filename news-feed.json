@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T15:00:00.195Z",
-  "heartbeatAt": "2026-12-25T15:00:00.195Z",
+  "generatedAt": "2026-12-25T15:20:00.185Z",
+  "heartbeatAt": "2026-12-25T15:20:00.185Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "e43ecf23f9e76e82ff9d6860c17d2de931f379e0",
+  "contentHash": "605fcad30c62e3282bf94ba9d8d41f43eea1f962",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.76c8c57f038240d4a2a6e54b726c856be345499d.001.1",
@@ -125,30 +125,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.17d4403578715f61ad0d1bc73ac97993db529551.005.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.17d4403578715f61ad0d1bc73ac97993db529551.005.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.5464324ef99b766a9b2400754432f3c87afc9d6d.001.1",
-      "event": "Freeze Warning",
-      "eventKo": "영하 추위 경보",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "areaDesc": "Calabasas and Agoura Hills",
-      "areaDescKo": null,
-      "sent": "2026-12-25T02:01:00.000Z",
-      "effective": "2026-12-25T02:01:00.000Z",
-      "expires": "2026-12-25T15:15:00.000Z",
-      "onsetLocal": "12월 25일 오전 12:00",
-      "expiresLocal": "12월 25일 오전 7:15",
-      "headline": "Freeze Warning issued December 24 at 6:01PM PST until December 25 at 8:00AM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "* WHAT...Sub-freezing temperatures of 27 to 32 are expected along the 101 including Westlake Village, Agoura Hills, & Calabasas areas. Locally across Stokes and Sleeper Canyons including Malibu Creek Campground could drop as low as 22.\n* WHERE...Calabasas, Agoura Hills, & Westlake Village\n* WHEN...From midnight tonight to 8 AM PST Friday.\n* IMPACTS...Frost and freeze conditions could kill crops, other sensitive vegetation and possibly damage unprotected outdoor plumbing.",
-      "descriptionKo": null,
-      "instruction": "Take steps now to protect tender plants from the cold.\nTo prevent water pipes from freezing; wrap or drain or allow them to drip slowly.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.5464324ef99b766a9b2400754432f3c87afc9d6d.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.5464324ef99b766a9b2400754432f3c87afc9d6d.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.2ad14696a63394782d717078fc8f504d7eb9af02.001.1",
@@ -1109,7 +1085,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-25T15:00:00.195Z",
+      "lastOkAt": "2026-12-25T15:20:00.185Z",
       "ok": true
     },
     {
@@ -1119,7 +1095,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T14:40:00.189Z",
+      "lastOkAt": "2026-12-25T15:10:00.206Z",
       "ok": true
     },
     {
