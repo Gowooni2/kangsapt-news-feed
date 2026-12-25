@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T16:40:00.192Z",
-  "heartbeatAt": "2026-12-25T16:40:00.192Z",
+  "generatedAt": "2026-12-25T16:50:00.163Z",
+  "heartbeatAt": "2026-12-25T16:50:00.163Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "53c67b198d2ad4eb195c0f388e0a6ec9f072e0a2",
+  "contentHash": "5dc856c74b5cae9d5337093b1d7b388e16d6e8d6",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.9ee9fbfb1ed4b7cd141ed0831ea4f6b203959005.001.1",
@@ -201,6 +201,78 @@
   ],
   "items": [
     {
+      "id": "7db3dcd92f90754e",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "새해 앞두고 중동에 긴장과 불확실성 ‘여전’",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-iran/8240051.html",
+      "publishedAt": "2026-12-25T16:32:58.000Z",
+      "firstSeenAt": "2026-12-25T16:50:00.163Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "65b7277b6b088b4f",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "유엔, 올해 신규 대북 인도지원 제재 면제 10건 승인…작년의 '10배'",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/un-humanitarian-sanctions-exemption/8240048.html",
+      "publishedAt": "2026-12-25T16:18:14.000Z",
+      "firstSeenAt": "2026-12-25T16:50:00.163Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "da4e2c06d8a16cd0",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "러시아·우크라이나, 각각 성탄절 휴전 위반 보고",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-russia-ukraine-ceasefire/8240037.html",
+      "publishedAt": "2026-12-25T15:57:24.000Z",
+      "firstSeenAt": "2026-12-25T16:50:00.163Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "9d883b653e31dbdf",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 120대 의회 출범 앞두고…한반도 정책 이끌 새 얼굴은",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-congress-korea-lineup-122526/8240029.html",
+      "publishedAt": "2026-12-25T15:35:49.000Z",
+      "firstSeenAt": "2026-12-25T16:50:00.163Z",
+      "dateGuessed": false
+    },
+    {
       "id": "79414f2ba5889322",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
@@ -291,24 +363,6 @@
       "dateGuessed": false
     },
     {
-      "id": "8b25ca9e08d31efb",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "러시아, 전 자유유럽방송 기자에 징역 13년 선고",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/russia-rfe-rl-journalist-sentence/8239737.html",
-      "publishedAt": "2026-12-24T19:26:50.000Z",
-      "firstSeenAt": "2026-12-24T20:50:00.182Z",
-      "dateGuessed": false
-    },
-    {
       "id": "373df46ee26df807",
       "sourceId": "ca-governor",
       "source": "Office of the Governor of California",
@@ -381,24 +435,6 @@
       "dateGuessed": false
     },
     {
-      "id": "b4a4150f3500e9fe",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "축출된 방글라데시 전 총리 귀국 여부 불투명",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/bangladesh-former-pm-return-/8239700.html",
-      "publishedAt": "2026-12-24T17:42:44.000Z",
-      "firstSeenAt": "2026-12-24T18:50:00.227Z",
-      "dateGuessed": false
-    },
-    {
       "id": "c035b38ac8470448",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -431,42 +467,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/trm-labs-north-korea/8239656.html",
       "publishedAt": "2026-12-24T15:54:41.000Z",
-      "firstSeenAt": "2026-12-24T16:50:00.164Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "f5ce006d461c6070",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "올해 미 신규 대북제재 19건, 지난해 절반…표적은 IT·가상화폐로 이동",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/u-s-north-korea-sanctions/8239654.html",
-      "publishedAt": "2026-12-24T15:46:25.000Z",
-      "firstSeenAt": "2026-12-24T16:50:00.164Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "56dde7ed77588d06",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "루비오 국무장관, 신임 한국 외교장관과 첫 통화…\"철통같은 미한동맹 재확인\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us---skorea-call/8239650.html",
-      "publishedAt": "2026-12-24T15:39:33.000Z",
       "firstSeenAt": "2026-12-24T16:50:00.164Z",
       "dateGuessed": false
     },
@@ -1091,7 +1091,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-25T16:40:00.192Z",
+      "lastOkAt": "2026-12-25T16:50:00.163Z",
       "ok": true
     },
     {
@@ -1111,7 +1111,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T15:50:00.168Z",
+      "lastOkAt": "2026-12-25T16:50:00.163Z",
       "ok": true
     },
     {
@@ -1171,7 +1171,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T15:50:00.168Z",
+      "lastOkAt": "2026-12-25T16:50:00.163Z",
       "ok": true
     },
     {
@@ -1181,7 +1181,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T14:50:00.193Z",
+      "lastOkAt": "2026-12-25T16:50:00.163Z",
       "ok": true
     },
     {
@@ -1191,7 +1191,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T14:50:00.193Z",
+      "lastOkAt": "2026-12-25T16:50:00.163Z",
       "ok": true
     },
     {
@@ -1201,7 +1201,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T14:50:00.193Z",
+      "lastOkAt": "2026-12-25T16:50:00.163Z",
       "ok": true
     },
     {
@@ -1211,7 +1211,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T14:50:00.193Z",
+      "lastOkAt": "2026-12-25T16:50:00.163Z",
       "ok": true
     }
   ],
