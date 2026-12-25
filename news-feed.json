@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T17:40:00.185Z",
-  "heartbeatAt": "2026-12-25T17:40:00.185Z",
+  "generatedAt": "2026-12-25T17:50:00.207Z",
+  "heartbeatAt": "2026-12-25T17:50:00.207Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "45a788d6645bc7ea89710b67965dadeb6ee5108d",
+  "contentHash": "18f9305a2c9d9a866506278ff4cfad6d361d5c92",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.9ee9fbfb1ed4b7cd141ed0831ea4f6b203959005.001.1",
@@ -270,6 +270,24 @@
       "url": "https://www.voakorea.com/a/us-congress-korea-lineup-122526/8240029.html",
       "publishedAt": "2026-12-25T15:35:49.000Z",
       "firstSeenAt": "2026-12-25T16:50:00.163Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "ef079c885f8cf206",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "Ballerina Farm Issues Voluntary Recall on Tomato Relish and Chunky Pear & Apple Sauce Because of Possible Health Risk",
+      "titleKo": null,
+      "summary": "Ballerina Farm of Kamas, Utah is voluntarily recalling all jars of Ballerina Farm Tomato Relish and Chunky Pear & Apple Sauce because they have the potential to be contaminated with Clostridium botulinum, a bacterium that can cause life-threatening illness or death. Consumers…",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767346",
+      "publishedAt": "2026-12-24T22:23:00.000Z",
+      "firstSeenAt": "2026-12-25T17:50:00.207Z",
       "dateGuessed": false
     },
     {
@@ -813,24 +831,6 @@
       "dateGuessed": false
     },
     {
-      "id": "4641f28887abf606",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "FSIS Issues Public Health Alert For Bean, Rice & Cheese Burrito Product That May Contain Turkey Breakfast Burrito Filling and An Undeclared Allergenpha",
-      "titleKo": null,
-      "summary": "WASHINGTON, Dec. 22, 2026 - The U.S. Department of Agriculture's Food Safety and Inspection Service (FSIS) is issuing a public health alert for a bean, rice &amp; cheese burrito product...",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767286",
-      "publishedAt": "2026-12-22T15:00:00.000Z",
-      "firstSeenAt": "2026-12-23T02:50:00.136Z",
-      "dateGuessed": false
-    },
-    {
       "id": "86db684c58fb28b1",
       "sourceId": "ca-governor",
       "source": "Office of the Governor of California",
@@ -1011,42 +1011,6 @@
       "dateGuessed": false
     },
     {
-      "id": "31d0988acb5f0bcf",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "LA County HSH Stands with City of LA Leaders as They Plan New Homelessness Department",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://lacounty.gov/2026/12/15/la-county-hsh-stands-with-city-of-la-leaders-as-they-plan-new-homelessness-department/?utm_source=rss&utm_medium=rss&utm_campaign=la-county-hsh-stands-with-city-of-la-leaders-as-they-plan-new-homelessness-department",
-      "publishedAt": "2026-12-15T17:41:42.000Z",
-      "firstSeenAt": "2026-12-23T20:10:00.144Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "9d41c72757acf767",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Social Media Influencer Sentenced to Four Years in Prison in Theft Scheme Targeting Dating App Users",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://lacounty.gov/2026/12/15/social-media-influencer-sentenced-to-four-years-in-prison-in-theft-scheme-targeting-dating-app-users/?utm_source=rss&utm_medium=rss&utm_campaign=social-media-influencer-sentenced-to-four-years-in-prison-in-theft-scheme-targeting-dating-app-users",
-      "publishedAt": "2026-12-15T17:40:37.000Z",
-      "firstSeenAt": "2026-12-23T20:10:00.144Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1f35a77bec5d8781",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -1073,7 +1037,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-25T17:40:00.185Z",
+      "lastOkAt": "2026-12-25T17:50:00.207Z",
       "ok": true
     },
     {
@@ -1093,7 +1057,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T16:50:00.163Z",
+      "lastOkAt": "2026-12-25T17:50:00.207Z",
       "ok": true
     },
     {
@@ -1103,7 +1067,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-25T14:50:00.193Z",
+      "lastOkAt": "2026-12-25T17:50:00.207Z",
       "ok": true
     },
     {
@@ -1113,7 +1077,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-25T14:50:00.193Z",
+      "lastOkAt": "2026-12-25T17:50:00.207Z",
       "ok": true
     },
     {
@@ -1123,7 +1087,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-25T14:50:00.193Z",
+      "lastOkAt": "2026-12-25T17:50:00.207Z",
       "ok": true
     },
     {
@@ -1143,7 +1107,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T14:50:00.193Z",
+      "lastOkAt": "2026-12-25T17:50:00.207Z",
       "ok": true
     },
     {
@@ -1153,7 +1117,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T16:50:00.163Z",
+      "lastOkAt": "2026-12-25T17:50:00.207Z",
       "ok": true
     },
     {
