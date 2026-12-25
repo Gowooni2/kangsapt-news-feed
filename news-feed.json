@@ -1,11 +1,59 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T08:00:00.225Z",
-  "heartbeatAt": "2026-12-25T08:00:00.225Z",
+  "generatedAt": "2026-12-25T09:10:00.170Z",
+  "heartbeatAt": "2026-12-25T09:10:00.170Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "a3c3061910a1bcd6401ca7b19166b397bb2c3b50",
+  "contentHash": "2e6a6ac4f8a41815224e8169ee4a161279faddd4",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.76c8c57f038240d4a2a6e54b726c856be345499d.001.1",
+      "event": "Coastal Flood Warning",
+      "eventKo": "해안 침수 경보",
+      "severity": "Severe",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-25T09:03:00.000Z",
+      "effective": "2026-12-25T09:03:00.000Z",
+      "expires": "2026-12-25T20:00:00.000Z",
+      "onsetLocal": "12월 25일 오전 1:03",
+      "expiresLocal": "12월 25일 오후 12:00",
+      "headline": "Coastal Flood Warning issued December 25 at 1:03AM PST until December 25 at 3:00PM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...For the Coastal Flood Warning, moderate coastal flooding this morning due to high tides 7.5-7.75 ft MLLW. For the Coastal Flood Advisory, minor coastal flooding expected due to tides 6-6.5 ft MLLW and elevated to high surf.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...For the Coastal Flood Warning, until 3 PM PST Friday. For the Coastal Flood Advisory, from 3 PM Friday to 2 PM PST Sunday.\n* IMPACTS...Roads may be closed. Low lying property including homes, businesses, and some critical infrastructure may be inundated. Some shoreline erosion will occur.\n* ADDITIONAL DETAILS...High tide this morning will occur around 9 AM. Surf will increase on tonight into Saturday with surf of 3- 6 ft. Sets to 7 ft expected in San Diego County. Surf is expected to increase further into Sunday, with surf up to 7 ft in Orange County and 8-9 ft in San Diego County.",
+      "descriptionKo": null,
+      "instruction": "Take the necessary actions to protect flood-prone property. If travel is required, do not drive around barricades or through water of unknown depth.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.76c8c57f038240d4a2a6e54b726c856be345499d.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.76c8c57f038240d4a2a6e54b726c856be345499d.001.1"
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.76c8c57f038240d4a2a6e54b726c856be345499d.001.2",
+      "event": "Coastal Flood Advisory",
+      "eventKo": "해안 침수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-25T09:03:00.000Z",
+      "effective": "2026-12-25T09:03:00.000Z",
+      "expires": "2026-12-25T20:00:00.000Z",
+      "onsetLocal": "12월 25일 오후 3:00",
+      "expiresLocal": "12월 25일 오후 12:00",
+      "headline": "Coastal Flood Advisory issued December 25 at 1:03AM PST until December 27 at 2:00PM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...For the Coastal Flood Warning, moderate coastal flooding this morning due to high tides 7.5-7.75 ft MLLW. For the Coastal Flood Advisory, minor coastal flooding expected due to tides 6-6.5 ft MLLW and elevated to high surf.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...For the Coastal Flood Warning, until 3 PM PST Friday. For the Coastal Flood Advisory, from 3 PM Friday to 2 PM PST Sunday.\n* IMPACTS...Roads may be closed. Low lying property including homes, businesses, and some critical infrastructure may be inundated. Some shoreline erosion will occur.\n* ADDITIONAL DETAILS...High tide this morning will occur around 9 AM. Surf will increase on tonight into Saturday with surf of 3- 6 ft. Sets to 7 ft expected in San Diego County. Surf is expected to increase further into Sunday, with surf up to 7 ft in Orange County and 8-9 ft in San Diego County.",
+      "descriptionKo": null,
+      "instruction": "Take the necessary actions to protect flood-prone property. If travel is required, do not drive around barricades or through water of unknown depth.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.76c8c57f038240d4a2a6e54b726c856be345499d.001.2",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.76c8c57f038240d4a2a6e54b726c856be345499d.001.2"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.17d4403578715f61ad0d1bc73ac97993db529551.003.1",
       "event": "Coastal Flood Advisory",
@@ -149,54 +197,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.9423155e28c4cd02a02c7976d8ac4585b724c30d.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.9423155e28c4cd02a02c7976d8ac4585b724c30d.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.de439dc7d7c242f07c6bc1317cc26aa6ddae6a23.001.1",
-      "event": "Coastal Flood Advisory",
-      "eventKo": "해안 침수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-24T20:26:00.000Z",
-      "effective": "2026-12-24T20:26:00.000Z",
-      "expires": "2026-12-25T14:15:00.000Z",
-      "onsetLocal": "12월 25일 오후 3:00",
-      "expiresLocal": "12월 25일 오전 6:15",
-      "headline": "Coastal Flood Advisory issued December 24 at 12:26PM PST until December 27 at 2:00PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...For the Coastal Flood Warning, moderate coastal flooding through Friday due to high tides 7.5-7.75 ft MLLW. For the Coastal Flood Advisory, minor coastal flooding expected due to tides 6-6.5 ft MLLW and elevated to high surf.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...For the Coastal Flood Warning, until 3 PM PST Friday. For the Coastal Flood Advisory, from 3 PM Friday to 2 PM PST Sunday.\n* IMPACTS...Roads may be closed. Low lying property including homes, businesses, and some critical infrastructure may be inundated. Some shoreline erosion will occur.\n* ADDITIONAL DETAILS...High tide on Friday will occur around 9 AM. Surf will increase on Friday and Saturday with surf of 3-6 ft. Sets to 7 ft expected in San Diego County. Surf is expected to increase further into Sunday, with surf up to 7 ft in Orange County and 8-10 ft in San Diego County.",
-      "descriptionKo": null,
-      "instruction": "Take the necessary actions to protect flood-prone property. If travel is required, do not drive around barricades or through water of unknown depth.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.de439dc7d7c242f07c6bc1317cc26aa6ddae6a23.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.de439dc7d7c242f07c6bc1317cc26aa6ddae6a23.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.de439dc7d7c242f07c6bc1317cc26aa6ddae6a23.001.2",
-      "event": "Coastal Flood Warning",
-      "eventKo": "해안 침수 경보",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-24T20:26:00.000Z",
-      "effective": "2026-12-24T20:26:00.000Z",
-      "expires": "2026-12-25T14:15:00.000Z",
-      "onsetLocal": "12월 24일 오후 12:26",
-      "expiresLocal": "12월 25일 오전 6:15",
-      "headline": "Coastal Flood Warning issued December 24 at 12:26PM PST until December 25 at 3:00PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...For the Coastal Flood Warning, moderate coastal flooding through Friday due to high tides 7.5-7.75 ft MLLW. For the Coastal Flood Advisory, minor coastal flooding expected due to tides 6-6.5 ft MLLW and elevated to high surf.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...For the Coastal Flood Warning, until 3 PM PST Friday. For the Coastal Flood Advisory, from 3 PM Friday to 2 PM PST Sunday.\n* IMPACTS...Roads may be closed. Low lying property including homes, businesses, and some critical infrastructure may be inundated. Some shoreline erosion will occur.\n* ADDITIONAL DETAILS...High tide on Friday will occur around 9 AM. Surf will increase on Friday and Saturday with surf of 3-6 ft. Sets to 7 ft expected in San Diego County. Surf is expected to increase further into Sunday, with surf up to 7 ft in Orange County and 8-10 ft in San Diego County.",
-      "descriptionKo": null,
-      "instruction": "Take the necessary actions to protect flood-prone property. If travel is required, do not drive around barricades or through water of unknown depth.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.de439dc7d7c242f07c6bc1317cc26aa6ddae6a23.001.2",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.de439dc7d7c242f07c6bc1317cc26aa6ddae6a23.001.2"
     }
   ],
   "items": [
@@ -1145,7 +1145,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-25T08:00:00.225Z",
+      "lastOkAt": "2026-12-25T09:10:00.170Z",
       "ok": true
     },
     {
@@ -1155,7 +1155,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T07:40:00.176Z",
+      "lastOkAt": "2026-12-25T09:10:00.170Z",
       "ok": true
     },
     {
@@ -1165,7 +1165,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T07:50:00.142Z",
+      "lastOkAt": "2026-12-25T08:50:00.187Z",
       "ok": true
     },
     {
@@ -1175,7 +1175,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-25T05:50:00.210Z",
+      "lastOkAt": "2026-12-25T08:50:00.187Z",
       "ok": true
     },
     {
@@ -1185,7 +1185,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-25T05:50:00.210Z",
+      "lastOkAt": "2026-12-25T08:50:00.187Z",
       "ok": true
     },
     {
@@ -1195,7 +1195,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-25T05:50:00.210Z",
+      "lastOkAt": "2026-12-25T08:50:00.187Z",
       "ok": true
     },
     {
@@ -1205,7 +1205,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T02:50:00.181Z",
+      "lastOkAt": "2026-12-25T08:50:00.187Z",
       "ok": true
     },
     {
@@ -1215,7 +1215,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T05:50:00.210Z",
+      "lastOkAt": "2026-12-25T08:50:00.187Z",
       "ok": true
     },
     {
@@ -1225,7 +1225,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T07:50:00.142Z",
+      "lastOkAt": "2026-12-25T08:50:00.187Z",
       "ok": true
     },
     {
@@ -1235,7 +1235,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T06:50:00.185Z",
+      "lastOkAt": "2026-12-25T08:50:00.187Z",
       "ok": true
     },
     {
@@ -1245,7 +1245,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T06:50:00.185Z",
+      "lastOkAt": "2026-12-25T08:50:00.187Z",
       "ok": true
     },
     {
@@ -1255,7 +1255,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T06:50:00.185Z",
+      "lastOkAt": "2026-12-25T08:50:00.187Z",
       "ok": true
     },
     {
@@ -1265,7 +1265,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T06:50:00.185Z",
+      "lastOkAt": "2026-12-25T08:50:00.187Z",
       "ok": true
     }
   ],
