@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T16:30:00.172Z",
-  "heartbeatAt": "2026-12-25T16:30:00.172Z",
+  "generatedAt": "2026-12-25T16:40:00.192Z",
+  "heartbeatAt": "2026-12-25T16:40:00.192Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "91a84a8ee6ee745d61d5d706c632f5734d130f20",
+  "contentHash": "53c67b198d2ad4eb195c0f388e0a6ec9f072e0a2",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.9ee9fbfb1ed4b7cd141ed0831ea4f6b203959005.001.1",
@@ -1065,24 +1065,6 @@
       "dateGuessed": false
     },
     {
-      "id": "c8dbfde74e30ba22",
-      "sourceId": "fda-press",
-      "source": "FDA Press Releases",
-      "sourceKo": "미국 식품의약국(FDA)",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
-      "titleKo": null,
-      "summary": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
-      "publishedAt": "2026-12-15T16:37:40.000Z",
-      "firstSeenAt": "2026-12-15T21:20:00.156Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1f35a77bec5d8781",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -1109,7 +1091,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-25T16:30:00.172Z",
+      "lastOkAt": "2026-12-25T16:40:00.192Z",
       "ok": true
     },
     {
@@ -1119,7 +1101,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-25T16:10:00.181Z",
+      "lastOkAt": "2026-12-25T16:40:00.192Z",
       "ok": true
     },
     {
