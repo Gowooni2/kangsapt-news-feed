@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T20:50:00.172Z",
-  "heartbeatAt": "2026-12-26T20:50:00.172Z",
+  "generatedAt": "2026-12-26T21:10:00.161Z",
+  "heartbeatAt": "2026-12-26T21:10:00.161Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "cbee82c8cc4b4657fca67c924c6de9d0c42233c2",
+  "contentHash": "b21bbb898843ffa9bbdbc541546b11d815f28383",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.2d9eb23316a3f64005f0931ce1b4987c747c40fe.002.1",
@@ -438,24 +438,6 @@
       "url": "https://lacounty.gov/2026/12/23/state-farm-agrees-to-extend-living-expense-payments-to-eaton-and-palisades-fire-survivors-to-january-24/?utm_source=rss&utm_medium=rss&utm_campaign=state-farm-agrees-to-extend-living-expense-payments-to-eaton-and-palisades-fire-survivors-to-january-24",
       "publishedAt": "2026-12-24T00:17:29.000Z",
       "firstSeenAt": "2026-12-24T00:40:00.143Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "0a61363327a930c4",
-      "sourceId": "voa-ko-brief",
-      "source": "VOA 한국어 · 뉴스 브리핑",
-      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "VOA 뉴스 브리핑 12월 24일",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8239373.html",
-      "publishedAt": "2026-12-23T21:04:30.000Z",
-      "firstSeenAt": "2026-12-23T22:50:00.136Z",
       "dateGuessed": false
     },
     {
@@ -899,7 +881,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-26T20:50:00.172Z",
+      "lastOkAt": "2026-12-26T21:10:00.161Z",
       "ok": true
     },
     {
