@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T14:50:00.176Z",
-  "heartbeatAt": "2026-12-26T16:00:00.138Z",
+  "generatedAt": "2026-12-26T16:50:00.194Z",
+  "heartbeatAt": "2026-12-26T16:50:00.194Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "be183ae642b24f4df213cb4dcd1d16005edcc34e",
+  "contentHash": "3e76b3ec163153195dc69b2a72adf880fbb62f55",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.a36844d38e985fe3fcfa3b53488e06a699b8c6ab.002.1",
@@ -129,6 +129,24 @@
   ],
   "items": [
     {
+      "id": "b73d6590a71d22b8",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "이라크, 친이란 무장단체 위협에 군·경 최고 경계태세 돌입",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8240330.html",
+      "publishedAt": "2026-12-26T16:21:25.000Z",
+      "firstSeenAt": "2026-12-26T16:50:00.194Z",
+      "dateGuessed": false
+    },
+    {
       "id": "00f0306c37e2e546",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -197,24 +215,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8240303.html",
       "publishedAt": "2026-12-26T14:31:26.000Z",
-      "firstSeenAt": "2026-12-26T14:50:00.176Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "55114a3c9b5b3b0b",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "이스라엘 가자지구 공격으로 4명 사망…예멘서도 공습으로 인명 피해",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240301.html",
-      "publishedAt": "2026-12-26T14:27:51.000Z",
       "firstSeenAt": "2026-12-26T14:50:00.176Z",
       "dateGuessed": false
     },
@@ -965,7 +965,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-26T16:00:00.138Z",
+      "lastOkAt": "2026-12-26T16:50:00.194Z",
       "ok": true
     },
     {
@@ -1055,7 +1055,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-26T14:50:00.176Z",
+      "lastOkAt": "2026-12-26T16:50:00.194Z",
       "ok": true
     },
     {
@@ -1065,7 +1065,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-26T14:50:00.176Z",
+      "lastOkAt": "2026-12-26T16:50:00.194Z",
       "ok": true
     },
     {
@@ -1075,7 +1075,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-26T14:50:00.176Z",
+      "lastOkAt": "2026-12-26T16:50:00.194Z",
       "ok": true
     },
     {
@@ -1085,7 +1085,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-26T14:50:00.176Z",
+      "lastOkAt": "2026-12-26T16:50:00.194Z",
       "ok": true
     }
   ],
