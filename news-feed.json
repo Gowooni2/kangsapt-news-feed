@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T20:00:00.180Z",
-  "heartbeatAt": "2026-12-26T20:00:00.180Z",
+  "generatedAt": "2026-12-26T20:50:00.172Z",
+  "heartbeatAt": "2026-12-26T20:50:00.172Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "cd4fdb537113cfa1d975d274d69d0d0582974e98",
+  "contentHash": "cbee82c8cc4b4657fca67c924c6de9d0c42233c2",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2d9eb23316a3f64005f0931ce1b4987c747c40fe.002.1",
+      "event": "Coastal Flood Advisory",
+      "eventKo": "해안 침수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-26T20:40:00.000Z",
+      "effective": "2026-12-26T20:40:00.000Z",
+      "expires": "2026-12-27T14:15:00.000Z",
+      "onsetLocal": "12월 26일 오후 12:40",
+      "expiresLocal": "12월 27일 오전 6:15",
+      "headline": "Coastal Flood Advisory issued December 26 at 12:40PM PST until December 27 at 2:00PM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...For the Coastal Flood Advisory, minor coastal flooding expected due to tides around 6.5 ft MLLW and elevated surf.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...Until 2 PM PST Sunday.\n* IMPACTS...Roads may be closed. Low lying property including homes, businesses, and some critical infrastructure may be inundated. Some shoreline erosion will occur.\n* ADDITIONAL DETAILS...Surf of 3-6 ft expected today. Surf will increase into Sunday, with sets up to 7 ft. Additional periods of elevated to high surf are likely for Tuesday onward.",
+      "descriptionKo": null,
+      "instruction": "If travel is required, allow extra time as some roads may be closed. Do not drive around barricades or through water of unknown depth. Take the necessary actions to protect flood-prone property.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.2d9eb23316a3f64005f0931ce1b4987c747c40fe.002.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.2d9eb23316a3f64005f0931ce1b4987c747c40fe.002.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.a578161df34dbe35880e45baa9df2a6a7383feeb.001.2",
       "event": "High Surf Advisory",
@@ -875,7 +899,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-26T20:00:00.180Z",
+      "lastOkAt": "2026-12-26T20:50:00.172Z",
       "ok": true
     },
     {
@@ -965,7 +989,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-26T18:50:00.190Z",
+      "lastOkAt": "2026-12-26T20:50:00.172Z",
       "ok": true
     },
     {
@@ -975,7 +999,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-26T18:50:00.190Z",
+      "lastOkAt": "2026-12-26T20:50:00.172Z",
       "ok": true
     },
     {
@@ -985,7 +1009,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-26T18:50:00.190Z",
+      "lastOkAt": "2026-12-26T20:50:00.172Z",
       "ok": true
     },
     {
@@ -995,7 +1019,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-26T18:50:00.190Z",
+      "lastOkAt": "2026-12-26T20:50:00.172Z",
       "ok": true
     }
   ],
