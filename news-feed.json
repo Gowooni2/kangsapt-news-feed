@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T21:30:00.167Z",
-  "heartbeatAt": "2026-12-26T22:30:00.188Z",
+  "generatedAt": "2026-12-26T22:50:00.204Z",
+  "heartbeatAt": "2026-12-26T22:50:00.204Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "3b64d65cdcf936e1b186c1391a39e944c3029b25",
+  "contentHash": "17cde1646979bcafd0a270ebfdfb9cbab4f7bbb4",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.2f4559b6e6f8bc45ff6947fe7f4ca915916ce7c9.003.1",
@@ -80,6 +80,24 @@
     }
   ],
   "items": [
+    {
+      "id": "686dc34d383b276f",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 전쟁부 “쿠바 인근 함정 출현은 일상적 활동…명령 시 작전 수행”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8240345.html",
+      "publishedAt": "2026-12-26T21:15:20.000Z",
+      "firstSeenAt": "2026-12-26T22:50:00.204Z",
+      "dateGuessed": false
+    },
     {
       "id": "b73d6590a71d22b8",
       "sourceId": "voa-ko-world",
@@ -348,24 +366,6 @@
       "url": "https://www.gov.ca.gov/2026/12/24/governor-newsom-issues-emergency-proclamation-for-storm-impacted-counties-in-southern-california/",
       "publishedAt": "2026-12-24T19:20:33.000Z",
       "firstSeenAt": "2026-12-24T19:50:00.197Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "0af46a285b441628",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "오만만 선박 공격으로 인도 선원 3명 부상·2명 실종",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-iran-/8239718.html",
-      "publishedAt": "2026-12-24T18:31:32.000Z",
-      "firstSeenAt": "2026-12-24T18:50:00.227Z",
       "dateGuessed": false
     },
     {
@@ -881,7 +881,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-26T22:30:00.188Z",
+      "lastOkAt": "2026-12-26T22:50:00.204Z",
       "ok": true
     },
     {
@@ -971,7 +971,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-26T20:50:00.172Z",
+      "lastOkAt": "2026-12-26T22:50:00.204Z",
       "ok": true
     },
     {
@@ -981,7 +981,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-26T20:50:00.172Z",
+      "lastOkAt": "2026-12-26T22:50:00.204Z",
       "ok": true
     },
     {
@@ -991,7 +991,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-26T20:50:00.172Z",
+      "lastOkAt": "2026-12-26T22:50:00.204Z",
       "ok": true
     },
     {
@@ -1001,7 +1001,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-26T20:50:00.172Z",
+      "lastOkAt": "2026-12-26T22:50:00.204Z",
       "ok": true
     }
   ],
