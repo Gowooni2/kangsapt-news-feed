@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T16:50:00.194Z",
-  "heartbeatAt": "2026-12-26T16:50:00.194Z",
+  "generatedAt": "2026-12-26T17:50:00.163Z",
+  "heartbeatAt": "2026-12-26T17:50:00.163Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "3e76b3ec163153195dc69b2a72adf880fbb62f55",
+  "contentHash": "edc194d842e441e85161bbe59eaea67d29515549",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.a36844d38e985fe3fcfa3b53488e06a699b8c6ab.002.1",
@@ -921,24 +921,6 @@
       "dateGuessed": false
     },
     {
-      "id": "e4205a50ee0fa726",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Los Angeles County District Attorney’s Office Awarded $1.6 Million California Office of Traffic Safety Grant to Prosecute DUIs and Vehicular Homicides",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://lacounty.gov/2026/12/16/los-angeles-county-district-attorneys-office-awarded-1-6-million-california-office-of-traffic-safety-grant-to-prosecute-duis-and-vehicular-homicides/?utm_source=rss&utm_medium=rss&utm_campaign=los-angeles-county-district-attorneys-office-awarded-1-6-million-california-office-of-traffic-safety-grant-to-prosecute-duis-and-vehicular-homicides",
-      "publishedAt": "2026-12-16T17:44:45.000Z",
-      "firstSeenAt": "2026-12-23T20:10:00.144Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1f35a77bec5d8781",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -965,7 +947,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-26T16:50:00.194Z",
+      "lastOkAt": "2026-12-26T17:50:00.163Z",
       "ok": true
     },
     {
