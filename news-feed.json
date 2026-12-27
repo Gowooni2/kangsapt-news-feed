@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T20:20:00.286Z",
-  "heartbeatAt": "2026-12-27T20:20:00.286Z",
+  "generatedAt": "2026-12-27T20:50:00.258Z",
+  "heartbeatAt": "2026-12-27T20:50:00.258Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "7ac5ca6a90ba3c90e011210788b5dcdf8a707f66",
+  "contentHash": "6e808b4a3ba79afe926b1c33b065aeccf3a94a6e",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.7137ffca8880fa0d6702e1a42fab55303452336e.003.1",
@@ -80,6 +80,24 @@
     }
   ],
   "items": [
+    {
+      "id": "159a529f5a222942",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "카리브해 국가들, 미국과 쿠바 간 갈등 중재 제안",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8240619.html",
+      "publishedAt": "2026-12-27T20:13:59.000Z",
+      "firstSeenAt": "2026-12-27T20:50:00.258Z",
+      "dateGuessed": false
+    },
     {
       "id": "d7153d13661084a3",
       "sourceId": "voa-ko-world",
@@ -293,24 +311,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/un-humanitarian-sanctions-exemption/8240048.html",
       "publishedAt": "2026-12-25T16:18:14.000Z",
-      "firstSeenAt": "2026-12-25T16:50:00.163Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "9d883b653e31dbdf",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 120대 의회 출범 앞두고…한반도 정책 이끌 새 얼굴은",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-congress-korea-lineup-122526/8240029.html",
-      "publishedAt": "2026-12-25T15:35:49.000Z",
       "firstSeenAt": "2026-12-25T16:50:00.163Z",
       "dateGuessed": false
     },
@@ -827,7 +827,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-27T20:20:00.286Z",
+      "lastOkAt": "2026-12-27T20:50:00.258Z",
       "ok": true
     },
     {
@@ -837,7 +837,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T20:20:00.286Z",
+      "lastOkAt": "2026-12-27T20:50:00.258Z",
       "ok": true
     },
     {
@@ -847,7 +847,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T19:30:00.253Z",
+      "lastOkAt": "2026-12-27T20:30:00.302Z",
       "ok": true
     },
     {
@@ -907,7 +907,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T19:30:00.253Z",
+      "lastOkAt": "2026-12-27T20:30:00.302Z",
       "ok": true
     },
     {
@@ -917,7 +917,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T18:50:00.287Z",
+      "lastOkAt": "2026-12-27T20:50:00.258Z",
       "ok": true
     },
     {
@@ -927,7 +927,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T18:50:00.287Z",
+      "lastOkAt": "2026-12-27T20:50:00.258Z",
       "ok": true
     },
     {
@@ -937,7 +937,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T18:50:00.287Z",
+      "lastOkAt": "2026-12-27T20:50:00.258Z",
       "ok": true
     },
     {
@@ -947,7 +947,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T18:50:00.287Z",
+      "lastOkAt": "2026-12-27T20:50:00.258Z",
       "ok": true
     }
   ],
