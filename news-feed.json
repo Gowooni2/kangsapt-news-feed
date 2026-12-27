@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T19:20:00.319Z",
-  "heartbeatAt": "2026-12-27T19:20:00.319Z",
+  "generatedAt": "2026-12-27T19:40:00.312Z",
+  "heartbeatAt": "2026-12-27T19:40:00.312Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "95903fde94507648e02338c67f208957f36658a2",
+  "contentHash": "775e15ff534cae8e178ddd28b636d9020d60048f",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.0778cc2f7d83c0bc05b586080c22b690565ee428.001.1",
@@ -324,24 +324,6 @@
       "url": "https://www.gov.ca.gov/2026/12/24/governor-newsom-proclaims-state-of-emergency-for-chiquita-canyon-landfill-in-los-angeles-county/",
       "publishedAt": "2026-12-24T22:17:12.000Z",
       "firstSeenAt": "2026-12-24T22:50:00.175Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "fd89b2517ff1b4ac",
-      "sourceId": "voa-ko-brief",
-      "source": "VOA 한국어 · 뉴스 브리핑",
-      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "VOA 뉴스 브리핑 12월 25일",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8239739.html",
-      "publishedAt": "2026-12-24T19:37:16.000Z",
-      "firstSeenAt": "2026-12-24T20:50:00.182Z",
       "dateGuessed": false
     },
     {
@@ -821,7 +803,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-27T19:20:00.319Z",
+      "lastOkAt": "2026-12-27T19:40:00.312Z",
       "ok": true
     },
     {
@@ -841,7 +823,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T18:30:00.230Z",
+      "lastOkAt": "2026-12-27T19:30:00.253Z",
       "ok": true
     },
     {
@@ -901,7 +883,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T18:30:00.230Z",
+      "lastOkAt": "2026-12-27T19:30:00.253Z",
       "ok": true
     },
     {
