@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T17:10:00.392Z",
-  "heartbeatAt": "2026-12-27T17:10:00.392Z",
+  "generatedAt": "2026-12-27T17:50:00.253Z",
+  "heartbeatAt": "2026-12-27T17:50:00.253Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "7380b41c9ad828cb70ee35e04e1376edaac202ea",
+  "contentHash": "508348da73066795d9af186eefb65d46e9bacf1f",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.549c884d6a2c2bad1043753c69bc1081ca28df5e.003.1",
@@ -789,24 +789,6 @@
       "dateGuessed": false
     },
     {
-      "id": "a47d13affe49e682",
-      "sourceId": "lacounty",
-      "source": "LA County",
-      "sourceKo": "LA 카운티",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "LA County DEO and LAEDC Release Final Wildfire Economic Impact Report, Highlighting Recovery Progress and Priorities for Rebuilding",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://lacounty.gov/2026/12/17/la-county-deo-and-laedc-release-final-wildfire-economic-impact-report-highlighting-recovery-progress-and-priorities-for-rebuilding/?utm_source=rss&utm_medium=rss&utm_campaign=la-county-deo-and-laedc-release-final-wildfire-economic-impact-report-highlighting-recovery-progress-and-priorities-for-rebuilding",
-      "publishedAt": "2026-12-17T17:46:44.000Z",
-      "firstSeenAt": "2026-12-23T20:10:00.144Z",
-      "dateGuessed": false
-    },
-    {
       "id": "1f35a77bec5d8781",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -833,7 +815,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-27T17:10:00.392Z",
+      "lastOkAt": "2026-12-27T17:50:00.253Z",
       "ok": true
     },
     {
