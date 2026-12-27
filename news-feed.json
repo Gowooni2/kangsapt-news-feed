@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:50:00.258Z",
-  "heartbeatAt": "2026-12-27T16:50:00.258Z",
+  "generatedAt": "2026-12-27T17:00:00.240Z",
+  "heartbeatAt": "2026-12-27T17:00:00.240Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "0ede30fe3d7939bb39650768cfed0e3b698ef70f",
+  "contentHash": "6d7ba60f344368f788052c68003ba5eb0b39d8c2",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.5f7d5bc22b703b1d9145af3c458d50f25b934efa.003.1",
@@ -29,54 +29,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.5f7d5bc22b703b1d9145af3c458d50f25b934efa.003.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.5f7d5bc22b703b1d9145af3c458d50f25b934efa.003.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2d12e3ce9ef3e82259fe3bfb8098a67abd92db79.001.1",
-      "event": "High Surf Advisory",
-      "eventKo": "높은 파도 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-27T08:53:00.000Z",
-      "effective": "2026-12-27T08:53:00.000Z",
-      "expires": "2026-12-27T17:00:00.000Z",
-      "onsetLocal": "12월 29일 오전 10:00",
-      "expiresLocal": "12월 27일 오전 9:00",
-      "headline": "High Surf Advisory issued December 27 at 12:53AM PST until December 31 at 4:00PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...For the Coastal Flood Advisory, minor coastal flooding expected due to tides around 6.5 ft MLLW and elevated surf. For the High Surf Advisory, large breaking waves of 4-6 feet with sets to 7-8 feet.\n* WHERE...Orange County Coastal Areas.\n* WHEN...For the Coastal Flood Advisory, until 2 PM PST this afternoon. For the High Surf Advisory, from 10 AM Tuesday to 4 PM PST Thursday.\n* IMPACTS...Roads may be closed. Low lying property including homes, businesses, and some critical infrastructure may be inundated. Some shoreline erosion will occur. Dangerous swimming and surfing conditions and localized beach erosion.\n* ADDITIONAL DETAILS...Surf will gradually increase today, with sets to 7 feet possible. Higher surf coincident with the High Surf Advisory is set to arrive on Tuesday. Sets up to 8 ft possible during this time period. Another large swell looks to arrive towards the end of the week.",
-      "descriptionKo": null,
-      "instruction": "If travel is required, allow extra time as some roads may be closed. Do not drive around barricades or through water of unknown depth. Take the necessary actions to protect flood-prone property.\nInexperienced swimmers should remain out of the water due to dangerous surf conditions.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.2d12e3ce9ef3e82259fe3bfb8098a67abd92db79.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.2d12e3ce9ef3e82259fe3bfb8098a67abd92db79.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2d12e3ce9ef3e82259fe3bfb8098a67abd92db79.001.2",
-      "event": "Coastal Flood Advisory",
-      "eventKo": "해안 침수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2026-12-27T08:53:00.000Z",
-      "effective": "2026-12-27T08:53:00.000Z",
-      "expires": "2026-12-27T17:00:00.000Z",
-      "onsetLocal": "12월 27일 오전 12:53",
-      "expiresLocal": "12월 27일 오전 9:00",
-      "headline": "Coastal Flood Advisory issued December 27 at 12:53AM PST until December 27 at 2:00PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...For the Coastal Flood Advisory, minor coastal flooding expected due to tides around 6.5 ft MLLW and elevated surf. For the High Surf Advisory, large breaking waves of 4-6 feet with sets to 7-8 feet.\n* WHERE...Orange County Coastal Areas.\n* WHEN...For the Coastal Flood Advisory, until 2 PM PST this afternoon. For the High Surf Advisory, from 10 AM Tuesday to 4 PM PST Thursday.\n* IMPACTS...Roads may be closed. Low lying property including homes, businesses, and some critical infrastructure may be inundated. Some shoreline erosion will occur. Dangerous swimming and surfing conditions and localized beach erosion.\n* ADDITIONAL DETAILS...Surf will gradually increase today, with sets to 7 feet possible. Higher surf coincident with the High Surf Advisory is set to arrive on Tuesday. Sets up to 8 ft possible during this time period. Another large swell looks to arrive towards the end of the week.",
-      "descriptionKo": null,
-      "instruction": "If travel is required, allow extra time as some roads may be closed. Do not drive around barricades or through water of unknown depth. Take the necessary actions to protect flood-prone property.\nInexperienced swimmers should remain out of the water due to dangerous surf conditions.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.2d12e3ce9ef3e82259fe3bfb8098a67abd92db79.001.2",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.2d12e3ce9ef3e82259fe3bfb8098a67abd92db79.001.2"
     }
   ],
   "items": [
@@ -881,7 +833,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-27T16:50:00.258Z",
+      "lastOkAt": "2026-12-27T17:00:00.240Z",
       "ok": true
     },
     {
