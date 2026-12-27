@@ -1,58 +1,58 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T00:30:00.175Z",
-  "heartbeatAt": "2026-12-27T02:40:00.205Z",
+  "generatedAt": "2026-12-27T02:50:00.199Z",
+  "heartbeatAt": "2026-12-27T02:50:00.199Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "ce756726f5171a82c3b4eec7c99371ae00348e39",
+  "contentHash": "b7d13711d38c5bdfec1da55ec17cad2e40588048",
   "alerts": [
     {
-      "id": "urn:oid:2.49.0.1.840.0.2f4559b6e6f8bc45ff6947fe7f4ca915916ce7c9.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.1f3924c007be67623a18a9031029992a414535ab.003.1",
       "event": "High Surf Advisory",
       "eventKo": "높은 파도 주의보",
       "severity": "Minor",
       "urgency": "Expected",
       "areaDesc": "Malibu Coast; Los Angeles County Beaches",
       "areaDescKo": null,
-      "sent": "2026-12-26T21:27:00.000Z",
-      "effective": "2026-12-26T21:27:00.000Z",
+      "sent": "2026-12-27T02:48:00.000Z",
+      "effective": "2026-12-27T02:48:00.000Z",
       "expires": "2026-12-27T12:00:00.000Z",
       "onsetLocal": "12월 27일 오전 4:00",
       "expiresLocal": "12월 27일 오전 4:00",
-      "headline": "High Surf Advisory issued December 26 at 1:27PM PST until December 28 at 4:00PM PST by NWS Los Angeles/Oxnard CA",
+      "headline": "High Surf Advisory issued December 26 at 6:48PM PST until December 28 at 4:00PM PST by NWS Los Angeles/Oxnard CA",
       "headlineKo": null,
-      "description": "* WHAT...For the Beach Hazards Statement, dangerous rip currents and breaking waves due to elevated surf of 4 to 6 feet expected. For the High Surf Advisory, large breaking waves of 5 to 7 feet with dangerous rip currents. Highest surf on west- facing beaches.\n* WHERE...Malibu Coast and Los Angeles County Beaches.\n* WHEN...For the Beach Hazards Statement, through late tonight. For the High Surf Advisory, from 4 AM Sunday to 4 PM PST Monday.\n* IMPACTS...There is an increased risk for ocean drowning. Rip currents can pull swimmers and surfers out to sea. Large breaking waves can cause injury, wash people off beaches and rocks, and capsize small boats near shore. There is an increased risk of ocean drowning. Rip currents can pull swimmers and surfers out to sea. Waves can wash people off beaches and rocks, and capsize small boats nearshore.\n* ADDITIONAL DETAILS...High surf will be likely for much of next week, peaking up to 12 feet by Friday. Additional High Surf Advisories will likely be issued by Monday.",
+      "description": "* WHAT...For the Beach Hazards Statement, dangerous rip currents and breaking waves due to elevated surf of 4 to 6 feet expected. For the High Surf Advisory, large breaking waves of 5 to 7 feet with dangerous rip currents. Highest surf on west- facing beaches.\n* WHERE...Malibu Coast and Los Angeles County Beaches.\n* WHEN...For the Beach Hazards Statement, until 4 AM PST Sunday. For the High Surf Advisory, from 4 AM Sunday to 4 PM PST Monday.\n* IMPACTS...There is an increased risk for ocean drowning. Rip currents can pull swimmers and surfers out to sea. Large breaking waves can cause injury, wash people off beaches and rocks, and capsize small boats near shore. There is an increased risk of ocean drowning. Rip currents can pull swimmers and surfers out to sea. Waves can wash people off beaches and rocks, and capsize small boats nearshore.\n* ADDITIONAL DETAILS...High surf will be likely for much of next week, peaking up to 12 feet by Friday. Additional High Surf Advisories will likely be issued by Monday.",
       "descriptionKo": null,
       "instruction": "Remain out of the water due to dangerous surf conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
       "instructionKo": null,
       "koStatus": "pending",
       "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.2f4559b6e6f8bc45ff6947fe7f4ca915916ce7c9.003.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.2f4559b6e6f8bc45ff6947fe7f4ca915916ce7c9.003.1"
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.1f3924c007be67623a18a9031029992a414535ab.003.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.1f3924c007be67623a18a9031029992a414535ab.003.1"
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.2f4559b6e6f8bc45ff6947fe7f4ca915916ce7c9.003.2",
+      "id": "urn:oid:2.49.0.1.840.0.1f3924c007be67623a18a9031029992a414535ab.003.2",
       "event": "Beach Hazards Statement",
       "eventKo": "해변 위험 안내",
       "severity": "Moderate",
       "urgency": "Expected",
       "areaDesc": "Malibu Coast; Los Angeles County Beaches",
       "areaDescKo": null,
-      "sent": "2026-12-26T21:27:00.000Z",
-      "effective": "2026-12-26T21:27:00.000Z",
+      "sent": "2026-12-27T02:48:00.000Z",
+      "effective": "2026-12-27T02:48:00.000Z",
       "expires": "2026-12-27T12:00:00.000Z",
-      "onsetLocal": "12월 26일 오후 1:27",
+      "onsetLocal": "12월 26일 오후 6:48",
       "expiresLocal": "12월 27일 오전 4:00",
-      "headline": "Beach Hazards Statement issued December 26 at 1:27PM PST until December 27 at 4:00AM PST by NWS Los Angeles/Oxnard CA",
+      "headline": "Beach Hazards Statement issued December 26 at 6:48PM PST until December 27 at 4:00AM PST by NWS Los Angeles/Oxnard CA",
       "headlineKo": null,
-      "description": "* WHAT...For the Beach Hazards Statement, dangerous rip currents and breaking waves due to elevated surf of 4 to 6 feet expected. For the High Surf Advisory, large breaking waves of 5 to 7 feet with dangerous rip currents. Highest surf on west- facing beaches.\n* WHERE...Malibu Coast and Los Angeles County Beaches.\n* WHEN...For the Beach Hazards Statement, through late tonight. For the High Surf Advisory, from 4 AM Sunday to 4 PM PST Monday.\n* IMPACTS...There is an increased risk for ocean drowning. Rip currents can pull swimmers and surfers out to sea. Large breaking waves can cause injury, wash people off beaches and rocks, and capsize small boats near shore. There is an increased risk of ocean drowning. Rip currents can pull swimmers and surfers out to sea. Waves can wash people off beaches and rocks, and capsize small boats nearshore.\n* ADDITIONAL DETAILS...High surf will be likely for much of next week, peaking up to 12 feet by Friday. Additional High Surf Advisories will likely be issued by Monday.",
+      "description": "* WHAT...For the Beach Hazards Statement, dangerous rip currents and breaking waves due to elevated surf of 4 to 6 feet expected. For the High Surf Advisory, large breaking waves of 5 to 7 feet with dangerous rip currents. Highest surf on west- facing beaches.\n* WHERE...Malibu Coast and Los Angeles County Beaches.\n* WHEN...For the Beach Hazards Statement, until 4 AM PST Sunday. For the High Surf Advisory, from 4 AM Sunday to 4 PM PST Monday.\n* IMPACTS...There is an increased risk for ocean drowning. Rip currents can pull swimmers and surfers out to sea. Large breaking waves can cause injury, wash people off beaches and rocks, and capsize small boats near shore. There is an increased risk of ocean drowning. Rip currents can pull swimmers and surfers out to sea. Waves can wash people off beaches and rocks, and capsize small boats nearshore.\n* ADDITIONAL DETAILS...High surf will be likely for much of next week, peaking up to 12 feet by Friday. Additional High Surf Advisories will likely be issued by Monday.",
       "descriptionKo": null,
       "instruction": "Remain out of the water due to dangerous surf conditions, or stay near occupied lifeguard towers. Rock jetties can be deadly in such conditions, stay off the rocks.",
       "instructionKo": null,
       "koStatus": "pending",
       "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.2f4559b6e6f8bc45ff6947fe7f4ca915916ce7c9.003.2",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.2f4559b6e6f8bc45ff6947fe7f4ca915916ce7c9.003.2"
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.1f3924c007be67623a18a9031029992a414535ab.003.2",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.1f3924c007be67623a18a9031029992a414535ab.003.2"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.2d9eb23316a3f64005f0931ce1b4987c747c40fe.002.1",
@@ -881,7 +881,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-27T02:40:00.205Z",
+      "lastOkAt": "2026-12-27T02:50:00.199Z",
       "ok": true
     },
     {
@@ -971,7 +971,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T00:50:00.181Z",
+      "lastOkAt": "2026-12-27T02:50:00.199Z",
       "ok": true
     },
     {
@@ -981,7 +981,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T00:50:00.181Z",
+      "lastOkAt": "2026-12-27T02:50:00.199Z",
       "ok": true
     },
     {
@@ -991,7 +991,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T00:50:00.181Z",
+      "lastOkAt": "2026-12-27T02:50:00.199Z",
       "ok": true
     },
     {
@@ -1001,7 +1001,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T00:50:00.181Z",
+      "lastOkAt": "2026-12-27T02:50:00.199Z",
       "ok": true
     }
   ],
