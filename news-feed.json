@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T22:50:00.204Z",
-  "heartbeatAt": "2026-12-27T00:00:00.190Z",
+  "generatedAt": "2026-12-27T00:30:00.175Z",
+  "heartbeatAt": "2026-12-27T00:30:00.175Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "17cde1646979bcafd0a270ebfdfb9cbab4f7bbb4",
+  "contentHash": "ce756726f5171a82c3b4eec7c99371ae00348e39",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.2f4559b6e6f8bc45ff6947fe7f4ca915916ce7c9.003.1",
@@ -549,6 +549,24 @@
       "dateGuessed": false
     },
     {
+      "id": "a41894ac39646455",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "Abbott Voluntarily Recalls Select Therapeutic Nutrition Products Sold Predominantly in Institutional Settings Due to the Potential of Spoilage; Mass-Market Retail Product is Not Impacted",
+      "titleKo": null,
+      "summary": "ABBOTT PARK, Ill., December 23, 2026 - Abbott is initiating a voluntary recall of fifty-two (52) lots of select therapeutic nutrition products in 8-fluid-ounce cartons due to the potential of spoilage. The recalled lots are sold predominantly to institutional customers for…",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767374",
+      "publishedAt": "2026-12-23T16:23:00.000Z",
+      "firstSeenAt": "2026-12-27T00:30:00.175Z",
+      "dateGuessed": false
+    },
+    {
       "id": "dc9d4adf294d5c98",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -672,24 +690,6 @@
       "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767283",
       "publishedAt": "2026-12-22T17:06:00.000Z",
       "firstSeenAt": "2026-12-22T23:50:00.215Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "445a7858bf596c0b",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "Cub Foods Issues Allergy Alert on Two-Count Filled Chocolate Croissants",
-      "titleKo": null,
-      "summary": "EDINA, Minn. (December 22, 2026) - Cub Foods recently became aware of a labeling issue involving a limited number of two-count filled chocolate croissants sold at three Cub locations. The product labels did not identify the product as two count Chocolate Hazelnut Filled…",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767302",
-      "publishedAt": "2026-12-22T16:22:00.000Z",
-      "firstSeenAt": "2026-12-23T20:50:00.141Z",
       "dateGuessed": false
     },
     {
@@ -881,7 +881,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-27T00:00:00.190Z",
+      "lastOkAt": "2026-12-27T00:30:00.175Z",
       "ok": true
     },
     {
@@ -891,7 +891,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-26T21:30:00.167Z",
+      "lastOkAt": "2026-12-27T00:30:00.175Z",
       "ok": true
     },
     {
@@ -901,7 +901,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-26T21:30:00.167Z",
+      "lastOkAt": "2026-12-27T00:30:00.175Z",
       "ok": true
     },
     {
@@ -911,7 +911,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-26T21:30:00.167Z",
+      "lastOkAt": "2026-12-27T00:30:00.175Z",
       "ok": true
     },
     {
@@ -921,7 +921,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-26T21:30:00.167Z",
+      "lastOkAt": "2026-12-27T00:30:00.175Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-26T21:30:00.167Z",
+      "lastOkAt": "2026-12-27T00:30:00.175Z",
       "ok": true
     },
     {
@@ -951,7 +951,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-26T21:30:00.167Z",
+      "lastOkAt": "2026-12-27T00:30:00.175Z",
       "ok": true
     },
     {
@@ -961,7 +961,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-26T21:30:00.167Z",
+      "lastOkAt": "2026-12-27T00:30:00.175Z",
       "ok": true
     },
     {
