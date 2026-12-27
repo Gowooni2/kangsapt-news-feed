@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T12:00:00.228Z",
-  "heartbeatAt": "2026-12-27T15:10:00.262Z",
+  "generatedAt": "2026-12-27T15:30:00.263Z",
+  "heartbeatAt": "2026-12-27T15:30:00.263Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "6b61c0005482e4d5693b4bbd928b423f703ff175",
+  "contentHash": "88c96e315a42759d869221caf2d7df0477c80385",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.5f7d5bc22b703b1d9145af3c458d50f25b934efa.003.1",
@@ -80,6 +80,24 @@
     }
   ],
   "items": [
+    {
+      "id": "eb60a9bf2489a8a5",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "New California law targets veterans ‘claim sharks’, bans fees for VA assistance",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/economy/2026/12/new-law-bans-fees-for-veterans-benefits/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-27T13:00:00.000Z",
+      "firstSeenAt": "2026-12-27T15:30:00.263Z",
+      "dateGuessed": false
+    },
     {
       "id": "686dc34d383b276f",
       "sourceId": "voa-ko-us",
@@ -621,24 +639,6 @@
       "dateGuessed": false
     },
     {
-      "id": "cdbfd14bdca49ce3",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "New California law bans sale of weight-loss and muscle-building supplements to minors",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/health/2026/12/muscle-building-supplement-ban-minors-california-2027/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-23T13:00:00.000Z",
-      "firstSeenAt": "2026-12-23T13:50:00.163Z",
-      "dateGuessed": false
-    },
-    {
       "id": "481e430a88efc608",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -881,7 +881,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-27T15:10:00.262Z",
+      "lastOkAt": "2026-12-27T15:30:00.263Z",
       "ok": true
     },
     {
@@ -891,7 +891,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T12:30:00.248Z",
+      "lastOkAt": "2026-12-27T15:30:00.263Z",
       "ok": true
     },
     {
@@ -901,7 +901,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T12:30:00.248Z",
+      "lastOkAt": "2026-12-27T15:30:00.263Z",
       "ok": true
     },
     {
@@ -911,7 +911,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-27T12:30:00.248Z",
+      "lastOkAt": "2026-12-27T15:30:00.263Z",
       "ok": true
     },
     {
@@ -921,7 +921,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-27T12:30:00.248Z",
+      "lastOkAt": "2026-12-27T15:30:00.263Z",
       "ok": true
     },
     {
@@ -931,7 +931,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-27T12:30:00.248Z",
+      "lastOkAt": "2026-12-27T15:30:00.263Z",
       "ok": true
     },
     {
@@ -941,7 +941,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T09:30:00.256Z",
+      "lastOkAt": "2026-12-27T15:30:00.263Z",
       "ok": true
     },
     {
@@ -951,7 +951,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T12:30:00.248Z",
+      "lastOkAt": "2026-12-27T15:30:00.263Z",
       "ok": true
     },
     {
@@ -961,7 +961,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T12:30:00.248Z",
+      "lastOkAt": "2026-12-27T15:30:00.263Z",
       "ok": true
     },
     {
