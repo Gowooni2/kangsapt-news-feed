@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T18:10:00.214Z",
-  "heartbeatAt": "2026-12-27T18:10:00.214Z",
+  "generatedAt": "2026-12-27T18:50:00.287Z",
+  "heartbeatAt": "2026-12-27T18:50:00.287Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "0a7a684f8d7777e46733880504869bea77ac5528",
+  "contentHash": "e44786fbb4f76fef631c9933e50b6c41dc54df21",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.549c884d6a2c2bad1043753c69bc1081ca28df5e.003.1",
@@ -32,6 +32,24 @@
     }
   ],
   "items": [
+    {
+      "id": "d7153d13661084a3",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "영국 통신업체 보다폰, 사이버 공격 받아…일부 고객 정보 노출",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8240594.html",
+      "publishedAt": "2026-12-27T18:17:24.000Z",
+      "firstSeenAt": "2026-12-27T18:50:00.287Z",
+      "dateGuessed": false
+    },
     {
       "id": "45e9aee82bfc2f0e",
       "sourceId": "voa-ko-us",
@@ -101,24 +119,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8240554.html",
       "publishedAt": "2026-12-27T14:53:53.000Z",
-      "firstSeenAt": "2026-12-27T16:50:00.258Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "dddd4cd814319d89",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "이스라엘 총리, 폭력 시위에 강경 대응 예고…레바논 헤즈볼라 시위 일시 중단",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240553.html",
-      "publishedAt": "2026-12-27T14:51:51.000Z",
       "firstSeenAt": "2026-12-27T16:50:00.258Z",
       "dateGuessed": false
     },
@@ -797,7 +797,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-27T18:10:00.214Z",
+      "lastOkAt": "2026-12-27T18:50:00.287Z",
       "ok": true
     },
     {
@@ -807,7 +807,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T15:30:00.263Z",
+      "lastOkAt": "2026-12-27T18:30:00.230Z",
       "ok": true
     },
     {
@@ -817,7 +817,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T15:30:00.263Z",
+      "lastOkAt": "2026-12-27T18:30:00.230Z",
       "ok": true
     },
     {
@@ -827,7 +827,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-27T15:30:00.263Z",
+      "lastOkAt": "2026-12-27T18:30:00.230Z",
       "ok": true
     },
     {
@@ -837,7 +837,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-27T15:30:00.263Z",
+      "lastOkAt": "2026-12-27T18:30:00.230Z",
       "ok": true
     },
     {
@@ -847,7 +847,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-27T15:30:00.263Z",
+      "lastOkAt": "2026-12-27T18:30:00.230Z",
       "ok": true
     },
     {
@@ -867,7 +867,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T15:30:00.263Z",
+      "lastOkAt": "2026-12-27T18:30:00.230Z",
       "ok": true
     },
     {
@@ -877,7 +877,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T15:30:00.263Z",
+      "lastOkAt": "2026-12-27T18:30:00.230Z",
       "ok": true
     },
     {
@@ -887,7 +887,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T16:50:00.258Z",
+      "lastOkAt": "2026-12-27T18:50:00.287Z",
       "ok": true
     },
     {
@@ -897,7 +897,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T16:50:00.258Z",
+      "lastOkAt": "2026-12-27T18:50:00.287Z",
       "ok": true
     },
     {
@@ -907,7 +907,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T16:50:00.258Z",
+      "lastOkAt": "2026-12-27T18:50:00.287Z",
       "ok": true
     },
     {
@@ -917,7 +917,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-27T16:50:00.258Z",
+      "lastOkAt": "2026-12-27T18:50:00.287Z",
       "ok": true
     }
   ],
