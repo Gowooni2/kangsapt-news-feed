@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T17:50:00.253Z",
-  "heartbeatAt": "2026-12-27T17:50:00.253Z",
+  "generatedAt": "2026-12-27T18:10:00.214Z",
+  "heartbeatAt": "2026-12-27T18:10:00.214Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "508348da73066795d9af186eefb65d46e9bacf1f",
+  "contentHash": "0a7a684f8d7777e46733880504869bea77ac5528",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.549c884d6a2c2bad1043753c69bc1081ca28df5e.003.1",
@@ -336,24 +336,6 @@
       "url": "https://www.gov.ca.gov/2026/12/24/governor-newsom-issues-emergency-proclamation-for-storm-impacted-counties-in-southern-california/",
       "publishedAt": "2026-12-24T19:20:33.000Z",
       "firstSeenAt": "2026-12-24T19:50:00.197Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "8fc5395a5c810ebd",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[한국은 지금] 정치학자 112명 “대법원장 탄핵소추 깊은 우려..재론해야”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/political-scientists-impeachment/8239707.html",
-      "publishedAt": "2026-12-24T18:01:30.000Z",
-      "firstSeenAt": "2026-12-24T18:50:00.227Z",
       "dateGuessed": false
     },
     {
@@ -815,7 +797,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-27T17:50:00.253Z",
+      "lastOkAt": "2026-12-27T18:10:00.214Z",
       "ok": true
     },
     {
