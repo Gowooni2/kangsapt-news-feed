@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T20:50:00.371Z",
-  "heartbeatAt": "2026-12-28T22:00:00.527Z",
+  "generatedAt": "2026-12-28T22:40:00.249Z",
+  "heartbeatAt": "2026-12-28T22:40:00.249Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "e8d86ded61c0ccbdbf2c66c7243425a0fc38225a",
+  "contentHash": "80921cee991bf5ff89f0c0ad4f9abece1467af57",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.4f5660d174d750460f69a260451c692ef9b2522e.001.1",
@@ -789,24 +789,6 @@
       "dateGuessed": false
     },
     {
-      "id": "41597f60af59a8fc",
-      "sourceId": "fda-press",
-      "source": "FDA Press Releases",
-      "sourceKo": "미국 식품의약국(FDA)",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
-      "titleKo": null,
-      "summary": "FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
-      "publishedAt": "2026-12-18T22:34:36.000Z",
-      "firstSeenAt": "2026-12-18T23:50:00.149Z",
-      "dateGuessed": false
-    },
-    {
       "id": "4775d48d67b33838",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -851,7 +833,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-28T22:00:00.527Z",
+      "lastOkAt": "2026-12-28T22:40:00.249Z",
       "ok": true
     },
     {
@@ -861,7 +843,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T21:50:00.275Z",
+      "lastOkAt": "2026-12-28T22:20:00.294Z",
       "ok": true
     },
     {
@@ -871,7 +853,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T21:30:00.207Z",
+      "lastOkAt": "2026-12-28T22:30:00.263Z",
       "ok": true
     },
     {
@@ -931,7 +913,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T21:30:00.207Z",
+      "lastOkAt": "2026-12-28T22:30:00.263Z",
       "ok": true
     },
     {
