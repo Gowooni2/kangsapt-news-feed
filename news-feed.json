@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T14:30:00.267Z",
-  "heartbeatAt": "2026-12-28T14:30:00.267Z",
+  "generatedAt": "2026-12-28T14:50:00.268Z",
+  "heartbeatAt": "2026-12-28T14:50:00.268Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "bb8c4d3feeba48b67f83bb8af031c52f22404bcf",
+  "contentHash": "98a13209646f426b5f5875b0e6481901ca8e212a",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.8b3ac2368b3afce66b5d776d8f2056d6ad6ce7e5.002.1",
@@ -81,6 +81,24 @@
   ],
   "items": [
     {
+      "id": "3d6aac3ee23a2729",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 쿠바 공습에 의원들 반응...민주 \"불법적 공격\", 쿠바계 \"결단 지지\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-cuba-congress-reaction/8240852.html",
+      "publishedAt": "2026-12-28T14:31:18.000Z",
+      "firstSeenAt": "2026-12-28T14:50:00.268Z",
+      "dateGuessed": false
+    },
+    {
       "id": "822a87443badfaf0",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -99,6 +117,60 @@
       "dateGuessed": false
     },
     {
+      "id": "65138fb1ac467151",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 대쿠바 제재의 핵심 ‘쿠바민주주의법’…“민주화·인권 압박”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8240498.html",
+      "publishedAt": "2026-12-28T13:55:17.000Z",
+      "firstSeenAt": "2026-12-28T14:50:00.268Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "f9e8d60a79cea54a",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미·국제단체 보고서 “쿠바 인권 위기 한층 악화”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/cuba-human-rights/8240393.html",
+      "publishedAt": "2026-12-28T13:55:06.000Z",
+      "firstSeenAt": "2026-12-28T14:50:00.268Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "1081e27fedca5d8e",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미, '1996년 민간기 격추' 라울 카스트로 기소·체포영장 발부...쿠바 \"근거 없어\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8240363.html",
+      "publishedAt": "2026-12-28T13:38:58.000Z",
+      "firstSeenAt": "2026-12-28T14:50:00.268Z",
+      "dateGuessed": false
+    },
+    {
       "id": "d3153e3364d3dd02",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -114,78 +186,6 @@
       "url": "https://calmatters.org/economy/technology/2026/12/new-law-aims-to-protect-californians-from-data-center-costs/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
       "publishedAt": "2026-12-28T13:00:00.000Z",
       "firstSeenAt": "2026-12-28T13:30:00.249Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "5a319f499eca9c0e",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 쿠바 공습에 유럽 \"긴장 완화\" 촉구...중·러 규탄",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240835.html",
-      "publishedAt": "2026-12-28T12:25:14.000Z",
-      "firstSeenAt": "2026-12-28T12:50:00.376Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "8e25d2558f78cd1f",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미, 2026년 대쿠바 ‘최대 압박’ 일관…외교·경제 전방위 제재",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-cuba-sanctions-2026-/8240493.html",
-      "publishedAt": "2026-12-28T11:50:51.000Z",
-      "firstSeenAt": "2026-12-28T12:50:00.376Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "2434f22f6518cb19",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미·쿠바 70년 갈등의 기록…1959년 혁명부터 2026년 미 군사 공습까지",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240500.html",
-      "publishedAt": "2026-12-28T11:50:28.000Z",
-      "firstSeenAt": "2026-12-28T12:50:00.376Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "e6b4be81e4c03f01",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미, 쿠바 드론 시설 정밀 공습…쿠바 “정당화할 수 없는 공격”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240829.html",
-      "publishedAt": "2026-12-28T11:49:34.000Z",
-      "firstSeenAt": "2026-12-28T12:50:00.376Z",
       "dateGuessed": false
     },
     {
@@ -773,7 +773,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-28T14:30:00.267Z",
+      "lastOkAt": "2026-12-28T14:50:00.268Z",
       "ok": true
     },
     {
@@ -783,7 +783,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T14:20:00.291Z",
+      "lastOkAt": "2026-12-28T14:50:00.268Z",
       "ok": true
     },
     {
@@ -863,7 +863,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T12:50:00.376Z",
+      "lastOkAt": "2026-12-28T14:50:00.268Z",
       "ok": true
     },
     {
@@ -873,7 +873,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T12:50:00.376Z",
+      "lastOkAt": "2026-12-28T14:50:00.268Z",
       "ok": true
     },
     {
@@ -883,7 +883,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T12:50:00.376Z",
+      "lastOkAt": "2026-12-28T14:50:00.268Z",
       "ok": true
     },
     {
@@ -893,7 +893,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T12:50:00.376Z",
+      "lastOkAt": "2026-12-28T14:50:00.268Z",
       "ok": true
     }
   ],
