@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T12:50:00.376Z",
-  "heartbeatAt": "2026-12-28T12:50:00.376Z",
+  "generatedAt": "2026-12-28T13:00:00.262Z",
+  "heartbeatAt": "2026-12-28T13:00:00.262Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "b9885a662eda1f20c89593024ffe714442be0af4",
+  "contentHash": "d910e50253805dc9e3a69e639d40500144f1e700",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.8b3ac2368b3afce66b5d776d8f2056d6ad6ce7e5.002.1",
@@ -567,42 +567,6 @@
       "dateGuessed": false
     },
     {
-      "id": "3b8189427f5cd17b",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "A new California tax will have you paying more for software in 2027",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/economy/2026/12/new-law-to-tax-software-in-california/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-23T13:00:00.000Z",
-      "firstSeenAt": "2026-12-23T13:50:00.163Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "58db067cf3dff79a",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "California’s Hollywood tax credit overlooks the type of productions that launch careers",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/commentary/2026/12/hollywood-tax-credit-independent-filmmakers/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-23T13:00:00.000Z",
-      "firstSeenAt": "2026-12-23T13:50:00.163Z",
-      "dateGuessed": false
-    },
-    {
       "id": "481e430a88efc608",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -791,7 +755,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-28T12:50:00.376Z",
+      "lastOkAt": "2026-12-28T13:00:00.262Z",
       "ok": true
     },
     {
