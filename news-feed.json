@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T17:10:00.189Z",
-  "heartbeatAt": "2026-12-28T18:10:00.256Z",
+  "generatedAt": "2026-12-28T18:30:00.263Z",
+  "heartbeatAt": "2026-12-28T18:30:00.263Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "3d4907c8fdf7776013921c4668022fc34ff1a9e9",
+  "contentHash": "1ca2b0ea8af7b0f423d0a3e200a850d2b5aa607f",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.8b3ac2368b3afce66b5d776d8f2056d6ad6ce7e5.002.1",
@@ -80,6 +80,24 @@
     }
   ],
   "items": [
+    {
+      "id": "f45e55270090a187",
+      "sourceId": "ca-governor",
+      "source": "Office of the Governor of California",
+      "sourceKo": "캘리포니아 주지사실",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Governor Newsom warns Californians of dangerous storms, directs 24/7 state response",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://www.gov.ca.gov/2026/12/28/governor-newsom-warns-californians-of-dangerous-storms-directs-24-7-state-response/",
+      "publishedAt": "2026-12-28T18:16:36.000Z",
+      "firstSeenAt": "2026-12-28T18:30:00.263Z",
+      "dateGuessed": false
+    },
     {
       "id": "b623116f483b9e36",
       "sourceId": "voa-ko-us",
@@ -621,24 +639,6 @@
       "dateGuessed": false
     },
     {
-      "id": "86db684c58fb28b1",
-      "sourceId": "ca-governor",
-      "source": "Office of the Governor of California",
-      "sourceKo": "캘리포니아 주지사실",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Governor Newsom’s administration fines 30 mortgage lenders $15.75 million for stonewalling LA fire survivors",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://www.gov.ca.gov/2026/12/22/governor-newsoms-administration-fines-30-mortgage-lenders-15-75-million-for-stonewalling-la-fire-survivors/",
-      "publishedAt": "2026-12-22T14:09:26.000Z",
-      "firstSeenAt": "2026-12-22T14:50:00.132Z",
-      "dateGuessed": false
-    },
-    {
       "id": "65040de04584a07d",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -719,7 +719,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-28T18:10:00.256Z",
+      "lastOkAt": "2026-12-28T18:30:00.263Z",
       "ok": true
     },
     {
@@ -729,7 +729,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T17:50:00.241Z",
+      "lastOkAt": "2026-12-28T18:20:00.260Z",
       "ok": true
     },
     {
@@ -739,7 +739,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T17:30:00.203Z",
+      "lastOkAt": "2026-12-28T18:30:00.263Z",
       "ok": true
     },
     {
@@ -749,7 +749,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-28T15:30:00.284Z",
+      "lastOkAt": "2026-12-28T18:30:00.263Z",
       "ok": true
     },
     {
@@ -759,7 +759,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-28T15:30:00.284Z",
+      "lastOkAt": "2026-12-28T18:30:00.263Z",
       "ok": true
     },
     {
@@ -769,7 +769,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-28T15:30:00.284Z",
+      "lastOkAt": "2026-12-28T18:30:00.263Z",
       "ok": true
     },
     {
@@ -789,7 +789,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T15:30:00.284Z",
+      "lastOkAt": "2026-12-28T18:30:00.263Z",
       "ok": true
     },
     {
@@ -799,7 +799,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T17:30:00.203Z",
+      "lastOkAt": "2026-12-28T18:30:00.263Z",
       "ok": true
     },
     {
