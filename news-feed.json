@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T13:00:00.262Z",
-  "heartbeatAt": "2026-12-28T13:00:00.262Z",
+  "generatedAt": "2026-12-28T13:30:00.249Z",
+  "heartbeatAt": "2026-12-28T13:30:00.249Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "d910e50253805dc9e3a69e639d40500144f1e700",
+  "contentHash": "3ace505c7bdb59d421819dd59fcc247f85b45932",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.8b3ac2368b3afce66b5d776d8f2056d6ad6ce7e5.002.1",
@@ -80,6 +80,24 @@
     }
   ],
   "items": [
+    {
+      "id": "d3153e3364d3dd02",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "New law aims to protect Californians from an AI doom loop. Here’s how",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/economy/technology/2026/12/new-law-aims-to-protect-californians-from-data-center-costs/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "firstSeenAt": "2026-12-28T13:30:00.249Z",
+      "dateGuessed": false
+    },
     {
       "id": "5a319f499eca9c0e",
       "sourceId": "voa-ko-us",
@@ -755,7 +773,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-28T13:00:00.262Z",
+      "lastOkAt": "2026-12-28T13:30:00.249Z",
       "ok": true
     },
     {
@@ -765,7 +783,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T12:50:00.376Z",
+      "lastOkAt": "2026-12-28T13:20:00.264Z",
       "ok": true
     },
     {
@@ -775,7 +793,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T12:30:00.261Z",
+      "lastOkAt": "2026-12-28T13:30:00.249Z",
       "ok": true
     },
     {
@@ -835,7 +853,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T12:30:00.261Z",
+      "lastOkAt": "2026-12-28T13:30:00.249Z",
       "ok": true
     },
     {
