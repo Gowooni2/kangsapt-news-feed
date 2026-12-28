@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T20:30:00.225Z",
-  "heartbeatAt": "2026-12-28T20:30:00.225Z",
+  "generatedAt": "2026-12-28T20:40:00.236Z",
+  "heartbeatAt": "2026-12-28T20:40:00.236Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "554d52d8e6f033dca40b86e41aeed1c24692494e",
+  "contentHash": "c7dba15e73a1fbacb3dfcbb27af428322559534d",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.4f5660d174d750460f69a260451c692ef9b2522e.001.1",
+      "event": "Flood Watch",
+      "eventKo": "홍수 주의 예보",
+      "severity": "Severe",
+      "urgency": "Future",
+      "areaDesc": "San Bernardino and Riverside County Valleys-The Inland Empire; San Bernardino County Mountains; Santa Ana Mountains and Foothills; Orange County Coastal; Orange County Inland",
+      "areaDescKo": null,
+      "sent": "2026-12-28T20:37:00.000Z",
+      "effective": "2026-12-28T20:37:00.000Z",
+      "expires": "2026-12-29T11:45:00.000Z",
+      "onsetLocal": "12월 30일 오후 10:00",
+      "expiresLocal": "12월 29일 오전 3:45",
+      "headline": "Flood Watch issued December 28 at 12:37PM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...Flash flooding caused by excessive rainfall is possible.\n* WHERE...A portion of Southwest California, including the following areas, Orange County Coastal Areas, Orange County Inland Areas, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire and Santa Ana Mountains and Foothills.\n* WHEN...From Wednesday evening through Saturday morning.\n* IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams may rise out of their banks. Extensive street flooding and flooding of creeks and rivers are possible. Area creeks and streams are running high and could flood with more heavy rain.\n* ADDITIONAL DETAILS... - Heavy rainfall associated with an atmospheric river will bring moderate to heavy rainfall for multiple days to Southern California. Heavy rain will lead to widespread flooding issues. - https://www.weather.gov/safety/flood",
+      "descriptionKo": null,
+      "instruction": "You should monitor later forecasts and be prepared to take action should Flash Flood Warnings be issued.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.4f5660d174d750460f69a260451c692ef9b2522e.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.4f5660d174d750460f69a260451c692ef9b2522e.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.b990c4d28c658be4233644614478cda351c22742.003.1",
       "event": "Coastal Flood Advisory",
@@ -845,7 +869,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-28T20:30:00.225Z",
+      "lastOkAt": "2026-12-28T20:40:00.236Z",
       "ok": true
     },
     {
