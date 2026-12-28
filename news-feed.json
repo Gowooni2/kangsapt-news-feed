@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T10:00:00.311Z",
-  "heartbeatAt": "2026-12-28T12:20:00.288Z",
+  "generatedAt": "2026-12-28T12:50:00.376Z",
+  "heartbeatAt": "2026-12-28T12:50:00.376Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "7373ddbf6f86732d08b5b35d78a0da7d790857af",
+  "contentHash": "b9885a662eda1f20c89593024ffe714442be0af4",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.8b3ac2368b3afce66b5d776d8f2056d6ad6ce7e5.002.1",
@@ -81,39 +81,75 @@
   ],
   "items": [
     {
-      "id": "309b6c3e9a19fcdb",
+      "id": "5a319f499eca9c0e",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
       "sourceKo": "VOA 한국어 · 미국",
       "group": "kr-media",
       "lang": "ko",
       "reuse": "headline",
-      "title": "[속보] 미국, 쿠바 군사기지 정밀 타격",
+      "title": "미 쿠바 공습에 유럽 \"긴장 완화\" 촉구...중·러 규탄",
       "titleKo": null,
       "summary": null,
       "summaryKo": null,
       "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240804.html",
-      "publishedAt": "2026-12-28T08:17:42.000Z",
-      "firstSeenAt": "2026-12-28T08:50:00.302Z",
+      "url": "https://www.voakorea.com/a/8240835.html",
+      "publishedAt": "2026-12-28T12:25:14.000Z",
+      "firstSeenAt": "2026-12-28T12:50:00.376Z",
       "dateGuessed": false
     },
     {
-      "id": "159a529f5a222942",
+      "id": "8e25d2558f78cd1f",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
       "sourceKo": "VOA 한국어 · 미국",
       "group": "kr-media",
       "lang": "ko",
       "reuse": "headline",
-      "title": "카리브해 국가들, 미국과 쿠바 간 갈등 중재 제안",
+      "title": "미, 2026년 대쿠바 ‘최대 압박’ 일관…외교·경제 전방위 제재",
       "titleKo": null,
       "summary": null,
       "summaryKo": null,
       "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240619.html",
-      "publishedAt": "2026-12-27T20:13:59.000Z",
-      "firstSeenAt": "2026-12-27T20:50:00.258Z",
+      "url": "https://www.voakorea.com/a/us-cuba-sanctions-2026-/8240493.html",
+      "publishedAt": "2026-12-28T11:50:51.000Z",
+      "firstSeenAt": "2026-12-28T12:50:00.376Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "2434f22f6518cb19",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미·쿠바 70년 갈등의 기록…1959년 혁명부터 2026년 미 군사 공습까지",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8240500.html",
+      "publishedAt": "2026-12-28T11:50:28.000Z",
+      "firstSeenAt": "2026-12-28T12:50:00.376Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "e6b4be81e4c03f01",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미, 쿠바 드론 시설 정밀 공습…쿠바 “정당화할 수 없는 공격”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8240829.html",
+      "publishedAt": "2026-12-28T11:49:34.000Z",
+      "firstSeenAt": "2026-12-28T12:50:00.376Z",
       "dateGuessed": false
     },
     {
@@ -132,24 +168,6 @@
       "url": "https://www.voakorea.com/a/8240594.html",
       "publishedAt": "2026-12-27T18:17:24.000Z",
       "firstSeenAt": "2026-12-27T18:50:00.287Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "45e9aee82bfc2f0e",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "트럼프 대통령 “루비오 국무장관, 쿠바와 대화 중”…대쿠바 압박 지속",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240576.html",
-      "publishedAt": "2026-12-27T16:39:02.000Z",
-      "firstSeenAt": "2026-12-27T16:50:00.258Z",
       "dateGuessed": false
     },
     {
@@ -222,24 +240,6 @@
       "url": "https://calmatters.org/economy/2026/12/new-law-bans-fees-for-veterans-benefits/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
       "publishedAt": "2026-12-27T13:00:00.000Z",
       "firstSeenAt": "2026-12-27T15:30:00.263Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "686dc34d383b276f",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 전쟁부 “쿠바 인근 함정 출현은 일상적 활동…명령 시 작전 수행”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240345.html",
-      "publishedAt": "2026-12-26T21:15:20.000Z",
-      "firstSeenAt": "2026-12-26T22:50:00.204Z",
       "dateGuessed": false
     },
     {
@@ -791,7 +791,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-28T12:20:00.288Z",
+      "lastOkAt": "2026-12-28T12:50:00.376Z",
       "ok": true
     },
     {
@@ -801,7 +801,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T12:20:00.288Z",
+      "lastOkAt": "2026-12-28T12:50:00.376Z",
       "ok": true
     },
     {
@@ -811,7 +811,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T11:30:00.313Z",
+      "lastOkAt": "2026-12-28T12:30:00.261Z",
       "ok": true
     },
     {
@@ -821,7 +821,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-28T09:30:00.338Z",
+      "lastOkAt": "2026-12-28T12:30:00.261Z",
       "ok": true
     },
     {
@@ -831,7 +831,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-28T09:30:00.338Z",
+      "lastOkAt": "2026-12-28T12:30:00.261Z",
       "ok": true
     },
     {
@@ -841,7 +841,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-28T09:30:00.338Z",
+      "lastOkAt": "2026-12-28T12:30:00.261Z",
       "ok": true
     },
     {
@@ -861,7 +861,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T09:30:00.338Z",
+      "lastOkAt": "2026-12-28T12:30:00.261Z",
       "ok": true
     },
     {
@@ -871,7 +871,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T11:30:00.313Z",
+      "lastOkAt": "2026-12-28T12:30:00.261Z",
       "ok": true
     },
     {
@@ -881,7 +881,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T10:50:00.216Z",
+      "lastOkAt": "2026-12-28T12:50:00.376Z",
       "ok": true
     },
     {
@@ -891,7 +891,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T10:50:00.216Z",
+      "lastOkAt": "2026-12-28T12:50:00.376Z",
       "ok": true
     },
     {
@@ -901,7 +901,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T10:50:00.216Z",
+      "lastOkAt": "2026-12-28T12:50:00.376Z",
       "ok": true
     },
     {
@@ -911,7 +911,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T10:50:00.216Z",
+      "lastOkAt": "2026-12-28T12:50:00.376Z",
       "ok": true
     }
   ],
