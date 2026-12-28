@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:30:00.185Z",
-  "heartbeatAt": "2026-12-28T16:30:00.185Z",
+  "generatedAt": "2026-12-28T16:50:00.207Z",
+  "heartbeatAt": "2026-12-28T16:50:00.207Z",
   "mode": "alert",
   "alertsStale": true,
-  "contentHash": "218aa64d736603187490aec4ec52c82336d9f191",
+  "contentHash": "f4377d423369a7056ee99ccb85c8eaf377d366ce",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.8b3ac2368b3afce66b5d776d8f2056d6ad6ce7e5.002.1",
@@ -81,6 +81,60 @@
   ],
   "items": [
     {
+      "id": "b623116f483b9e36",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프 “미 안보 위협에 쿠바 공습…보복 시 압도적 대응”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8240906.html",
+      "publishedAt": "2026-12-28T16:02:43.000Z",
+      "firstSeenAt": "2026-12-28T16:50:00.207Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "6a43145e70706944",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프, 쿠바 공습 정당성 강조…대화 시간 많지 않다고 경고",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8240903.html",
+      "publishedAt": "2026-12-28T15:50:53.000Z",
+      "firstSeenAt": "2026-12-28T16:50:00.207Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "0241f8798ae8e16b",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미국, 2026년 쿠바 압박 강화…외교 채널은 유지",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8240888.html",
+      "publishedAt": "2026-12-28T15:17:48.000Z",
+      "firstSeenAt": "2026-12-28T16:50:00.207Z",
+      "dateGuessed": false
+    },
+    {
       "id": "3d6aac3ee23a2729",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
@@ -114,60 +168,6 @@
       "url": "https://calmatters.org/newsletter/year-in-photos/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
       "publishedAt": "2026-12-28T14:00:00.000Z",
       "firstSeenAt": "2026-12-28T14:30:00.267Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "65138fb1ac467151",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 대쿠바 제재의 핵심 ‘쿠바민주주의법’…“민주화·인권 압박”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240498.html",
-      "publishedAt": "2026-12-28T13:55:17.000Z",
-      "firstSeenAt": "2026-12-28T14:50:00.268Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "f9e8d60a79cea54a",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미·국제단체 보고서 “쿠바 인권 위기 한층 악화”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/cuba-human-rights/8240393.html",
-      "publishedAt": "2026-12-28T13:55:06.000Z",
-      "firstSeenAt": "2026-12-28T14:50:00.268Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "1081e27fedca5d8e",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미, '1996년 민간기 격추' 라울 카스트로 기소·체포영장 발부...쿠바 \"근거 없어\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240363.html",
-      "publishedAt": "2026-12-28T13:38:58.000Z",
-      "firstSeenAt": "2026-12-28T14:50:00.268Z",
       "dateGuessed": false
     },
     {
@@ -312,24 +312,6 @@
       "url": "https://www.voakorea.com/a/8240145.html",
       "publishedAt": "2026-12-25T20:45:06.000Z",
       "firstSeenAt": "2026-12-25T20:50:00.183Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "3d5fccfa6c539f5f",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[한국은 지금] 경남 거제시, 6.25 전쟁 중 흥남 철수 때 피란민 구조한 `매러디스 빅토리호’ 기적 기념행사",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/christmas-meredith-victory/8240067.html",
-      "publishedAt": "2026-12-25T16:48:25.000Z",
-      "firstSeenAt": "2026-12-25T18:50:00.207Z",
       "dateGuessed": false
     },
     {
@@ -693,24 +675,6 @@
       "dateGuessed": false
     },
     {
-      "id": "2fb654d24b2029f7",
-      "sourceId": "fda-press",
-      "source": "FDA Press Releases",
-      "sourceKo": "미국 식품의약국(FDA)",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
-      "titleKo": null,
-      "summary": "Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through…",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-      "publishedAt": "2026-12-18T16:47:26.000Z",
-      "firstSeenAt": "2026-12-18T17:50:00.218Z",
-      "dateGuessed": false
-    },
-    {
       "id": "4775d48d67b33838",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -765,7 +729,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T16:20:00.216Z",
+      "lastOkAt": "2026-12-28T16:50:00.207Z",
       "ok": true
     },
     {
@@ -845,7 +809,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T14:50:00.268Z",
+      "lastOkAt": "2026-12-28T16:50:00.207Z",
       "ok": true
     },
     {
@@ -855,7 +819,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T14:50:00.268Z",
+      "lastOkAt": "2026-12-28T16:50:00.207Z",
       "ok": true
     },
     {
@@ -865,7 +829,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T14:50:00.268Z",
+      "lastOkAt": "2026-12-28T16:50:00.207Z",
       "ok": true
     },
     {
@@ -875,7 +839,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T14:50:00.268Z",
+      "lastOkAt": "2026-12-28T16:50:00.207Z",
       "ok": true
     }
   ],
