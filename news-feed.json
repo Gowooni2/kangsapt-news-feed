@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T20:40:00.236Z",
-  "heartbeatAt": "2026-12-28T20:40:00.236Z",
+  "generatedAt": "2026-12-28T20:50:00.371Z",
+  "heartbeatAt": "2026-12-28T20:50:00.371Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "c7dba15e73a1fbacb3dfcbb27af428322559534d",
+  "contentHash": "e8d86ded61c0ccbdbf2c66c7243425a0fc38225a",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.4f5660d174d750460f69a260451c692ef9b2522e.001.1",
@@ -177,6 +177,60 @@
   ],
   "items": [
     {
+      "id": "d3295ca8826f6d94",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프 \"쿠바의 미 본토 직접 위협에 대응해 공습\"…쿠바, 미국과 단교",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/trump-cuba/8241008.html",
+      "publishedAt": "2026-12-28T19:15:05.000Z",
+      "firstSeenAt": "2026-12-28T20:50:00.371Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "9f5d04f7f42749e3",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 쿠바 공습에 국제사회 규탄·지지 속 자제 촉구",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8240997.html",
+      "publishedAt": "2026-12-28T19:02:10.000Z",
+      "firstSeenAt": "2026-12-28T20:50:00.371Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "c292079bb02c8250",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[포토 갤러리] 미 쿠바 공습 세계 반응",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8240966.html",
+      "publishedAt": "2026-12-28T18:46:14.000Z",
+      "firstSeenAt": "2026-12-28T20:50:00.371Z",
+      "dateGuessed": false
+    },
+    {
       "id": "fcf1fafd410bfc9b",
       "sourceId": "voa-ko-brief",
       "source": "VOA 한국어 · 뉴스 브리핑",
@@ -249,42 +303,6 @@
       "dateGuessed": false
     },
     {
-      "id": "f59583c6a1c5886c",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 쿠바 공습, 어떻게 준비했고 무엇을 타격했나?",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240967.html",
-      "publishedAt": "2026-12-28T18:09:16.000Z",
-      "firstSeenAt": "2026-12-28T18:50:00.214Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "2572c8234c703f4c",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 합참의장, 쿠바 공습 브리핑…“F-35 4대 투입”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240963.html",
-      "publishedAt": "2026-12-28T17:54:54.000Z",
-      "firstSeenAt": "2026-12-28T18:50:00.214Z",
-      "dateGuessed": false
-    },
-    {
       "id": "5aa4bd25a862bdf1",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -318,24 +336,6 @@
       "url": "https://www.voakorea.com/a/8240937.html",
       "publishedAt": "2026-12-28T17:08:43.000Z",
       "firstSeenAt": "2026-12-28T18:50:00.214Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "b623116f483b9e36",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "트럼프 “미 안보 위협에 쿠바 공습…보복 시 압도적 대응”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240906.html",
-      "publishedAt": "2026-12-28T16:02:43.000Z",
-      "firstSeenAt": "2026-12-28T16:50:00.207Z",
       "dateGuessed": false
     },
     {
@@ -462,24 +462,6 @@
       "url": "https://www.voakorea.com/a/8240308.html",
       "publishedAt": "2026-12-26T14:42:41.000Z",
       "firstSeenAt": "2026-12-26T14:50:00.176Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "6596d822fde9db99",
-      "sourceId": "voa-ko-brief",
-      "source": "VOA 한국어 · 뉴스 브리핑",
-      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "VOA 뉴스 브리핑 12월 26일",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240145.html",
-      "publishedAt": "2026-12-25T20:45:06.000Z",
-      "firstSeenAt": "2026-12-25T20:50:00.183Z",
       "dateGuessed": false
     },
     {
@@ -869,7 +851,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-28T20:40:00.236Z",
+      "lastOkAt": "2026-12-28T20:50:00.371Z",
       "ok": true
     },
     {
@@ -879,7 +861,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T20:20:00.216Z",
+      "lastOkAt": "2026-12-28T20:50:00.371Z",
       "ok": true
     },
     {
@@ -959,7 +941,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T18:50:00.214Z",
+      "lastOkAt": "2026-12-28T20:50:00.371Z",
       "ok": true
     },
     {
@@ -969,7 +951,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T18:50:00.214Z",
+      "lastOkAt": "2026-12-28T20:50:00.371Z",
       "ok": true
     },
     {
@@ -979,7 +961,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T18:50:00.214Z",
+      "lastOkAt": "2026-12-28T20:50:00.371Z",
       "ok": true
     },
     {
@@ -989,7 +971,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T18:50:00.214Z",
+      "lastOkAt": "2026-12-28T20:50:00.371Z",
       "ok": true
     }
   ],
