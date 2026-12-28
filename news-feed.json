@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T13:30:00.249Z",
-  "heartbeatAt": "2026-12-28T13:30:00.249Z",
+  "generatedAt": "2026-12-28T14:30:00.267Z",
+  "heartbeatAt": "2026-12-28T14:30:00.267Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "3ace505c7bdb59d421819dd59fcc247f85b45932",
+  "contentHash": "bb8c4d3feeba48b67f83bb8af031c52f22404bcf",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.8b3ac2368b3afce66b5d776d8f2056d6ad6ce7e5.002.1",
@@ -80,6 +80,24 @@
     }
   ],
   "items": [
+    {
+      "id": "822a87443badfaf0",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "2026 in photos: Some of our favorites from CalMatters",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/newsletter/year-in-photos/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "firstSeenAt": "2026-12-28T14:30:00.267Z",
+      "dateGuessed": false
+    },
     {
       "id": "d3153e3364d3dd02",
       "sourceId": "calmatters",
@@ -711,24 +729,6 @@
       "dateGuessed": false
     },
     {
-      "id": "fb1890f6189e475f",
-      "sourceId": "fda-press",
-      "source": "FDA Press Releases",
-      "sourceKo": "미국 식품의약국(FDA)",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues",
-      "titleKo": null,
-      "summary": "The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
-      "publishedAt": "2026-12-18T14:23:07.000Z",
-      "firstSeenAt": "2026-12-18T17:50:00.218Z",
-      "dateGuessed": false
-    },
-    {
       "id": "4775d48d67b33838",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -773,7 +773,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-28T13:30:00.249Z",
+      "lastOkAt": "2026-12-28T14:30:00.267Z",
       "ok": true
     },
     {
@@ -783,7 +783,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T13:20:00.264Z",
+      "lastOkAt": "2026-12-28T14:20:00.291Z",
       "ok": true
     },
     {
@@ -793,7 +793,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T13:30:00.249Z",
+      "lastOkAt": "2026-12-28T14:30:00.267Z",
       "ok": true
     },
     {
@@ -853,7 +853,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T13:30:00.249Z",
+      "lastOkAt": "2026-12-28T14:30:00.267Z",
       "ok": true
     },
     {
