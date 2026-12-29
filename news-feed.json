@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T08:50:00.290Z",
-  "heartbeatAt": "2026-12-29T08:50:00.290Z",
+  "generatedAt": "2026-12-29T10:00:00.180Z",
+  "heartbeatAt": "2026-12-29T10:00:00.180Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "4e97022b3677e3f6f3171eb9665aaedc9f0ecde0",
+  "contentHash": "c0a3356c5a2a6f4a912a469007369d5f4a5a7160",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.739103af87fd5d77641769481349b5a23a9a86f5.003.1",
@@ -855,24 +855,6 @@
       "dateGuessed": false
     },
     {
-      "id": "65040de04584a07d",
-      "sourceId": "kff-health-news",
-      "source": "KFF Health News",
-      "sourceKo": "KFF Health News",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Listen: California Sues Trump Administration Over Billions of Withheld Medicaid Dollars",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://kffhealthnews.org/medicaid/listen-california-sues-trump-administration-over-billions-of-withheld-medicaid-dollars/",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "firstSeenAt": "2026-12-22T11:50:00.151Z",
-      "dateGuessed": false
-    },
-    {
       "id": "4775d48d67b33838",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -917,7 +899,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-29T08:50:00.290Z",
+      "lastOkAt": "2026-12-29T10:00:00.180Z",
       "ok": true
     },
     {
@@ -927,7 +909,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T08:50:00.290Z",
+      "lastOkAt": "2026-12-29T09:50:00.164Z",
       "ok": true
     },
     {
@@ -937,7 +919,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T08:30:00.181Z",
+      "lastOkAt": "2026-12-29T09:30:00.173Z",
       "ok": true
     },
     {
@@ -947,7 +929,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-29T06:30:00.189Z",
+      "lastOkAt": "2026-12-29T09:30:00.173Z",
       "ok": true
     },
     {
@@ -957,7 +939,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-29T06:30:00.189Z",
+      "lastOkAt": "2026-12-29T09:30:00.173Z",
       "ok": true
     },
     {
@@ -967,7 +949,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-29T06:30:00.189Z",
+      "lastOkAt": "2026-12-29T09:30:00.173Z",
       "ok": true
     },
     {
@@ -977,7 +959,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T03:30:00.177Z",
+      "lastOkAt": "2026-12-29T09:30:00.173Z",
       "ok": true
     },
     {
@@ -987,7 +969,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T06:30:00.189Z",
+      "lastOkAt": "2026-12-29T09:30:00.173Z",
       "ok": true
     },
     {
@@ -997,7 +979,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T08:30:00.181Z",
+      "lastOkAt": "2026-12-29T09:30:00.173Z",
       "ok": true
     },
     {
