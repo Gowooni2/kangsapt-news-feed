@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T03:10:00.188Z",
-  "heartbeatAt": "2026-12-29T03:10:00.188Z",
+  "generatedAt": "2026-12-29T03:30:00.177Z",
+  "heartbeatAt": "2026-12-29T03:30:00.177Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "2b57440e08511be14ec4fbfb6ec5ec4c05e7b9ed",
+  "contentHash": "75e3dc019d6e41d3b2787e189dbc9c573e92d70c",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.f3ce7567d1b0ee0d334e2d97155b43cd992d7760.001.1",
@@ -224,6 +224,24 @@
     }
   ],
   "items": [
+    {
+      "id": "6ee2b034de0eb829",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "South Asian Food Inc. Issues Alert on Uneviscerated \"Dry Silver Pomfret\"",
+      "titleKo": null,
+      "summary": "South Asian Food Inc. of Maspeth, NY, is recalling its 200gm packages of \"Dry Silver Pomfret\" because the product was found to be uneviscerated.",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767402",
+      "publishedAt": "2026-12-28T20:36:00.000Z",
+      "firstSeenAt": "2026-12-29T03:30:00.177Z",
+      "dateGuessed": false
+    },
     {
       "id": "d3295ca8826f6d94",
       "sourceId": "voa-ko-us",
@@ -837,24 +855,6 @@
       "dateGuessed": false
     },
     {
-      "id": "18a41dc5385a2681",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "California Snax Issues Allergy Alert on Undeclared Sesame in Raw Sprouted Organic Hummus and Flavor Variants",
-      "titleKo": null,
-      "summary": "December 22, 2026, Calif Snax of Pacific Palisades, CA is recalling their Original Raw Sprouted Hummus, Kalamata Olive Hummus, Zattar Hummus, and Cilantro Jalapeno Hummus, because they may contain undeclared sesame. People who have an allergy or severe sensitivity to sesame run…",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767283",
-      "publishedAt": "2026-12-22T17:06:00.000Z",
-      "firstSeenAt": "2026-12-22T23:50:00.215Z",
-      "dateGuessed": false
-    },
-    {
       "id": "65040de04584a07d",
       "sourceId": "kff-health-news",
       "source": "KFF Health News",
@@ -917,7 +917,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-29T03:10:00.188Z",
+      "lastOkAt": "2026-12-29T03:30:00.177Z",
       "ok": true
     },
     {
@@ -927,7 +927,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T02:50:00.195Z",
+      "lastOkAt": "2026-12-29T03:20:00.176Z",
       "ok": true
     },
     {
@@ -937,7 +937,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T02:30:00.252Z",
+      "lastOkAt": "2026-12-29T03:30:00.177Z",
       "ok": true
     },
     {
@@ -947,7 +947,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-29T00:30:00.166Z",
+      "lastOkAt": "2026-12-29T03:30:00.177Z",
       "ok": true
     },
     {
@@ -957,7 +957,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-29T00:30:00.166Z",
+      "lastOkAt": "2026-12-29T03:30:00.177Z",
       "ok": true
     },
     {
@@ -967,7 +967,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-29T00:30:00.166Z",
+      "lastOkAt": "2026-12-29T03:30:00.177Z",
       "ok": true
     },
     {
@@ -977,7 +977,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-28T21:30:00.207Z",
+      "lastOkAt": "2026-12-29T03:30:00.177Z",
       "ok": true
     },
     {
@@ -987,7 +987,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T00:30:00.166Z",
+      "lastOkAt": "2026-12-29T03:30:00.177Z",
       "ok": true
     },
     {
@@ -997,7 +997,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T02:30:00.252Z",
+      "lastOkAt": "2026-12-29T03:30:00.177Z",
       "ok": true
     },
     {
