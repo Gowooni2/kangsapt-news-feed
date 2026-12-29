@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T10:20:00.257Z",
-  "heartbeatAt": "2026-12-29T12:30:00.232Z",
+  "generatedAt": "2026-12-29T13:00:00.230Z",
+  "heartbeatAt": "2026-12-29T13:00:00.230Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "15ae57d3bd2dc3d393f398c7e289e0d61d3d07de",
+  "contentHash": "0c5178f7b417925480a863645fefad51aa4064cd",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.cc2b371920ad2e9af40a38acef030148e6f78831.001.1",
@@ -621,42 +621,6 @@
       "dateGuessed": false
     },
     {
-      "id": "58165de5b7019bff",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "There’s too much at stake in California for Newsom to spurn Trump’s education tax credit",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/commentary/2026/12/newsom-trump-education-tax-credit/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-24T13:00:00.000Z",
-      "firstSeenAt": "2026-12-24T13:50:00.199Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "dc791bd8a1380378",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "How Newsom reshaped California’s relationship with tribes — and where he drew the line",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/politics/2026/12/newsom-tribal-legacy-apology-vetoes/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-24T13:00:00.000Z",
-      "firstSeenAt": "2026-12-24T13:50:00.199Z",
-      "dateGuessed": false
-    },
-    {
       "id": "4d73c9a0fccfc34b",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -899,7 +863,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-29T12:30:00.232Z",
+      "lastOkAt": "2026-12-29T13:00:00.230Z",
       "ok": true
     },
     {
@@ -909,7 +873,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T12:20:00.217Z",
+      "lastOkAt": "2026-12-29T12:50:00.224Z",
       "ok": true
     },
     {
@@ -989,7 +953,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T10:50:00.228Z",
+      "lastOkAt": "2026-12-29T12:50:00.224Z",
       "ok": true
     },
     {
@@ -999,7 +963,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T10:50:00.228Z",
+      "lastOkAt": "2026-12-29T12:50:00.224Z",
       "ok": true
     },
     {
@@ -1009,7 +973,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T10:50:00.228Z",
+      "lastOkAt": "2026-12-29T12:50:00.224Z",
       "ok": true
     },
     {
@@ -1019,7 +983,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T10:50:00.228Z",
+      "lastOkAt": "2026-12-29T12:50:00.224Z",
       "ok": true
     }
   ],
