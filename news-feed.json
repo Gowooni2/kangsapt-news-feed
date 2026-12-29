@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T13:30:00.235Z",
-  "heartbeatAt": "2026-12-29T14:30:00.278Z",
+  "generatedAt": "2026-12-29T14:50:00.186Z",
+  "heartbeatAt": "2026-12-29T14:50:00.186Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "f7639deedd0efdfb41f565777d95a36a14f9feb8",
+  "contentHash": "0b09a2bf17aa50273c460cd9e54098d1f613ded1",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.cc2b371920ad2e9af40a38acef030148e6f78831.001.1",
@@ -567,24 +567,6 @@
       "dateGuessed": false
     },
     {
-      "id": "00f0306c37e2e546",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "이재명 한국 대통령 “핵추진 잠수함 건조 절차 착수”…미국과 핵연료 조달 협의 중",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240308.html",
-      "publishedAt": "2026-12-26T14:42:41.000Z",
-      "firstSeenAt": "2026-12-26T14:50:00.176Z",
-      "dateGuessed": false
-    },
-    {
       "id": "ef079c885f8cf206",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -881,7 +863,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-29T14:30:00.278Z",
+      "lastOkAt": "2026-12-29T14:50:00.186Z",
       "ok": true
     },
     {
@@ -891,7 +873,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T14:20:00.202Z",
+      "lastOkAt": "2026-12-29T14:50:00.186Z",
       "ok": true
     },
     {
@@ -971,7 +953,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T12:50:00.224Z",
+      "lastOkAt": "2026-12-29T14:50:00.186Z",
       "ok": true
     },
     {
@@ -981,7 +963,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T12:50:00.224Z",
+      "lastOkAt": "2026-12-29T14:50:00.186Z",
       "ok": true
     },
     {
@@ -991,7 +973,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T12:50:00.224Z",
+      "lastOkAt": "2026-12-29T14:50:00.186Z",
       "ok": true
     },
     {
@@ -1001,7 +983,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T12:50:00.224Z",
+      "lastOkAt": "2026-12-29T14:50:00.186Z",
       "ok": true
     }
   ],
