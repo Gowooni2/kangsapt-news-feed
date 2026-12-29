@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T05:10:00.180Z",
-  "heartbeatAt": "2026-12-29T07:20:00.259Z",
+  "generatedAt": "2026-12-29T08:20:00.203Z",
+  "heartbeatAt": "2026-12-29T08:20:00.203Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "d5d99dcfaab59243cb1f61c26b1fc63c324de970",
+  "contentHash": "6a2ee159375becbbc31906cb48affb2a2c7acd46",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.219ead265bc4a3275156fc5945f4c121e0213f4e.002.1",
+      "event": "Winter Storm Watch",
+      "eventKo": null,
+      "severity": "Severe",
+      "urgency": "Future",
+      "areaDesc": "Eastern San Gabriel Mountains",
+      "areaDescKo": null,
+      "sent": "2026-12-29T08:15:00.000Z",
+      "effective": "2026-12-29T08:15:00.000Z",
+      "expires": "2026-12-29T22:00:00.000Z",
+      "onsetLocal": "12월 31일 오후 4:00",
+      "expiresLocal": "12월 29일 오후 2:00",
+      "headline": "Winter Storm Watch issued December 29 at 12:15AM PST until January 2 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...Heavy snow with one to two feet of snow possible. Damaging wind up to 60 mph with reduced visibility and drifting of snow possible.\n* WHERE...Eastern San Gabriel Mountains, highest snow totals above 6000 to 7000 feet. Lighter accumulations possible down to 4000 to 5000 feet.\n* WHEN...From Thursday afternoon through Saturday morning.\n* IMPACTS...Travel could be very difficult to impossible with road closures possible. The hazardous conditions could impact the Thursday evening and Friday morning commutes and New Years travel. Very strong winds could cause extensive damage to trees and power outages.",
+      "descriptionKo": null,
+      "instruction": "Monitor the latest forecasts for updates on this situation.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.219ead265bc4a3275156fc5945f4c121e0213f4e.002.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.219ead265bc4a3275156fc5945f4c121e0213f4e.002.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.a885f45e90b782d955962faa6319bb40260b9244.001.1",
       "event": "Flood Watch",
@@ -197,30 +221,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.24534dc93b5b4f95cf1415564f0affc78427ade9.002.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.24534dc93b5b4f95cf1415564f0affc78427ade9.002.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0778cc2f7d83c0bc05b586080c22b690565ee428.001.1",
-      "event": "Winter Storm Watch",
-      "eventKo": null,
-      "severity": "Severe",
-      "urgency": "Future",
-      "areaDesc": "Eastern San Gabriel Mountains",
-      "areaDescKo": null,
-      "sent": "2026-12-27T19:16:00.000Z",
-      "effective": "2026-12-27T19:16:00.000Z",
-      "expires": "2027-01-02T18:00:00.000Z",
-      "onsetLocal": "12월 31일 오후 4:00",
-      "expiresLocal": "1월 2일 오전 10:00",
-      "headline": "Winter Storm Watch issued December 27 at 11:16AM PST until January 2 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "* WHAT...Heavy snow with one to two feet of snow possible. Damaging wind up to 60 mph with reduced visibility and drifting of snow possible.\n* WHERE...Eastern San Gabriel Mountains, most likely above 6000 to 7000 feet. Lighter accumulations possible down to 4000 to 5000 feet.\n* WHEN...From Thursday early evening through Saturday.\n* IMPACTS...Travel could be very difficult to impossible with road closures possible. The hazardous conditions could impact the Thursday evening and Friday morning commutes and New Years travel. Very strong winds could cause extensive damage to trees and power outages.",
-      "descriptionKo": null,
-      "instruction": "Monitor the latest forecasts for updates on this situation.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.0778cc2f7d83c0bc05b586080c22b690565ee428.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.0778cc2f7d83c0bc05b586080c22b690565ee428.001.1"
     }
   ],
   "items": [
@@ -917,7 +917,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-29T07:20:00.259Z",
+      "lastOkAt": "2026-12-29T08:20:00.203Z",
       "ok": true
     },
     {
@@ -927,7 +927,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T07:20:00.259Z",
+      "lastOkAt": "2026-12-29T08:20:00.203Z",
       "ok": true
     },
     {
@@ -937,7 +937,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T06:30:00.189Z",
+      "lastOkAt": "2026-12-29T07:30:00.248Z",
       "ok": true
     },
     {
@@ -997,7 +997,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T06:30:00.189Z",
+      "lastOkAt": "2026-12-29T07:30:00.248Z",
       "ok": true
     },
     {
