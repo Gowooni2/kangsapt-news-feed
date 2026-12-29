@@ -1,11 +1,59 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T01:50:00.352Z",
-  "heartbeatAt": "2026-12-29T01:50:00.352Z",
+  "generatedAt": "2026-12-29T02:30:00.252Z",
+  "heartbeatAt": "2026-12-29T02:30:00.252Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "f5300f20c5023d3900294fdd124b579ba2d4ef99",
+  "contentHash": "8f9ef1351a50ef1d1de07722da0a5b66df574369",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7f7f9bbac6d935912cc3b9c426f232c50063f819.001.1",
+      "event": "High Wind Watch",
+      "eventKo": "강풍 주의 예보",
+      "severity": "Severe",
+      "urgency": "Future",
+      "areaDesc": "Cuyama Valley; Santa Lucia Mountains; San Luis Obispo County Interior Valleys; San Luis Obispo County Mountains; Santa Barbara County Southwestern Coast; Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; Santa Susana Mountains; Interstate 5 Corridor; Western San Gabriel Mountains and Highway 14 Corridor; Western Antelope Valley Foothills; Eastern Antelope Valley Foothills; Antelope Valley",
+      "areaDescKo": null,
+      "sent": "2026-12-29T02:28:00.000Z",
+      "effective": "2026-12-29T02:28:00.000Z",
+      "expires": "2026-12-29T23:00:00.000Z",
+      "onsetLocal": "12월 30일 오전 1:00",
+      "expiresLocal": "12월 29일 오후 3:00",
+      "headline": "High Wind Watch issued December 28 at 6:28PM PST until January 2 at 9:00AM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...South winds 25 to 40 mph with gusts up to 70 mph possible.\n* WHERE...A portion of southwest California.\n* WHEN...From late Tuesday night through Saturday morning.\n* IMPACTS...Damaging winds could blow down trees and power lines. Widespread power outages are possible. Travel could be difficult, especially for high profile vehicles.",
+      "descriptionKo": null,
+      "instruction": "Monitor the latest forecasts and warnings for updates.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.7f7f9bbac6d935912cc3b9c426f232c50063f819.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.7f7f9bbac6d935912cc3b9c426f232c50063f819.001.1"
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7f7f9bbac6d935912cc3b9c426f232c50063f819.002.1",
+      "event": "High Wind Watch",
+      "eventKo": "강풍 주의 예보",
+      "severity": "Severe",
+      "urgency": "Future",
+      "areaDesc": "Eastern San Gabriel Mountains",
+      "areaDescKo": null,
+      "sent": "2026-12-29T02:28:00.000Z",
+      "effective": "2026-12-29T02:28:00.000Z",
+      "expires": "2026-12-29T23:00:00.000Z",
+      "onsetLocal": "12월 30일 오전 1:00",
+      "expiresLocal": "12월 29일 오후 3:00",
+      "headline": "High Wind Watch issued December 28 at 6:28PM PST until December 31 at 3:00PM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...South winds 25 to 40 mph with gusts up to 70 mph possible.\n* WHERE...Eastern San Gabriel Mountains.\n* WHEN...From late Tuesday night through Thursday afternoon.\n* IMPACTS...Damaging winds could blow down trees and power lines. Widespread power outages are possible. Travel could be difficult, especially for high profile vehicles.",
+      "descriptionKo": null,
+      "instruction": "Monitor the latest forecasts and warnings for updates.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.7f7f9bbac6d935912cc3b9c426f232c50063f819.002.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.7f7f9bbac6d935912cc3b9c426f232c50063f819.002.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.4f5660d174d750460f69a260451c692ef9b2522e.001.1",
       "event": "Flood Watch",
@@ -869,7 +917,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-29T01:50:00.352Z",
+      "lastOkAt": "2026-12-29T02:30:00.252Z",
       "ok": true
     },
     {
@@ -879,7 +927,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T01:50:00.352Z",
+      "lastOkAt": "2026-12-29T02:20:00.243Z",
       "ok": true
     },
     {
@@ -889,7 +937,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T01:30:00.276Z",
+      "lastOkAt": "2026-12-29T02:30:00.252Z",
       "ok": true
     },
     {
@@ -949,7 +997,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T01:30:00.276Z",
+      "lastOkAt": "2026-12-29T02:30:00.252Z",
       "ok": true
     },
     {
