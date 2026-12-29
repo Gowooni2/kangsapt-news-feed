@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:30:00.173Z",
-  "heartbeatAt": "2026-12-29T18:30:00.173Z",
+  "generatedAt": "2026-12-29T18:50:00.168Z",
+  "heartbeatAt": "2026-12-29T18:50:00.168Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "15279e3d30422e0aa9539b9735ff20b8f2a4d0c0",
+  "contentHash": "a0905c973591c8f851dcb8fcfe6003f70253e411",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.ed846638bf9526ff04f9bc92b702caa6e1de9906.003.1",
@@ -201,6 +201,42 @@
   ],
   "items": [
     {
+      "id": "4be9a7adf6fab653",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "안보리, 미 쿠바 공습 긴급회의…각국 외교적 해결 촉구",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8241411.html",
+      "publishedAt": "2026-12-29T17:59:49.000Z",
+      "firstSeenAt": "2026-12-29T18:50:00.168Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "c60edc21a082bb52",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "[한국은 지금] 주한 쿠바대사, 한국 정부에 미 군사공격 규탄 요청",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/cuba-korea/8241379.html",
+      "publishedAt": "2026-12-29T16:50:20.000Z",
+      "firstSeenAt": "2026-12-29T18:50:00.168Z",
+      "dateGuessed": false
+    },
+    {
       "id": "02afa7c5fa2e33c7",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -273,24 +309,6 @@
       "dateGuessed": false
     },
     {
-      "id": "7a719dc79d978fc6",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "케인 합참의장 “트럼프 명령 32분 만에 쿠바 타격…악천후 속 F-35A 4대 투입”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/caine-briefing-on-cuba/8241343.html",
-      "publishedAt": "2026-12-29T15:49:28.000Z",
-      "firstSeenAt": "2026-12-29T16:50:00.246Z",
-      "dateGuessed": false
-    },
-    {
       "id": "c1db52038eedf6e1",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -323,24 +341,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/south-korea-nis-north-korea-crypto-/8241337.html",
       "publishedAt": "2026-12-29T15:31:14.000Z",
-      "firstSeenAt": "2026-12-29T16:50:00.246Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "06e796c04ae89a21",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미국 의회조사국 \"올해 미한 관계 ‘긴장’…‘현안 진전’ 발표 없어\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-crs-south-korea-web-122926-jel/8241335.html",
-      "publishedAt": "2026-12-29T15:27:47.000Z",
       "firstSeenAt": "2026-12-29T16:50:00.246Z",
       "dateGuessed": false
     },
@@ -875,7 +875,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-29T18:30:00.173Z",
+      "lastOkAt": "2026-12-29T18:50:00.168Z",
       "ok": true
     },
     {
@@ -885,7 +885,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T18:20:00.211Z",
+      "lastOkAt": "2026-12-29T18:50:00.168Z",
       "ok": true
     },
     {
@@ -965,7 +965,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T16:50:00.246Z",
+      "lastOkAt": "2026-12-29T18:50:00.168Z",
       "ok": true
     },
     {
@@ -975,7 +975,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T16:50:00.246Z",
+      "lastOkAt": "2026-12-29T18:50:00.168Z",
       "ok": true
     },
     {
@@ -985,7 +985,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T16:50:00.246Z",
+      "lastOkAt": "2026-12-29T18:50:00.168Z",
       "ok": true
     },
     {
@@ -995,7 +995,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T16:50:00.246Z",
+      "lastOkAt": "2026-12-29T18:50:00.168Z",
       "ok": true
     }
   ],
