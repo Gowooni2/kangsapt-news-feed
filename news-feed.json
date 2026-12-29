@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T13:00:00.230Z",
-  "heartbeatAt": "2026-12-29T13:00:00.230Z",
+  "generatedAt": "2026-12-29T13:30:00.235Z",
+  "heartbeatAt": "2026-12-29T13:30:00.235Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "0c5178f7b417925480a863645fefad51aa4064cd",
+  "contentHash": "f7639deedd0efdfb41f565777d95a36a14f9feb8",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.cc2b371920ad2e9af40a38acef030148e6f78831.001.1",
@@ -224,6 +224,24 @@
     }
   ],
   "items": [
+    {
+      "id": "bdf2093bffafae5f",
+      "sourceId": "calmatters",
+      "source": "CalMatters",
+      "sourceKo": "CalMatters",
+      "group": "us-media",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "A new California law restricts ICE’s use of electric shock gloves. Will it hold up in court?",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "not-allowed",
+      "url": "https://calmatters.org/politics/2026/12/california-ice-electric-shock-gloves-2/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "firstSeenAt": "2026-12-29T13:30:00.235Z",
+      "dateGuessed": false
+    },
     {
       "id": "6ee2b034de0eb829",
       "sourceId": "cdc-food-recall",
@@ -863,7 +881,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-29T13:00:00.230Z",
+      "lastOkAt": "2026-12-29T13:30:00.235Z",
       "ok": true
     },
     {
@@ -873,7 +891,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T12:50:00.224Z",
+      "lastOkAt": "2026-12-29T13:20:00.197Z",
       "ok": true
     },
     {
@@ -883,7 +901,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T12:30:00.232Z",
+      "lastOkAt": "2026-12-29T13:30:00.235Z",
       "ok": true
     },
     {
@@ -943,7 +961,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T12:30:00.232Z",
+      "lastOkAt": "2026-12-29T13:30:00.235Z",
       "ok": true
     },
     {
