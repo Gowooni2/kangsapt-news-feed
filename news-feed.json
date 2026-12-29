@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T16:50:00.246Z",
-  "heartbeatAt": "2026-12-29T18:00:00.241Z",
+  "generatedAt": "2026-12-29T18:30:00.173Z",
+  "heartbeatAt": "2026-12-29T18:30:00.173Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "3a343a5b983972cf9b26f7065ead7ef060845e80",
+  "contentHash": "15279e3d30422e0aa9539b9735ff20b8f2a4d0c0",
   "alerts": [
     {
-      "id": "urn:oid:2.49.0.1.840.0.cc2b371920ad2e9af40a38acef030148e6f78831.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.ed846638bf9526ff04f9bc92b702caa6e1de9906.003.1",
       "event": "Flood Watch",
       "eventKo": "홍수 주의 예보",
       "severity": "Severe",
       "urgency": "Future",
       "areaDesc": "San Bernardino and Riverside County Valleys-The Inland Empire; San Bernardino County Mountains; Santa Ana Mountains and Foothills; Orange County Coastal; Orange County Inland",
       "areaDescKo": null,
-      "sent": "2026-12-29T10:06:00.000Z",
-      "effective": "2026-12-29T10:06:00.000Z",
-      "expires": "2026-12-29T22:30:00.000Z",
+      "sent": "2026-12-29T18:24:00.000Z",
+      "effective": "2026-12-29T18:24:00.000Z",
+      "expires": "2026-12-30T02:30:00.000Z",
       "onsetLocal": "12월 30일 오후 10:00",
-      "expiresLocal": "12월 29일 오후 2:30",
-      "headline": "Flood Watch issued December 29 at 2:06AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "expiresLocal": "12월 29일 오후 6:30",
+      "headline": "Flood Watch issued December 29 at 10:24AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
       "headlineKo": null,
-      "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.\n* WHERE...A portion of Southwest California, including the following areas, Orange County Coastal Areas, Orange County Inland Areas, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire and Santa Ana Mountains and Foothills.\n* WHEN...From Wednesday evening through Saturday morning.\n* IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations including area roadways. Travel delays including roadway closures are possible.\n* ADDITIONAL DETAILS... - Periods of very heavy rain is expected with rainfall rates peaking at 1 to 2 inches per hour along favored south-facing mountain slopes and in thunderstorms. Rainfall could range from 5 to 6 inches along the Orange County coastal plain to 8 to 12 inches for the San Bernardino County mountains.\nRainfall totals of 3-8 inches will be common with up to 8-16 across south facing slopes and foothills. - http://www.weather.gov/safety/flood - https://www.weather.gov/safety/flood",
+      "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.\n* WHERE...A portion of Southwest California, including the following areas, Orange County Coastal Areas, Orange County Inland Areas, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire and Santa Ana Mountains and Foothills.\n* WHEN...From Wednesday evening through Saturday morning.\n* IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams may rise out of their banks. Extensive street flooding and flooding of creeks and rivers are possible. Area creeks and streams are running high and could flood with more heavy rain.\n* ADDITIONAL DETAILS... - Periods of very heavy rain is expected with rainfall rates peaking at 1 to 2 inches per hour along favored south-facing mountain slopes and in thunderstorms. Rainfall could range from 4 to 6 inches along the Orange County coastal plain to 8 to 12 inches for the San Bernardino County mountains. Rainfall totals of 3-8 inches will be common with up to 8-16 across south facing slopes and foothills.\n- Https://www.weather.gov/safety/flood",
       "descriptionKo": null,
       "instruction": "You should monitor later forecasts and be prepared to take action should Flash Flood Warnings be issued.",
       "instructionKo": null,
       "koStatus": "pending",
       "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.cc2b371920ad2e9af40a38acef030148e6f78831.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.cc2b371920ad2e9af40a38acef030148e6f78831.001.1"
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.ed846638bf9526ff04f9bc92b702caa6e1de9906.003.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.ed846638bf9526ff04f9bc92b702caa6e1de9906.003.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.739103af87fd5d77641769481349b5a23a9a86f5.003.1",
@@ -875,7 +875,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-29T18:00:00.241Z",
+      "lastOkAt": "2026-12-29T18:30:00.173Z",
       "ok": true
     },
     {
@@ -885,7 +885,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T17:50:00.201Z",
+      "lastOkAt": "2026-12-29T18:20:00.211Z",
       "ok": true
     },
     {
@@ -895,7 +895,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T17:30:00.204Z",
+      "lastOkAt": "2026-12-29T18:30:00.173Z",
       "ok": true
     },
     {
@@ -905,7 +905,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-29T15:30:00.197Z",
+      "lastOkAt": "2026-12-29T18:30:00.173Z",
       "ok": true
     },
     {
@@ -915,7 +915,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-29T15:30:00.197Z",
+      "lastOkAt": "2026-12-29T18:30:00.173Z",
       "ok": true
     },
     {
@@ -925,7 +925,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-29T15:30:00.197Z",
+      "lastOkAt": "2026-12-29T18:30:00.173Z",
       "ok": true
     },
     {
@@ -945,7 +945,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T15:30:00.197Z",
+      "lastOkAt": "2026-12-29T18:30:00.173Z",
       "ok": true
     },
     {
@@ -955,7 +955,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T17:30:00.204Z",
+      "lastOkAt": "2026-12-29T18:30:00.173Z",
       "ok": true
     },
     {
