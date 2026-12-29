@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T22:40:00.249Z",
-  "heartbeatAt": "2026-12-29T00:50:00.232Z",
+  "generatedAt": "2026-12-29T01:50:00.352Z",
+  "heartbeatAt": "2026-12-29T01:50:00.352Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "80921cee991bf5ff89f0c0ad4f9abece1467af57",
+  "contentHash": "f5300f20c5023d3900294fdd124b579ba2d4ef99",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.4f5660d174d750460f69a260451c692ef9b2522e.001.1",
@@ -303,6 +303,24 @@
       "dateGuessed": false
     },
     {
+      "id": "c18e57558ac58bd3",
+      "sourceId": "lacounty",
+      "source": "LA County",
+      "sourceKo": "LA 카운티",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "LA County’s Olive View–UCLA Medical Center Maintains Ranking Among the Nation’s Best, Amid Maternity Ward Closures Across California",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://lacounty.gov/2026/12/28/la-countys-olive-view-ucla-medical-center-maintains-ranking-among-the-nations-best-amid-maternity-ward-closures-across-california/?utm_source=rss&utm_medium=rss&utm_campaign=la-countys-olive-view-ucla-medical-center-maintains-ranking-among-the-nations-best-amid-maternity-ward-closures-across-california",
+      "publishedAt": "2026-12-28T18:01:34.000Z",
+      "firstSeenAt": "2026-12-29T01:50:00.352Z",
+      "dateGuessed": false
+    },
+    {
       "id": "5aa4bd25a862bdf1",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -354,6 +372,24 @@
       "url": "https://calmatters.org/newsletter/year-in-photos/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
       "publishedAt": "2026-12-28T14:00:00.000Z",
       "firstSeenAt": "2026-12-28T14:30:00.267Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "e66b38de7687e890",
+      "sourceId": "lacounty",
+      "source": "LA County",
+      "sourceKo": "LA 카운티",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Medi-Cal is Changing on January 1, 2027",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://lacounty.gov/2026/12/28/medi-cal-is-changing-on-january-1-2027/?utm_source=rss&utm_medium=rss&utm_campaign=medi-cal-is-changing-on-january-1-2027",
+      "publishedAt": "2026-12-28T13:00:05.000Z",
+      "firstSeenAt": "2026-12-29T01:50:00.352Z",
       "dateGuessed": false
     },
     {
@@ -833,7 +869,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-29T00:50:00.232Z",
+      "lastOkAt": "2026-12-29T01:50:00.352Z",
       "ok": true
     },
     {
@@ -843,7 +879,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T00:50:00.232Z",
+      "lastOkAt": "2026-12-29T01:50:00.352Z",
       "ok": true
     },
     {
@@ -853,7 +889,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T00:30:00.166Z",
+      "lastOkAt": "2026-12-29T01:30:00.276Z",
       "ok": true
     },
     {
@@ -913,7 +949,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T00:30:00.166Z",
+      "lastOkAt": "2026-12-29T01:30:00.276Z",
       "ok": true
     },
     {
