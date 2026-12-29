@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T22:00:00.360Z",
-  "heartbeatAt": "2026-12-29T22:00:00.360Z",
+  "generatedAt": "2026-12-29T22:50:00.206Z",
+  "heartbeatAt": "2026-12-29T22:50:00.206Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "e3a56dbeba2a13dce3c5ad10263c6fecfdc948a2",
+  "contentHash": "ccd9fcb1c99da69d03126a9e577513e0e6df0782",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.ea296da6e03c54f32a44ad2a936d717e9c3f98b7.003.1",
@@ -128,6 +128,24 @@
     }
   ],
   "items": [
+    {
+      "id": "91679a187f1773d6",
+      "sourceId": "voa-ko-brief",
+      "source": "VOA 한국어 · 뉴스 브리핑",
+      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "VOA 뉴스 브리핑 12월 30일",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8241522.html",
+      "publishedAt": "2026-12-29T21:46:40.000Z",
+      "firstSeenAt": "2026-12-29T22:50:00.206Z",
+      "dateGuessed": false
+    },
     {
       "id": "0cff66e44d1325ff",
       "sourceId": "cms-newsroom",
@@ -803,7 +821,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-29T22:00:00.360Z",
+      "lastOkAt": "2026-12-29T22:50:00.206Z",
       "ok": true
     },
     {
@@ -813,7 +831,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T21:50:00.183Z",
+      "lastOkAt": "2026-12-29T22:50:00.206Z",
       "ok": true
     },
     {
@@ -823,7 +841,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T21:30:00.197Z",
+      "lastOkAt": "2026-12-29T22:30:00.212Z",
       "ok": true
     },
     {
@@ -883,7 +901,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T21:30:00.197Z",
+      "lastOkAt": "2026-12-29T22:30:00.212Z",
       "ok": true
     },
     {
@@ -893,7 +911,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T20:50:00.182Z",
+      "lastOkAt": "2026-12-29T22:50:00.206Z",
       "ok": true
     },
     {
@@ -903,7 +921,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T20:50:00.182Z",
+      "lastOkAt": "2026-12-29T22:50:00.206Z",
       "ok": true
     },
     {
@@ -913,7 +931,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T20:50:00.182Z",
+      "lastOkAt": "2026-12-29T22:50:00.206Z",
       "ok": true
     },
     {
@@ -923,7 +941,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T20:50:00.182Z",
+      "lastOkAt": "2026-12-29T22:50:00.206Z",
       "ok": true
     }
   ],
