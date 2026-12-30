@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:30:00.220Z",
-  "heartbeatAt": "2026-12-30T15:40:00.172Z",
+  "generatedAt": "2026-12-30T16:00:00.217Z",
+  "heartbeatAt": "2026-12-30T16:00:00.217Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "94b24108685ebde4f4b0763aaaeb7372ce5e477d",
+  "contentHash": "44fbeecb6408ba0831e0e09bc6e5a6ac762d6009",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.e690d3b55cf2f8be5d5e0feb5f6f28a428200956.001.1",
@@ -951,24 +951,6 @@
       "dateGuessed": false
     },
     {
-      "id": "dc9d4adf294d5c98",
-      "sourceId": "kff-health-news",
-      "source": "KFF Health News",
-      "sourceKo": "KFF Health News",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Taking Stock of the Trump Administration’s Impact on America’s Health",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://kffhealthnews.org/public-health/trump-health-policies-effects-rfk-transgender-hiv-dei-vaccines-abortion-immigrants-food/",
-      "publishedAt": "2026-12-23T15:53:30.000Z",
-      "firstSeenAt": "2026-12-23T17:50:00.149Z",
-      "dateGuessed": false
-    },
-    {
       "id": "481e430a88efc608",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -1031,7 +1013,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-30T15:40:00.172Z",
+      "lastOkAt": "2026-12-30T16:00:00.217Z",
       "ok": true
     },
     {
@@ -1041,7 +1023,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T15:20:00.195Z",
+      "lastOkAt": "2026-12-30T15:50:00.191Z",
       "ok": true
     },
     {
