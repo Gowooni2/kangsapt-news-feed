@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T16:30:00.168Z",
-  "heartbeatAt": "2026-12-30T16:30:00.168Z",
+  "generatedAt": "2026-12-30T16:50:00.203Z",
+  "heartbeatAt": "2026-12-30T16:50:00.203Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "feb8469f66efc61dbbe4fd8dbc9ddb4b0549ca3a",
+  "contentHash": "69d44d8e0b8e2a05385e5ddc564e8147529599c3",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.e690d3b55cf2f8be5d5e0feb5f6f28a428200956.001.1",
@@ -321,6 +321,24 @@
   ],
   "items": [
     {
+      "id": "1abb12cb8701b364",
+      "sourceId": "voa-ko-korea",
+      "source": "VOA 한국어 · 한반도",
+      "sourceKo": "VOA 한국어 · 한반도",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "우크라 \"북한군 ‘사상자 7천 명’ 넘어…러시아 파병 누적 2만5천 명”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/ukraine-nk-troops-casualties/8241851.html",
+      "publishedAt": "2026-12-30T16:44:25.000Z",
+      "firstSeenAt": "2026-12-30T16:50:00.203Z",
+      "dateGuessed": false
+    },
+    {
       "id": "c245111cf2dbf7c6",
       "sourceId": "ca-governor",
       "source": "Office of the Governor of California",
@@ -623,24 +641,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/nk-flagging-former-chinese-cargo-ship-2026/8241340.html",
       "publishedAt": "2026-12-29T15:44:51.000Z",
-      "firstSeenAt": "2026-12-29T16:50:00.246Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "391364738f96fa11",
-      "sourceId": "voa-ko-korea",
-      "source": "VOA 한국어 · 한반도",
-      "sourceKo": "VOA 한국어 · 한반도",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "한국 국정원 “북한, 올해 가상자산 약 70억 달러 탈취…역대 최대”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/south-korea-nis-north-korea-crypto-/8241337.html",
-      "publishedAt": "2026-12-29T15:31:14.000Z",
       "firstSeenAt": "2026-12-29T16:50:00.246Z",
       "dateGuessed": false
     },
@@ -1013,7 +1013,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-30T16:30:00.168Z",
+      "lastOkAt": "2026-12-30T16:50:00.203Z",
       "ok": true
     },
     {
@@ -1023,7 +1023,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T16:20:00.254Z",
+      "lastOkAt": "2026-12-30T16:50:00.203Z",
       "ok": true
     },
     {
@@ -1103,7 +1103,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T14:50:00.350Z",
+      "lastOkAt": "2026-12-30T16:50:00.203Z",
       "ok": true
     },
     {
@@ -1113,7 +1113,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T14:50:00.350Z",
+      "lastOkAt": "2026-12-30T16:50:00.203Z",
       "ok": true
     },
     {
@@ -1123,7 +1123,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T14:50:00.350Z",
+      "lastOkAt": "2026-12-30T16:50:00.203Z",
       "ok": true
     },
     {
@@ -1133,7 +1133,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T14:50:00.350Z",
+      "lastOkAt": "2026-12-30T16:50:00.203Z",
       "ok": true
     }
   ],
