@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T04:00:00.183Z",
-  "heartbeatAt": "2026-12-30T04:00:00.183Z",
+  "generatedAt": "2026-12-30T04:50:00.282Z",
+  "heartbeatAt": "2026-12-30T04:50:00.282Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "dd010b74293089b07086f423454c6eb6018880f8",
+  "contentHash": "1799d5f3f193b698a70e0e15291d229cb4a2ae2f",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.39e9decf65116d896b1f861959e0159e6d36858c.002.2",
@@ -176,6 +176,24 @@
     }
   ],
   "items": [
+    {
+      "id": "cae29a998f0c2dd1",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프 대통령 “루비오 장관, 미국 측 조건 전달 위해 쿠바와 매시간 대화”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8241728.html",
+      "publishedAt": "2026-12-30T03:54:16.000Z",
+      "firstSeenAt": "2026-12-30T04:50:00.282Z",
+      "dateGuessed": false
+    },
     {
       "id": "91679a187f1773d6",
       "sourceId": "voa-ko-brief",
@@ -354,24 +372,6 @@
       "url": "https://www.voakorea.com/a/8241499.html",
       "publishedAt": "2026-12-29T20:30:31.000Z",
       "firstSeenAt": "2026-12-29T20:50:00.182Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "4be9a7adf6fab653",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "안보리, 미 쿠바 공습 긴급회의…각국 외교적 해결 촉구",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8241411.html",
-      "publishedAt": "2026-12-29T17:59:49.000Z",
-      "firstSeenAt": "2026-12-29T18:50:00.168Z",
       "dateGuessed": false
     },
     {
@@ -869,7 +869,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-30T04:00:00.183Z",
+      "lastOkAt": "2026-12-30T04:50:00.282Z",
       "ok": true
     },
     {
@@ -879,7 +879,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T03:50:00.214Z",
+      "lastOkAt": "2026-12-30T04:50:00.282Z",
       "ok": true
     },
     {
@@ -889,7 +889,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T03:30:00.157Z",
+      "lastOkAt": "2026-12-30T04:30:00.490Z",
       "ok": true
     },
     {
@@ -949,7 +949,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T03:30:00.157Z",
+      "lastOkAt": "2026-12-30T04:30:00.490Z",
       "ok": true
     },
     {
@@ -959,7 +959,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T02:50:00.180Z",
+      "lastOkAt": "2026-12-30T04:50:00.282Z",
       "ok": true
     },
     {
@@ -969,7 +969,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T02:50:00.180Z",
+      "lastOkAt": "2026-12-30T04:50:00.282Z",
       "ok": true
     },
     {
@@ -979,7 +979,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T02:50:00.180Z",
+      "lastOkAt": "2026-12-30T04:50:00.282Z",
       "ok": true
     },
     {
@@ -989,7 +989,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T02:50:00.180Z",
+      "lastOkAt": "2026-12-30T04:50:00.282Z",
       "ok": true
     }
   ],
