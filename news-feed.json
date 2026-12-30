@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T16:50:00.203Z",
-  "heartbeatAt": "2026-12-30T18:00:00.206Z",
+  "generatedAt": "2026-12-30T18:30:00.184Z",
+  "heartbeatAt": "2026-12-30T18:30:00.184Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "69d44d8e0b8e2a05385e5ddc564e8147529599c3",
+  "contentHash": "5846c7dcd6dc5e04d27c36f8ce42568b40089b72",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.e690d3b55cf2f8be5d5e0feb5f6f28a428200956.001.1",
@@ -320,6 +320,24 @@
     }
   ],
   "items": [
+    {
+      "id": "b40464ab08b37767",
+      "sourceId": "ca-governor",
+      "source": "Office of the Governor of California",
+      "sourceKo": "캘리포니아 주지사실",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Governor Newsom has put billions of dollars back in families’ pockets, taking on drug prices and healthcare costs",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://www.gov.ca.gov/2026/12/30/governor-newsom-has-put-billions-of-dollars-back-in-families-pockets-taking-on-drug-prices-and-healthcare-costs/",
+      "publishedAt": "2026-12-30T18:15:06.000Z",
+      "firstSeenAt": "2026-12-30T18:30:00.184Z",
+      "dateGuessed": false
+    },
     {
       "id": "1abb12cb8701b364",
       "sourceId": "voa-ko-korea",
@@ -645,6 +663,24 @@
       "dateGuessed": false
     },
     {
+      "id": "a84d5a88b3cded0d",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "The Original Sandwich King Issues a Voluntary Recall Due to Undeclared Sesame and Egg Allergens",
+      "titleKo": null,
+      "summary": "Chagrin Falls, Ohio (December 28, 2026) - The Original Sandwich King is voluntarily recalling its wholesale subs and sandwiches, sold individually, due to undeclared sesame and egg allergens. This recall has been initiated because the ingredient labels did not state the sesame…",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767440",
+      "publishedAt": "2026-12-29T14:35:00.000Z",
+      "firstSeenAt": "2026-12-30T18:30:00.184Z",
+      "dateGuessed": false
+    },
+    {
       "id": "bdf2093bffafae5f",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -897,24 +933,6 @@
       "dateGuessed": false
     },
     {
-      "id": "4b76e4a3e5fd419b",
-      "sourceId": "ca-governor",
-      "source": "Office of the Governor of California",
-      "sourceKo": "캘리포니아 주지사실",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Governor Newsom proclaims state of emergency for Chiquita Canyon Landfill in Los Angeles County",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://www.gov.ca.gov/2026/12/24/governor-newsom-proclaims-state-of-emergency-for-chiquita-canyon-landfill-in-los-angeles-county/",
-      "publishedAt": "2026-12-24T22:17:12.000Z",
-      "firstSeenAt": "2026-12-24T22:50:00.175Z",
-      "dateGuessed": false
-    },
-    {
       "id": "4d73c9a0fccfc34b",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -948,24 +966,6 @@
       "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767374",
       "publishedAt": "2026-12-23T16:23:00.000Z",
       "firstSeenAt": "2026-12-27T00:30:00.175Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "481e430a88efc608",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg",
-      "titleKo": null,
-      "summary": "Church Brothers Farms of Salinas, California is voluntarily recalling 295 cases of Little Gems Salad Kit, Champagne because it may contain undeclared egg. People who have an allergy or severe sensitivity to eggs run the risk of serious or life-threatening allergic reaction if…",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767290",
-      "publishedAt": "2026-12-22T19:24:00.000Z",
-      "firstSeenAt": "2026-12-23T02:50:00.136Z",
       "dateGuessed": false
     },
     {
@@ -1013,7 +1013,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-30T18:00:00.206Z",
+      "lastOkAt": "2026-12-30T18:30:00.184Z",
       "ok": true
     },
     {
@@ -1023,7 +1023,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T17:50:00.187Z",
+      "lastOkAt": "2026-12-30T18:20:00.207Z",
       "ok": true
     },
     {
@@ -1033,7 +1033,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T17:30:00.194Z",
+      "lastOkAt": "2026-12-30T18:30:00.184Z",
       "ok": true
     },
     {
@@ -1043,7 +1043,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-30T15:30:00.206Z",
+      "lastOkAt": "2026-12-30T18:30:00.184Z",
       "ok": true
     },
     {
@@ -1053,7 +1053,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-30T15:30:00.206Z",
+      "lastOkAt": "2026-12-30T18:30:00.184Z",
       "ok": true
     },
     {
@@ -1063,7 +1063,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-30T15:30:00.206Z",
+      "lastOkAt": "2026-12-30T18:30:00.184Z",
       "ok": true
     },
     {
@@ -1083,7 +1083,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T15:30:00.206Z",
+      "lastOkAt": "2026-12-30T18:30:00.184Z",
       "ok": true
     },
     {
@@ -1093,7 +1093,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T17:30:00.194Z",
+      "lastOkAt": "2026-12-30T18:30:00.184Z",
       "ok": true
     },
     {
