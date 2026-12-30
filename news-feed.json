@@ -1,11 +1,59 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T23:00:00.200Z",
-  "heartbeatAt": "2026-12-30T00:10:00.180Z",
+  "generatedAt": "2026-12-30T00:30:00.206Z",
+  "heartbeatAt": "2026-12-30T00:30:00.206Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "60a8f92ad0e832c2162b3b28f8cff48e6c7597cf",
+  "contentHash": "77b1497462a5fa8a8c77af61d4b8c30af8f1e078",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2a4c76cbac26ebab2a6f29a278407173a93f3ded.001.1",
+      "event": "Flood Watch",
+      "eventKo": "홍수 주의 예보",
+      "severity": "Severe",
+      "urgency": "Future",
+      "areaDesc": "Cuyama Valley; San Luis Obispo County Beaches; San Luis Obispo County Inland Central Coast; Santa Lucia Mountains; Southern Salinas Valley; San Luis Obispo County Interior Valleys; San Luis Obispo County Mountains; Santa Barbara County Central Coast Beaches; Santa Barbara County Inland Central Coast; Santa Ynez Valley; Santa Barbara County Southwestern Coast; Santa Barbara County Southeastern Coast; Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; Ventura County Beaches; Ventura County Inland Coast; Lake Casitas; Ojai Valley; Central Ventura County Valleys; Western Santa Monica Mountains Recreational Area; Calabasas and Agoura Hills; Southeastern Ventura County Valleys; Santa Susana Mountains; Southern Ventura County Mountains; Northern Ventura County Mountains; San Miguel and Santa Rosa Islands; Santa Cruz and Anacapa Islands",
+      "areaDescKo": null,
+      "sent": "2026-12-30T00:23:00.000Z",
+      "effective": "2026-12-30T00:23:00.000Z",
+      "expires": "2026-12-30T23:00:00.000Z",
+      "onsetLocal": "12월 30일 오전 7:00",
+      "expiresLocal": "12월 30일 오후 3:00",
+      "headline": "Flood Watch issued December 29 at 4:23PM PST until January 2 at 4:00AM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.\n* WHERE...Ventura, Santa Barbara, and San Luis Obispo Counties in southwest California\n* WHEN...From Wednesday morning through late Friday night.\n* IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations including area roadways. Travel delays including roadway closures are possible. Swift water rescues will likely increase including in normally dry river or creek beds. There is also an increased risk for significant mud and debris flows, mudslides, and landslides including near recent burn scars.\n* ADDITIONAL DETAILS... - Periods of very heavy rain is expected with rainfall rates peaking 1-2 inches per hour in favored south facing slopes and in thunderstorms. Rainfall totals of 3-10 inches will be common with up to 8-16 across south facing slopes and foothills. - http://www.weather.gov/safety/flood",
+      "descriptionKo": null,
+      "instruction": "You should monitor later forecasts and be prepared to take action should Flash Flood Warnings be issued.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.2a4c76cbac26ebab2a6f29a278407173a93f3ded.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.2a4c76cbac26ebab2a6f29a278407173a93f3ded.001.1"
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.2a4c76cbac26ebab2a6f29a278407173a93f3ded.002.1",
+      "event": "Flood Watch",
+      "eventKo": "홍수 주의 예보",
+      "severity": "Severe",
+      "urgency": "Future",
+      "areaDesc": "Catalina and Santa Barbara Islands; Santa Clarita Valley; Malibu Coast; Los Angeles County Beaches; Palos Verdes Hills; Los Angeles County Inland Coast including Downtown Los Angeles; Eastern Santa Monica Mountains Recreational Area; Western San Fernando Valley; Eastern San Fernando Valley; Interstate 5 Corridor; Western San Gabriel Mountains and Highway 14 Corridor; Eastern San Gabriel Mountains; Western Antelope Valley Foothills; Eastern Antelope Valley Foothills; Antelope Valley; Los Angeles County San Gabriel Valley",
+      "areaDescKo": null,
+      "sent": "2026-12-30T00:23:00.000Z",
+      "effective": "2026-12-30T00:23:00.000Z",
+      "expires": "2026-12-30T23:00:00.000Z",
+      "onsetLocal": "12월 30일 오후 10:00",
+      "expiresLocal": "12월 30일 오후 3:00",
+      "headline": "Flood Watch issued December 29 at 4:23PM PST until January 2 at 4:00AM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.\n* WHERE...Los Angeles County in southwest California\n* WHEN...From Wednesday evening through late Friday night.\n* IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations including area roadways. Travel delays including roadway closures are possible. Swift water rescues will likely increase including in normally dry river or creek beds. There is also an increased risk for significant mud and debris flows, mudslides, and landslides including near recent burn scars.\n* ADDITIONAL DETAILS... - Periods of very heavy rain is expected with rainfall rates peaking 1-2 inches per hour in favored south facing slopes and in thunderstorms. Rainfall totals of 3-10 inches will be common with up to 8-16 across south facing slopes and foothills. - http://www.weather.gov/safety/flood",
+      "descriptionKo": null,
+      "instruction": "You should monitor later forecasts and be prepared to take action should Flash Flood Warnings be issued.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.2a4c76cbac26ebab2a6f29a278407173a93f3ded.002.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.2a4c76cbac26ebab2a6f29a278407173a93f3ded.002.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.018196da8575b8afef7c95bf7fb0fe1524ea94e9.001.1",
       "event": "High Surf Advisory",
@@ -483,6 +531,24 @@
       "dateGuessed": false
     },
     {
+      "id": "ca83f2c627f9ee41",
+      "sourceId": "cdc-food-recall",
+      "source": "CDC Food Safety",
+      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "summary",
+      "title": "Novacab S.A.P.I. de C.V. Expands Recalls of Multiple Cake Products Because of Possible Health Risk",
+      "titleKo": null,
+      "summary": "Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is expanding its previously announced recall (originally issued on December 3, 2026) of multiple cake products to include two additional lot codes: L12086 and L12096, because the products have the potential to be contaminated…",
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767424",
+      "publishedAt": "2026-12-28T15:47:00.000Z",
+      "firstSeenAt": "2026-12-30T00:30:00.206Z",
+      "dateGuessed": false
+    },
+    {
       "id": "822a87443badfaf0",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -735,24 +801,6 @@
       "dateGuessed": false
     },
     {
-      "id": "7f8acfe98e432991",
-      "sourceId": "cdc-food-recall",
-      "source": "CDC Food Safety",
-      "sourceKo": "질병통제예방센터(CDC) 식품 안전",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "summary",
-      "title": "RAWR Recalls One Lot of Chicken Eats Frozen Raw Cat Food Because of Possible Salmonella Health Risk",
-      "titleKo": null,
-      "summary": "Like A Lion LLC DBA RAWR of Grass Valley, California, is voluntarily recalling one lot of its Chicken Eats frozen raw cat food because it has the potential to be contaminated with Salmonella, based on a test result from the U.S. Food and Drug Administration (FDA).",
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767307",
-      "publishedAt": "2026-12-22T19:14:00.000Z",
-      "firstSeenAt": "2026-12-23T23:50:00.199Z",
-      "dateGuessed": false
-    },
-    {
       "id": "4775d48d67b33838",
       "sourceId": "uscis-news",
       "source": "USCIS News",
@@ -797,7 +845,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-30T00:10:00.180Z",
+      "lastOkAt": "2026-12-30T00:30:00.206Z",
       "ok": true
     },
     {
@@ -807,7 +855,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T23:50:00.284Z",
+      "lastOkAt": "2026-12-30T00:20:00.215Z",
       "ok": true
     },
     {
@@ -817,7 +865,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T23:30:00.175Z",
+      "lastOkAt": "2026-12-30T00:30:00.206Z",
       "ok": true
     },
     {
@@ -827,7 +875,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-29T21:30:00.197Z",
+      "lastOkAt": "2026-12-30T00:30:00.206Z",
       "ok": true
     },
     {
@@ -837,7 +885,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-29T21:30:00.197Z",
+      "lastOkAt": "2026-12-30T00:30:00.206Z",
       "ok": true
     },
     {
@@ -847,7 +895,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-29T21:30:00.197Z",
+      "lastOkAt": "2026-12-30T00:30:00.206Z",
       "ok": true
     },
     {
@@ -867,7 +915,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T21:30:00.197Z",
+      "lastOkAt": "2026-12-30T00:30:00.206Z",
       "ok": true
     },
     {
@@ -877,7 +925,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-29T23:30:00.175Z",
+      "lastOkAt": "2026-12-30T00:30:00.206Z",
       "ok": true
     },
     {
