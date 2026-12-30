@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T21:30:00.181Z",
-  "heartbeatAt": "2026-12-30T22:40:00.169Z",
+  "generatedAt": "2026-12-30T22:50:00.171Z",
+  "heartbeatAt": "2026-12-30T22:50:00.171Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "238bcb83387adf910eefe9a13b36d9dc648fae5f",
+  "contentHash": "4f5a1b7405a024fabc648d8a121822482ff530bb",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.2095feb09dd48a99e917587becb52a75de5cd48d.001.1",
@@ -435,6 +435,24 @@
       "dateGuessed": true
     },
     {
+      "id": "dc48970248590271",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 중남미·카리브 동맹국 대다수, 루비오의 ‘민주 쿠바’ 촉구 지지",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-latin-america-cuba-reaction-/8241971.html",
+      "publishedAt": "2026-12-30T21:14:05.000Z",
+      "firstSeenAt": "2026-12-30T22:50:00.171Z",
+      "dateGuessed": false
+    },
+    {
       "id": "21c462179d4dc94e",
       "sourceId": "voa-ko-brief",
       "source": "VOA 한국어 · 뉴스 브리핑",
@@ -611,24 +629,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/us-russia-ukraine/8241869.html",
       "publishedAt": "2026-12-30T17:30:54.000Z",
-      "firstSeenAt": "2026-12-30T18:50:00.166Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "b76ee0c73428ab7e",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "쿠바 공습에 '전쟁권한' 공방…\"의회 승인\" vs \"대통령 권한\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-cuba-war-powers-web-123026-jel/8241853.html",
-      "publishedAt": "2026-12-30T16:58:31.000Z",
       "firstSeenAt": "2026-12-30T18:50:00.166Z",
       "dateGuessed": false
     },
@@ -1055,7 +1055,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-30T22:40:00.169Z",
+      "lastOkAt": "2026-12-30T22:50:00.171Z",
       "ok": true
     },
     {
@@ -1065,7 +1065,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T22:20:00.168Z",
+      "lastOkAt": "2026-12-30T22:50:00.171Z",
       "ok": true
     },
     {
@@ -1145,7 +1145,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T20:50:00.193Z",
+      "lastOkAt": "2026-12-30T22:50:00.171Z",
       "ok": true
     },
     {
@@ -1155,7 +1155,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T20:50:00.193Z",
+      "lastOkAt": "2026-12-30T22:50:00.171Z",
       "ok": true
     },
     {
@@ -1165,7 +1165,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T20:50:00.193Z",
+      "lastOkAt": "2026-12-30T22:50:00.171Z",
       "ok": true
     },
     {
@@ -1175,7 +1175,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-30T20:50:00.193Z",
+      "lastOkAt": "2026-12-30T22:50:00.171Z",
       "ok": true
     }
   ],
