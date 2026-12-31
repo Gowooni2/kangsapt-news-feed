@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T17:30:00.225Z",
-  "heartbeatAt": "2026-12-31T17:30:00.225Z",
+  "generatedAt": "2026-12-31T17:50:00.175Z",
+  "heartbeatAt": "2026-12-31T17:50:00.175Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "f2c9d85f5ac4b9348c66c321cfe3fa2d5651e464",
+  "contentHash": "db8d558a54e968921663310026863db30fe317d2",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.45c0879d274fd21b3c6a70c7d23a239657750408.001.1",
+      "event": "Flood Advisory",
+      "eventKo": "홍수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Los Angeles, CA; Ventura, CA",
+      "areaDescKo": null,
+      "sent": "2026-12-31T17:42:00.000Z",
+      "effective": "2026-12-31T17:42:00.000Z",
+      "expires": "2026-12-31T23:00:00.000Z",
+      "onsetLocal": "12월 31일 오전 9:42",
+      "expiresLocal": "12월 31일 오후 3:00",
+      "headline": "Flood Advisory issued December 31 at 9:42AM PST until December 31 at 3:00PM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n* WHERE...Los Angeles County in southwestern California... Ventura County in southwestern California...\n* WHEN...Until 300 PM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Rock slides, mud slides, and minor debris flows.\n* ADDITIONAL DETAILS... - At 940 AM PST, heavy showers and isolated thunderstorms continue developing across the advisory area. Minor flooding is already occurring in some locations, and could gradually intensify through the day today. - Some locations that will experience flooding include... Long Beach, Oxnard, Thousand Oaks, Simi Valley and Ventura. - http://www.weather.gov/safety/flood",
+      "descriptionKo": null,
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.45c0879d274fd21b3c6a70c7d23a239657750408.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.45c0879d274fd21b3c6a70c7d23a239657750408.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.cc989f14705f3810ba04eb9bb1ad919bba0a0b68.001.1",
       "event": "Flood Advisory",
@@ -1079,7 +1103,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-31T17:30:00.225Z",
+      "lastOkAt": "2026-12-31T17:50:00.175Z",
       "ok": true
     },
     {
@@ -1089,7 +1113,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T17:20:00.240Z",
+      "lastOkAt": "2026-12-31T17:50:00.175Z",
       "ok": true
     },
     {
