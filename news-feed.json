@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T23:30:00.139Z",
-  "heartbeatAt": "2026-12-31T23:30:00.139Z",
+  "generatedAt": "2026-12-31T23:50:00.161Z",
+  "heartbeatAt": "2026-12-31T23:50:00.161Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "34ecc6be2cc6c22611bcb0066d91a528f9215a4f",
+  "contentHash": "a6dc0773f2beedf21627b097c2dbf7b7d498696c",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.31ad5c67d6df00382fc872b5d9b71921a0e328fd.005.2",
@@ -221,30 +221,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.4f50105c443ad61ad483e0c583c6f69918e6b85e.001.2",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.4f50105c443ad61ad483e0c583c6f69918e6b85e.001.2"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.23483c1fdceb41b4d00975dba451a8efe944b8d4.001.1",
-      "event": "Flood Advisory",
-      "eventKo": "홍수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Orange, CA; Riverside, CA; San Bernardino, CA",
-      "areaDescKo": null,
-      "sent": "2026-12-31T21:46:00.000Z",
-      "effective": "2026-12-31T21:46:00.000Z",
-      "expires": "2026-12-31T23:45:00.000Z",
-      "onsetLocal": "12월 31일 오후 1:46",
-      "expiresLocal": "12월 31일 오후 3:45",
-      "headline": "Flood Advisory issued December 31 at 1:46PM PST until December 31 at 3:45PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n* WHERE...Riverside County in southern California... San Bernardino County in southern California... Orange County in southwestern California...\n* WHEN...Until 345 PM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\n* ADDITIONAL DETAILS... - At 146 PM PST, Doppler radar indicated heavy rain. Minor flooding is ongoing or expected to begin shortly in the advisory area. Between 0.75 and 1.5 inches of rain have fallen. - Additional rainfall amounts of 0.5 to 1 inch are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Anaheim, Santa Ana, Riverside, Irvine, Fontana, Huntington Beach, Garden Grove and Ontario. - https://www.weather.gov/safety/flood",
-      "descriptionKo": null,
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.23483c1fdceb41b4d00975dba451a8efe944b8d4.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.23483c1fdceb41b4d00975dba451a8efe944b8d4.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.238c1f56742d89d1c64ca408a1f3529a490a1108.003.1",
@@ -1079,7 +1055,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-31T23:30:00.139Z",
+      "lastOkAt": "2026-12-31T23:50:00.161Z",
       "ok": true
     },
     {
@@ -1089,7 +1065,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T23:20:00.162Z",
+      "lastOkAt": "2026-12-31T23:50:00.161Z",
       "ok": true
     },
     {
