@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-31T15:00:00.187Z",
-  "heartbeatAt": "2026-12-31T15:00:00.187Z",
+  "heartbeatAt": "2026-12-31T16:00:00.200Z",
   "mode": "alert",
   "alertsStale": false,
   "contentHash": "780a02baf1c4f2dc282098cdf8a8f4da3353755f",
@@ -1103,7 +1103,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-31T15:00:00.187Z",
+      "lastOkAt": "2026-12-31T16:00:00.200Z",
       "ok": true
     },
     {
@@ -1113,7 +1113,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T14:50:00.197Z",
+      "lastOkAt": "2026-12-31T15:50:00.187Z",
       "ok": true
     },
     {
@@ -1123,7 +1123,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T14:30:00.197Z",
+      "lastOkAt": "2026-12-31T15:30:00.185Z",
       "ok": true
     },
     {
@@ -1133,7 +1133,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-31T12:30:00.179Z",
+      "lastOkAt": "2026-12-31T15:30:00.185Z",
       "ok": true
     },
     {
@@ -1143,7 +1143,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-31T12:30:00.179Z",
+      "lastOkAt": "2026-12-31T15:30:00.185Z",
       "ok": true
     },
     {
@@ -1153,7 +1153,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-31T12:30:00.179Z",
+      "lastOkAt": "2026-12-31T15:30:00.185Z",
       "ok": true
     },
     {
@@ -1163,7 +1163,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T09:30:00.206Z",
+      "lastOkAt": "2026-12-31T15:30:00.185Z",
       "ok": true
     },
     {
@@ -1173,7 +1173,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T12:30:00.179Z",
+      "lastOkAt": "2026-12-31T15:30:00.185Z",
       "ok": true
     },
     {
@@ -1183,7 +1183,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T14:30:00.197Z",
+      "lastOkAt": "2026-12-31T15:30:00.185Z",
       "ok": true
     },
     {
