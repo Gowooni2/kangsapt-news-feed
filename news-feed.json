@@ -1,11 +1,83 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T06:30:00.177Z",
-  "heartbeatAt": "2026-12-31T06:30:00.177Z",
+  "generatedAt": "2026-12-31T07:00:00.168Z",
+  "heartbeatAt": "2026-12-31T07:00:00.168Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "d7b93df220bd5efaaf0a9dc225c50ef4da17dda8",
+  "contentHash": "636065f540138c5659a26900a4c527c72fba5846",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5127cbb7e48a9a1f9257901218fdac4c3bd17888.001.1",
+      "event": "Coastal Flood Advisory",
+      "eventKo": "해안 침수 주의보",
+      "severity": "Minor",
+      "urgency": "Past",
+      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-31T06:50:00.000Z",
+      "effective": "2026-12-31T06:50:00.000Z",
+      "expires": "2026-12-31T07:06:01.000Z",
+      "onsetLocal": "12월 30일 오후 10:50",
+      "expiresLocal": "12월 30일 오후 11:06",
+      "headline": "The Coastal Flood Advisory has been cancelled.",
+      "headlineKo": null,
+      "description": "The Coastal Flood Advisory has been cancelled and is no longer in effect.",
+      "descriptionKo": null,
+      "instruction": "If travel is required, allow extra time as some roads may be closed. Do not drive around barricades or through water of unknown depth. Take the necessary actions to protect flood-prone property.\nInexperienced swimmers should remain out of the water due to dangerous surf conditions.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.5127cbb7e48a9a1f9257901218fdac4c3bd17888.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.5127cbb7e48a9a1f9257901218fdac4c3bd17888.001.1"
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5127cbb7e48a9a1f9257901218fdac4c3bd17888.001.2",
+      "event": "Coastal Flood Advisory",
+      "eventKo": "해안 침수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-31T06:50:00.000Z",
+      "effective": "2026-12-31T06:50:00.000Z",
+      "expires": "2026-12-31T15:00:00.000Z",
+      "onsetLocal": "12월 31일 오후 4:00",
+      "expiresLocal": "12월 31일 오전 7:00",
+      "headline": "Coastal Flood Advisory issued December 30 at 10:50PM PST until January 2 at 10:00AM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5-8 ft, with sets of 10 to 12 ft. For the Coastal Flood Advisory, minor coastal flooding expected with morning high tides.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...For the High Surf Advisory, until 4 PM PST Saturday. For the Coastal Flood Advisory, from 4 PM Thursday to 10 AM PST Saturday.\n* IMPACTS...Flooding of lots, parks, and roads with only isolated road closures expected. Dangerous swimming and surfing conditions and localized beach erosion.\n* ADDITIONAL DETAILS...A 4-7 ft west swell from 270 degrees, with a period of 14-16 seconds will bring periods of high surf. Larger swells of 9 to 13 feet from the southwest and northwest will arrive Friday into Saturday, with the potential to produce surf 10 to 12 ft and very strong rip currents. The combination of surf and astronomical high tides could produce coastal flooding Friday and Saturday mornings.",
+      "descriptionKo": null,
+      "instruction": "If travel is required, allow extra time as some roads may be closed. Do not drive around barricades or through water of unknown depth. Take the necessary actions to protect flood-prone property.\nInexperienced swimmers should remain out of the water due to dangerous surf conditions.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.5127cbb7e48a9a1f9257901218fdac4c3bd17888.001.2",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.5127cbb7e48a9a1f9257901218fdac4c3bd17888.001.2"
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5127cbb7e48a9a1f9257901218fdac4c3bd17888.001.3",
+      "event": "High Surf Advisory",
+      "eventKo": "높은 파도 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
+      "areaDescKo": null,
+      "sent": "2026-12-31T06:50:00.000Z",
+      "effective": "2026-12-31T06:50:00.000Z",
+      "expires": "2026-12-31T15:00:00.000Z",
+      "onsetLocal": "12월 30일 오후 10:50",
+      "expiresLocal": "12월 31일 오전 7:00",
+      "headline": "High Surf Advisory issued December 30 at 10:50PM PST until January 2 at 4:00PM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5-8 ft, with sets of 10 to 12 ft. For the Coastal Flood Advisory, minor coastal flooding expected with morning high tides.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...For the High Surf Advisory, until 4 PM PST Saturday. For the Coastal Flood Advisory, from 4 PM Thursday to 10 AM PST Saturday.\n* IMPACTS...Flooding of lots, parks, and roads with only isolated road closures expected. Dangerous swimming and surfing conditions and localized beach erosion.\n* ADDITIONAL DETAILS...A 4-7 ft west swell from 270 degrees, with a period of 14-16 seconds will bring periods of high surf. Larger swells of 9 to 13 feet from the southwest and northwest will arrive Friday into Saturday, with the potential to produce surf 10 to 12 ft and very strong rip currents. The combination of surf and astronomical high tides could produce coastal flooding Friday and Saturday mornings.",
+      "descriptionKo": null,
+      "instruction": "If travel is required, allow extra time as some roads may be closed. Do not drive around barricades or through water of unknown depth. Take the necessary actions to protect flood-prone property.\nInexperienced swimmers should remain out of the water due to dangerous surf conditions.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.5127cbb7e48a9a1f9257901218fdac4c3bd17888.001.3",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.5127cbb7e48a9a1f9257901218fdac4c3bd17888.001.3"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.3186e020e8a831f110bfd02de3122774b70874fa.003.1",
       "event": "High Surf Advisory",
@@ -1007,7 +1079,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-31T06:30:00.177Z",
+      "lastOkAt": "2026-12-31T07:00:00.168Z",
       "ok": true
     },
     {
@@ -1017,7 +1089,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T06:20:00.184Z",
+      "lastOkAt": "2026-12-31T06:50:00.167Z",
       "ok": true
     },
     {
@@ -1097,7 +1169,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T04:50:00.190Z",
+      "lastOkAt": "2026-12-31T06:50:00.167Z",
       "ok": true
     },
     {
@@ -1107,7 +1179,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T04:50:00.190Z",
+      "lastOkAt": "2026-12-31T06:50:00.167Z",
       "ok": true
     },
     {
@@ -1117,7 +1189,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T04:50:00.190Z",
+      "lastOkAt": "2026-12-31T06:50:00.167Z",
       "ok": true
     },
     {
@@ -1127,7 +1199,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T04:50:00.190Z",
+      "lastOkAt": "2026-12-31T06:50:00.167Z",
       "ok": true
     }
   ],
