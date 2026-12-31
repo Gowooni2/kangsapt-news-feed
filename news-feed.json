@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T15:00:00.187Z",
-  "heartbeatAt": "2026-12-31T16:00:00.200Z",
+  "generatedAt": "2026-12-31T16:50:00.191Z",
+  "heartbeatAt": "2026-12-31T16:50:00.191Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "780a02baf1c4f2dc282098cdf8a8f4da3353755f",
+  "contentHash": "de99f230b4ab9087f3b1dee0d688ca9ef81c3069",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.cc989f14705f3810ba04eb9bb1ad919bba0a0b68.001.1",
@@ -393,6 +393,42 @@
   ],
   "items": [
     {
+      "id": "74b07361d24bcea9",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "인권 단체 \"쿠바 정권, 크렘린궁 선전 확산에 핵심 역할\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/cuba_russia_voa/8242258.html",
+      "publishedAt": "2026-12-31T15:53:10.000Z",
+      "firstSeenAt": "2026-12-31T16:50:00.191Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "e7affd90ed6baa11",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미국 \"아바나 대사관 직원 안전\"…자국민에는 출국 고려 권고",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8242237.html",
+      "publishedAt": "2026-12-31T15:11:39.000Z",
+      "firstSeenAt": "2026-12-31T16:50:00.191Z",
+      "dateGuessed": false
+    },
+    {
       "id": "7a1ebdb23b8bbef4",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
@@ -555,24 +591,6 @@
       "dateGuessed": false
     },
     {
-      "id": "1f498580e60b50a1",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "구글 최첨단 AI 모델, 성탄절 연휴에 '해킹'당해",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/google-hack/8241947.html",
-      "publishedAt": "2026-12-30T20:17:11.000Z",
-      "firstSeenAt": "2026-12-30T20:50:00.193Z",
-      "dateGuessed": false
-    },
-    {
       "id": "2eec98a414d7b624",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -587,24 +605,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/8241892.html",
       "publishedAt": "2026-12-30T19:43:43.000Z",
-      "firstSeenAt": "2026-12-30T20:50:00.193Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "b278f15c3a4db2a0",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 전쟁부 “중국 군사력 강화·작전 확대, 역내 위기 가능성 높여”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-china-defense-/8241931.html",
-      "publishedAt": "2026-12-30T19:40:34.000Z",
       "firstSeenAt": "2026-12-30T20:50:00.193Z",
       "dateGuessed": false
     },
@@ -897,6 +897,24 @@
       "dateGuessed": false
     },
     {
+      "id": "f59583c6a1c5886c",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 쿠바 공습, 어떻게 준비했고 무엇을 타격했나?",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8240967.html",
+      "publishedAt": "2026-12-28T18:09:16.000Z",
+      "firstSeenAt": "2026-12-31T16:50:00.191Z",
+      "dateGuessed": false
+    },
+    {
       "id": "c18e57558ac58bd3",
       "sourceId": "lacounty",
       "source": "LA County",
@@ -912,24 +930,6 @@
       "url": "https://lacounty.gov/2026/12/28/la-countys-olive-view-ucla-medical-center-maintains-ranking-among-the-nations-best-amid-maternity-ward-closures-across-california/?utm_source=rss&utm_medium=rss&utm_campaign=la-countys-olive-view-ucla-medical-center-maintains-ranking-among-the-nations-best-amid-maternity-ward-closures-across-california",
       "publishedAt": "2026-12-28T18:01:34.000Z",
       "firstSeenAt": "2026-12-29T01:50:00.352Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "2572c8234c703f4c",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 합참의장, 쿠바 공습 브리핑…“F-35 4대 투입”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8240963.html",
-      "publishedAt": "2026-12-28T17:54:54.000Z",
-      "firstSeenAt": "2026-12-31T14:50:00.197Z",
       "dateGuessed": false
     },
     {
@@ -1103,7 +1103,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-31T16:00:00.200Z",
+      "lastOkAt": "2026-12-31T16:50:00.191Z",
       "ok": true
     },
     {
@@ -1113,7 +1113,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T15:50:00.187Z",
+      "lastOkAt": "2026-12-31T16:50:00.191Z",
       "ok": true
     },
     {
@@ -1123,7 +1123,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T15:30:00.185Z",
+      "lastOkAt": "2026-12-31T16:30:00.177Z",
       "ok": true
     },
     {
@@ -1183,7 +1183,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T15:30:00.185Z",
+      "lastOkAt": "2026-12-31T16:30:00.177Z",
       "ok": true
     },
     {
@@ -1193,7 +1193,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T14:50:00.197Z",
+      "lastOkAt": "2026-12-31T16:50:00.191Z",
       "ok": true
     },
     {
@@ -1203,7 +1203,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T14:50:00.197Z",
+      "lastOkAt": "2026-12-31T16:50:00.191Z",
       "ok": true
     },
     {
@@ -1213,7 +1213,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T14:50:00.197Z",
+      "lastOkAt": "2026-12-31T16:50:00.191Z",
       "ok": true
     },
     {
@@ -1223,7 +1223,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T14:50:00.197Z",
+      "lastOkAt": "2026-12-31T16:50:00.191Z",
       "ok": true
     }
   ],
