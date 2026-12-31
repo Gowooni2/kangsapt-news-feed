@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T21:20:00.177Z",
-  "heartbeatAt": "2026-12-31T21:20:00.177Z",
+  "generatedAt": "2026-12-31T21:50:00.210Z",
+  "heartbeatAt": "2026-12-31T21:50:00.210Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "365add754a32781ed330f75a463d3f475fa516bb",
+  "contentHash": "a05a449c972f5f9809b3cba218cb4b746db2f1dd",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.23483c1fdceb41b4d00975dba451a8efe944b8d4.001.1",
+      "event": "Flood Advisory",
+      "eventKo": "홍수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Orange, CA; Riverside, CA; San Bernardino, CA",
+      "areaDescKo": null,
+      "sent": "2026-12-31T21:46:00.000Z",
+      "effective": "2026-12-31T21:46:00.000Z",
+      "expires": "2026-12-31T23:45:00.000Z",
+      "onsetLocal": "12월 31일 오후 1:46",
+      "expiresLocal": "12월 31일 오후 3:45",
+      "headline": "Flood Advisory issued December 31 at 1:46PM PST until December 31 at 3:45PM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n* WHERE...Riverside County in southern California... San Bernardino County in southern California... Orange County in southwestern California...\n* WHEN...Until 345 PM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\n* ADDITIONAL DETAILS... - At 146 PM PST, Doppler radar indicated heavy rain. Minor flooding is ongoing or expected to begin shortly in the advisory area. Between 0.75 and 1.5 inches of rain have fallen. - Additional rainfall amounts of 0.5 to 1 inch are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Anaheim, Santa Ana, Riverside, Irvine, Fontana, Huntington Beach, Garden Grove and Ontario. - https://www.weather.gov/safety/flood",
+      "descriptionKo": null,
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.23483c1fdceb41b4d00975dba451a8efe944b8d4.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.23483c1fdceb41b4d00975dba451a8efe944b8d4.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.7d4f3b8502ec2b0c2104544506d0d2b636d79d30.003.1",
       "event": "Wind Advisory",
@@ -53,54 +77,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.7d4f3b8502ec2b0c2104544506d0d2b636d79d30.004.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.7d4f3b8502ec2b0c2104544506d0d2b636d79d30.004.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.bd0ab71daa8965fcaf3e15fd67c2c9af8c9b7ae0.001.1",
-      "event": "Special Weather Statement",
-      "eventKo": "특별 기상 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "San Bernardino and Riverside County Valleys-The Inland Empire; San Bernardino County Mountains; Santa Ana Mountains and Foothills; Orange County Coastal; Orange County Inland",
-      "areaDescKo": null,
-      "sent": "2026-12-31T21:02:00.000Z",
-      "effective": "2026-12-31T21:02:00.000Z",
-      "expires": "2026-12-31T21:45:00.000Z",
-      "onsetLocal": "12월 31일 오후 1:02",
-      "expiresLocal": "12월 31일 오후 1:45",
-      "headline": "Special Weather Statement issued December 31 at 1:02PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "At 102 PM PST, Doppler radar was tracking a line of showers extending from 11 miles northwest of Upland to over Costa Mesa, moving east at 20 mph. A brief, weak tornado is possible.\nHAZARD...Wind gusts up to 50 mph.\nSOURCE...Radar indicated.\nIMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.\nLocations impacted include... Anaheim, Santa Ana, Riverside, Irvine, Fontana, Huntington Beach, Garden Grove, Ontario, Corona and Orange.",
-      "descriptionKo": null,
-      "instruction": "Monitor the weather situation closely and be alert for threatening weather conditions.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.bd0ab71daa8965fcaf3e15fd67c2c9af8c9b7ae0.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.bd0ab71daa8965fcaf3e15fd67c2c9af8c9b7ae0.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.79d8fc9554499fe5be44e3ad465d6c22a9d0ceac.001.1",
-      "event": "Special Weather Statement",
-      "eventKo": "특별 기상 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "Eastern San Gabriel Mountains; Los Angeles County San Gabriel Valley",
-      "areaDescKo": null,
-      "sent": "2026-12-31T20:54:00.000Z",
-      "effective": "2026-12-31T20:54:00.000Z",
-      "expires": "2026-12-31T21:45:00.000Z",
-      "onsetLocal": "12월 31일 오후 12:54",
-      "expiresLocal": "12월 31일 오후 1:45",
-      "headline": "Special Weather Statement issued December 31 at 12:54PM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "At 1253 PM PST, Doppler radar was tracking strong thunderstorms along a line extending from 10 miles south of Llano to near West Covina. Movement was northeast at 25 mph. Weak tornado possible.\nHAZARD...Wind gusts of 50 to 55 mph.\nSOURCE...Radar indicated.\nIMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.\nLocations impacted include... Chino... Wrightwood... San Dimas... Glendora... Pomona... West Covina... Chino Hills... Upland... Montclair... La Verne... Diamond Bar... Falling Springs... Big Pines... Covina... Angeles Crest Highway between Mount Waterman and Wrightwood... Claremont... Azusa... San Antonio Heights... and Walnut.",
-      "descriptionKo": null,
-      "instruction": "If outdoors, consider seeking shelter inside a building.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.79d8fc9554499fe5be44e3ad465d6c22a9d0ceac.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.79d8fc9554499fe5be44e3ad465d6c22a9d0ceac.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.238c1f56742d89d1c64ca408a1f3529a490a1108.003.1",
@@ -173,30 +149,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.2149fbab60e9acf174d04bc66385beb116e29249.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.2149fbab60e9acf174d04bc66385beb116e29249.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.a2aaef9dd596b641cb92f4a748cca2a2b805b363.001.1",
-      "event": "Flood Advisory",
-      "eventKo": "홍수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Orange, CA; Riverside, CA; San Bernardino, CA",
-      "areaDescKo": null,
-      "sent": "2026-12-31T19:44:00.000Z",
-      "effective": "2026-12-31T19:44:00.000Z",
-      "expires": "2026-12-31T21:45:00.000Z",
-      "onsetLocal": "12월 31일 오전 11:44",
-      "expiresLocal": "12월 31일 오후 1:45",
-      "headline": "Flood Advisory issued December 31 at 11:44AM PST until December 31 at 1:45PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n* WHERE...Riverside County in southern California... San Bernardino County in southern California... Orange County in southwestern California...\n* WHEN...Until 145 PM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Rises in small streams and normally dry arroyos.\n* ADDITIONAL DETAILS... - At 1144 AM PST, Doppler radar indicated heavy rain. Minor flooding is ongoing or expected to begin shortly in the advisory area. - Additional rainfall amounts of 0.5 to 1.25 inches are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Anaheim, Santa Ana, Riverside, Irvine, Fontana, Huntington Beach, Garden Grove, Ontario and Corona. - https://www.weather.gov/safety/flood",
-      "descriptionKo": null,
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.a2aaef9dd596b641cb92f4a748cca2a2b805b363.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.a2aaef9dd596b641cb92f4a748cca2a2b805b363.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.91d8ecc5923aeaa8704537d16023deabcabc9665.001.2",
@@ -1085,7 +1037,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-31T21:20:00.177Z",
+      "lastOkAt": "2026-12-31T21:50:00.210Z",
       "ok": true
     },
     {
@@ -1095,7 +1047,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T21:20:00.177Z",
+      "lastOkAt": "2026-12-31T21:50:00.210Z",
       "ok": true
     },
     {
@@ -1105,7 +1057,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T20:30:00.167Z",
+      "lastOkAt": "2026-12-31T21:30:00.213Z",
       "ok": true
     },
     {
@@ -1115,7 +1067,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-31T18:30:00.167Z",
+      "lastOkAt": "2026-12-31T21:30:00.213Z",
       "ok": true
     },
     {
@@ -1125,7 +1077,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-31T18:30:00.167Z",
+      "lastOkAt": "2026-12-31T21:30:00.213Z",
       "ok": true
     },
     {
@@ -1135,7 +1087,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-31T18:30:00.167Z",
+      "lastOkAt": "2026-12-31T21:30:00.213Z",
       "ok": true
     },
     {
@@ -1145,7 +1097,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T15:30:00.185Z",
+      "lastOkAt": "2026-12-31T21:30:00.213Z",
       "ok": true
     },
     {
@@ -1155,7 +1107,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T18:30:00.167Z",
+      "lastOkAt": "2026-12-31T21:30:00.213Z",
       "ok": true
     },
     {
@@ -1165,7 +1117,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T20:30:00.167Z",
+      "lastOkAt": "2026-12-31T21:30:00.213Z",
       "ok": true
     },
     {
