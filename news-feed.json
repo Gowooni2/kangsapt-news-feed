@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T18:10:00.181Z",
-  "heartbeatAt": "2026-12-31T18:10:00.181Z",
+  "generatedAt": "2026-12-31T18:30:00.167Z",
+  "heartbeatAt": "2026-12-31T18:30:00.167Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "ffebc184c96285b8ed692569735f2c9da657e25e",
+  "contentHash": "253d6ebfe66357274d297a30ba6cbb5d08399b43",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.45c0879d274fd21b3c6a70c7d23a239657750408.001.1",
@@ -789,24 +789,6 @@
       "dateGuessed": false
     },
     {
-      "id": "7d940d43ee58b5d9",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[포토 갤러리] 정전·연료난·위생 악화…심화되는 경제 위기 속 쿠바의 일상",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/photo-gallery-cuba/8240361.html",
-      "publishedAt": "2026-12-28T18:29:43.000Z",
-      "firstSeenAt": "2026-12-28T18:50:00.214Z",
-      "dateGuessed": false
-    },
-    {
       "id": "f45e55270090a187",
       "sourceId": "ca-governor",
       "source": "Office of the Governor of California",
@@ -1013,7 +995,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-31T18:10:00.181Z",
+      "lastOkAt": "2026-12-31T18:30:00.167Z",
       "ok": true
     },
     {
@@ -1023,7 +1005,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T17:50:00.175Z",
+      "lastOkAt": "2026-12-31T18:20:00.173Z",
       "ok": true
     },
     {
@@ -1033,7 +1015,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T17:30:00.225Z",
+      "lastOkAt": "2026-12-31T18:30:00.167Z",
       "ok": true
     },
     {
@@ -1043,7 +1025,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-31T15:30:00.185Z",
+      "lastOkAt": "2026-12-31T18:30:00.167Z",
       "ok": true
     },
     {
@@ -1053,7 +1035,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-31T15:30:00.185Z",
+      "lastOkAt": "2026-12-31T18:30:00.167Z",
       "ok": true
     },
     {
@@ -1063,7 +1045,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-31T15:30:00.185Z",
+      "lastOkAt": "2026-12-31T18:30:00.167Z",
       "ok": true
     },
     {
@@ -1083,7 +1065,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T15:30:00.185Z",
+      "lastOkAt": "2026-12-31T18:30:00.167Z",
       "ok": true
     },
     {
@@ -1093,7 +1075,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T17:30:00.225Z",
+      "lastOkAt": "2026-12-31T18:30:00.167Z",
       "ok": true
     },
     {
