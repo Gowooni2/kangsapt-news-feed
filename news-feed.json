@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T16:50:00.191Z",
-  "heartbeatAt": "2026-12-31T16:50:00.191Z",
+  "generatedAt": "2026-12-31T17:30:00.225Z",
+  "heartbeatAt": "2026-12-31T17:30:00.225Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "de99f230b4ab9087f3b1dee0d688ca9ef81c3069",
+  "contentHash": "f2c9d85f5ac4b9348c66c321cfe3fa2d5651e464",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.cc989f14705f3810ba04eb9bb1ad919bba0a0b68.001.1",
@@ -245,30 +245,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.ec2c67ab7f5ba93406be957e999c999ebfee022e.003.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.ec2c67ab7f5ba93406be957e999c999ebfee022e.003.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.1f46b931e49cbe62b1983a645649fa8f92cde292.001.1",
-      "event": "Flood Advisory",
-      "eventKo": "홍수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Los Angeles, CA; Santa Barbara, CA; Ventura, CA",
-      "areaDescKo": null,
-      "sent": "2026-12-31T09:33:00.000Z",
-      "effective": "2026-12-31T09:33:00.000Z",
-      "expires": "2026-12-31T17:30:00.000Z",
-      "onsetLocal": "12월 31일 오전 1:33",
-      "expiresLocal": "12월 31일 오전 9:30",
-      "headline": "Flood Advisory issued December 31 at 1:33AM PST until December 31 at 9:30AM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n* WHERE...Central Los Angeles County in southwestern California... Far Eastern Santa Barbara County in southwestern California... North-Central Ventura County in southwestern California...\n* WHEN...Until 930 AM PST Thursday.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Rock slides and mudslides possible. Elevated creeks are likely posing additional flooding concerns.\n* ADDITIONAL DETAILS... - At 130 AM PST, Doppler radar indicated heavy rain due to showers and thunderstorms. Minor flooding is ongoing or expected to begin shortly in the advisory area. - Some locations that will experience flooding include... Ventura, Fillmore, Ojai, Wrightwood and Santa Clarita. - http://www.weather.gov/safety/flood",
-      "descriptionKo": null,
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.1f46b931e49cbe62b1983a645649fa8f92cde292.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.1f46b931e49cbe62b1983a645649fa8f92cde292.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.3186e020e8a831f110bfd02de3122774b70874fa.003.1",
@@ -1103,7 +1079,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-31T16:50:00.191Z",
+      "lastOkAt": "2026-12-31T17:30:00.225Z",
       "ok": true
     },
     {
@@ -1113,7 +1089,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T16:50:00.191Z",
+      "lastOkAt": "2026-12-31T17:20:00.240Z",
       "ok": true
     },
     {
@@ -1123,7 +1099,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T16:30:00.177Z",
+      "lastOkAt": "2026-12-31T17:30:00.225Z",
       "ok": true
     },
     {
@@ -1183,7 +1159,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T16:30:00.177Z",
+      "lastOkAt": "2026-12-31T17:30:00.225Z",
       "ok": true
     },
     {
