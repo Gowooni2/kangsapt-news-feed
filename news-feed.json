@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T21:00:00.202Z",
-  "heartbeatAt": "2026-12-31T21:00:00.202Z",
+  "generatedAt": "2026-12-31T21:10:00.183Z",
+  "heartbeatAt": "2026-12-31T21:10:00.183Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "9c0d0580ddfca4279f6c50e6ce8b66e3d56edf0a",
+  "contentHash": "077951ac1b97f1f6ca8aa0947f105aac6b113581",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.bd0ab71daa8965fcaf3e15fd67c2c9af8c9b7ae0.001.1",
+      "event": "Special Weather Statement",
+      "eventKo": "특별 기상 안내",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Bernardino and Riverside County Valleys-The Inland Empire; San Bernardino County Mountains; Santa Ana Mountains and Foothills; Orange County Coastal; Orange County Inland",
+      "areaDescKo": null,
+      "sent": "2026-12-31T21:02:00.000Z",
+      "effective": "2026-12-31T21:02:00.000Z",
+      "expires": "2026-12-31T21:45:00.000Z",
+      "onsetLocal": "12월 31일 오후 1:02",
+      "expiresLocal": "12월 31일 오후 1:45",
+      "headline": "Special Weather Statement issued December 31 at 1:02PM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "At 102 PM PST, Doppler radar was tracking a line of showers extending from 11 miles northwest of Upland to over Costa Mesa, moving east at 20 mph. A brief, weak tornado is possible.\nHAZARD...Wind gusts up to 50 mph.\nSOURCE...Radar indicated.\nIMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.\nLocations impacted include... Anaheim, Santa Ana, Riverside, Irvine, Fontana, Huntington Beach, Garden Grove, Ontario, Corona and Orange.",
+      "descriptionKo": null,
+      "instruction": "Monitor the weather situation closely and be alert for threatening weather conditions.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.bd0ab71daa8965fcaf3e15fd67c2c9af8c9b7ae0.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.bd0ab71daa8965fcaf3e15fd67c2c9af8c9b7ae0.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.79d8fc9554499fe5be44e3ad465d6c22a9d0ceac.001.1",
       "event": "Special Weather Statement",
@@ -1013,7 +1037,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-31T21:00:00.202Z",
+      "lastOkAt": "2026-12-31T21:10:00.183Z",
       "ok": true
     },
     {
