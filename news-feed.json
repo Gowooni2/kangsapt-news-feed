@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T22:40:00.172Z",
-  "heartbeatAt": "2026-12-31T22:40:00.172Z",
+  "generatedAt": "2026-12-31T22:50:00.170Z",
+  "heartbeatAt": "2026-12-31T22:50:00.170Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "625dc160f83070fffb07eb06d0e30f15c905f7bf",
+  "contentHash": "609f196bac1f710912708b3caba4929071d83a63",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.60498a99d4a3093539ae8370122edf1edf716752.003.1",
@@ -368,6 +368,24 @@
     }
   ],
   "items": [
+    {
+      "id": "7d417620ecb83a90",
+      "sourceId": "voa-ko-brief",
+      "source": "VOA 한국어 · 뉴스 브리핑",
+      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "VOA 뉴스 브리핑 1월 1일",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8242391.html",
+      "publishedAt": "2026-12-31T20:53:01.000Z",
+      "firstSeenAt": "2026-12-31T22:50:00.170Z",
+      "dateGuessed": false
+    },
     {
       "id": "fe3b84115a5628aa",
       "sourceId": "voa-ko-us",
@@ -1061,7 +1079,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-31T22:40:00.172Z",
+      "lastOkAt": "2026-12-31T22:50:00.170Z",
       "ok": true
     },
     {
@@ -1071,7 +1089,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T22:20:00.175Z",
+      "lastOkAt": "2026-12-31T22:50:00.170Z",
       "ok": true
     },
     {
@@ -1151,7 +1169,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T20:50:00.208Z",
+      "lastOkAt": "2026-12-31T22:50:00.170Z",
       "ok": true
     },
     {
@@ -1161,7 +1179,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T20:50:00.208Z",
+      "lastOkAt": "2026-12-31T22:50:00.170Z",
       "ok": true
     },
     {
@@ -1171,7 +1189,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T20:50:00.208Z",
+      "lastOkAt": "2026-12-31T22:50:00.170Z",
       "ok": true
     },
     {
@@ -1181,7 +1199,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T20:50:00.208Z",
+      "lastOkAt": "2026-12-31T22:50:00.170Z",
       "ok": true
     }
   ],
