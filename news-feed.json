@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T10:30:00.171Z",
-  "heartbeatAt": "2027-01-01T10:30:00.171Z",
+  "generatedAt": "2027-01-01T10:40:00.142Z",
+  "heartbeatAt": "2027-01-01T10:40:00.142Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "bf848fc5dd8dd3c16518ec8634ade3eefafaed8e",
+  "contentHash": "cb1d5ef0df2c46a9a825e28b31644109750b9bb5",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.9057fa2aa8aaff873a5fe358a40bb063e91142e9.001.1",
+      "event": "Flood Advisory",
+      "eventKo": "홍수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Los Angeles, CA; Ventura, CA",
+      "areaDescKo": null,
+      "sent": "2027-01-01T10:39:00.000Z",
+      "effective": "2027-01-01T10:39:00.000Z",
+      "expires": "2027-01-01T16:45:00.000Z",
+      "onsetLocal": "1월 1일 오전 2:39",
+      "expiresLocal": "1월 1일 오전 8:45",
+      "headline": "Flood Advisory issued January 1 at 2:39AM PST until January 1 at 8:45AM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n* WHERE...Northwestern Los Angeles County in southwestern California... Northeastern Ventura County in southwestern California...\n* WHEN...Until 845 AM PST Friday.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Rock Slides and Mud slides possible.\n* ADDITIONAL DETAILS... - At 238 AM PST, Doppler radar indicated heavy rain due to thunderstorms. Minor flooding is ongoing or expected to begin shortly in the advisory area. - Some locations that will experience flooding include... Oxnard, Thousand Oaks, Simi Valley, Ventura and Camarillo. - http://www.weather.gov/safety/flood",
+      "descriptionKo": null,
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.9057fa2aa8aaff873a5fe358a40bb063e91142e9.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.9057fa2aa8aaff873a5fe358a40bb063e91142e9.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.e96fd6bbd4d93a5cbc1f34476c3239961a42b4b1.001.1",
       "event": "Flood Advisory",
@@ -1079,7 +1103,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-01T10:30:00.171Z",
+      "lastOkAt": "2027-01-01T10:40:00.142Z",
       "ok": true
     },
     {
