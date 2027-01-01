@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T06:40:00.167Z",
-  "heartbeatAt": "2027-01-01T06:40:00.167Z",
+  "generatedAt": "2027-01-01T07:40:00.170Z",
+  "heartbeatAt": "2027-01-01T07:40:00.170Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "b4f68131c232436de6a3ed3ed3ef64c4515586d0",
+  "contentHash": "53192da9df2d217a8a64d3086e3c485f20b9a4bf",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.7082f2384ce2b39b81b3cc079ca9a6221e0884bc.001.1",
+      "event": "Flood Advisory",
+      "eventKo": "홍수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Los Angeles, CA",
+      "areaDescKo": null,
+      "sent": "2027-01-01T07:32:00.000Z",
+      "effective": "2027-01-01T07:32:00.000Z",
+      "expires": "2027-01-01T10:30:00.000Z",
+      "onsetLocal": "12월 31일 오후 11:32",
+      "expiresLocal": "1월 1일 오전 2:30",
+      "headline": "Flood Advisory issued December 31 at 11:32PM PST until January 1 at 2:30AM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n* WHERE...Eastern Los Angeles County in southwestern California including the Bridge and Eaton Burn Scars...\n* WHEN...Until 230 AM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\n* ADDITIONAL DETAILS... - At 1131 PM PST, Doppler radar indicated heavy rain due to thunderstorms. Minor flooding is ongoing or expected to begin shortly in the advisory area. - Some locations that will experience flooding include... Wrightwood, Glendora, Mount Wilson and Pasadena. - http://www.weather.gov/safety/flood",
+      "descriptionKo": null,
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.7082f2384ce2b39b81b3cc079ca9a6221e0884bc.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.7082f2384ce2b39b81b3cc079ca9a6221e0884bc.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.74d372a9e2e935e24a39f447b2e941563c390b6c.001.1",
       "event": "Flood Advisory",
@@ -1007,7 +1031,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-01T06:40:00.167Z",
+      "lastOkAt": "2027-01-01T07:40:00.170Z",
       "ok": true
     },
     {
@@ -1017,7 +1041,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T06:20:00.219Z",
+      "lastOkAt": "2027-01-01T07:20:00.198Z",
       "ok": true
     },
     {
@@ -1027,7 +1051,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T06:30:00.181Z",
+      "lastOkAt": "2027-01-01T07:30:00.133Z",
       "ok": true
     },
     {
@@ -1087,7 +1111,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T06:30:00.181Z",
+      "lastOkAt": "2027-01-01T07:30:00.133Z",
       "ok": true
     },
     {
@@ -1097,7 +1121,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T04:50:00.161Z",
+      "lastOkAt": "2027-01-01T06:50:00.143Z",
       "ok": true
     },
     {
@@ -1107,7 +1131,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T04:50:00.161Z",
+      "lastOkAt": "2027-01-01T06:50:00.143Z",
       "ok": true
     },
     {
@@ -1117,7 +1141,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T04:50:00.161Z",
+      "lastOkAt": "2027-01-01T06:50:00.143Z",
       "ok": true
     },
     {
@@ -1127,7 +1151,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T04:50:00.161Z",
+      "lastOkAt": "2027-01-01T06:50:00.143Z",
       "ok": true
     }
   ],
