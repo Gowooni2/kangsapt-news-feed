@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T09:10:00.191Z",
-  "heartbeatAt": "2027-01-01T09:10:00.191Z",
+  "generatedAt": "2027-01-01T09:20:00.170Z",
+  "heartbeatAt": "2027-01-01T09:20:00.170Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "90fb20d5010f0033c8f5c3252831ef708e9f1bf4",
+  "contentHash": "50b3c5cd26d5130a5670c16a63fae3603e564b97",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.750a5175f484d445cfe0766a1e30ff91e0165ae0.001.1",
@@ -149,30 +149,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.002.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.002.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.aeb6b3550133215cea473abe24e3ec73b10443a7.001.1",
-      "event": "Special Weather Statement",
-      "eventKo": "특별 기상 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "Malibu Coast; Los Angeles County Beaches; Los Angeles County Inland Coast including Downtown Los Angeles; Eastern Santa Monica Mountains Recreational Area; Western San Fernando Valley; Eastern San Fernando Valley",
-      "areaDescKo": null,
-      "sent": "2027-01-01T08:42:00.000Z",
-      "effective": "2027-01-01T08:42:00.000Z",
-      "expires": "2027-01-01T09:15:00.000Z",
-      "onsetLocal": "1월 1일 오전 12:42",
-      "expiresLocal": "1월 1일 오전 1:15",
-      "headline": "Special Weather Statement issued January 1 at 12:42AM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "At 1242 AM PST, Doppler radar was tracking a strong thunderstorm over Santa Monica, moving north at 35 mph.\nHAZARD...Wind gusts up to 50 mph and pea size hail. Brief, weak tornado possible.\nSOURCE...Radar indicated.\nIMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.\nLocations impacted include... Encino, Beverly Hills, Santa Monica and Van Nuys.",
-      "descriptionKo": null,
-      "instruction": "Monitor the weather situation closely and be alert for threatening weather conditions.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.aeb6b3550133215cea473abe24e3ec73b10443a7.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.aeb6b3550133215cea473abe24e3ec73b10443a7.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.58b4252e2538efb0ff77807250d518cc83799b1c.001.1",
@@ -1127,7 +1103,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-01T09:10:00.191Z",
+      "lastOkAt": "2027-01-01T09:20:00.170Z",
       "ok": true
     },
     {
@@ -1137,7 +1113,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T08:50:00.169Z",
+      "lastOkAt": "2027-01-01T09:20:00.170Z",
       "ok": true
     },
     {
