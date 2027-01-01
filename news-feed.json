@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T00:30:00.173Z",
-  "heartbeatAt": "2027-01-01T00:30:00.173Z",
+  "generatedAt": "2027-01-01T01:00:00.173Z",
+  "heartbeatAt": "2027-01-01T01:00:00.173Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "87557a9c73553a14e34e1f4f1295f163574d800d",
+  "contentHash": "c9a3be49f499b1acb8f9513334bf1f6cea9f5398",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.c157e65a2a5785ff6ce789e2d9603b8385187b82.001.1",
@@ -77,30 +77,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.31ad5c67d6df00382fc872b5d9b71921a0e328fd.006.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.31ad5c67d6df00382fc872b5d9b71921a0e328fd.006.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2ff84060fdb122fef0b221086bdbe8360c671e9d.001.1",
-      "event": "Flood Advisory",
-      "eventKo": "홍수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Orange, CA; Riverside, CA; San Bernardino, CA; San Diego, CA",
-      "areaDescKo": null,
-      "sent": "2026-12-31T23:07:00.000Z",
-      "effective": "2026-12-31T23:07:00.000Z",
-      "expires": "2027-01-01T01:00:00.000Z",
-      "onsetLocal": "12월 31일 오후 3:07",
-      "expiresLocal": "12월 31일 오후 5:00",
-      "headline": "Flood Advisory issued December 31 at 3:07PM PST until December 31 at 5:00PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n* WHERE...Riverside County in southern California... San Bernardino County in southern California... Southeastern Orange County in southwestern California... Northwestern San Diego County in southwestern California...\n* WHEN...Until 500 PM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\n* ADDITIONAL DETAILS... - At 307 PM PST, Doppler radar indicated heavy rain due to thunderstorms. Minor flooding is ongoing or expected to begin shortly in the advisory area. Between 0.5 and 1 inch of rain has fallen. - Additional rainfall amounts of 0.5 to 1 inch are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Riverside, Moreno Valley, Corona, Mission Viejo, Redlands and San Clemente. - https://www.weather.gov/safety/flood",
-      "descriptionKo": null,
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.2ff84060fdb122fef0b221086bdbe8360c671e9d.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.2ff84060fdb122fef0b221086bdbe8360c671e9d.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.60498a99d4a3093539ae8370122edf1edf716752.003.1",
@@ -1055,7 +1031,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-01T00:30:00.173Z",
+      "lastOkAt": "2027-01-01T01:00:00.173Z",
       "ok": true
     },
     {
@@ -1065,7 +1041,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T00:20:00.189Z",
+      "lastOkAt": "2027-01-01T00:50:00.161Z",
       "ok": true
     },
     {
@@ -1145,7 +1121,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T22:50:00.170Z",
+      "lastOkAt": "2027-01-01T00:50:00.161Z",
       "ok": true
     },
     {
@@ -1155,7 +1131,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T22:50:00.170Z",
+      "lastOkAt": "2027-01-01T00:50:00.161Z",
       "ok": true
     },
     {
@@ -1165,7 +1141,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T22:50:00.170Z",
+      "lastOkAt": "2027-01-01T00:50:00.161Z",
       "ok": true
     },
     {
@@ -1175,7 +1151,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T22:50:00.170Z",
+      "lastOkAt": "2027-01-01T00:50:00.161Z",
       "ok": true
     }
   ],
