@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T12:30:00.134Z",
-  "heartbeatAt": "2027-01-01T12:30:00.134Z",
+  "generatedAt": "2027-01-01T12:50:00.174Z",
+  "heartbeatAt": "2027-01-01T12:50:00.174Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "3cd0fb94ee05ffd43aae17754ba222d4f485055b",
+  "contentHash": "038e8e04d79d16670125df38f899b61e0d50ec91",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.3350556d61ecc461505f7961abce9b928190e457.001.1",
+      "event": "Flood Advisory",
+      "eventKo": "홍수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Orange, CA; Riverside, CA; San Bernardino, CA; San Diego, CA",
+      "areaDescKo": null,
+      "sent": "2027-01-01T12:48:00.000Z",
+      "effective": "2027-01-01T12:48:00.000Z",
+      "expires": "2027-01-01T16:45:00.000Z",
+      "onsetLocal": "1월 1일 오전 4:48",
+      "expiresLocal": "1월 1일 오전 8:45",
+      "headline": "Flood Advisory issued January 1 at 4:48AM PST until January 1 at 8:45AM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...Urban area and small stream flooding caused by excessive rainfall is expected.\n* WHERE...Riverside County in southern California... San Bernardino County in southern California... Orange County in southwestern California... Northwestern San Diego County in southwestern California...\n* WHEN...Until 845 AM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Water over roadways.\n* ADDITIONAL DETAILS... - At 448 AM PST, Doppler radar indicated heavy rain. This will cause urban and small stream flooding. Up to 0.5 inches of rain have fallen. - Additional rainfall amounts of 0.5 to 1.5 inches are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Anaheim, Santa Ana, Riverside, Irvine, San Bernardino, Fontana, Moreno Valley, Huntington Beach, Garden Grove and Ontario. - https://www.weather.gov/safety/flood",
+      "descriptionKo": null,
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.3350556d61ecc461505f7961abce9b928190e457.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.3350556d61ecc461505f7961abce9b928190e457.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.67f550e3e07b4cfff385593a5b9ac5b0ef316aa0.001.1",
       "event": "Special Weather Statement",
@@ -1151,7 +1175,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-01T12:30:00.134Z",
+      "lastOkAt": "2027-01-01T12:50:00.174Z",
       "ok": true
     },
     {
@@ -1161,7 +1185,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T12:20:00.194Z",
+      "lastOkAt": "2027-01-01T12:50:00.174Z",
       "ok": true
     },
     {
@@ -1241,7 +1265,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T10:50:00.179Z",
+      "lastOkAt": "2027-01-01T12:50:00.174Z",
       "ok": true
     },
     {
@@ -1251,7 +1275,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T10:50:00.179Z",
+      "lastOkAt": "2027-01-01T12:50:00.174Z",
       "ok": true
     },
     {
@@ -1261,7 +1285,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T10:50:00.179Z",
+      "lastOkAt": "2027-01-01T12:50:00.174Z",
       "ok": true
     },
     {
@@ -1271,7 +1295,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T10:50:00.179Z",
+      "lastOkAt": "2027-01-01T12:50:00.174Z",
       "ok": true
     }
   ],
