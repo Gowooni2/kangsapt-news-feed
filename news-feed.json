@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T20:40:00.174Z",
-  "heartbeatAt": "2027-01-01T20:40:00.174Z",
+  "generatedAt": "2027-01-01T20:50:00.181Z",
+  "heartbeatAt": "2027-01-01T20:50:00.181Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "5b04165fbd0b53f700fe909ed11d84e5d2bbfb87",
+  "contentHash": "7109570e315904c3cf058915f64b149548ac1f87",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.a0c68f02a22b6cd59469686c011f3bcbe9e8be05.001.1",
@@ -269,30 +269,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.46333e035a114f164a337d458a08fe6b6e232bf6.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.46333e035a114f164a337d458a08fe6b6e232bf6.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.89c7310727b102db556631e0291d337734c483ff.001.1",
-      "event": "Flood Advisory",
-      "eventKo": "홍수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Orange, CA; Riverside, CA; San Bernardino, CA; San Diego, CA",
-      "areaDescKo": null,
-      "sent": "2027-01-01T18:08:00.000Z",
-      "effective": "2027-01-01T18:08:00.000Z",
-      "expires": "2027-01-01T20:45:00.000Z",
-      "onsetLocal": "1월 1일 오전 10:08",
-      "expiresLocal": "1월 1일 오후 12:45",
-      "headline": "Flood Advisory issued January 1 at 10:08AM PST until January 1 at 12:45PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...Urban area and small stream flooding caused by excessive rainfall continues.\n* WHERE...Riverside County in southern California... San Bernardino County in southern California... Southeastern Orange County in southwestern California... Northwestern San Diego County in southwestern California...\n* WHEN...Until 1245 PM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Water over roadways.\n* ADDITIONAL DETAILS... - At 1008 AM PST, Doppler radar and automated rain gauges indicated heavy rain. This will cause urban and small stream flooding. Between 0.75 and 2 inches of rain have fallen. - Additional rainfall amounts of 1 to 3 inches are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Moreno Valley, Redlands, San Clemente, Lake Elsinore, Yucaipa, Hemet and Hwy 243 Between Banning And Idyllwild. - https://www.weather.gov/safety/flood",
-      "descriptionKo": null,
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.89c7310727b102db556631e0291d337734c483ff.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.89c7310727b102db556631e0291d337734c483ff.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.7e385a8d12c9d07b64f5d3ce6fd74605c237ce9f.001.1",
@@ -633,6 +609,42 @@
   ],
   "items": [
     {
+      "id": "c6e280dc8ef179fc",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프 대통령, 이란 관련 “임박한 조치는 없다”고 밝혀",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8242786.html",
+      "publishedAt": "2027-01-01T19:52:05.000Z",
+      "firstSeenAt": "2027-01-01T20:50:00.181Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "41da604224525855",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 의회, 쿠바 공습에 엇갈린 평가…공습 이후 해법도 이견",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8242753.html",
+      "publishedAt": "2027-01-01T18:51:15.000Z",
+      "firstSeenAt": "2027-01-01T20:50:00.181Z",
+      "dateGuessed": false
+    },
+    {
       "id": "cc7580ab6be692f4",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
@@ -683,42 +695,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/us-trump-cuba-ground-troops/8242733.html",
       "publishedAt": "2027-01-01T18:01:48.000Z",
-      "firstSeenAt": "2027-01-01T18:50:00.179Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "28e466cb86f52daa",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "[포토갤러리] 사진으로 보는 2027년, 세계의 새해맞이 풍경",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/new-year-photogallery/8242679.html",
-      "publishedAt": "2027-01-01T17:56:40.000Z",
-      "firstSeenAt": "2027-01-01T18:50:00.179Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "3f1ac5bccfb3d61e",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "FBI “주한미군 직원, 외국 정부 관계자와 업무 외 연락 정황에 수사 착수”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-fbi-usfk-classified-information/8242730.html",
-      "publishedAt": "2027-01-01T17:34:07.000Z",
       "firstSeenAt": "2027-01-01T18:50:00.179Z",
       "dateGuessed": false
     },
@@ -1101,24 +1077,6 @@
       "dateGuessed": false
     },
     {
-      "id": "312b301accd85600",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미국, 유엔서 쿠바 ‘대북 불법 무기 거래’ 지적…“대북제재 위반 정권 훈계 안 받아”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8241503.html",
-      "publishedAt": "2026-12-29T20:44:04.000Z",
-      "firstSeenAt": "2027-01-01T18:50:00.179Z",
-      "dateGuessed": false
-    },
-    {
       "id": "a84d5a88b3cded0d",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -1343,7 +1301,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-01T20:40:00.174Z",
+      "lastOkAt": "2027-01-01T20:50:00.181Z",
       "ok": true
     },
     {
@@ -1353,7 +1311,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T20:20:00.207Z",
+      "lastOkAt": "2027-01-01T20:50:00.181Z",
       "ok": true
     },
     {
@@ -1433,7 +1391,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T18:50:00.179Z",
+      "lastOkAt": "2027-01-01T20:50:00.181Z",
       "ok": true
     },
     {
@@ -1443,7 +1401,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T18:50:00.179Z",
+      "lastOkAt": "2027-01-01T20:50:00.181Z",
       "ok": true
     },
     {
@@ -1453,7 +1411,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T18:50:00.179Z",
+      "lastOkAt": "2027-01-01T20:50:00.181Z",
       "ok": true
     },
     {
@@ -1463,7 +1421,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T18:50:00.179Z",
+      "lastOkAt": "2027-01-01T20:50:00.181Z",
       "ok": true
     }
   ],
