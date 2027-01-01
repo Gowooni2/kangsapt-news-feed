@@ -1,35 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T06:00:00.157Z",
-  "heartbeatAt": "2027-01-01T06:00:00.157Z",
+  "generatedAt": "2027-01-01T06:20:00.219Z",
+  "heartbeatAt": "2027-01-01T06:20:00.219Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "ed216b9131542a5b37b008e0457fea0610f9f14a",
+  "contentHash": "722a6613e11505726028dd88ec3a3e06e207f316",
   "alerts": [
-    {
-      "id": "urn:oid:2.49.0.1.840.0.0fd04865f60e93fdab11d71c44087d63e1e9c07c.001.1",
-      "event": "Special Weather Statement",
-      "eventKo": "특별 기상 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "Santa Clarita Valley; Malibu Coast; Los Angeles County Beaches; Eastern Santa Monica Mountains Recreational Area; Calabasas and Agoura Hills; Western San Fernando Valley; Southeastern Ventura County Valleys; Santa Susana Mountains; Western San Gabriel Mountains and Highway 14 Corridor",
-      "areaDescKo": null,
-      "sent": "2027-01-01T05:20:00.000Z",
-      "effective": "2027-01-01T05:20:00.000Z",
-      "expires": "2027-01-01T06:15:00.000Z",
-      "onsetLocal": "12월 31일 오후 9:20",
-      "expiresLocal": "12월 31일 오후 10:15",
-      "headline": "Special Weather Statement issued December 31 at 9:20PM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "At 920 PM PST, Doppler radar was tracking a strong thunderstorm 7 miles southwest of Santa Monica, moving north at 35 mph.\nHAZARD...Wind gusts of 50 to 55 mph and heavy downpours.\nSOURCE...Radar indicated.\nIMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.\nLocations impacted include... Eastern Malibu, Northridge, Chatsworth and Van Nuys.",
-      "descriptionKo": null,
-      "instruction": "Monitor the weather situation closely and be alert for threatening weather conditions.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.0fd04865f60e93fdab11d71c44087d63e1e9c07c.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.0fd04865f60e93fdab11d71c44087d63e1e9c07c.001.1"
-    },
     {
       "id": "urn:oid:2.49.0.1.840.0.5cafd82c8509559da66d68ef2965ae29c4d8aa9f.001.1",
       "event": "Flood Advisory",
@@ -1031,7 +1007,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-01T06:00:00.157Z",
+      "lastOkAt": "2027-01-01T06:20:00.219Z",
       "ok": true
     },
     {
@@ -1041,7 +1017,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T05:50:00.168Z",
+      "lastOkAt": "2027-01-01T06:20:00.219Z",
       "ok": true
     },
     {
