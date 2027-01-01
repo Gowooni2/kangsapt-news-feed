@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T18:30:00.203Z",
-  "heartbeatAt": "2027-01-01T18:30:00.203Z",
+  "generatedAt": "2027-01-01T18:40:00.173Z",
+  "heartbeatAt": "2027-01-01T18:40:00.173Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "c335c73c9117751d331a5eb64f9ab4f5948d9dbe",
+  "contentHash": "15e0d11e8e7c7d31be84182506bbb5a5abc58cf8",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c64be0657ccc573c6927e984eb9842f615b21278.001.1",
+      "event": "Severe Thunderstorm Warning",
+      "eventKo": "심한 뇌우 경보",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "areaDesc": "Los Angeles, CA",
+      "areaDescKo": null,
+      "sent": "2027-01-01T18:31:00.000Z",
+      "effective": "2027-01-01T18:31:00.000Z",
+      "expires": "2027-01-01T19:30:00.000Z",
+      "onsetLocal": "1월 1일 오전 10:31",
+      "expiresLocal": "1월 1일 오전 11:30",
+      "headline": "Severe Thunderstorm Warning issued January 1 at 10:31AM PST until January 1 at 11:30AM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "The National Weather Service in Los Angeles/Oxnard has issued a\n* Severe Thunderstorm Warning for... West Central Los Angeles County in southwestern California...\n* Until 1130 AM PST.\n* At 1031 AM PST, a line of severe thunderstorms were located over Granada Hills, or over Northridge, moving northeast at 45 mph.\nHAZARD...60 mph wind gusts. A tornado is possible within the next hour.\nSOURCE...Radar indicated.\nIMPACT...Expect damage to roofs, siding, and trees.\n* Locations impacted include... Eastern Malibu, Northridge, Encino, Woodland Hills and Chatsworth.",
+      "descriptionKo": null,
+      "instruction": "Seek shelter inside a well-built structure and stay away from windows. This storm is capable of producing damaging winds.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.c64be0657ccc573c6927e984eb9842f615b21278.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.c64be0657ccc573c6927e984eb9842f615b21278.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.fbacb559dbfdcc15214ce8732d1f31e6807de626.001.1",
       "event": "Flash Flood Warning",
@@ -1373,7 +1397,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-01T18:30:00.203Z",
+      "lastOkAt": "2027-01-01T18:40:00.173Z",
       "ok": true
     },
     {
