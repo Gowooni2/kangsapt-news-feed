@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T04:50:00.161Z",
-  "heartbeatAt": "2027-01-01T04:50:00.161Z",
+  "generatedAt": "2027-01-01T05:10:00.167Z",
+  "heartbeatAt": "2027-01-01T05:10:00.167Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "d0aff462e4e3956308bb3bd80f162ade80efabc7",
+  "contentHash": "a363a0cdb4508c221ba130c64cd4cb81e2578454",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.5cafd82c8509559da66d68ef2965ae29c4d8aa9f.001.1",
+      "event": "Flood Advisory",
+      "eventKo": "홍수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Orange, CA; Riverside, CA; San Bernardino, CA",
+      "areaDescKo": null,
+      "sent": "2027-01-01T04:50:00.000Z",
+      "effective": "2027-01-01T04:50:00.000Z",
+      "expires": "2027-01-01T06:45:00.000Z",
+      "onsetLocal": "12월 31일 오후 8:50",
+      "expiresLocal": "12월 31일 오후 10:45",
+      "headline": "Flood Advisory issued December 31 at 8:50PM PST until December 31 at 10:45PM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n* WHERE...Riverside County in southern California... San Bernardino County in southern California... Orange County in southwestern California...\n* WHEN...Until 1045 PM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Water over roadways.\n* ADDITIONAL DETAILS... - At 850 PM PST, Doppler radar indicated heavy rain. Minor flooding is ongoing or expected to begin shortly in the advisory area. Up to 0.5 inches of rain have fallen. - Additional rainfall amounts up to 0.5 inches are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Anaheim, Santa Ana, Riverside, Irvine, San Bernardino, Fontana, Moreno Valley, Huntington Beach, Garden Grove and Ontario. - https://www.weather.gov/safety/flood",
+      "descriptionKo": null,
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.5cafd82c8509559da66d68ef2965ae29c4d8aa9f.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.5cafd82c8509559da66d68ef2965ae29c4d8aa9f.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.d892599b72a62ef715650e6fef152ea7e11e29b9.001.1",
       "event": "High Wind Warning",
@@ -1031,7 +1055,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-01T04:50:00.161Z",
+      "lastOkAt": "2027-01-01T05:10:00.167Z",
       "ok": true
     },
     {
