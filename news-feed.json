@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T22:50:00.117Z",
-  "heartbeatAt": "2027-01-01T22:50:00.117Z",
+  "generatedAt": "2027-01-01T23:00:00.166Z",
+  "heartbeatAt": "2027-01-01T23:00:00.166Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "df14e1b69a79d548e953e1a2d151ae51c7c1d1b6",
+  "contentHash": "7a7188193ec7563238a2b59c54f15b52452a7495",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.3f748e0c62c08853c4fed1b2d0cf05d27ce0de8e.001.1",
@@ -319,30 +319,6 @@
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.214ffce2fd94776a2c0a50dd58860685a139ded1.001.1"
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.7e385a8d12c9d07b64f5d3ce6fd74605c237ce9f.001.1",
-      "event": "Severe Thunderstorm Watch",
-      "eventKo": "심한 뇌우 주의 예보",
-      "severity": "Severe",
-      "urgency": "Future",
-      "areaDesc": "Orange, CA; San Diego, CA",
-      "areaDescKo": null,
-      "sent": "2027-01-01T17:12:00.000Z",
-      "effective": "2027-01-01T17:12:00.000Z",
-      "expires": "2027-01-01T23:00:00.000Z",
-      "onsetLocal": "1월 1일 오전 9:12",
-      "expiresLocal": "1월 1일 오후 3:00",
-      "headline": "Severe Thunderstorm Watch issued January 1 at 9:12AM PST until January 1 at 3:00PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "THE NATIONAL WEATHER SERVICE HAS ISSUED SEVERE THUNDERSTORM WATCH IN EFFECT UNTIL 3 PM PST THIS AFTERNOON FOR THE FOLLOWING AREAS:\nIN SOUTHWEST CALIFORNIA THIS WATCH INCLUDES 2 COUNTIES:\nORANGE SAN DIEGO\nTHIS INCLUDES THE CITIES OF ANAHEIM, FULLERTON, GARDEN GROVE, HUNTINGTON BEACH, IRVINE, ORANGE, SANTA ANA, SAN DIEGO, OCEANSIDE, ESCONDIDO, EL CAJON, CHULA VISTA, ENCINITAS, SAN MARCOS, SAN JUAN CAPISTRANO, AND SAN CLEMENTE.",
-      "descriptionKo": null,
-      "instruction": null,
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.7e385a8d12c9d07b64f5d3ce6fd74605c237ce9f.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.7e385a8d12c9d07b64f5d3ce6fd74605c237ce9f.001.1"
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.9e007f82a11f4d5a857291ef01e7dd46dfab4c8e.001.1",
       "event": "High Wind Warning",
       "eventKo": "강풍 경보",
@@ -365,30 +341,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.9e007f82a11f4d5a857291ef01e7dd46dfab4c8e.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.9e007f82a11f4d5a857291ef01e7dd46dfab4c8e.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.9e007f82a11f4d5a857291ef01e7dd46dfab4c8e.002.1",
-      "event": "High Wind Warning",
-      "eventKo": "강풍 경보",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "areaDesc": "Northern Ventura County Mountains; Eastern San Gabriel Mountains",
-      "areaDescKo": null,
-      "sent": "2027-01-01T13:50:00.000Z",
-      "effective": "2027-01-01T13:50:00.000Z",
-      "expires": "2027-01-01T23:00:00.000Z",
-      "onsetLocal": "1월 1일 오전 5:50",
-      "expiresLocal": "1월 1일 오후 3:00",
-      "headline": "High Wind Warning issued January 1 at 5:50AM PST until January 1 at 3:00PM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "* WHAT...South winds 30 to 40 mph with gusts up to 60 mph.\n* WHERE...Eastern San Gabriel Mountains and Northern Ventura County Mountains.\n* WHEN...Until 3 PM PST this afternoon.\n* IMPACTS...Damaging winds could blow down trees and power lines. Widespread power outages are possible. Travel could be difficult, especially for high profile vehicles.\n* ADDITIONAL DETAILS...People are urged to secure loose objects that could be blown around or damaged by the wind.",
-      "descriptionKo": null,
-      "instruction": "People are urged to secure loose objects that could be blown around or damaged by the wind. Winds this strong can make driving difficult, especially for high profile vehicles. Monitor the latest forecasts and warnings for updates.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.9e007f82a11f4d5a857291ef01e7dd46dfab4c8e.002.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.9e007f82a11f4d5a857291ef01e7dd46dfab4c8e.002.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.2ec924a4c280fa8c45970fe15383464227cbddb4.003.1",
@@ -1223,7 +1175,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-01T22:50:00.117Z",
+      "lastOkAt": "2027-01-01T23:00:00.166Z",
       "ok": true
     },
     {
