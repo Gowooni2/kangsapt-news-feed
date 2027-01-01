@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T12:50:00.174Z",
-  "heartbeatAt": "2027-01-01T12:50:00.174Z",
+  "generatedAt": "2027-01-01T13:00:00.134Z",
+  "heartbeatAt": "2027-01-01T13:00:00.134Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "038e8e04d79d16670125df38f899b61e0d50ec91",
+  "contentHash": "0be660c16c43fdec2cb3cef5b4adb35c7f43527f",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.3350556d61ecc461505f7961abce9b928190e457.001.1",
@@ -1077,24 +1077,6 @@
       "dateGuessed": false
     },
     {
-      "id": "eb60a9bf2489a8a5",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "New California law targets veterans ‘claim sharks’, bans fees for VA assistance",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/economy/2026/12/new-law-bans-fees-for-veterans-benefits/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-27T13:00:00.000Z",
-      "firstSeenAt": "2026-12-27T15:30:00.263Z",
-      "dateGuessed": false
-    },
-    {
       "id": "ef079c885f8cf206",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -1175,7 +1157,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-01T12:50:00.174Z",
+      "lastOkAt": "2027-01-01T13:00:00.134Z",
       "ok": true
     },
     {
