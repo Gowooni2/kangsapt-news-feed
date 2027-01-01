@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T22:40:00.193Z",
-  "heartbeatAt": "2027-01-01T22:40:00.193Z",
+  "generatedAt": "2027-01-01T22:50:00.117Z",
+  "heartbeatAt": "2027-01-01T22:50:00.117Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "06c0919753bafd57a00d2ae2e9ccdd192c0f9607",
+  "contentHash": "df14e1b69a79d548e953e1a2d151ae51c7c1d1b6",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.3f748e0c62c08853c4fed1b2d0cf05d27ce0de8e.001.1",
@@ -513,6 +513,60 @@
   ],
   "items": [
     {
+      "id": "7f10a6fc06020448",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미국 법원, ‘VOA·한국대사관 사칭’ 북한 해킹조직 5년 감시 공식 종료",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8242829.html",
+      "publishedAt": "2027-01-01T22:04:36.000Z",
+      "firstSeenAt": "2027-01-01T22:50:00.117Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "bcd49685c069e7e8",
+      "sourceId": "voa-ko-brief",
+      "source": "VOA 한국어 · 뉴스 브리핑",
+      "sourceKo": "VOA 한국어 · 뉴스 브리핑",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "VOA 뉴스 브리핑 1월 2일",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8242818.html",
+      "publishedAt": "2027-01-01T21:18:48.000Z",
+      "firstSeenAt": "2027-01-01T22:50:00.117Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "97a4c31b0a8c3a78",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프 대통령, 캐나다산 자동차 관세 35%로 인상 지시...무역 갈등 고조",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8242817.html",
+      "publishedAt": "2027-01-01T21:09:14.000Z",
+      "firstSeenAt": "2027-01-01T22:50:00.117Z",
+      "dateGuessed": false
+    },
+    {
       "id": "c6e280dc8ef179fc",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
@@ -549,24 +603,6 @@
       "dateGuessed": false
     },
     {
-      "id": "cc7580ab6be692f4",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "‘김정은 핵 포기 불가’ 발언…미국 국무부 “완전한 비핵화 의지 확고·전제조건 없는 대화 열려 있어”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-state-dprk-denuclearization-dialogue/8242743.html",
-      "publishedAt": "2027-01-01T18:17:55.000Z",
-      "firstSeenAt": "2027-01-01T18:50:00.179Z",
-      "dateGuessed": false
-    },
-    {
       "id": "e243e58a2353eae5",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -581,24 +617,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/korea-export/8242739.html",
       "publishedAt": "2027-01-01T18:12:56.000Z",
-      "firstSeenAt": "2027-01-01T18:50:00.179Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "dee38683704c3c28",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "트럼프, 쿠바 지상군 투입 “모든 선택지 열려 있어”…“카스트로 일가 떠날 것”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-trump-cuba-ground-troops/8242733.html",
-      "publishedAt": "2027-01-01T18:01:48.000Z",
       "firstSeenAt": "2027-01-01T18:50:00.179Z",
       "dateGuessed": false
     },
@@ -819,6 +837,42 @@
       "dateGuessed": false
     },
     {
+      "id": "e7affd90ed6baa11",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미국 \"아바나 대사관 직원 안전\"…자국민에는 출국 고려 권고",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8242237.html",
+      "publishedAt": "2026-12-31T15:11:39.000Z",
+      "firstSeenAt": "2027-01-01T22:50:00.117Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "7a1ebdb23b8bbef4",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 백악관, 쿠바 공습 의회 공식 통보…자국민 대피 권고·동부 영공 통제 연장",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8242211.html",
+      "publishedAt": "2026-12-31T13:25:55.000Z",
+      "firstSeenAt": "2027-01-01T22:50:00.117Z",
+      "dateGuessed": false
+    },
+    {
       "id": "8263b1c2bad437a0",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -906,24 +960,6 @@
       "url": "https://www.gov.ca.gov/2026/12/30/governor-newsom-has-put-billions-of-dollars-back-in-families-pockets-taking-on-drug-prices-and-healthcare-costs/",
       "publishedAt": "2026-12-30T18:15:06.000Z",
       "firstSeenAt": "2026-12-30T18:30:00.184Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "80c63d210cc383da",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "러시아·우크라이나, 포로 교환 실시",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-russia-ukraine/8241869.html",
-      "publishedAt": "2026-12-30T17:30:54.000Z",
-      "firstSeenAt": "2026-12-30T18:50:00.166Z",
       "dateGuessed": false
     },
     {
@@ -1187,7 +1223,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-01T22:40:00.193Z",
+      "lastOkAt": "2027-01-01T22:50:00.117Z",
       "ok": true
     },
     {
@@ -1197,7 +1233,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T22:20:00.167Z",
+      "lastOkAt": "2027-01-01T22:50:00.117Z",
       "ok": true
     },
     {
@@ -1277,7 +1313,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T20:50:00.181Z",
+      "lastOkAt": "2027-01-01T22:50:00.117Z",
       "ok": true
     },
     {
@@ -1287,7 +1323,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T20:50:00.181Z",
+      "lastOkAt": "2027-01-01T22:50:00.117Z",
       "ok": true
     },
     {
@@ -1297,7 +1333,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T20:50:00.181Z",
+      "lastOkAt": "2027-01-01T22:50:00.117Z",
       "ok": true
     },
     {
@@ -1307,7 +1343,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T20:50:00.181Z",
+      "lastOkAt": "2027-01-01T22:50:00.117Z",
       "ok": true
     }
   ],
