@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T19:40:00.198Z",
-  "heartbeatAt": "2027-01-01T19:40:00.198Z",
+  "generatedAt": "2027-01-01T20:00:00.191Z",
+  "heartbeatAt": "2027-01-01T20:00:00.191Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "293a3744516924cfb865d538f6448657eaa2d7b4",
+  "contentHash": "2d7bf7852a6384067160b5318bba72a5c99fce0a",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.0c03b5070651e51c71af4f66f01b0e53d49b0683.001.1",
+      "event": "Flash Flood Warning",
+      "eventKo": "돌발 홍수 경보",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "areaDesc": "Los Angeles, CA",
+      "areaDescKo": null,
+      "sent": "2027-01-01T19:49:00.000Z",
+      "effective": "2027-01-01T19:49:00.000Z",
+      "expires": "2027-01-01T22:00:00.000Z",
+      "onsetLocal": "1월 1일 오전 11:49",
+      "expiresLocal": "1월 1일 오후 2:00",
+      "headline": "Flash Flood Warning issued January 1 at 11:49AM PST until January 1 at 2:00PM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "The National Weather Service in Los Angeles/Oxnard has extended the\n* Flash Flood Warning for... Southern Los Angeles County in southwestern California...\n* Until 200 PM PST.\n* At 1149 AM PST, Doppler radar indicated heavy showers across the warned area. The expected rainfall rate is 0.50 to 1.0 inch in 1 hour. Flash flooding is ongoing or expected to begin shortly.\nHAZARD...Flash flooding caused by heavy rain. Rock slides, mud slides, and debris flows. Significant urban roadway flooding. Minor debris flows in and around the Eaton Burn Scar possible.\nSOURCE...Radar indicated.\nIMPACT...Flash flooding of small creeks and streams, urban areas, highways, streets and underpasses as well as other poor drainage and low-lying areas. Landslides and mudslides possible.\n* Some locations that will experience flash flooding include... Downtown Los Angeles, Alhambra, Griffith Park and Pasadena. Eaton Burn Scar.",
+      "descriptionKo": null,
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.0c03b5070651e51c71af4f66f01b0e53d49b0683.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.0c03b5070651e51c71af4f66f01b0e53d49b0683.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.698a69316795f6e2abc2f933955dd1dc0a888c9d.001.1",
       "event": "Flash Flood Warning",
@@ -221,30 +245,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.89c7310727b102db556631e0291d337734c483ff.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.89c7310727b102db556631e0291d337734c483ff.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.916096e3f96b9ca8fa6624d19ff39d8c74ab9e76.001.1",
-      "event": "Flash Flood Warning",
-      "eventKo": "돌발 홍수 경보",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "areaDesc": "Los Angeles, CA",
-      "areaDescKo": null,
-      "sent": "2027-01-01T17:36:00.000Z",
-      "effective": "2027-01-01T17:36:00.000Z",
-      "expires": "2027-01-01T20:00:00.000Z",
-      "onsetLocal": "1월 1일 오전 9:36",
-      "expiresLocal": "1월 1일 오후 12:00",
-      "headline": "Flash Flood Warning issued January 1 at 9:36AM PST until January 1 at 12:00PM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "The National Weather Service in Los Angeles/Oxnard has extended the\n* Flash Flood Warning for... Southern and Central Los Angeles County in southwestern California...\n* Until noon PST.\n* At 936 AM PST, Doppler radar and automated rain gauges indicated heavy rain falling across the warned area. The expected rainfall rate is 0.50 to 1.25 inch in 1 hour. Flash flooding is ongoing or expected to begin shortly.\nHAZARD...Flash flooding caused by thunderstorms. Rock slides, mud slides, and debris flows. Significant urban roadway flooding.\nSOURCE...Radar indicated.\nIMPACT...Flash flooding of small creeks and streams, urban areas, highways, streets and underpasses as well as other poor drainage and low-lying areas.\n* Some locations that will experience flash flooding include... Downtown Los Angeles, Alhambra, Griffith Park and Pasadena. Eaton Burn Scar.",
-      "descriptionKo": null,
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.916096e3f96b9ca8fa6624d19ff39d8c74ab9e76.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.916096e3f96b9ca8fa6624d19ff39d8c74ab9e76.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.7e385a8d12c9d07b64f5d3ce6fd74605c237ce9f.001.1",
@@ -1295,7 +1295,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-01T19:40:00.198Z",
+      "lastOkAt": "2027-01-01T20:00:00.191Z",
       "ok": true
     },
     {
@@ -1305,7 +1305,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T19:20:00.185Z",
+      "lastOkAt": "2027-01-01T19:50:00.174Z",
       "ok": true
     },
     {
