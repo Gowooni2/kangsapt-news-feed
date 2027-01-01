@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T01:20:00.168Z",
-  "heartbeatAt": "2027-01-01T01:20:00.168Z",
+  "generatedAt": "2027-01-01T01:30:00.208Z",
+  "heartbeatAt": "2027-01-01T01:30:00.208Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "6d00d5320b550d4ca5c6cdca74d1de81a34abb8e",
+  "contentHash": "67dbf19f7fe6a411433489f2ff51bcc464f91e5c",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.31ad5c67d6df00382fc872b5d9b71921a0e328fd.005.2",
@@ -296,6 +296,24 @@
     }
   ],
   "items": [
+    {
+      "id": "3050862a192c2e4a",
+      "sourceId": "ca-governor",
+      "source": "Office of the Governor of California",
+      "sourceKo": "캘리포니아 주지사실",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Governor Newsom briefed at State Operations Center, seeks federal disaster aid for Southern California from previous storm impacts",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://www.gov.ca.gov/2026/12/31/governor-newsom-briefed-at-state-operations-center-seeks-federal-disaster-aid-for-southern-california-from-previous-storm-impacts/",
+      "publishedAt": "2027-01-01T01:01:54.000Z",
+      "firstSeenAt": "2027-01-01T01:30:00.208Z",
+      "dateGuessed": false
+    },
     {
       "id": "4c71bc89c04f7062",
       "sourceId": "ca-governor",
@@ -657,24 +675,6 @@
       "dateGuessed": false
     },
     {
-      "id": "babab1c03be14e7c",
-      "sourceId": "ca-governor",
-      "source": "Office of the Governor of California",
-      "sourceKo": "캘리포니아 주지사실",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "Governor Newsom mobilizes 12,020 emergency response personnel ahead of powerful winter storms",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://www.gov.ca.gov/2026/12/30/governor-newsom-mobilizes-12020-emergency-response-personnel-ahead-of-powerful-winter-storms/",
-      "publishedAt": "2026-12-30T15:30:22.000Z",
-      "firstSeenAt": "2026-12-30T16:30:00.168Z",
-      "dateGuessed": false
-    },
-    {
       "id": "0c7044f1ae5d1ae3",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -1007,7 +1007,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-01T01:20:00.168Z",
+      "lastOkAt": "2027-01-01T01:30:00.208Z",
       "ok": true
     },
     {
@@ -1027,7 +1027,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T00:30:00.173Z",
+      "lastOkAt": "2027-01-01T01:30:00.208Z",
       "ok": true
     },
     {
@@ -1087,7 +1087,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T00:30:00.173Z",
+      "lastOkAt": "2027-01-01T01:30:00.208Z",
       "ok": true
     },
     {
