@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T23:50:00.161Z",
-  "heartbeatAt": "2026-12-31T23:50:00.161Z",
+  "generatedAt": "2027-01-01T00:30:00.173Z",
+  "heartbeatAt": "2027-01-01T00:30:00.173Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "a6dc0773f2beedf21627b097c2dbf7b7d498696c",
+  "contentHash": "87557a9c73553a14e34e1f4f1295f163574d800d",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.c157e65a2a5785ff6ce789e2d9603b8385187b82.001.1",
+      "event": "Flash Flood Warning",
+      "eventKo": "돌발 홍수 경보",
+      "severity": "Severe",
+      "urgency": "Immediate",
+      "areaDesc": "Orange, CA",
+      "areaDescKo": null,
+      "sent": "2027-01-01T00:22:00.000Z",
+      "effective": "2027-01-01T00:22:00.000Z",
+      "expires": "2027-01-01T01:15:00.000Z",
+      "onsetLocal": "12월 31일 오후 4:22",
+      "expiresLocal": "12월 31일 오후 5:15",
+      "headline": "Flash Flood Warning issued December 31 at 4:22PM PST until December 31 at 5:15PM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "At 422 PM PST, Doppler radar indicated heavy rain across the warned area. Between 1 and 1.75 inches of rain have fallen. Additional rainfall amounts up to 0.5 inches are possible in the warned area. Flash flooding is ongoing or expected to begin shortly.\nHAZARD...Life threatening flash flooding. Heavy rain producing flash flooding.\nSOURCE...Radar indicated.\nIMPACT...Life threatening flash flooding of creeks and streams, urban areas, highways, streets and underpasses.\nSome locations that will experience flash flooding include... Mission Viejo, San Clemente, Laguna Beach, Dana Point, Laguna Niguel, Rancho Santa Margarita, Aliso Viejo, San Juan Capistrano and Laguna Woods.\nMost of the heavy rain has moved south of the area. The threat of flash flooding remains for the next hour.",
+      "descriptionKo": null,
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.\nBe aware of your surroundings and do not drive on flooded roads.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.c157e65a2a5785ff6ce789e2d9603b8385187b82.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.c157e65a2a5785ff6ce789e2d9603b8385187b82.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.31ad5c67d6df00382fc872b5d9b71921a0e328fd.005.2",
       "event": "High Wind Warning",
@@ -53,30 +77,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.31ad5c67d6df00382fc872b5d9b71921a0e328fd.006.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.31ad5c67d6df00382fc872b5d9b71921a0e328fd.006.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.3fdad7734029888deddd2760ac31c3b3afb5fd32.001.1",
-      "event": "Flash Flood Warning",
-      "eventKo": "돌발 홍수 경보",
-      "severity": "Severe",
-      "urgency": "Immediate",
-      "areaDesc": "Orange, CA",
-      "areaDescKo": null,
-      "sent": "2026-12-31T23:18:00.000Z",
-      "effective": "2026-12-31T23:18:00.000Z",
-      "expires": "2027-01-01T01:15:00.000Z",
-      "onsetLocal": "12월 31일 오후 3:18",
-      "expiresLocal": "12월 31일 오후 5:15",
-      "headline": "Flash Flood Warning issued December 31 at 3:18PM PST until December 31 at 5:15PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "The National Weather Service in San Diego has issued a\n* Flash Flood Warning for... Southeastern Orange County in southwestern California...\n* Until 515 PM PST.\n* At 318 PM PST, Doppler radar indicated heavy rain across the warned area. Between 1 and 1.75 inches of rain have fallen. The expected rainfall rate is 0.75 to 1.25 inches in 1 hour. Additional rainfall amounts of 0.75 to 1.25 inches are possible in the warned area. Flash flooding is ongoing or expected to begin shortly.\nHAZARD...Life threatening flash flooding. Heavy rain producing flash flooding.\nSOURCE...Radar indicated.\nIMPACT...Life threatening flash flooding of creeks and streams, urban areas, highways, streets and underpasses.\n* Some locations that will experience flash flooding include... Mission Viejo, San Clemente, Laguna Beach, Dana Point, Laguna Niguel, Rancho Santa Margarita, Aliso Viejo, San Juan Capistrano and Laguna Woods.",
-      "descriptionKo": null,
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.3fdad7734029888deddd2760ac31c3b3afb5fd32.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.3fdad7734029888deddd2760ac31c3b3afb5fd32.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.2ff84060fdb122fef0b221086bdbe8360c671e9d.001.1",
@@ -1055,7 +1055,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2026-12-31T23:50:00.161Z",
+      "lastOkAt": "2027-01-01T00:30:00.173Z",
       "ok": true
     },
     {
@@ -1065,7 +1065,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T23:50:00.161Z",
+      "lastOkAt": "2027-01-01T00:20:00.189Z",
       "ok": true
     },
     {
@@ -1075,7 +1075,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T23:30:00.139Z",
+      "lastOkAt": "2027-01-01T00:30:00.173Z",
       "ok": true
     },
     {
@@ -1085,7 +1085,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-31T21:30:00.213Z",
+      "lastOkAt": "2027-01-01T00:30:00.173Z",
       "ok": true
     },
     {
@@ -1095,7 +1095,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-31T21:30:00.213Z",
+      "lastOkAt": "2027-01-01T00:30:00.173Z",
       "ok": true
     },
     {
@@ -1105,7 +1105,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2026-12-31T21:30:00.213Z",
+      "lastOkAt": "2027-01-01T00:30:00.173Z",
       "ok": true
     },
     {
@@ -1125,7 +1125,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T21:30:00.213Z",
+      "lastOkAt": "2027-01-01T00:30:00.173Z",
       "ok": true
     },
     {
@@ -1135,7 +1135,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2026-12-31T23:30:00.139Z",
+      "lastOkAt": "2027-01-01T00:30:00.173Z",
       "ok": true
     },
     {
