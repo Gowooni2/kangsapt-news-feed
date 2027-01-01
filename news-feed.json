@@ -1,35 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T09:50:00.125Z",
-  "heartbeatAt": "2027-01-01T09:50:00.125Z",
+  "generatedAt": "2027-01-01T10:20:00.174Z",
+  "heartbeatAt": "2027-01-01T10:20:00.174Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "3c2e66fb87428fb719bfc9d9a3d5cabec91cdef0",
+  "contentHash": "50b3c5cd26d5130a5670c16a63fae3603e564b97",
   "alerts": [
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2ef2b37cc757f9f594a740f3779d31484805c1f3.001.1",
-      "event": "Special Weather Statement",
-      "eventKo": "특별 기상 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "Santa Clarita Valley; Eastern Santa Monica Mountains Recreational Area; Western San Fernando Valley; Eastern San Fernando Valley; Santa Susana Mountains; Western San Gabriel Mountains and Highway 14 Corridor",
-      "areaDescKo": null,
-      "sent": "2027-01-01T09:45:00.000Z",
-      "effective": "2027-01-01T09:45:00.000Z",
-      "expires": "2027-01-01T10:15:00.000Z",
-      "onsetLocal": "1월 1일 오전 1:45",
-      "expiresLocal": "1월 1일 오전 2:15",
-      "headline": "Special Weather Statement issued January 1 at 1:45AM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "At 145 AM PST, Doppler radar was tracking a strong thunderstorm over Encino, moving north at 30 mph.\nHAZARD...Wind gusts up to 50 mph and pea size hail. Brief, weak Tornado is possible.\nSOURCE...Radar indicated.\nIMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor damage to outdoor objects is possible.\nLocations impacted include... Van Nuys, Northridge, North Hollywood, Encino and Burbank.",
-      "descriptionKo": null,
-      "instruction": "Monitor the weather situation closely and be alert for threatening weather conditions.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.2ef2b37cc757f9f594a740f3779d31484805c1f3.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.2ef2b37cc757f9f594a740f3779d31484805c1f3.001.1"
-    },
     {
       "id": "urn:oid:2.49.0.1.840.0.750a5175f484d445cfe0766a1e30ff91e0165ae0.001.1",
       "event": "Coastal Flood Advisory",
@@ -1127,7 +1103,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-01T09:50:00.125Z",
+      "lastOkAt": "2027-01-01T10:20:00.174Z",
       "ok": true
     },
     {
@@ -1137,7 +1113,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T09:50:00.125Z",
+      "lastOkAt": "2027-01-01T10:20:00.174Z",
       "ok": true
     },
     {
