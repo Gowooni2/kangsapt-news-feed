@@ -1,35 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T16:00:00.234Z",
-  "heartbeatAt": "2027-01-02T16:00:00.234Z",
+  "generatedAt": "2027-01-02T16:10:00.348Z",
+  "heartbeatAt": "2027-01-02T16:10:00.348Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "2adeb0b0964e4506d41594b7d8d675f1ec7e969d",
+  "contentHash": "c9980019c540948f6010b0fa9abb86bf24fd91c4",
   "alerts": [
-    {
-      "id": "urn:oid:2.49.0.1.840.0.97c29b47184036f572154f44ef07c60aa11c7cb0.001.1",
-      "event": "Flood Watch",
-      "eventKo": "홍수 주의 예보",
-      "severity": "Severe",
-      "urgency": "Future",
-      "areaDesc": "San Diego County Coastal Areas; San Bernardino and Riverside County Valleys-The Inland Empire; San Diego County Inland Valleys; San Bernardino County Mountains; Riverside County Mountains; Santa Ana Mountains and Foothills; San Diego County Mountains; Apple and Lucerne Valleys; Coachella Valley; San Diego County Deserts; San Gorgonio Pass Near Banning; Orange County Coastal; Orange County Inland",
-      "areaDescKo": null,
-      "sent": "2027-01-02T15:49:00.000Z",
-      "effective": "2027-01-02T15:49:00.000Z",
-      "expires": "2027-01-02T17:00:00.000Z",
-      "onsetLocal": "1월 2일 오전 7:49",
-      "expiresLocal": "1월 2일 오전 9:00",
-      "headline": "Flood Watch issued January 2 at 7:49AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "The Flood Watch will expire for a portion of Southwest California, including the following areas, Apple and Lucerne Valleys, Coachella Valley, Orange County Coastal Areas, Orange County Inland Areas, Riverside County Mountains, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire, San Diego County Coastal Areas, San Diego County Deserts, San Diego County Mountains, San Diego County Valleys, San Gorgonio Pass near Banning and Santa Ana Mountains and Foothills.\nThe flash flooding threat has ended. Therefore, the Flood Watch will expire at 8 AM PST this morning.",
-      "descriptionKo": null,
-      "instruction": null,
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.97c29b47184036f572154f44ef07c60aa11c7cb0.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.97c29b47184036f572154f44ef07c60aa11c7cb0.001.1"
-    },
     {
       "id": "urn:oid:2.49.0.1.840.0.07e5e4565886e3a33c2ae31083933b965e6148e9.001.1",
       "event": "Coastal Flood Advisory",
@@ -827,7 +803,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-02T16:00:00.234Z",
+      "lastOkAt": "2027-01-02T16:10:00.348Z",
       "ok": true
     },
     {
