@@ -1,35 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T17:00:00.341Z",
-  "heartbeatAt": "2027-01-02T17:00:00.341Z",
-  "mode": "alert",
+  "generatedAt": "2027-01-02T18:00:00.172Z",
+  "heartbeatAt": "2027-01-02T18:00:00.172Z",
+  "mode": "normal",
   "alertsStale": false,
-  "contentHash": "62e0969a379bfc1236754c71305ca8472d21702f",
+  "contentHash": "44005eca1713ed07279c3c31e9f0fb9e4f66ee15",
   "alerts": [
-    {
-      "id": "urn:oid:2.49.0.1.840.0.07e5e4565886e3a33c2ae31083933b965e6148e9.001.1",
-      "event": "Coastal Flood Advisory",
-      "eventKo": "해안 침수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2027-01-02T09:33:00.000Z",
-      "effective": "2027-01-02T09:33:00.000Z",
-      "expires": "2027-01-02T18:15:00.000Z",
-      "onsetLocal": "1월 2일 오전 1:33",
-      "expiresLocal": "1월 2일 오전 10:15",
-      "headline": "Coastal Flood Advisory issued January 2 at 1:33AM PST until January 2 at 10:00AM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5- 8 ft, with sets of 10 to 12 ft. Highest surf in San Diego County. For the Coastal Flood Advisory, minor coastal flooding expected with morning high tides.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...For the Coastal Flood Advisory, until 10 AM PST this morning. For the High Surf Advisory, until 4 PM PST today.\n* IMPACTS...Flooding of lots, parks, and roads with only isolated road closures expected. Dangerous swimming and surfing conditions and localized beach erosion.\n* ADDITIONAL DETAILS...Large northwest swells of 10 to 14 ft continue today, with the potential to produce surf 10 to 12 ft and very strong rip currents on west and northwest facing beaches. The combination of surf and astronomical high tides could produce coastal flooding this morning around high tide. High tides this morning will be around 6.5-6.9 ft. These predictions have been adjusted based on recent observations.",
-      "descriptionKo": null,
-      "instruction": "If travel is required, allow extra time as some roads may be closed. Do not drive around barricades or through water of unknown depth. Take the necessary actions to protect flood-prone property.\nInexperienced swimmers should remain out of the water due to dangerous surf conditions.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.07e5e4565886e3a33c2ae31083933b965e6148e9.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.07e5e4565886e3a33c2ae31083933b965e6148e9.001.1"
-    },
     {
       "id": "urn:oid:2.49.0.1.840.0.07e5e4565886e3a33c2ae31083933b965e6148e9.001.2",
       "event": "High Surf Advisory",
@@ -53,30 +29,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.07e5e4565886e3a33c2ae31083933b965e6148e9.001.2",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.07e5e4565886e3a33c2ae31083933b965e6148e9.001.2"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.d95e76723e835cab13954361c20d686d53b07cbd.001.2",
-      "event": "Winter Storm Warning",
-      "eventKo": "겨울 폭풍 경보",
-      "severity": "Severe",
-      "urgency": "Expected",
-      "areaDesc": "Northern Ventura County Mountains; Eastern San Gabriel Mountains",
-      "areaDescKo": null,
-      "sent": "2026-12-30T20:40:00.000Z",
-      "effective": "2026-12-30T20:40:00.000Z",
-      "expires": "2027-01-02T18:00:00.000Z",
-      "onsetLocal": "12월 31일 오후 4:00",
-      "expiresLocal": "1월 2일 오전 10:00",
-      "headline": "Winter Storm Warning issued December 30 at 12:40PM PST until January 2 at 10:00AM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "* WHAT...Heavy snow with one to two feet or more of snow possible. Damaging wind up to 60 to 70 mph with reduced visibility and drifting of snow possible.\n* WHERE...Eastern San Gabriel Mountains, highest snow totals above 6000 to 7000 feet. Lighter accumulations possible down to 4000 to 5000 feet.\n* WHEN...From 4 PM Thursday to 10 AM PST Saturday.\n* IMPACTS...Roads, and especially bridges and overpasses, will likely become slick and hazardous. Visibilities may drop below 1/4 mile due to falling and blowing snow. Whiteout conditions are expected and will make travel treacherous and potentially life-threatening.",
-      "descriptionKo": null,
-      "instruction": "If you must travel, keep an extra flashlight, food, and water in your vehicle in case of an emergency. The latest road conditions for the state you are calling from can be obtained by calling 5 1 1.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.d95e76723e835cab13954361c20d686d53b07cbd.001.2",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.d95e76723e835cab13954361c20d686d53b07cbd.001.2"
     }
   ],
   "items": [
@@ -755,7 +707,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-02T17:00:00.341Z",
+      "lastOkAt": "2027-01-02T18:00:00.172Z",
       "ok": true
     },
     {
@@ -765,7 +717,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T16:50:00.243Z",
+      "lastOkAt": "2027-01-02T17:50:00.196Z",
       "ok": true
     },
     {
@@ -775,7 +727,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T16:30:00.247Z",
+      "lastOkAt": "2027-01-02T17:30:00.188Z",
       "ok": true
     },
     {
@@ -835,7 +787,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T16:30:00.247Z",
+      "lastOkAt": "2027-01-02T17:30:00.188Z",
       "ok": true
     },
     {
