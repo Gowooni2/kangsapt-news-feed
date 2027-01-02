@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T00:00:00.183Z",
-  "heartbeatAt": "2027-01-02T00:00:00.183Z",
+  "generatedAt": "2027-01-02T00:20:00.176Z",
+  "heartbeatAt": "2027-01-02T00:20:00.176Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "b6c7c8fc82de627a025007ff9e85f9cf87f7f12b",
+  "contentHash": "2536134ba9fc2734e7dd2b445a130c90c03d8dae",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.807564c3139d70132d10eaffb9fff05dc72df48b.001.1",
+      "event": "Flood Advisory",
+      "eventKo": "홍수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Los Angeles, CA; Santa Barbara, CA; Ventura, CA",
+      "areaDescKo": null,
+      "sent": "2027-01-02T00:19:00.000Z",
+      "effective": "2027-01-02T00:19:00.000Z",
+      "expires": "2027-01-02T02:30:00.000Z",
+      "onsetLocal": "1월 1일 오후 4:19",
+      "expiresLocal": "1월 1일 오후 6:30",
+      "headline": "Flood Advisory issued January 1 at 4:19PM PST until January 1 at 6:30PM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...Flooding caused by excessive rainfall continues.\n* WHERE...Northwestern Los Angeles County in southwestern California... Central Santa Barbara County in southwestern California... Ventura County in southwestern California...\n* WHEN...Until 630 PM PST.\n* IMPACTS...Roadway and small stream flooding including in low-lying and poor drainage areas. Rockslides, mudslides, and debris flows continue to be possible.\n* ADDITIONAL DETAILS... - At 418 PM PST, Doppler radar and automated rain gauges indicated isolated heavy rain showers. Rain rates between 0.25 and 0.50 inches per hour will be common with locally higher raters near any heavier showers or thunderstorms. Minor roadway flooding and additional rockslides/mudslides are possible. - Some locations that will experience flooding include... Malibu, Chatsworth, Oxnard, Thousand Oaks, Simi Valley, Ventura, and Santa Barbara. - http://www.weather.gov/safety/flood",
+      "descriptionKo": null,
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.\nIn hilly terrain there are hundreds of low water crossings which are potentially dangerous in heavy rain. Do not attempt to cross flooded roads. Find an alternate route.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.807564c3139d70132d10eaffb9fff05dc72df48b.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.807564c3139d70132d10eaffb9fff05dc72df48b.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.ed19afa9a8535f2fb15fa872ea273c61d9fa1b08.001.1",
       "event": "Flood Advisory",
@@ -221,30 +245,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.a25b752f890311bc06366b179fb3e4b73f5493ce.002.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.a25b752f890311bc06366b179fb3e4b73f5493ce.002.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.dcef21325de9a8cb50ab4fc8bba2969b9e7a5cc1.001.1",
-      "event": "Flood Advisory",
-      "eventKo": "홍수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Los Angeles, CA; Santa Barbara, CA; Ventura, CA",
-      "areaDescKo": null,
-      "sent": "2027-01-01T21:40:00.000Z",
-      "effective": "2027-01-01T21:40:00.000Z",
-      "expires": "2027-01-02T00:30:00.000Z",
-      "onsetLocal": "1월 1일 오후 1:40",
-      "expiresLocal": "1월 1일 오후 4:30",
-      "headline": "Flood Advisory issued January 1 at 1:40PM PST until January 1 at 4:30PM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n* WHERE...Northwestern Los Angeles County in southwestern California... Central Santa Barbara County in southwestern California... Ventura County in southwestern California...\n* WHEN...Until 430 PM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\n* ADDITIONAL DETAILS... - At 136 PM PST, Doppler radar and automated rain gauges indicated isolated heavy rain showers. Rain rates between 0.25 and 0.50 inches per hour will be common with locally higher raters near any heavier showers or thunderstorms. Minor roadway flooding and additional rockslides/mudslides are possible. - Some locations that will experience flooding include... Malibu, Chatsworth, Oxnard, Thousand Oaks, Simi Valley, Ventura, and Santa Barbara. - http://www.weather.gov/safety/flood",
-      "descriptionKo": null,
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.\nIn hilly terrain there are hundreds of low water crossings which are potentially dangerous in heavy rain. Do not attempt to cross flooded roads. Find an alternate route.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.dcef21325de9a8cb50ab4fc8bba2969b9e7a5cc1.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.dcef21325de9a8cb50ab4fc8bba2969b9e7a5cc1.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.9e007f82a11f4d5a857291ef01e7dd46dfab4c8e.001.1",
@@ -1103,7 +1103,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-02T00:00:00.183Z",
+      "lastOkAt": "2027-01-02T00:20:00.176Z",
       "ok": true
     },
     {
@@ -1113,7 +1113,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-01T23:50:00.172Z",
+      "lastOkAt": "2027-01-02T00:20:00.176Z",
       "ok": true
     },
     {
