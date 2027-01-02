@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T06:40:00.128Z",
-  "heartbeatAt": "2027-01-02T06:40:00.128Z",
+  "generatedAt": "2027-01-02T06:50:00.122Z",
+  "heartbeatAt": "2027-01-02T06:50:00.122Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "0d4d7302e61cced5ea865bd8e0c42c01e733d5f1",
+  "contentHash": "29ea31699bdeeedc37729e89cc3cd11916a137b2",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ebd7cacdf7630a5ac7bec9b748a800b9108da81d.001.1",
+      "event": "Flood Advisory",
+      "eventKo": "홍수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Orange, CA; San Diego, CA",
+      "areaDescKo": null,
+      "sent": "2027-01-02T06:49:00.000Z",
+      "effective": "2027-01-02T06:49:00.000Z",
+      "expires": "2027-01-02T09:00:00.000Z",
+      "onsetLocal": "1월 1일 오후 10:49",
+      "expiresLocal": "1월 2일 오전 1:00",
+      "headline": "Flood Advisory issued January 1 at 10:49PM PST until January 2 at 1:00AM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...Flooding caused by excessive rainfall continues.\n* WHERE...Southeastern Orange County in southwestern California... Western San Diego County in southwestern California...\n* WHEN...Until 100 AM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Ponding of water in urban or other areas is occurring or is imminent.\n* ADDITIONAL DETAILS... - At 1049 PM PST, Doppler radar and automated rain gauges indicated continued rain. Minor flooding will continue in the advisory area. - Additional rainfall amounts up to 0.5 inches are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Chula Vista, Oceanside, Carlsbad, El Cajon, Vista, Encinitas, National City and La Mesa. - https://www.weather.gov/safety/flood",
+      "descriptionKo": null,
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.\nBe especially cautious at night when it is harder to recognize the dangers of flooding.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.ebd7cacdf7630a5ac7bec9b748a800b9108da81d.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.ebd7cacdf7630a5ac7bec9b748a800b9108da81d.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.070f3d1c3aa725e61d423a542982e2705b80e584.001.1",
       "event": "Special Weather Statement",
@@ -127,30 +151,6 @@
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.90c07c575d887f24d4a6c1e87c48da3c9082cf61.001.1"
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.3c07ffaff67e4d0ef63af291fd0d3fcbccaf5466.001.1",
-      "event": "Flood Advisory",
-      "eventKo": "홍수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Orange, CA; San Diego, CA",
-      "areaDescKo": null,
-      "sent": "2027-01-02T05:23:00.000Z",
-      "effective": "2027-01-02T05:23:00.000Z",
-      "expires": "2027-01-02T07:00:00.000Z",
-      "onsetLocal": "1월 1일 오후 9:23",
-      "expiresLocal": "1월 1일 오후 11:00",
-      "headline": "Flood Advisory issued January 1 at 9:23PM PST until January 1 at 11:00PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...Flooding caused by excessive rainfall continues.\n* WHERE...Southeastern Orange County in southwestern California... Western San Diego County in southwestern California...\n* WHEN...Until 1100 PM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Ponding of water in urban or other areas is occurring or is imminent.\n* ADDITIONAL DETAILS... - At 923 PM PST, Doppler radar and automated rain gauges indicated heavy rain due to thunderstorms. Minor flooding is ongoing or expected to begin shortly in the advisory area. Between 0.75 and 1.75 inches of rain have fallen. - Additional rainfall amounts of 0.25 to 0.5 inches are expected over the area. This additional rain will result in continued minor flooding. - Some locations that will experience flooding include... Chula Vista, Oceanside, Carlsbad, El Cajon, Vista, Encinitas, National City and La Mesa. - https://www.weather.gov/safety/flood",
-      "descriptionKo": null,
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.\nBe especially cautious at night when it is harder to recognize the dangers of flooding.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.3c07ffaff67e4d0ef63af291fd0d3fcbccaf5466.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.3c07ffaff67e4d0ef63af291fd0d3fcbccaf5466.001.1"
-    },
-    {
       "id": "urn:oid:2.49.0.1.840.0.1440087b6aa6eadbf9bd76a6c6cc0959bedd1634.001.1",
       "event": "High Wind Warning",
       "eventKo": "강풍 경보",
@@ -197,54 +197,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.1440087b6aa6eadbf9bd76a6c6cc0959bedd1634.005.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.1440087b6aa6eadbf9bd76a6c6cc0959bedd1634.005.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.346ac40c856b16da432dce60f78761be11aa952d.001.1",
-      "event": "Coastal Flood Advisory",
-      "eventKo": "해안 침수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2027-01-01T22:35:00.000Z",
-      "effective": "2027-01-01T22:35:00.000Z",
-      "expires": "2027-01-02T06:45:00.000Z",
-      "onsetLocal": "1월 1일 오후 2:35",
-      "expiresLocal": "1월 1일 오후 10:45",
-      "headline": "Coastal Flood Advisory issued January 1 at 2:35PM PST until January 2 at 10:00AM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5- 8 ft, with sets of 10 to 12 ft. Highest surf in Orange County today and San Diego County on Saturday. For the Coastal Flood Advisory, minor coastal flooding expected with morning high tides.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...For the Coastal Flood Advisory, until 10 AM PST Saturday. For the High Surf Advisory, until 4 PM PST Saturday.\n* IMPACTS...Flooding of lots, parks, and roads with only isolated road closures expected. Dangerous swimming and surfing conditions and localized beach erosion.\n* ADDITIONAL DETAILS...Large swells of 10 to 14 feet from the southwest and northwest will arrive Friday into Saturday, with the potential to produce surf 10 to 12 ft and very strong rip currents. The combination of surf and astronomical high tides could produce coastal flooding this morning and Saturday morning.",
-      "descriptionKo": null,
-      "instruction": "If travel is required, allow extra time as some roads may be closed. Do not drive around barricades or through water of unknown depth. Take the necessary actions to protect flood-prone property.\nInexperienced swimmers should remain out of the water due to dangerous surf conditions.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.346ac40c856b16da432dce60f78761be11aa952d.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.346ac40c856b16da432dce60f78761be11aa952d.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.346ac40c856b16da432dce60f78761be11aa952d.001.2",
-      "event": "High Surf Advisory",
-      "eventKo": "높은 파도 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "San Diego County Coastal Areas; Orange County Coastal",
-      "areaDescKo": null,
-      "sent": "2027-01-01T22:35:00.000Z",
-      "effective": "2027-01-01T22:35:00.000Z",
-      "expires": "2027-01-02T06:45:00.000Z",
-      "onsetLocal": "1월 1일 오후 2:35",
-      "expiresLocal": "1월 1일 오후 10:45",
-      "headline": "High Surf Advisory issued January 1 at 2:35PM PST until January 2 at 4:00PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...For the High Surf Advisory, large breaking waves of 5- 8 ft, with sets of 10 to 12 ft. Highest surf in Orange County today and San Diego County on Saturday. For the Coastal Flood Advisory, minor coastal flooding expected with morning high tides.\n* WHERE...San Diego County Coastal Areas and Orange County Coastal Areas.\n* WHEN...For the Coastal Flood Advisory, until 10 AM PST Saturday. For the High Surf Advisory, until 4 PM PST Saturday.\n* IMPACTS...Flooding of lots, parks, and roads with only isolated road closures expected. Dangerous swimming and surfing conditions and localized beach erosion.\n* ADDITIONAL DETAILS...Large swells of 10 to 14 feet from the southwest and northwest will arrive Friday into Saturday, with the potential to produce surf 10 to 12 ft and very strong rip currents. The combination of surf and astronomical high tides could produce coastal flooding this morning and Saturday morning.",
-      "descriptionKo": null,
-      "instruction": "If travel is required, allow extra time as some roads may be closed. Do not drive around barricades or through water of unknown depth. Take the necessary actions to protect flood-prone property.\nInexperienced swimmers should remain out of the water due to dangerous surf conditions.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.346ac40c856b16da432dce60f78761be11aa952d.001.2",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.346ac40c856b16da432dce60f78761be11aa952d.001.2"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.2ec924a4c280fa8c45970fe15383464227cbddb4.003.1",
@@ -369,6 +321,24 @@
   ],
   "items": [
     {
+      "id": "aa3d3ec456d6d7f1",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 중부사령부, 이란 섬에 ‘모든 폭탄의 어머니’ 투하 확인…별도 공습으로 이란 고위 당국자들 사망 보도",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8243049.html",
+      "publishedAt": "2027-01-02T05:19:25.000Z",
+      "firstSeenAt": "2027-01-02T06:50:00.122Z",
+      "dateGuessed": false
+    },
+    {
       "id": "def463c5e1e08570",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
@@ -420,24 +390,6 @@
       "url": "https://www.voakorea.com/a/8242995.html",
       "publishedAt": "2027-01-02T01:35:58.000Z",
       "firstSeenAt": "2027-01-02T02:50:00.160Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "11c9e8c245e29fc3",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미국·이스라엘, 이란에 '대규모 공격' 개시… 소식통 “이번 작전은 전쟁 재개 의미”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8242853.html",
-      "publishedAt": "2027-01-01T23:39:35.000Z",
-      "firstSeenAt": "2027-01-02T00:50:00.189Z",
       "dateGuessed": false
     },
     {
@@ -675,6 +627,24 @@
       "dateGuessed": false
     },
     {
+      "id": "c7439a264c780a8a",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "우크라이나·러시아 ‘포로 교환’…새해 맞아 이틀간 ‘휴전’",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-russia-ukraine/8242312.html",
+      "publishedAt": "2026-12-31T17:48:36.000Z",
+      "firstSeenAt": "2027-01-02T06:50:00.122Z",
+      "dateGuessed": false
+    },
+    {
       "id": "a6d81de3969015a4",
       "sourceId": "voa-ko-korea",
       "source": "VOA 한국어 · 한반도",
@@ -707,24 +677,6 @@
       "koStatus": "none",
       "url": "https://www.voakorea.com/a/crs-cuba/8242285.html",
       "publishedAt": "2026-12-31T17:04:37.000Z",
-      "firstSeenAt": "2027-01-02T02:50:00.160Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "63612903a906b6b6",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "트럼프, '포큐파인법' 서명…‘타이완 무기 판매’ 나토 수준으로 심사",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-taiwan-porcupine-act/8242279.html",
-      "publishedAt": "2026-12-31T16:51:13.000Z",
       "firstSeenAt": "2027-01-02T02:50:00.160Z",
       "dateGuessed": false
     },
@@ -1079,7 +1031,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-02T06:40:00.128Z",
+      "lastOkAt": "2027-01-02T06:50:00.122Z",
       "ok": true
     },
     {
@@ -1089,7 +1041,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T06:20:00.150Z",
+      "lastOkAt": "2027-01-02T06:50:00.122Z",
       "ok": true
     },
     {
@@ -1169,7 +1121,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T04:50:00.177Z",
+      "lastOkAt": "2027-01-02T06:50:00.122Z",
       "ok": true
     },
     {
@@ -1179,7 +1131,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T04:50:00.177Z",
+      "lastOkAt": "2027-01-02T06:50:00.122Z",
       "ok": true
     },
     {
@@ -1189,7 +1141,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T04:50:00.177Z",
+      "lastOkAt": "2027-01-02T06:50:00.122Z",
       "ok": true
     },
     {
@@ -1199,7 +1151,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T04:50:00.177Z",
+      "lastOkAt": "2027-01-02T06:50:00.122Z",
       "ok": true
     }
   ],
