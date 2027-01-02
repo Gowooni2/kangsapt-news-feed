@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T01:30:00.169Z",
-  "heartbeatAt": "2027-01-02T01:30:00.169Z",
+  "generatedAt": "2027-01-02T01:40:00.167Z",
+  "heartbeatAt": "2027-01-02T01:40:00.167Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "b42575d118b39dbeae7df32e9246d9c6869fed23",
+  "contentHash": "f0a0e4652c721b7c3886bba90c36b0daa7341ade",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.b9fdb00a7e6b64773015a380828dd51457f848d4.001.1",
+      "event": "Special Weather Statement",
+      "eventKo": "특별 기상 안내",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "Ventura County Beaches; Western Santa Monica Mountains Recreational Area; Southeastern Ventura County Valleys",
+      "areaDescKo": null,
+      "sent": "2027-01-02T01:34:00.000Z",
+      "effective": "2027-01-02T01:34:00.000Z",
+      "expires": "2027-01-02T02:30:00.000Z",
+      "onsetLocal": "1월 1일 오후 5:34",
+      "expiresLocal": "1월 1일 오후 6:30",
+      "headline": "Special Weather Statement issued January 1 at 5:34PM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "At 534 PM PST, Doppler radar was tracking a strong thunderstorm over Point Mugu State Park, or 12 miles south of Camarillo, moving northeast at 15 mph.\nHAZARD...Wind gusts up to 50 mph. While not immediately likely, a weak tornado is possible.\nSOURCE...Radar indicated.\nIMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.\nLocations impacted include... Thousand Oaks, Point Mugu State Park, and Point Mugu.",
+      "descriptionKo": null,
+      "instruction": "Monitor the weather situation closely and be alert for threatening weather conditions.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.b9fdb00a7e6b64773015a380828dd51457f848d4.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b9fdb00a7e6b64773015a380828dd51457f848d4.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.1440087b6aa6eadbf9bd76a6c6cc0959bedd1634.001.1",
       "event": "High Wind Warning",
@@ -1151,7 +1175,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-02T01:30:00.169Z",
+      "lastOkAt": "2027-01-02T01:40:00.167Z",
       "ok": true
     },
     {
