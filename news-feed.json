@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T05:20:00.163Z",
-  "heartbeatAt": "2027-01-02T05:20:00.163Z",
+  "generatedAt": "2027-01-02T05:30:00.122Z",
+  "heartbeatAt": "2027-01-02T05:30:00.122Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "e318a1364b07315a551d241165e3581899f473bf",
+  "contentHash": "1409d3ffb1b76a4865d7031672e21bd297b33208",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.3c07ffaff67e4d0ef63af291fd0d3fcbccaf5466.001.1",
+      "event": "Flood Advisory",
+      "eventKo": "홍수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Orange, CA; San Diego, CA",
+      "areaDescKo": null,
+      "sent": "2027-01-02T05:23:00.000Z",
+      "effective": "2027-01-02T05:23:00.000Z",
+      "expires": "2027-01-02T07:00:00.000Z",
+      "onsetLocal": "1월 1일 오후 9:23",
+      "expiresLocal": "1월 1일 오후 11:00",
+      "headline": "Flood Advisory issued January 1 at 9:23PM PST until January 1 at 11:00PM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...Flooding caused by excessive rainfall continues.\n* WHERE...Southeastern Orange County in southwestern California... Western San Diego County in southwestern California...\n* WHEN...Until 1100 PM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Ponding of water in urban or other areas is occurring or is imminent.\n* ADDITIONAL DETAILS... - At 923 PM PST, Doppler radar and automated rain gauges indicated heavy rain due to thunderstorms. Minor flooding is ongoing or expected to begin shortly in the advisory area. Between 0.75 and 1.75 inches of rain have fallen. - Additional rainfall amounts of 0.25 to 0.5 inches are expected over the area. This additional rain will result in continued minor flooding. - Some locations that will experience flooding include... Chula Vista, Oceanside, Carlsbad, El Cajon, Vista, Encinitas, National City and La Mesa. - https://www.weather.gov/safety/flood",
+      "descriptionKo": null,
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.\nBe especially cautious at night when it is harder to recognize the dangers of flooding.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.3c07ffaff67e4d0ef63af291fd0d3fcbccaf5466.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.3c07ffaff67e4d0ef63af291fd0d3fcbccaf5466.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.40b0bbd22ac3f0ba05d6592c290f13b5079fbbb4.001.1",
       "event": "Special Weather Statement",
@@ -149,30 +173,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.525c11a33685f5661d563bb18217052cbbe67d70.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.525c11a33685f5661d563bb18217052cbbe67d70.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.b483f639df78a148c5e26bf9770586525ed7f6d0.001.1",
-      "event": "Flood Advisory",
-      "eventKo": "홍수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Orange, CA; San Diego, CA",
-      "areaDescKo": null,
-      "sent": "2027-01-02T03:31:00.000Z",
-      "effective": "2027-01-02T03:31:00.000Z",
-      "expires": "2027-01-02T05:30:00.000Z",
-      "onsetLocal": "1월 1일 오후 7:31",
-      "expiresLocal": "1월 1일 오후 9:30",
-      "headline": "Flood Advisory issued January 1 at 7:31PM PST until January 1 at 9:30PM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n* WHERE...Southeastern Orange County in southwestern California... Western San Diego County in southwestern California...\n* WHEN...Until 930 PM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Ponding of water in urban or other areas is occurring or is imminent.\n* ADDITIONAL DETAILS... - At 731 PM PST, Doppler radar and automated rain gauges indicated heavy rain due to thunderstorms. Minor flooding is ongoing or expected to begin shortly in the advisory area. Between 0.75 and 1.75 inches of rain have fallen. - Additional rainfall amounts of 0.25 to 0.5 inches are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Chula Vista, Oceanside, Carlsbad, El Cajon, Vista, Encinitas, National City and La Mesa. - https://www.weather.gov/safety/flood",
-      "descriptionKo": null,
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.\nBe especially cautious at night when it is harder to recognize the dangers of flooding.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.b483f639df78a148c5e26bf9770586525ed7f6d0.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.b483f639df78a148c5e26bf9770586525ed7f6d0.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.45d480a4ac86cfd60dd9415b3d2ac61162ee9615.001.1",
@@ -1151,7 +1151,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-02T05:20:00.163Z",
+      "lastOkAt": "2027-01-02T05:30:00.122Z",
       "ok": true
     },
     {
@@ -1171,7 +1171,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T04:30:00.168Z",
+      "lastOkAt": "2027-01-02T05:30:00.122Z",
       "ok": true
     },
     {
@@ -1231,7 +1231,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T04:30:00.168Z",
+      "lastOkAt": "2027-01-02T05:30:00.122Z",
       "ok": true
     },
     {
