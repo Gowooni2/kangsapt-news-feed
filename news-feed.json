@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T06:10:00.184Z",
-  "heartbeatAt": "2027-01-02T06:10:00.184Z",
+  "generatedAt": "2027-01-02T06:20:00.150Z",
+  "heartbeatAt": "2027-01-02T06:20:00.150Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "81b5eb52eb1742f78d450feae5e275ae1d4c14e0",
+  "contentHash": "cacfed41993fca1d547c9fceca882ce65e61a630",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.1d80796458f5636f2772684416c4adbef2cedcd4.001.1",
@@ -101,30 +101,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.3c07ffaff67e4d0ef63af291fd0d3fcbccaf5466.001.1",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.3c07ffaff67e4d0ef63af291fd0d3fcbccaf5466.001.1"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.40b0bbd22ac3f0ba05d6592c290f13b5079fbbb4.001.1",
-      "event": "Special Weather Statement",
-      "eventKo": "특별 기상 안내",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "areaDesc": "Los Angeles County Inland Coast including Downtown Los Angeles; Los Angeles County San Gabriel Valley",
-      "areaDescKo": null,
-      "sent": "2027-01-02T05:14:00.000Z",
-      "effective": "2027-01-02T05:14:00.000Z",
-      "expires": "2027-01-02T06:15:00.000Z",
-      "onsetLocal": "1월 1일 오후 9:14",
-      "expiresLocal": "1월 1일 오후 10:15",
-      "headline": "Special Weather Statement issued January 1 at 9:14PM PST by NWS Los Angeles/Oxnard CA",
-      "headlineKo": null,
-      "description": "At 914 PM PST, Doppler radar was tracking a strong thunderstorm over Whittier, moving east at 10 mph.\nHAZARD...Wind gusts up to 40 mph and pea size hail.\nSOURCE...Radar indicated.\nIMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects. Minor hail damage to vegetation is possible.\nLocations impacted include... Whittier... Chino Hills... La Habra... Diamond Bar... Hacienda Heights... Santa Fe Springs... Norwalk... La Habra Heights... and La Mirada.",
-      "descriptionKo": null,
-      "instruction": "If outdoors, consider seeking shelter inside a building.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.40b0bbd22ac3f0ba05d6592c290f13b5079fbbb4.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.40b0bbd22ac3f0ba05d6592c290f13b5079fbbb4.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.1440087b6aa6eadbf9bd76a6c6cc0959bedd1634.001.1",
@@ -1079,7 +1055,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-02T06:10:00.184Z",
+      "lastOkAt": "2027-01-02T06:20:00.150Z",
       "ok": true
     },
     {
@@ -1089,7 +1065,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T05:50:00.152Z",
+      "lastOkAt": "2027-01-02T06:20:00.150Z",
       "ok": true
     },
     {
