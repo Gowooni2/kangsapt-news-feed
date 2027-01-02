@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T06:30:00.156Z",
-  "heartbeatAt": "2027-01-02T06:30:00.156Z",
+  "generatedAt": "2027-01-02T06:40:00.128Z",
+  "heartbeatAt": "2027-01-02T06:40:00.128Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "db8d51f83ed001c000a4c40af192aea7a957f16b",
+  "contentHash": "0d4d7302e61cced5ea865bd8e0c42c01e733d5f1",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.070f3d1c3aa725e61d423a542982e2705b80e584.001.1",
+      "event": "Special Weather Statement",
+      "eventKo": "특별 기상 안내",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "areaDesc": "San Diego County Coastal Areas; San Diego County Inland Valleys; Santa Ana Mountains and Foothills; Orange County Coastal; Orange County Inland",
+      "areaDescKo": null,
+      "sent": "2027-01-02T06:32:00.000Z",
+      "effective": "2027-01-02T06:32:00.000Z",
+      "expires": "2027-01-02T07:00:00.000Z",
+      "onsetLocal": "1월 1일 오후 10:32",
+      "expiresLocal": "1월 1일 오후 11:00",
+      "headline": "Special Weather Statement issued January 1 at 10:32PM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "At 1032 PM PST, Doppler radar was tracking a shower over San Clemente, moving east at 25 mph.\nHAZARD...Wind gusts up to 40 mph.\nSOURCE...Radar indicated.\nIMPACT...Gusty winds could knock down tree limbs and blow around unsecured objects.\nLocations impacted include... San Clemente, northern Camp Pendleton, Dana Point, San Juan Capistrano, San Onofre and Ortega Highway.",
+      "descriptionKo": null,
+      "instruction": "Monitor the weather situation closely and be alert for threatening weather conditions.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.070f3d1c3aa725e61d423a542982e2705b80e584.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.070f3d1c3aa725e61d423a542982e2705b80e584.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.4632e40b0ab7d447a351e95b80ff1e04ae6ea39c.002.1",
       "event": "Flood Watch",
@@ -1055,7 +1079,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-02T06:30:00.156Z",
+      "lastOkAt": "2027-01-02T06:40:00.128Z",
       "ok": true
     },
     {
