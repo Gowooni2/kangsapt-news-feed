@@ -1,12 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T20:20:00.206Z",
-  "heartbeatAt": "2027-01-02T20:20:00.206Z",
+  "generatedAt": "2027-01-02T20:30:00.204Z",
+  "heartbeatAt": "2027-01-02T20:30:00.204Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "0b7718a345288d661e98932143c500fe1e01685f",
+  "contentHash": "cb26b0d61192c406af77d6ddea41d9d8ba297002",
   "alerts": [],
   "items": [
+    {
+      "id": "315d51a515337c6b",
+      "sourceId": "ca-governor",
+      "source": "Office of the Governor of California",
+      "sourceKo": "캘리포니아 주지사실",
+      "group": "us-gov",
+      "lang": "en",
+      "reuse": "headline",
+      "title": "Governor Newsom proclaims state of emergency in 25 counties following powerful winter storms",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "pending",
+      "url": "https://www.gov.ca.gov/2027/01/02/governor-newsom-proclaims-state-of-emergency-in-25-counties-following-powerful-winter-storms/",
+      "publishedAt": "2027-01-02T18:34:00.000Z",
+      "firstSeenAt": "2027-01-02T20:30:00.204Z",
+      "dateGuessed": false
+    },
     {
       "id": "dcc19a91a7dbcaf9",
       "sourceId": "voa-ko-us",
@@ -440,24 +458,6 @@
       "dateGuessed": false
     },
     {
-      "id": "c245111cf2dbf7c6",
-      "sourceId": "ca-governor",
-      "source": "Office of the Governor of California",
-      "sourceKo": "캘리포니아 주지사실",
-      "group": "us-gov",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "BUILDING UP CALIFORNIA: Governor Newsom advances historic housing agenda",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "pending",
-      "url": "https://www.gov.ca.gov/2026/12/30/building-up-california-governor-newsom-advances-historic-housing-agenda/",
-      "publishedAt": "2026-12-30T16:00:10.000Z",
-      "firstSeenAt": "2026-12-30T16:30:00.168Z",
-      "dateGuessed": false
-    },
-    {
       "id": "0c7044f1ae5d1ae3",
       "sourceId": "calmatters",
       "source": "CalMatters",
@@ -664,7 +664,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-02T20:20:00.206Z",
+      "lastOkAt": "2027-01-02T20:30:00.204Z",
       "ok": true
     },
     {
@@ -684,7 +684,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T17:30:00.188Z",
+      "lastOkAt": "2027-01-02T20:30:00.204Z",
       "ok": true
     },
     {
@@ -744,7 +744,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T17:30:00.188Z",
+      "lastOkAt": "2027-01-02T20:30:00.204Z",
       "ok": true
     },
     {
