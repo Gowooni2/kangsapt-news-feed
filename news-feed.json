@@ -1,12 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T20:30:00.204Z",
-  "heartbeatAt": "2027-01-02T20:30:00.204Z",
+  "generatedAt": "2027-01-02T20:50:00.179Z",
+  "heartbeatAt": "2027-01-02T20:50:00.179Z",
   "mode": "normal",
   "alertsStale": false,
-  "contentHash": "cb26b0d61192c406af77d6ddea41d9d8ba297002",
+  "contentHash": "f5d22a8dd0770b535f6e88bafe21b05681dadc60",
   "alerts": [],
   "items": [
+    {
+      "id": "3c69782efea638f4",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "미 정보기관 수장들, 대이란 공습 재개 배경 공개…“이란 위협 고조”",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8243270.html",
+      "publishedAt": "2027-01-02T19:18:33.000Z",
+      "firstSeenAt": "2027-01-02T20:50:00.179Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "88a30202f7cac4b9",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프 대통령, ‘완전한 승리’ 달성할 때까지 미군 작전 계속",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/8243265.html",
+      "publishedAt": "2027-01-02T19:06:13.000Z",
+      "firstSeenAt": "2027-01-02T20:50:00.179Z",
+      "dateGuessed": false
+    },
     {
       "id": "315d51a515337c6b",
       "sourceId": "ca-governor",
@@ -59,42 +95,6 @@
       "url": "https://www.voakorea.com/a/iran---khamenei-killed/8243135.html",
       "publishedAt": "2027-01-02T17:35:25.000Z",
       "firstSeenAt": "2027-01-02T18:50:00.169Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "7b451b248f3a6065",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미군 “초기 파상 공격서 이란 표적 1천 곳 이상 타격”",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-iran-military-operation/8243211.html",
-      "publishedAt": "2027-01-02T17:23:11.000Z",
-      "firstSeenAt": "2027-01-02T18:50:00.169Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "b8b0a5aac74d5ab7",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "한국 정부, 이란 충돌 확산에 우려…\"평화 조속히 회복되길\"",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/iran-reax/8243185.html",
-      "publishedAt": "2027-01-02T16:28:07.000Z",
-      "firstSeenAt": "2027-01-02T16:50:00.243Z",
       "dateGuessed": false
     },
     {
@@ -664,7 +664,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-02T20:30:00.204Z",
+      "lastOkAt": "2027-01-02T20:50:00.179Z",
       "ok": true
     },
     {
@@ -674,7 +674,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T17:50:00.196Z",
+      "lastOkAt": "2027-01-02T20:50:00.179Z",
       "ok": true
     },
     {
@@ -754,7 +754,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T18:50:00.169Z",
+      "lastOkAt": "2027-01-02T20:50:00.179Z",
       "ok": true
     },
     {
@@ -764,7 +764,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T18:50:00.169Z",
+      "lastOkAt": "2027-01-02T20:50:00.179Z",
       "ok": true
     },
     {
@@ -774,7 +774,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T18:50:00.169Z",
+      "lastOkAt": "2027-01-02T20:50:00.179Z",
       "ok": true
     },
     {
@@ -784,7 +784,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T18:50:00.169Z",
+      "lastOkAt": "2027-01-02T20:50:00.179Z",
       "ok": true
     }
   ],
