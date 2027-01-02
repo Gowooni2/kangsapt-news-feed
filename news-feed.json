@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T16:10:00.348Z",
-  "heartbeatAt": "2027-01-02T16:10:00.348Z",
+  "generatedAt": "2027-01-02T16:50:00.243Z",
+  "heartbeatAt": "2027-01-02T16:50:00.243Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "c9980019c540948f6010b0fa9abb86bf24fd91c4",
+  "contentHash": "db001ca0565183187b082743224d9eac9403d3f0",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.07e5e4565886e3a33c2ae31083933b965e6148e9.001.1",
@@ -129,6 +129,42 @@
   ],
   "items": [
     {
+      "id": "b8b0a5aac74d5ab7",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "한국 정부, 이란 충돌 확산에 우려…\"평화 조속히 회복되길\"",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/iran-reax/8243185.html",
+      "publishedAt": "2027-01-02T16:28:07.000Z",
+      "firstSeenAt": "2027-01-02T16:50:00.243Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "9f612a02025f2711",
+      "sourceId": "voa-ko-us",
+      "source": "VOA 한국어 · 미국",
+      "sourceKo": "VOA 한국어 · 미국",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "이란 \"미·이스라엘 공습으로 다수 사상자 발생\"…수치 독자적 확인 안 돼",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/iran-war-casualties-/8243178.html",
+      "publishedAt": "2027-01-02T16:12:34.000Z",
+      "firstSeenAt": "2027-01-02T16:50:00.243Z",
+      "dateGuessed": false
+    },
+    {
       "id": "aa3d3ec456d6d7f1",
       "sourceId": "voa-ko-us",
       "source": "VOA 한국어 · 미국",
@@ -162,42 +198,6 @@
       "url": "https://www.voakorea.com/a/8243036.html",
       "publishedAt": "2027-01-02T03:42:28.000Z",
       "firstSeenAt": "2027-01-02T04:50:00.177Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "68b6a493b60af130",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미국 의원∙당국자들, 미∙이스라엘의 대이란 합동 공습 재개에 반응",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8243017.html",
-      "publishedAt": "2027-01-02T02:29:46.000Z",
-      "firstSeenAt": "2027-01-02T02:50:00.160Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "06064fbd22ebeea9",
-      "sourceId": "voa-ko-us",
-      "source": "VOA 한국어 · 미국",
-      "sourceKo": "VOA 한국어 · 미국",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "헤그세스 장관, 이란 공격 음모 지목…미·이스라엘, 대이란 공습 개시",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/8242995.html",
-      "publishedAt": "2027-01-02T01:35:58.000Z",
-      "firstSeenAt": "2027-01-02T02:50:00.160Z",
       "dateGuessed": false
     },
     {
@@ -435,21 +435,39 @@
       "dateGuessed": false
     },
     {
-      "id": "c7439a264c780a8a",
+      "id": "fa055492b1954f46",
       "sourceId": "voa-ko-world",
       "source": "VOA 한국어 · 세계",
       "sourceKo": "VOA 한국어 · 세계",
       "group": "kr-media",
       "lang": "ko",
       "reuse": "headline",
-      "title": "우크라이나·러시아 ‘포로 교환’…새해 맞아 이틀간 ‘휴전’",
+      "title": "미국의 대쿠바 공격, 중남미 내 이란의 또 다른 전략적 거점 위협",
       "titleKo": null,
       "summary": null,
       "summaryKo": null,
       "koStatus": "none",
-      "url": "https://www.voakorea.com/a/us-russia-ukraine/8242312.html",
-      "publishedAt": "2026-12-31T17:48:36.000Z",
-      "firstSeenAt": "2027-01-02T06:50:00.122Z",
+      "url": "https://www.voakorea.com/a/8242335.html",
+      "publishedAt": "2026-12-31T19:02:00.000Z",
+      "firstSeenAt": "2027-01-02T16:50:00.243Z",
+      "dateGuessed": false
+    },
+    {
+      "id": "845d84c438244145",
+      "sourceId": "voa-ko-world",
+      "source": "VOA 한국어 · 세계",
+      "sourceKo": "VOA 한국어 · 세계",
+      "group": "kr-media",
+      "lang": "ko",
+      "reuse": "headline",
+      "title": "트럼프 대통령, 쿠바 공습 관련 의회에 통보",
+      "titleKo": null,
+      "summary": null,
+      "summaryKo": null,
+      "koStatus": "none",
+      "url": "https://www.voakorea.com/a/us-cuba/8242316.html",
+      "publishedAt": "2026-12-31T17:53:55.000Z",
+      "firstSeenAt": "2027-01-02T16:50:00.243Z",
       "dateGuessed": false
     },
     {
@@ -468,24 +486,6 @@
       "url": "https://www.voakorea.com/a/general-officer-promotion-announcement/8242300.html",
       "publishedAt": "2026-12-31T17:20:56.000Z",
       "firstSeenAt": "2026-12-31T18:50:00.163Z",
-      "dateGuessed": false
-    },
-    {
-      "id": "035b61de7fda0f6c",
-      "sourceId": "voa-ko-world",
-      "source": "VOA 한국어 · 세계",
-      "sourceKo": "VOA 한국어 · 세계",
-      "group": "kr-media",
-      "lang": "ko",
-      "reuse": "headline",
-      "title": "미 의회조사국, 새 의회 대쿠바 대응 분석…전쟁권한 결의안·자금 제한 거론",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "none",
-      "url": "https://www.voakorea.com/a/crs-cuba/8242285.html",
-      "publishedAt": "2026-12-31T17:04:37.000Z",
-      "firstSeenAt": "2027-01-02T02:50:00.160Z",
       "dateGuessed": false
     },
     {
@@ -803,7 +803,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-02T16:10:00.348Z",
+      "lastOkAt": "2027-01-02T16:50:00.243Z",
       "ok": true
     },
     {
@@ -813,7 +813,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T15:50:00.208Z",
+      "lastOkAt": "2027-01-02T16:50:00.243Z",
       "ok": true
     },
     {
@@ -823,7 +823,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T15:30:00.191Z",
+      "lastOkAt": "2027-01-02T16:30:00.247Z",
       "ok": true
     },
     {
@@ -883,7 +883,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T15:30:00.191Z",
+      "lastOkAt": "2027-01-02T16:30:00.247Z",
       "ok": true
     },
     {
@@ -893,7 +893,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T14:50:00.226Z",
+      "lastOkAt": "2027-01-02T16:50:00.243Z",
       "ok": true
     },
     {
@@ -903,7 +903,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T14:50:00.226Z",
+      "lastOkAt": "2027-01-02T16:50:00.243Z",
       "ok": true
     },
     {
@@ -913,7 +913,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T14:50:00.226Z",
+      "lastOkAt": "2027-01-02T16:50:00.243Z",
       "ok": true
     },
     {
@@ -923,7 +923,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T14:50:00.226Z",
+      "lastOkAt": "2027-01-02T16:50:00.243Z",
       "ok": true
     }
   ],
