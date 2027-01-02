@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T14:00:00.240Z",
-  "heartbeatAt": "2027-01-02T15:10:00.243Z",
+  "generatedAt": "2027-01-02T16:00:00.234Z",
+  "heartbeatAt": "2027-01-02T16:00:00.234Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "bc502f9f3faea0215528f1704c63174e9c6b2c7e",
+  "contentHash": "2adeb0b0964e4506d41594b7d8d675f1ec7e969d",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.97c29b47184036f572154f44ef07c60aa11c7cb0.001.1",
+      "event": "Flood Watch",
+      "eventKo": "홍수 주의 예보",
+      "severity": "Severe",
+      "urgency": "Future",
+      "areaDesc": "San Diego County Coastal Areas; San Bernardino and Riverside County Valleys-The Inland Empire; San Diego County Inland Valleys; San Bernardino County Mountains; Riverside County Mountains; Santa Ana Mountains and Foothills; San Diego County Mountains; Apple and Lucerne Valleys; Coachella Valley; San Diego County Deserts; San Gorgonio Pass Near Banning; Orange County Coastal; Orange County Inland",
+      "areaDescKo": null,
+      "sent": "2027-01-02T15:49:00.000Z",
+      "effective": "2027-01-02T15:49:00.000Z",
+      "expires": "2027-01-02T17:00:00.000Z",
+      "onsetLocal": "1월 2일 오전 7:49",
+      "expiresLocal": "1월 2일 오전 9:00",
+      "headline": "Flood Watch issued January 2 at 7:49AM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "The Flood Watch will expire for a portion of Southwest California, including the following areas, Apple and Lucerne Valleys, Coachella Valley, Orange County Coastal Areas, Orange County Inland Areas, Riverside County Mountains, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire, San Diego County Coastal Areas, San Diego County Deserts, San Diego County Mountains, San Diego County Valleys, San Gorgonio Pass near Banning and Santa Ana Mountains and Foothills.\nThe flash flooding threat has ended. Therefore, the Flood Watch will expire at 8 AM PST this morning.",
+      "descriptionKo": null,
+      "instruction": null,
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.97c29b47184036f572154f44ef07c60aa11c7cb0.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.97c29b47184036f572154f44ef07c60aa11c7cb0.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.07e5e4565886e3a33c2ae31083933b965e6148e9.001.1",
       "event": "Coastal Flood Advisory",
@@ -53,30 +77,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.07e5e4565886e3a33c2ae31083933b965e6148e9.001.2",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.07e5e4565886e3a33c2ae31083933b965e6148e9.001.2"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.4632e40b0ab7d447a351e95b80ff1e04ae6ea39c.002.1",
-      "event": "Flood Watch",
-      "eventKo": "홍수 주의 예보",
-      "severity": "Severe",
-      "urgency": "Future",
-      "areaDesc": "San Bernardino and Riverside County Valleys-The Inland Empire; San Bernardino County Mountains; Santa Ana Mountains and Foothills; Orange County Coastal; Orange County Inland",
-      "areaDescKo": null,
-      "sent": "2027-01-02T06:23:00.000Z",
-      "effective": "2027-01-02T06:23:00.000Z",
-      "expires": "2027-01-02T16:00:00.000Z",
-      "onsetLocal": "1월 1일 오후 10:23",
-      "expiresLocal": "1월 2일 오전 8:00",
-      "headline": "Flood Watch issued January 1 at 10:23PM PST until January 2 at 8:00AM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be possible.\n* WHERE...A portion of Southwest California, including the following areas, Orange County Coastal Areas, Orange County Inland Areas, San Bernardino County Mountains, San Bernardino and Riverside County Valleys-The Inland Empire and Santa Ana Mountains and Foothills.\n* WHEN...Until 8 AM PST Saturday.\n* IMPACTS...Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations. Creeks and streams may rise out of their banks. Extensive street flooding and flooding of creeks and rivers are possible. Area creeks and streams are running high and could flood with more heavy rain.\n* ADDITIONAL DETAILS... - Widespread heavy rainfall has already occurred today with rainfall totals of 2 to 6 inches, locally 10 inches or more in the San Bernardino Mountains. Additional moderate showers through Saturday morning will continue the flooding threat. - https://www.weather.gov/safety/flood",
-      "descriptionKo": null,
-      "instruction": "You should monitor later forecasts and be prepared to take action should Flash Flood Warnings be issued.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.4632e40b0ab7d447a351e95b80ff1e04ae6ea39c.002.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.4632e40b0ab7d447a351e95b80ff1e04ae6ea39c.002.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.2ec924a4c280fa8c45970fe15383464227cbddb4.003.1",
@@ -827,7 +827,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-02T15:10:00.243Z",
+      "lastOkAt": "2027-01-02T16:00:00.234Z",
       "ok": true
     },
     {
@@ -837,7 +837,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T14:50:00.226Z",
+      "lastOkAt": "2027-01-02T15:50:00.208Z",
       "ok": true
     },
     {
@@ -847,7 +847,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T14:30:00.193Z",
+      "lastOkAt": "2027-01-02T15:30:00.191Z",
       "ok": true
     },
     {
@@ -857,7 +857,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2027-01-02T12:30:00.216Z",
+      "lastOkAt": "2027-01-02T15:30:00.191Z",
       "ok": true
     },
     {
@@ -867,7 +867,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2027-01-02T12:30:00.216Z",
+      "lastOkAt": "2027-01-02T15:30:00.191Z",
       "ok": true
     },
     {
@@ -877,7 +877,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "summary",
-      "lastOkAt": "2027-01-02T12:30:00.216Z",
+      "lastOkAt": "2027-01-02T15:30:00.191Z",
       "ok": true
     },
     {
@@ -887,7 +887,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T09:30:00.178Z",
+      "lastOkAt": "2027-01-02T15:30:00.191Z",
       "ok": true
     },
     {
@@ -897,7 +897,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T12:30:00.216Z",
+      "lastOkAt": "2027-01-02T15:30:00.191Z",
       "ok": true
     },
     {
@@ -907,7 +907,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T14:30:00.193Z",
+      "lastOkAt": "2027-01-02T15:30:00.191Z",
       "ok": true
     },
     {
