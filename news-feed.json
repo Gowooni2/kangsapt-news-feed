@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T12:50:00.194Z",
-  "heartbeatAt": "2027-01-02T12:50:00.194Z",
+  "generatedAt": "2027-01-02T13:00:00.214Z",
+  "heartbeatAt": "2027-01-02T13:00:00.214Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "256fe3607b68fc4d763199a5645c540ca73f733b",
+  "contentHash": "03a1088aaba6a4c76009614b97286b964b8292dc",
   "alerts": [
     {
       "id": "urn:oid:2.49.0.1.840.0.0f63c2b584029a70cfe521d9a6409364674afcc8.001.1",
@@ -837,24 +837,6 @@
       "dateGuessed": false
     },
     {
-      "id": "d3153e3364d3dd02",
-      "sourceId": "calmatters",
-      "source": "CalMatters",
-      "sourceKo": "CalMatters",
-      "group": "us-media",
-      "lang": "en",
-      "reuse": "headline",
-      "title": "New law aims to protect Californians from an AI doom loop. Here’s how",
-      "titleKo": null,
-      "summary": null,
-      "summaryKo": null,
-      "koStatus": "not-allowed",
-      "url": "https://calmatters.org/economy/technology/2026/12/new-law-aims-to-protect-californians-from-data-center-costs/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-      "publishedAt": "2026-12-28T13:00:00.000Z",
-      "firstSeenAt": "2026-12-28T13:30:00.249Z",
-      "dateGuessed": false
-    },
-    {
       "id": "ef079c885f8cf206",
       "sourceId": "cdc-food-recall",
       "source": "CDC Food Safety",
@@ -935,7 +917,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-02T12:50:00.194Z",
+      "lastOkAt": "2027-01-02T13:00:00.214Z",
       "ok": true
     },
     {
