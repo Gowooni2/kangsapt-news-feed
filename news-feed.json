@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T10:20:00.190Z",
-  "heartbeatAt": "2027-01-02T10:20:00.190Z",
+  "generatedAt": "2027-01-02T10:50:00.174Z",
+  "heartbeatAt": "2027-01-02T10:50:00.174Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "dfa3780643b172867934f023c2615e19db1dbb5a",
+  "contentHash": "d2cf39af32c47f56c8f0487dbe79fe54e7cbe854",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.1645efdac7ac88dd2c19a55a1ab94b6a8dab02d7.001.1",
+      "event": "Flood Advisory",
+      "eventKo": "홍수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Orange, CA; San Diego, CA",
+      "areaDescKo": null,
+      "sent": "2027-01-02T10:40:00.000Z",
+      "effective": "2027-01-02T10:40:00.000Z",
+      "expires": "2027-01-02T13:00:00.000Z",
+      "onsetLocal": "1월 2일 오전 2:40",
+      "expiresLocal": "1월 2일 오전 5:00",
+      "headline": "Flood Advisory issued January 2 at 2:40AM PST until January 2 at 5:00AM PST by NWS San Diego CA",
+      "headlineKo": null,
+      "description": "* WHAT...Flooding caused by excessive rainfall continues.\n* WHERE...Southeastern Orange County in southwestern California... Western San Diego County in southwestern California...\n* WHEN...Until 500 AM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Ponding of water in urban or other areas is occurring or is imminent.\n* ADDITIONAL DETAILS... - At 240 AM PST, Doppler radar and automated rain gauges indicated continued areas of rain. Minor flooding will continue in the advisory area. - Additional rainfall amounts of 0.25 to 0.5 inches are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Chula Vista, Oceanside, Carlsbad, El Cajon, Vista, Encinitas, National City and La Mesa. - https://www.weather.gov/safety/flood",
+      "descriptionKo": null,
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.\nBe especially cautious at night when it is harder to recognize the dangers of flooding.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.1645efdac7ac88dd2c19a55a1ab94b6a8dab02d7.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.1645efdac7ac88dd2c19a55a1ab94b6a8dab02d7.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.07e5e4565886e3a33c2ae31083933b965e6148e9.001.1",
       "event": "Coastal Flood Advisory",
@@ -53,30 +77,6 @@
       "source": "National Weather Service",
       "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.07e5e4565886e3a33c2ae31083933b965e6148e9.001.2",
       "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.07e5e4565886e3a33c2ae31083933b965e6148e9.001.2"
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.f7a1c12171d4b9d077381d45de1633196abea9f7.001.1",
-      "event": "Flood Advisory",
-      "eventKo": "홍수 주의보",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "areaDesc": "Orange, CA; San Diego, CA",
-      "areaDescKo": null,
-      "sent": "2027-01-02T08:38:00.000Z",
-      "effective": "2027-01-02T08:38:00.000Z",
-      "expires": "2027-01-02T11:00:00.000Z",
-      "onsetLocal": "1월 2일 오전 12:38",
-      "expiresLocal": "1월 2일 오전 3:00",
-      "headline": "Flood Advisory issued January 2 at 12:38AM PST until January 2 at 3:00AM PST by NWS San Diego CA",
-      "headlineKo": null,
-      "description": "* WHAT...Flooding caused by excessive rainfall continues.\n* WHERE...Southeastern Orange County in southwestern California... Western San Diego County in southwestern California...\n* WHEN...Until 300 AM PST.\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Ponding of water in urban or other areas is occurring or is imminent.\n* ADDITIONAL DETAILS... - At 1238 AM PST, Doppler radar and automated rain gauges indicated continued rain. Minor flooding will continue in the advisory area. - Additional rainfall amounts of 0.25 to 0.5 inches are expected over the area. This additional rain will result in minor flooding. - Some locations that will experience flooding include... Chula Vista, Oceanside, Carlsbad, El Cajon, Vista, Encinitas, National City and La Mesa. - https://www.weather.gov/safety/flood",
-      "descriptionKo": null,
-      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.\nBe especially cautious at night when it is harder to recognize the dangers of flooding.",
-      "instructionKo": null,
-      "koStatus": "pending",
-      "source": "National Weather Service",
-      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.f7a1c12171d4b9d077381d45de1633196abea9f7.001.1",
-      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.f7a1c12171d4b9d077381d45de1633196abea9f7.001.1"
     },
     {
       "id": "urn:oid:2.49.0.1.840.0.4632e40b0ab7d447a351e95b80ff1e04ae6ea39c.002.1",
@@ -983,7 +983,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-02T10:20:00.190Z",
+      "lastOkAt": "2027-01-02T10:50:00.174Z",
       "ok": true
     },
     {
@@ -993,7 +993,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T10:20:00.190Z",
+      "lastOkAt": "2027-01-02T10:50:00.174Z",
       "ok": true
     },
     {
@@ -1003,7 +1003,7 @@
       "group": "us-gov",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T09:30:00.178Z",
+      "lastOkAt": "2027-01-02T10:30:00.171Z",
       "ok": true
     },
     {
@@ -1063,7 +1063,7 @@
       "group": "us-media",
       "translate": false,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T09:30:00.178Z",
+      "lastOkAt": "2027-01-02T10:30:00.171Z",
       "ok": true
     },
     {
@@ -1073,7 +1073,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T08:50:00.204Z",
+      "lastOkAt": "2027-01-02T10:50:00.174Z",
       "ok": true
     },
     {
@@ -1083,7 +1083,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T08:50:00.204Z",
+      "lastOkAt": "2027-01-02T10:50:00.174Z",
       "ok": true
     },
     {
@@ -1093,7 +1093,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T08:50:00.204Z",
+      "lastOkAt": "2027-01-02T10:50:00.174Z",
       "ok": true
     },
     {
@@ -1103,7 +1103,7 @@
       "group": "kr-media",
       "translate": true,
       "reuse": "headline",
-      "lastOkAt": "2027-01-02T08:50:00.204Z",
+      "lastOkAt": "2027-01-02T10:50:00.174Z",
       "ok": true
     }
   ],
