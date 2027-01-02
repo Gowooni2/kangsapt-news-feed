@@ -1,11 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T23:50:00.172Z",
-  "heartbeatAt": "2027-01-01T23:50:00.172Z",
+  "generatedAt": "2027-01-02T00:00:00.183Z",
+  "heartbeatAt": "2027-01-02T00:00:00.183Z",
   "mode": "alert",
   "alertsStale": false,
-  "contentHash": "e1c2ad21ac93c4f74343a6b4eaef1db169b172d6",
+  "contentHash": "b6c7c8fc82de627a025007ff9e85f9cf87f7f12b",
   "alerts": [
+    {
+      "id": "urn:oid:2.49.0.1.840.0.ed19afa9a8535f2fb15fa872ea273c61d9fa1b08.001.1",
+      "event": "Flood Advisory",
+      "eventKo": "홍수 주의보",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "areaDesc": "Los Angeles, CA",
+      "areaDescKo": null,
+      "sent": "2027-01-01T23:51:00.000Z",
+      "effective": "2027-01-01T23:51:00.000Z",
+      "expires": "2027-01-02T02:45:00.000Z",
+      "onsetLocal": "1월 1일 오후 3:51",
+      "expiresLocal": "1월 1일 오후 6:45",
+      "headline": "Flood Advisory issued January 1 at 3:51PM PST until January 1 at 6:45PM PST by NWS Los Angeles/Oxnard CA",
+      "headlineKo": null,
+      "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n* WHERE...Northeastern Los Angeles County in southwestern California...\n* WHEN...Until 645 PM PST.\n* IMPACTS...Roadway and small stream flooding including in low-lying and poor drainage areas. Rockslides, mudslides, and debris flows continue to be possible.\n* ADDITIONAL DETAILS... - At 348 PM PST, Doppler radar and automated rain gauges indicated continuous moderate rain. Roadway and small stream flooding is ongoing or expected to begin shortly in the advisory area. - Some locations that will experience flooding include... Long Beach, Acton, Griffith Park, Burbank and Pasadena. The Eaton burn scar. - http://www.weather.gov/safety/flood",
+      "descriptionKo": null,
+      "instruction": "Turn around, don't drown when encountering flooded roads. Most flood deaths occur in vehicles.\nIn hilly terrain there are hundreds of low water crossings which are potentially dangerous in heavy rain. Do not attempt to cross flooded roads. Find an alternate route.",
+      "instructionKo": null,
+      "koStatus": "pending",
+      "source": "National Weather Service",
+      "url": "https://api.weather.gov/alerts/urn%3Aoid%3A2.49.0.1.840.0.ed19afa9a8535f2fb15fa872ea273c61d9fa1b08.001.1",
+      "webUrl": "https://alerts.weather.gov/search?id=urn%3Aoid%3A2.49.0.1.840.0.ed19afa9a8535f2fb15fa872ea273c61d9fa1b08.001.1"
+    },
     {
       "id": "urn:oid:2.49.0.1.840.0.9a2b62cedb305ecf81bc54a75e7e1332755f67ab.001.1",
       "event": "Flash Flood Warning",
@@ -1079,7 +1103,7 @@
       "group": "emergency",
       "translate": true,
       "reuse": "full",
-      "lastOkAt": "2027-01-01T23:50:00.172Z",
+      "lastOkAt": "2027-01-02T00:00:00.183Z",
       "ok": true
     },
     {
